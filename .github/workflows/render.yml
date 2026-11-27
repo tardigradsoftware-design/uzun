@@ -17,6 +17,9 @@ concurrency:
   group: render-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: write
+
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -40,18 +43,25 @@ jobs:
         run: npx tsx pipeline/cli.ts validate "$SLUG"
       - name: Render
         run: npx tsx pipeline/cli.ts render "$SLUG" --preset "$PRESET" --out "$SLUG-$PRESET.mp4"
-      - name: Contact sheet + probe
+      - name: Save to videos/<kisa|uzun>/<ID> - <Başlık>.mp4
         run: |
-          OUT="projects/$SLUG/out"
-          ffprobe -v error -show_entries format=duration:stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$OUT/$SLUG-$PRESET.mp4" | tee "$OUT/probe.txt"
-          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/$SLUG-$PRESET.mp4")
-          ffmpeg -v error -i "$OUT/$SLUG-$PRESET.mp4" -vf "fps=16/$D,scale=480:-2,tile=4x4:padding=4" -frames:v 1 "$OUT/contact.jpg"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ${{ env.SLUG }}-${{ env.PRESET }}
-          path: |
-            projects/${{ env.SLUG }}/out/*.mp4
-            projects/${{ env.SLUG }}/out/*.render.json
-            projects/${{ env.SLUG }}/out/contact.jpg
-            projects/${{ env.SLUG }}/out/probe.txt
-          retention-days: 14
+          node -e '
+            const fs = require("fs");
+            const slug = process.env.SLUG, preset = process.env.PRESET;
+            const sb = JSON.parse(fs.readFileSync(`projects/${slug}/work/storyboard.json`, "utf8"));
+            const kind = sb.format.height > sb.format.width ? "kisa" : "uzun";
+            const id = slug.replace(/^vid-?/i, "VID_").replace(/-short$/i, "").toUpperCase();
+            const title = (sb.meta.title || slug).replace(/[\\/:*?"<>|]+/g, "").replace(/\s+/g, " ").trim();
+            const dest = `videos/${kind}/${id} - ${title}.mp4`;
+            fs.mkdirSync(`videos/${kind}`, { recursive: true });
+            fs.copyFileSync(`projects/${slug}/out/${slug}-${preset}.mp4`, dest);
+            fs.appendFileSync(process.env.GITHUB_ENV, `DEST=${dest}\n`);
+            console.log(dest);
+          '
+      - name: Commit video
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST"
+          git commit -m "video: $DEST [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
