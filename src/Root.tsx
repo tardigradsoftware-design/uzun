@@ -5,6 +5,7 @@ import { storyboardSchema, type Storyboard } from './engine/schema';
 import { demoStoryboard } from './demo/demoStoryboard';
 import { MotionLab } from './lab/MotionLab';
 import { FxProbe } from './lab/FxProbe';
+import { TypoLab } from './lab/TypoLab';
 
 type Props = { storyboard: Storyboard };
 
@@ -26,6 +27,7 @@ export const RemotionRoot: React.FC = () => (
     {/* Library showcase / visual regression: every primitive on one timeline */}
     <Composition id="MotionLab" component={MotionLab} durationInFrames={120 * 15} fps={30} width={1920} height={1080} />
     <Composition id="MotionLabVertical" component={MotionLab} durationInFrames={120 * 15} fps={30} width={1080} height={1920} />
+    <Composition id="TypoLab" component={TypoLab} durationInFrames={120 * 40} fps={30} width={1920} height={1080} />
     <Composition id="FxProbe" component={FxProbe} durationInFrames={30} fps={30} width={1280} height={720} />
   </>
 );

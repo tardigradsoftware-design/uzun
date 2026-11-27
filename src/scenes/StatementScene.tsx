@@ -12,6 +12,7 @@ import { clamp } from '../core/timing';
 import { alpha } from '../design/palettes';
 import { upper } from '../motion/typography/split';
 import { TypeSet } from '../motion/typography/TypeSet';
+import { Compose } from '../motion/typography/Compose';
 
 type Variant = 'center' | 'left' | 'stacked' | 'giant' | 'split';
 
@@ -92,18 +93,11 @@ export const StatementScene: React.FC<SceneProps<{ text?: string; emphasis?: str
       </SceneShell>
     );
   }
-  const ghostIn = clamp((frame - sceneIn) / t.f(20));
   return (
     <SceneShell>
-      {ghost && variant !== 'giant' && (
-        <AbsoluteFill style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
-          <div style={{ fontFamily: `'${t.type.display}'`, fontWeight: 800, fontSize: Math.min(t.width / Math.max(4, ghost.length) * 1.7, t.height * 0.7), whiteSpace: 'nowrap', letterSpacing: '-0.04em', color: alpha(t.palette.accent, 0.06 * ghostIn), transform: `translateX(${(0.5 - frame / Math.max(1, sceneOut)) * t.u(160)}px)` }}>{t.type.uppercaseDisplay ? upper(ghost) : ghost}</div>
-        </AbsoluteFill>
-      )}
-      <AbsoluteFill style={{ padding: t.u(t.layout.margin), display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: align, gap: t.u(30) }}>
-        {props.kicker && <Kicker text={props.kicker} at={sceneIn} line={align !== 'center'} />}
-        <TypeSet text={content} starts={starts} emphasis={[...emph]} dimSpoken={props.dimSpoken} align={variant === 'left' ? 'left' : undefined} style={{ ...displayStyle(t, base), maxWidth: t.u(variant === 'giant' ? 1700 : 1500) }} />
-      </AbsoluteFill>
+      <Compose at={sceneIn} density={Math.min(1, n / 160)} keyword={ghost}
+        kicker={props.kicker ? <Kicker text={props.kicker} at={sceneIn} /> : undefined}
+        main={(size) => <TypeSet text={content} starts={starts} emphasis={[...emph]} dimSpoken={props.dimSpoken} style={displayStyle(t, size * (base / 100))} />} />
     </SceneShell>
   );
 };

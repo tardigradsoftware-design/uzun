@@ -6,7 +6,7 @@
 import { z } from 'zod';
 import { typoSchema } from '../design/typography';
 
-export const TRANSITION_KINDS = ['cut', 'blurDissolve', 'iris', 'shapeWipe', 'zoomThrough', 'whipPan', 'glitch', 'splitPanels', 'lightSweep', 'perspectiveFlip', 'maskReveal', 'pixelDissolve', 'slide', 'wipe', 'fade', 'cube', 'inkBleed'] as const;
+export const TRANSITION_KINDS = ['cut', 'blurDissolve', 'iris', 'shapeWipe', 'zoomThrough', 'whipPan', 'glitch', 'splitPanels', 'lightSweep', 'perspectiveFlip', 'maskReveal', 'pixelDissolve', 'slide', 'wipe', 'fade', 'cube', 'inkBleed', 'typeWipe'] as const;
 export const STYLE_NAMES = ['cinematic', 'editorial', 'minimalist', 'documentary', 'premium', 'infographic', 'technical', 'abstract', 'dramatic', 'illustrative', 'experimental', 'legal'] as const;
 export const SCENE_TYPES = ['title', 'statement', 'editorial', 'stat', 'chart', 'process', 'timeline', 'comparison', 'list', 'quote', 'map', 'metaphor', 'question', 'reveal', 'threeD', 'beforeAfter', 'definition', 'image', 'conclusion', 'chapter', 'summaryCard', 'endScreen', 'walkthrough', 'document', 'decision', 'table', 'warning', 'calculation', 'notification'] as const;
 

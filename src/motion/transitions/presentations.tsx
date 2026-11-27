@@ -241,3 +241,23 @@ const PixelC: React.FC<P<PixelProps>> = ({ children, presentationDirection, pres
   return <AbsoluteFill style={{ WebkitMaskImage: p >= 0.999 ? undefined : svg, maskImage: p >= 0.999 ? undefined : svg, WebkitMaskSize: '100% 100%', maskSize: '100% 100%' }}>{children}</AbsoluteFill>;
 };
 export const pixelDissolve = make(PixelC);
+
+/* ---------- type wipe: a giant word / numeral sweeps across and carries the cut ---------- */
+type TypeWipeProps = { text?: string; color?: string; ink?: string; font?: string; weight?: number };
+const TypeWipeC: React.FC<P<TypeWipeProps>> = ({ children, presentationDirection, presentationProgress: p, passedProps }) => {
+  const entering = presentationDirection === 'entering';
+  const e = EASE.expoInOut(p);
+  // band of type travels from right (+110%) to left (-110%); the cut happens behind it at midpoint
+  const x = 110 - e * 220;
+  if (!entering) return <AbsoluteFill style={{ opacity: p < 0.5 ? 1 : 0 }}>{children}</AbsoluteFill>;
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ opacity: p >= 0.5 ? 1 : 0 }}>{children}</AbsoluteFill>
+      <AbsoluteFill style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', pointerEvents: 'none', transform: `translateX(${x}%)` }}>
+        <div style={{ position: 'absolute', inset: '-10% -30%', background: passedProps.color ?? '#14213D', transform: 'skewX(-12deg)' }} />
+        <div style={{ position: 'relative', fontFamily: `'${passedProps.font ?? 'Inter Tight Variable'}'`, fontWeight: passedProps.weight ?? 900, fontSize: '62vh', lineHeight: 0.8, letterSpacing: '-0.06em', color: passedProps.ink ?? '#FFFFFF', whiteSpace: 'nowrap' }}>{passedProps.text ?? ''}</div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+export const typeWipe = make(TypeWipeC);

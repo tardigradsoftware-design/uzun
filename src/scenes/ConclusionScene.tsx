@@ -9,6 +9,7 @@ import { progress, clamp } from '../core/timing';
 import { ParticleField } from '../motion/graphics/ParticleField';
 import { alpha } from '../design/palettes';
 import { TypeSet } from '../motion/typography/TypeSet';
+import { Compose } from '../motion/typography/Compose';
 
 export const ConclusionScene: React.FC<SceneProps<{ keywords?: string[]; line: string; signoff?: string; cue?: string }>> = ({ props }) => {
   const t = useTheme();

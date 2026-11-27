@@ -44,14 +44,17 @@ jobs:
         run: npx tsx pipeline/cli.ts validate "$SLUG"
       - name: Scene stills (one per scene) + contact sheet
         run: npx tsx pipeline/cli.ts stills "$SLUG" --scale 0.5
+      - name: TypoLab (same scenes under 10 different art directions)
+        run: npx tsx scripts/lab-stills.ts TypoLab "$(node -e 'console.log(Array.from({length:40},(_,i)=>i*120+90).join(","))')"
       - name: Commit previews/<slug>/
         run: |
+          mkdir -p previews/lab && cp out/lab/TypoLab/contact.png previews/lab/typolab.png || true
           D="previews/$SLUG"; rm -rf "$D/stills"; mkdir -p "$D/stills"
           cp projects/$SLUG/out/storyboard-contact.png "$D/contact.png"
           cp projects/$SLUG/out/stills/*.png "$D/stills/"
           cp projects/$SLUG/out/plan-qc.md "$D/plan-qc.md" || true
           git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add "$D"; git diff --cached --quiet && exit 0; git commit -m "preview: $SLUG [skip ci]"
+          git add "$D" previews/lab; git diff --cached --quiet && exit 0; git commit -m "preview: $SLUG [skip ci]"
           ok=0; for i in 1 2 3 4 5; do if git pull --rebase --autostash origin "${GITHUB_REF_NAME}"; then git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; else git rebase --abort || true; fi; sleep $((i*4)); done; [ "$ok" = 1 ] || { echo "push failed"; exit 1; }
 
   render:

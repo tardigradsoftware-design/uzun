@@ -13,8 +13,8 @@
   "style": {
     "name": "legal",
     "typo": {
-      "name": "Kurumsal Plex · clipWipe · ticker",
-      "rationale": "İçerik profili (finance:2.17, civic:1.33, authoritative:1.13, legal:0.83). Font: Kurumsal Plex; giriş: clipWipe; vurgu: weight; altyazı: ticker; sayılar: tabular; hizalama: left. Son 0 videoda kullanılanlar cezalandırıldı.",
+      "name": "Kurumsal Plex · layered · clipWipe · ticker",
+      "rationale": "İçerik profili (finance:2.17, civic:1.33, authoritative:1.13, legal:0.83). Font: Kurumsal Plex; giriş: clipWipe; vurgu: weight; altyazı: ticker; sayılar: tabular; hizalama: left; kompozisyon: layered; dekor: frame; tipografik geçiş: evet. Son 0 videoda kullanılanlar cezalandırıldı.",
       "fonts": {
         "display": "IBM Plex Sans Variable",
         "headline": "IBM Plex Sans Variable",
@@ -40,6 +40,9 @@
       "numbers": "tabular",
       "kicker": "ruleMono",
       "chapter": "smallIndex",
+      "composition": "layered",
+      "decor": "frame",
+      "typeTransition": true,
       "accent": "#1F5FA8"
     }
   },
@@ -4136,7 +4139,10 @@
       },
       "typo": {
         "entrance": "slideSkew",
-        "emphasis": "invert"
+        "emphasis": "invert",
+        "composition": "editorialGrid",
+        "decor": "none",
+        "typeTransition": false
       },
       "intent": "Uyarı: bankaların ortak taktiği"
     },
@@ -4158,7 +4164,13 @@
         "cue": "birinci"
       },
       "transitionIn": {
-        "kind": "maskReveal"
+        "kind": "typeWipe",
+        "durationFrames": 22,
+        "options": {
+          "text": "01",
+          "font": "IBM Plex Sans Variable",
+          "color": "#1F5FA8"
+        }
       },
       "intent": "Bölüm kartı — adım 1"
     },
@@ -4244,7 +4256,13 @@
         "cue": "ikinci"
       },
       "transitionIn": {
-        "kind": "maskReveal"
+        "kind": "typeWipe",
+        "durationFrames": 22,
+        "options": {
+          "text": "02",
+          "font": "IBM Plex Sans Variable",
+          "color": "#1F5FA8"
+        }
       },
       "intent": "Bölüm kartı — adım 2"
     },
@@ -4381,7 +4399,10 @@
         "kind": "blurDissolve"
       },
       "typo": {
-        "captions": "rail"
+        "captions": "rail",
+        "composition": "editorialGrid",
+        "decor": "none",
+        "typeTransition": false
       },
       "captionPosition": "top",
       "intent": "e-Devlet poliçe sorgusu — doğrulanmış hizmet adı"
@@ -4410,7 +4431,10 @@
       },
       "typo": {
         "entrance": "letterTrack",
-        "emphasis": "serifItalic"
+        "emphasis": "serifItalic",
+        "composition": "editorialGrid",
+        "decor": "none",
+        "typeTransition": false
       },
       "intent": "Bankanın klasik itirazı"
     },
@@ -4468,7 +4492,13 @@
         "cue": "üçüncü"
       },
       "transitionIn": {
-        "kind": "maskReveal"
+        "kind": "typeWipe",
+        "durationFrames": 22,
+        "options": {
+          "text": "03",
+          "font": "IBM Plex Sans Variable",
+          "color": "#1F5FA8"
+        }
       },
       "intent": "Bölüm kartı — adım 3"
     },
@@ -4493,7 +4523,10 @@
       },
       "typo": {
         "entrance": "slideSkew",
-        "emphasis": "invert"
+        "emphasis": "invert",
+        "composition": "editorialGrid",
+        "decor": "none",
+        "typeTransition": false
       },
       "intent": "Yanlış kanal uyarısı"
     },
@@ -4578,7 +4611,10 @@
         "kind": "zoomThrough"
       },
       "typo": {
-        "captions": "rail"
+        "captions": "rail",
+        "composition": "editorialGrid",
+        "decor": "none",
+        "typeTransition": false
       },
       "captionPosition": "top",
       "intent": "Sigorta şirketi uygulaması — Poliçe İşlemleri (temsilî)"
@@ -4633,7 +4669,10 @@
         "kind": "wipe"
       },
       "typo": {
-        "captions": "rail"
+        "captions": "rail",
+        "composition": "editorialGrid",
+        "decor": "none",
+        "typeTransition": false
       },
       "intent": "Dilekçe: metinde olması gerekenler"
     },
@@ -4657,7 +4696,10 @@
         "kind": "blurDissolve"
       },
       "typo": {
-        "unit": "word"
+        "unit": "word",
+        "composition": "editorialGrid",
+        "decor": "none",
+        "typeTransition": false
       },
       "intent": "Etkileşim sorusu"
     },
@@ -4703,7 +4745,13 @@
         "cue": "dördüncü"
       },
       "transitionIn": {
-        "kind": "maskReveal"
+        "kind": "typeWipe",
+        "durationFrames": 22,
+        "options": {
+          "text": "04",
+          "font": "IBM Plex Sans Variable",
+          "color": "#1F5FA8"
+        }
       },
       "intent": "Bölüm kartı — adım 4"
     },
@@ -4854,7 +4902,10 @@
         "kind": "blurDissolve"
       },
       "typo": {
-        "unit": "word"
+        "unit": "word",
+        "composition": "editorialGrid",
+        "decor": "none",
+        "typeTransition": false
       },
       "intent": "Gerilim sorusu → B planı"
     },
@@ -4876,7 +4927,13 @@
         "cue": "beşinci"
       },
       "transitionIn": {
-        "kind": "maskReveal"
+        "kind": "typeWipe",
+        "durationFrames": 22,
+        "options": {
+          "text": "05",
+          "font": "IBM Plex Sans Variable",
+          "color": "#1F5FA8"
+        }
       },
       "intent": "Bölüm kartı — adım 5"
     },
@@ -4958,7 +5015,10 @@
         "kind": "whipPan"
       },
       "typo": {
-        "captions": "rail"
+        "captions": "rail",
+        "composition": "editorialGrid",
+        "decor": "none",
+        "typeTransition": false
       },
       "captionPosition": "top",
       "intent": "BDDK e-Şikâyet başvurusu (temsilî) + Sigorta Tahkim"

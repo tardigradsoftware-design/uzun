@@ -13,6 +13,8 @@ export const NUMBERS = ['countUp', 'odometer', 'slam', 'outline', 'tabular'] as 
 export const KICKERS = ['ruleMono', 'pill', 'index', 'slash', 'none'] as const;
 export const CHAPTERS = ['outlineFill', 'solidGiant', 'croppedEdge', 'smallIndex'] as const;
 export const ALIGNS = ['left', 'center', 'asymmetric'] as const;
+export const COMPOSITIONS = ['poster', 'editorialGrid', 'minimal', 'layered', 'spatial'] as const;
+export const DECORS = ['none', 'rules', 'shapes', 'frame'] as const;
 
 export const typoSchema = z.object({
   name: z.string(),
@@ -34,6 +36,12 @@ export const typoSchema = z.object({
   numbers: z.enum(NUMBERS),
   kicker: z.enum(KICKERS),
   chapter: z.enum(CHAPTERS),
+  /** composition grammar: how text occupies the frame (layout, scale, bleed, depth) */
+  composition: z.enum(COMPOSITIONS).default('editorialGrid'),
+  /** geometric companions of type */
+  decor: z.enum(DECORS).default('none'),
+  /** typography-driven transition for section changes */
+  typeTransition: z.boolean().default(false),
   /** optional accent override (keeps palette, swaps accent) */ accent: z.string().optional(),
 });
 export type TypoDirection = z.infer<typeof typoSchema>;
@@ -42,7 +50,7 @@ export type TypoDirection = z.infer<typeof typoSchema>;
 export const FALLBACK_TYPO: TypoDirection = {
   name: 'fallback', fonts: { display: 'Inter Tight Variable', headline: 'Inter Tight Variable', body: 'Inter Variable', mono: 'JetBrains Mono Variable', serif: 'Fraunces Variable', caption: 'Inter Variable' },
   displayWeight: 700, headlineWeight: 650, tracking: -0.035, leading: 1.04, scale: 1, contrast: 1, case: 'none', align: 'center', entrance: 'blurFocus', exit: 'fade', unit: 'word',
-  emphasis: 'color', captions: 'band', captionPosition: 'bottom', numbers: 'countUp', kicker: 'ruleMono', chapter: 'outlineFill',
+  emphasis: 'color', captions: 'band', captionPosition: 'bottom', numbers: 'countUp', kicker: 'ruleMono', chapter: 'outlineFill', composition: 'editorialGrid', decor: 'none', typeTransition: false,
 };
 
 export const typoFamilies = (t: TypoDirection) => [...new Set(Object.values(t.fonts))];

@@ -9,7 +9,7 @@ import { wipe } from '@remotion/transitions/wipe';
 import { none } from '@remotion/transitions/none';
 import { Easing } from 'remotion';
 import type { TransitionKind } from '../../design/styles';
-import { blurDissolve, cube, glitch, inkBleed, iris, lightSweep, maskReveal, perspectiveFlip, pixelDissolve, shapeWipe, splitPanels, whipPan, zoomThrough } from './presentations';
+import { typeWipe, blurDissolve, cube, glitch, inkBleed, iris, lightSweep, maskReveal, perspectiveFlip, pixelDissolve, shapeWipe, splitPanels, whipPan, zoomThrough } from './presentations';
 
 export type TransitionSpec = { kind: TransitionKind; durationFrames?: number; options?: Record<string, unknown> };
 
@@ -37,7 +37,8 @@ export function buildTransition(spec: TransitionSpec, ctx: { accent: string; def
     case 'cube': presentation = cube(o); timing = lin(Easing.linear); break;
     case 'maskReveal': presentation = maskReveal({ color: ctx.accent, ...o }); timing = lin(Easing.linear); break;
     case 'pixelDissolve': presentation = pixelDissolve(o); timing = lin(Easing.linear); break;
+    case 'typeWipe': presentation = typeWipe({ color: ctx.accent, ...o }); timing = linearTiming({ durationInFrames: Math.max(d, 18), easing: Easing.linear }); break;
     default: presentation = fade();
   }
-  return { presentation, timing, durationFrames: spec.kind === 'cut' ? 1 : d };
+  return { presentation, timing, durationFrames: spec.kind === 'cut' ? 1 : spec.kind === 'typeWipe' ? Math.max(d, 18) : d };
 }

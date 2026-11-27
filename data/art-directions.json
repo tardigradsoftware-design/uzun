@@ -1,10 +1,10 @@
 [
   {
     "id": "VID_003",
-    "at": "2026-11-27T21:22:36.332Z",
+    "at": "2026-11-27T21:37:10.571Z",
     "tad": {
-      "name": "Kurumsal Plex · clipWipe · ticker",
-      "rationale": "İçerik profili (finance:2.17, civic:1.33, authoritative:1.13, legal:0.83). Font: Kurumsal Plex; giriş: clipWipe; vurgu: weight; altyazı: ticker; sayılar: tabular; hizalama: left. Son 0 videoda kullanılanlar cezalandırıldı.",
+      "name": "Kurumsal Plex · layered · clipWipe · ticker",
+      "rationale": "İçerik profili (finance:2.17, civic:1.33, authoritative:1.13, legal:0.83). Font: Kurumsal Plex; giriş: clipWipe; vurgu: weight; altyazı: ticker; sayılar: tabular; hizalama: left; kompozisyon: layered; dekor: frame; tipografik geçiş: evet. Son 0 videoda kullanılanlar cezalandırıldı.",
       "fonts": {
         "display": "IBM Plex Sans Variable",
         "headline": "IBM Plex Sans Variable",
@@ -30,6 +30,9 @@
       "numbers": "tabular",
       "kicker": "ruleMono",
       "chapter": "smallIndex",
+      "composition": "layered",
+      "decor": "frame",
+      "typeTransition": true,
       "accent": "#1F5FA8"
     }
   }

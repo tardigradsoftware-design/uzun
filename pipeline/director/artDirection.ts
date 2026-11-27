@@ -60,6 +60,13 @@ const ALIGN: Opt<TypoDirection['align']>[] = [
 const UNIT: Opt<TypoDirection['unit']>[] = [
   { value: 'word', tags: ['friendly', 'urgent', 'consumer'] }, { value: 'line', tags: ['editorial', 'classic', 'authoritative', 'legal'] }, { value: 'char', tags: ['technical', 'bold'] },
 ];
+const COMP: Opt<TypoDirection['composition']>[] = [
+  { value: 'poster', tags: ['bold', 'urgent', 'consumer'] }, { value: 'editorialGrid', tags: ['editorial', 'legal', 'authoritative'] }, { value: 'minimal', tags: ['calm', 'technical', 'classic'] },
+  { value: 'layered', tags: ['modern', 'editorial', 'finance'] }, { value: 'spatial', tags: ['technical', 'digitalGov', 'modern'] },
+];
+const DECOR: Opt<TypoDirection['decor']>[] = [
+  { value: 'none', tags: ['calm', 'technical'] }, { value: 'rules', tags: ['editorial', 'legal', 'classic'] }, { value: 'shapes', tags: ['friendly', 'modern', 'consumer'] }, { value: 'frame', tags: ['authoritative', 'classic', 'civic'] },
+];
 const ACCENTS: Opt<string>[] = [
   { value: '#B4232C', tags: ['legal', 'urgent', 'classic'] }, { value: '#1F5FA8', tags: ['finance', 'authoritative', 'civic'] }, { value: '#0F766E', tags: ['health', 'calm', 'digitalGov'] },
   { value: '#C2410C', tags: ['consumer', 'bold', 'warm'] }, { value: '#6B4FA0', tags: ['editorial', 'modern'] }, { value: '#1E7A46', tags: ['finance', 'friendly', 'calm'] },
@@ -119,17 +126,22 @@ export function artDirection(id: string, analysis: ContentAnalysis, opts: { regi
   const align = pick('align', ALIGN, profile, R('align'), id).value;
   const unit = entrance === 'typewriter' ? 'char' : pick('unit', UNIT, profile, R('unit'), id).value;
   const accent = pick('accent', ACCENTS, profile, recent.map((r) => r.accent ?? ''), id).value;
+  const composition = pick('composition', COMP, profile, R('composition'), id).value;
+  const decor = pick('decor', DECOR, profile, R('decor'), id).value;
+  // typography-driven section transitions when the direction is expressive, alternating with recent videos
+  const expressive = composition === 'poster' || composition === 'layered' || profile.bold + profile.modern > 1.0;
+  const typeTransition = expressive && !(recent.length && recent[recent.length - 1].typeTransition);
   const density = analysis.sentences.reduce((s, x) => s + x.text.length, 0) / Math.max(1, analysis.sentences.length);
   const scale = Math.round(Math.min(1.22, Math.max(0.88, 1.12 - (density - 90) / 600)) * 100) / 100;
   const contrast = emphasis === 'serifItalic' || pair.display.includes('Serif') || pair.name.includes('Gazete') ? 1.1 : profile.calm > profile.bold ? 0.96 : 1.04;
   const top = (Object.entries(profile) as Array<[Tag, number]>).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, v]) => `${k}:${v.toFixed(2)}`).join(', ');
   const tad = typoSchema.parse({
-    name: `${pair.name} · ${entrance} · ${captions}`,
-    rationale: `İçerik profili (${top}). Font: ${pair.name}; giriş: ${entrance}; vurgu: ${emphasis}; altyazı: ${captions}; sayılar: ${numbers}; hizalama: ${align}. Son ${recent.length} videoda kullanılanlar cezalandırıldı.`,
+    name: `${pair.name} · ${composition} · ${entrance} · ${captions}`,
+    rationale: `İçerik profili (${top}). Font: ${pair.name}; giriş: ${entrance}; vurgu: ${emphasis}; altyazı: ${captions}; sayılar: ${numbers}; hizalama: ${align}; kompozisyon: ${composition}; dekor: ${decor}; tipografik geçiş: ${typeTransition ? 'evet' : 'hayır'}. Son ${recent.length} videoda kullanılanlar cezalandırıldı.`,
     fonts: { display: pair.display, headline: pair.headline, body: pair.body, mono: pair.mono, serif: pair.serif, caption: pair.body },
     displayWeight: pair.dw, headlineWeight: pair.hw, tracking: pair.tracking, leading: pair.leading, scale, contrast, case: pair.upper ? 'upper' : 'none',
     align, entrance, exit: entrance === 'blurFocus' ? 'blurOut' : entrance === 'maskRise' || entrance === 'splitLines' ? 'slideUp' : 'fade', unit, emphasis, captions,
-    captionPosition: 'bottom', numbers, kicker, chapter, accent,
+    captionPosition: 'bottom', numbers, kicker, chapter, accent, composition, decor, typeTransition,
   });
   if (opts.register !== false) {
     const all = loadRegistry().filter((r) => r.id !== id);

@@ -10,7 +10,7 @@ const frames = (process.argv[3] ?? '').split(',').filter(Boolean).map(Number);
   const fr = frames.length ? frames : Array.from({ length: 15 }, (_, i) => i * 120 + 75);
   const outDir = join(ROOT, 'out', 'lab', id);
   const { files } = await renderStills({ compositionId: id, frames: fr, outDir, scale: 0.5 });
-  contactSheetFromImages(files, join(outDir, 'contact.png'), 4, 480);
+  contactSheetFromImages(files, join(outDir, 'contact.png'), 4, id === 'TypoLab' ? 400 : 480);
   console.log(files.length, 'stills →', outDir);
   process.exit(0);
 })().catch((e) => { console.error(e); process.exit(1); });

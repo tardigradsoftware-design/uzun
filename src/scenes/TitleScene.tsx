@@ -8,6 +8,7 @@ import { CharReveal } from '../motion/typography/CharReveal';
 import { WordReveal } from '../motion/typography/WordReveal';
 import { LightRays, Bokeh } from '../motion/effects/Effects';
 import { TypeSet } from '../motion/typography/TypeSet';
+import { Compose } from '../motion/typography/Compose';
 import { ParticleField } from '../motion/graphics/ParticleField';
 
 export const TitleScene: React.FC<SceneProps<{ title: string; kicker?: string; subtitle?: string; variant?: 'chars' | 'words' | 'mask'; particles?: boolean; rays?: boolean; align?: 'center' | 'left'; emphasis?: string[] }>> = ({ props }) => {
@@ -23,13 +24,10 @@ export const TitleScene: React.FC<SceneProps<{ title: string; kicker?: string; s
       {props.particles !== false && <ParticleField mode="dust" count={220} color={t.palette.highlight} opacity={0.5} size={[0.6, 2.2]} />}
       {props.rays !== false && t.palette.mode === 'dark' && <LightRays x={50} y={-15} color={t.palette.highlight} intensity={0.18} />}
       {t.palette.mode === 'dark' && <Bokeh count={8} color={t.palette.highlight} opacity={0.12} />}
-      <AbsoluteFill style={{ padding: t.u(t.layout.margin), display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: center ? 'center' : 'flex-start', textAlign: center ? 'center' : 'left', gap: t.u(28) }}>
-        {props.kicker && <Kicker text={props.kicker} at={s0} line={!center} />}
-        <div style={{ ...displayStyle(t, size), maxWidth: t.u(1500) }}>
-          <TypeSet text={props.title} start={titleAt} unit={props.variant === 'chars' ? 'char' : undefined} align={center ? 'center' : t.typo.align === 'asymmetric' ? 'asymmetric' : 'left'} emphasis={props.emphasis} lineChars={16} />
-        </div>
-        {props.subtitle && <div style={{ ...bodyStyle(t, 36), maxWidth: t.u(1100), ...sub }}>{props.subtitle}</div>}
-      </AbsoluteFill>
+      <Compose at={sceneIn} density={Math.min(1, props.title.length / 60)} keyword={(props.emphasis?.[0] ?? [...props.title.split(/\s+/)].sort((a, b) => b.length - a.length)[0]).replace(/[.,;:!?]+$/, '')} folio={props.kicker ? undefined : undefined}
+        kicker={props.kicker ? <Kicker text={props.kicker} at={s0} /> : undefined}
+        main={(size) => <TypeSet text={props.title} start={titleAt} unit={props.variant === 'chars' ? 'char' : undefined} emphasis={props.emphasis} lineChars={16} style={{ ...displayStyle(t, size * (size > 0 ? 1 : 1)) }} />}
+        aside={props.subtitle ? <div style={{ ...bodyStyle(t, 34), ...sub }}>{props.subtitle}</div> : undefined} />
     </SceneShell>
   );
 };

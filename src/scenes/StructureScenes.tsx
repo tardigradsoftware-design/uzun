@@ -18,6 +18,7 @@ import { upper } from '../motion/typography/split';
 import { MaskLines } from '../motion/typography/MaskLines';
 import { splitHeadline } from './EditorialScenes';
 import { TypeSet } from '../motion/typography/TypeSet';
+import { Compose } from '../motion/typography/Compose';
 
 export const ChapterScene: React.FC<SceneProps<{ step: number; total: number; title: string; label?: string; icon?: string; cue?: string }>> = ({ props }) => {
   const t = useTheme();
@@ -30,9 +31,9 @@ export const ChapterScene: React.FC<SceneProps<{ step: number; total: number; ti
   const fill = progress(frame, hit, t.f(18), 'expoOut');
   const lines = splitHeadline(props.title, t.vertical ? 14 : 24);
   const kick = useEnter(sceneIn + t.f(4), { y: 10 });
-  return (
-    <SceneShell>
-      <div style={{ display: 'flex', flexDirection: t.vertical ? 'column' : 'row', alignItems: t.vertical ? 'flex-start' : 'center', gap: t.u(80) }}>
+  const comp = t.typo.composition;
+  const numeralEl = (
+    <div style={{ position: 'relative', display: 'flex', alignItems: 'flex-end' }}>
         {(() => {
           const ch = t.typo.chapter;
           const fsz = ch === 'smallIndex' ? t.u(120) : ch === 'croppedEdge' ? height * 0.9 : Math.min(t.u(520), height * 0.5);
@@ -45,11 +46,19 @@ export const ChapterScene: React.FC<SceneProps<{ step: number; total: number; ti
             </div>
           );
         })()}
-        <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: t.u(26) }}>
-          <div style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(30), letterSpacing: '0.24em', color: t.palette.muted, ...kick }}>
-            {upper(props.label ?? 'Adım')} <span style={{ color: t.palette.accent }}>{num}</span> / {String(props.total).padStart(2, '0')}
+    </div>
+  );
+  return (
+    <SceneShell>
+      <Compose at={sceneIn} density={Math.min(1, props.title.length / 50)} keyword={comp === 'layered' || comp === 'poster' ? num : undefined} folio={`${String(props.step).padStart(2, '0')} / ${String(props.total).padStart(2, '0')}`}
+        kicker={
+          <div style={{ display: 'flex', flexDirection: 'column', gap: t.u(18) }}>
+            {comp !== 'layered' && comp !== 'poster' && numeralEl}
+            <div style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(26), letterSpacing: '0.22em', color: t.palette.muted, ...kick }}>{upper(props.label ?? 'Adım')} <span style={{ color: t.palette.accent }}>{num}</span></div>
           </div>
-          <TypeSet text={props.title} start={hit + t.f(2)} unit="line" lineChars={t.vertical ? 14 : 24} align="left" style={displayStyle(t, lines.length > 2 ? 78 : 96)} />
+        }
+        main={(size) => <TypeSet text={props.title} start={hit + t.f(2)} unit="line" lineChars={t.vertical ? 14 : 22} style={displayStyle(t, size * 0.9)} />}
+        aside={
           <div style={{ display: 'flex', gap: t.u(14), marginTop: t.u(30) }}>
             {Array.from({ length: props.total }, (_, i) => {
               const s = springStep((frame - sceneIn - t.f(6) - i * t.f(3)) / fps, t.motion.spring);
@@ -59,9 +68,8 @@ export const ChapterScene: React.FC<SceneProps<{ step: number; total: number; ti
               return <div key={i} style={{ width: t.u(cur ? 120 : 70), height: t.u(10), borderRadius: 99, background: cur ? t.palette.accent : done ? alpha(t.palette.accent, 0.55) : alpha(t.palette.ink, 0.14), opacity: clamp(s * 2) * (cur ? pulse : 1), transform: `scaleX(${s})`, transformOrigin: 'left' }} />;
             })}
           </div>
-        </div>
-        {props.icon && !t.vertical && <DrawIcon name={props.icon} size={t.u(220)} color={alpha(t.palette.ink, 0.5)} strokeWidth={1.1} start={hit + t.f(6)} duration={t.f(30)} />}
-      </div>
+        } />
+      {props.icon && !t.vertical && comp !== 'minimal' && <div style={{ position: 'absolute', right: t.u(t.layout.margin), bottom: t.height * 0.18, opacity: 0.6 }}><DrawIcon name={props.icon} size={t.u(160)} color={alpha(t.palette.ink, 0.45)} strokeWidth={1.1} start={hit + t.f(6)} duration={t.f(30)} /></div>}
     </SceneShell>
   );
 };

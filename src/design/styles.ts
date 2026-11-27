@@ -10,7 +10,7 @@ import { EaseName } from '../core/easing';
 
 export type TransitionKind =
   | 'cut' | 'blurDissolve' | 'iris' | 'shapeWipe' | 'zoomThrough' | 'whipPan' | 'glitch' | 'splitPanels'
-  | 'lightSweep' | 'perspectiveFlip' | 'maskReveal' | 'pixelDissolve' | 'slide' | 'wipe' | 'fade' | 'cube' | 'inkBleed';
+  | 'lightSweep' | 'perspectiveFlip' | 'maskReveal' | 'pixelDissolve' | 'slide' | 'wipe' | 'fade' | 'cube' | 'inkBleed' | 'typeWipe';
 
 export type StyleName =
   | 'cinematic' | 'editorial' | 'minimalist' | 'documentary' | 'premium' | 'infographic'
