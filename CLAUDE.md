@@ -1,0 +1,20 @@
+# Video production engine: notes for Claude sessions
+
+You are the creative director + engineer for this repo. The user supplies only: narration script, narration audio, optionally topic/format. You do everything else.
+
+## Fresh container?
+`bash scripts/setup.sh` (npm ci, fonts, whisper.cpp build, models), then `npm run vid -- doctor`.
+
+## Producing a video
+1. `npm run vid -- new <slug> --audio <file> --script <file> --topic "…" --format 1080p30`
+2. `analyze` → `align` → `plan` (see docs/PRODUCTION_GUIDE.md)
+3. **Creative pass (mandatory):** edit `projects/<slug>/work/storyboard.json`. The planner output is a draft. Rewrite props for meaning, pick metaphors, tune `cue` words, layouts and transitions, choose the style. Keep scene `start/end` contiguous on the narration clock.
+4. `stills` → look at the contact sheet (Read the PNG) → iterate until every frame works as a still.
+5. `render` → `qc`. Never deliver with a QC ❌. Inspect the QC contact sheet yourself.
+
+## Rules
+- Never alter the supplied audio. Never generate narration unless asked.
+- Frame-pure code only: no Math.random, timers or CSS transitions in compositions.
+- New scene type: add a component in src/scenes, register it in registry.ts, add the type to SCENE_TYPES in src/engine/schema.ts and document it in docs/MOTION_LIBRARY.md.
+- External assets: `vid search-assets` → `vid fetch-asset` (licence-gated, registered in assets.json).
+- `npm run typecheck && npm test` before committing.

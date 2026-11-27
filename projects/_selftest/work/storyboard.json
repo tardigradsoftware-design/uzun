@@ -1,0 +1,1043 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "İnternetin kısa tarihi (otomatik test)",
+    "slug": "_selftest",
+    "language": "tr",
+    "topic": "İnternetin kısa tarihi (otomatik test)"
+  },
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "style": {
+    "name": "technical"
+  },
+  "audio": {
+    "src": "projects/_selftest/narration.wav",
+    "durationSec": 66.93873,
+    "volume": 1
+  },
+  "words": [
+    {
+      "text": "İnternet,",
+      "start": 0,
+      "end": 0.62,
+      "sentence": 0,
+      "emphasis": 0.323,
+      "pauseAfter": 0.33
+    },
+    {
+      "text": "insanlık",
+      "start": 0.95,
+      "end": 1.54,
+      "sentence": 0,
+      "emphasis": 0.45,
+      "pauseAfter": 0.21
+    },
+    {
+      "text": "tarihinin",
+      "start": 1.75,
+      "end": 2.51,
+      "sentence": 0,
+      "emphasis": 0.1,
+      "pauseAfter": 0
+    },
+    {
+      "text": "en",
+      "start": 2.51,
+      "end": 2.64,
+      "sentence": 0,
+      "emphasis": 0.6,
+      "pauseAfter": 0
+    },
+    {
+      "text": "hızlı",
+      "start": 2.64,
+      "end": 3.14,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "yayılan",
+      "start": 3.14,
+      "end": 3.84,
+      "sentence": 0,
+      "emphasis": 0.162,
+      "pauseAfter": 0
+    },
+    {
+      "text": "teknolojisi.",
+      "start": 3.84,
+      "end": 5.1,
+      "sentence": 0,
+      "emphasis": 0.22,
+      "pauseAfter": 0.44
+    },
+    {
+      "text": "Bugün",
+      "start": 5.54,
+      "end": 5.785,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "dünya",
+      "start": 5.785,
+      "end": 6.03,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "nüfusunun",
+      "start": 6.03,
+      "end": 6.94,
+      "sentence": 1,
+      "emphasis": 0.294,
+      "pauseAfter": 0
+    },
+    {
+      "text": "yüzde",
+      "start": 6.94,
+      "end": 7.45,
+      "sentence": 1,
+      "emphasis": 0.25,
+      "pauseAfter": 0
+    },
+    {
+      "text": "altmış",
+      "start": 7.45,
+      "end": 8.07,
+      "sentence": 1,
+      "emphasis": 0.081,
+      "pauseAfter": 0
+    },
+    {
+      "text": "yedisi",
+      "start": 8.07,
+      "end": 8.68,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "çevrimiçi.",
+      "start": 8.68,
+      "end": 10.14,
+      "sentence": 1,
+      "emphasis": 0.627,
+      "pauseAfter": 0.48
+    },
+    {
+      "text": "Her",
+      "start": 10.62,
+      "end": 11.21,
+      "sentence": 2,
+      "emphasis": 0.665,
+      "pauseAfter": 0
+    },
+    {
+      "text": "şey",
+      "start": 11.21,
+      "end": 11.8,
+      "sentence": 2,
+      "emphasis": 0.136,
+      "pauseAfter": 0
+    },
+    {
+      "text": "1969",
+      "start": 11.8,
+      "end": 12.98,
+      "sentence": 2,
+      "emphasis": 0.779,
+      "pauseAfter": 0
+    },
+    {
+      "text": "yılında",
+      "start": 12.98,
+      "end": 13.73,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "başladı,",
+      "start": 13.73,
+      "end": 14.96,
+      "sentence": 2,
+      "emphasis": 0.47,
+      "pauseAfter": 0.32
+    },
+    {
+      "text": "1991",
+      "start": 15.28,
+      "end": 17.14,
+      "sentence": 2,
+      "emphasis": 1,
+      "pauseAfter": 0
+    },
+    {
+      "text": "yılında",
+      "start": 17.14,
+      "end": 17.94,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "web",
+      "start": 17.94,
+      "end": 18.28,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "doğdu",
+      "start": 18.28,
+      "end": 18.78,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "ve",
+      "start": 18.78,
+      "end": 19.01,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "2007",
+      "start": 19.01,
+      "end": 20.21,
+      "sentence": 2,
+      "emphasis": 0.596,
+      "pauseAfter": 0
+    },
+    {
+      "text": "yılında",
+      "start": 20.21,
+      "end": 21.06,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "akıllı",
+      "start": 21.06,
+      "end": 21.6,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "telefon",
+      "start": 21.6,
+      "end": 22.26,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "her",
+      "start": 22.26,
+      "end": 22.54,
+      "sentence": 2,
+      "emphasis": 0.25,
+      "pauseAfter": 0
+    },
+    {
+      "text": "şeyi",
+      "start": 22.54,
+      "end": 22.96,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "değiştirdi.",
+      "start": 22.96,
+      "end": 24.16,
+      "sentence": 2,
+      "emphasis": 0.45,
+      "pauseAfter": 0
+    },
+    {
+      "text": "Peki",
+      "start": 24.16,
+      "end": 24.64,
+      "sentence": 3,
+      "emphasis": 0,
+      "pauseAfter": 0.06
+    },
+    {
+      "text": "bu",
+      "start": 24.7,
+      "end": 25.11,
+      "sentence": 3,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "kadar",
+      "start": 25.11,
+      "end": 25.48,
+      "sentence": 3,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "büyük",
+      "start": 25.48,
+      "end": 26.08,
+      "sentence": 3,
+      "emphasis": 0.8,
+      "pauseAfter": 0
+    },
+    {
+      "text": "bir",
+      "start": 26.08,
+      "end": 26.44,
+      "sentence": 3,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "ağ",
+      "start": 26.44,
+      "end": 26.673,
+      "sentence": 3,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "nasıl",
+      "start": 26.673,
+      "end": 27.14,
+      "sentence": 3,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "çalışıyor?",
+      "start": 27.14,
+      "end": 28.6,
+      "sentence": 3,
+      "emphasis": 0.677,
+      "pauseAfter": 0.46
+    },
+    {
+      "text": "Önce",
+      "start": 29.06,
+      "end": 29.42,
+      "sentence": 4,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "veri",
+      "start": 29.42,
+      "end": 30.01,
+      "sentence": 4,
+      "emphasis": 0.035,
+      "pauseAfter": 0
+    },
+    {
+      "text": "küçük",
+      "start": 30.01,
+      "end": 30.23,
+      "sentence": 4,
+      "emphasis": 0.12,
+      "pauseAfter": 0.4
+    },
+    {
+      "text": "paketlere",
+      "start": 30.63,
+      "end": 31.04,
+      "sentence": 4,
+      "emphasis": 0.1,
+      "pauseAfter": 0
+    },
+    {
+      "text": "bölünüyor,",
+      "start": 31.04,
+      "end": 32.18,
+      "sentence": 4,
+      "emphasis": 0.627,
+      "pauseAfter": 0.26
+    },
+    {
+      "text": "sonra",
+      "start": 32.44,
+      "end": 32.6,
+      "sentence": 4,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "yönlendiriciler",
+      "start": 32.6,
+      "end": 33.96,
+      "sentence": 4,
+      "emphasis": 0.45,
+      "pauseAfter": 0
+    },
+    {
+      "text": "bu",
+      "start": 33.96,
+      "end": 34.23,
+      "sentence": 4,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "paketleri",
+      "start": 34.23,
+      "end": 34.99,
+      "sentence": 4,
+      "emphasis": 0.1,
+      "pauseAfter": 0
+    },
+    {
+      "text": "taşıyor,",
+      "start": 34.99,
+      "end": 36.03,
+      "sentence": 4,
+      "emphasis": 0.426,
+      "pauseAfter": 0.27
+    },
+    {
+      "text": "en",
+      "start": 36.3,
+      "end": 36.438,
+      "sentence": 4,
+      "emphasis": 0.6,
+      "pauseAfter": 0
+    },
+    {
+      "text": "sonunda",
+      "start": 36.438,
+      "end": 36.85,
+      "sentence": 4,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "da",
+      "start": 36.85,
+      "end": 37.15,
+      "sentence": 4,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "hedefte",
+      "start": 37.15,
+      "end": 37.73,
+      "sentence": 4,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "yeniden",
+      "start": 37.73,
+      "end": 38.42,
+      "sentence": 4,
+      "emphasis": 0.006,
+      "pauseAfter": 0
+    },
+    {
+      "text": "birleşiyor.",
+      "start": 38.42,
+      "end": 39.81,
+      "sentence": 4,
+      "emphasis": 0.77,
+      "pauseAfter": 0.51
+    },
+    {
+      "text": "Türkiye,",
+      "start": 40.32,
+      "end": 40.66,
+      "sentence": 5,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "Japonya",
+      "start": 40.66,
+      "end": 40.97,
+      "sentence": 5,
+      "emphasis": 0.5,
+      "pauseAfter": 0.27
+    },
+    {
+      "text": "ve",
+      "start": 41.24,
+      "end": 41.55,
+      "sentence": 5,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "Brezilya",
+      "start": 41.55,
+      "end": 42.38,
+      "sentence": 5,
+      "emphasis": 0.271,
+      "pauseAfter": 0
+    },
+    {
+      "text": "arasındaki",
+      "start": 42.38,
+      "end": 43.36,
+      "sentence": 5,
+      "emphasis": 0.45,
+      "pauseAfter": 0
+    },
+    {
+      "text": "bağlantılar",
+      "start": 43.36,
+      "end": 44.45,
+      "sentence": 5,
+      "emphasis": 0.113,
+      "pauseAfter": 0
+    },
+    {
+      "text": "saniyeler",
+      "start": 44.45,
+      "end": 45.36,
+      "sentence": 5,
+      "emphasis": 0.25,
+      "pauseAfter": 0
+    },
+    {
+      "text": "içinde",
+      "start": 45.36,
+      "end": 45.96,
+      "sentence": 5,
+      "emphasis": 0.12,
+      "pauseAfter": 0.56
+    },
+    {
+      "text": "kuruluyor.",
+      "start": 46.52,
+      "end": 47.24,
+      "sentence": 5,
+      "emphasis": 0.57,
+      "pauseAfter": 0.48
+    },
+    {
+      "text": "Bu",
+      "start": 47.72,
+      "end": 47.957,
+      "sentence": 6,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "görünmez",
+      "start": 47.957,
+      "end": 48.67,
+      "sentence": 6,
+      "emphasis": 0.1,
+      "pauseAfter": 0
+    },
+    {
+      "text": "ağ,",
+      "start": 48.67,
+      "end": 49.13,
+      "sentence": 6,
+      "emphasis": 0.55,
+      "pauseAfter": 0.27
+    },
+    {
+      "text": "milyarlarca",
+      "start": 49.4,
+      "end": 50.35,
+      "sentence": 6,
+      "emphasis": 0.1,
+      "pauseAfter": 0
+    },
+    {
+      "text": "insanı",
+      "start": 50.35,
+      "end": 50.55,
+      "sentence": 6,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "birbirine",
+      "start": 50.55,
+      "end": 51.32,
+      "sentence": 6,
+      "emphasis": 0.1,
+      "pauseAfter": 0
+    },
+    {
+      "text": "bağlıyor.",
+      "start": 51.32,
+      "end": 52.36,
+      "sentence": 6,
+      "emphasis": 0.562,
+      "pauseAfter": 0
+    },
+    {
+      "text": "Artık",
+      "start": 52.36,
+      "end": 52.89,
+      "sentence": 7,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "hiçbir",
+      "start": 52.89,
+      "end": 53.62,
+      "sentence": 7,
+      "emphasis": 0.478,
+      "pauseAfter": 0
+    },
+    {
+      "text": "şey",
+      "start": 53.62,
+      "end": 54.11,
+      "sentence": 7,
+      "emphasis": 0.323,
+      "pauseAfter": 0
+    },
+    {
+      "text": "eskisi",
+      "start": 54.11,
+      "end": 54.64,
+      "sentence": 7,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "gibi",
+      "start": 54.64,
+      "end": 55.1,
+      "sentence": 7,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "değil.",
+      "start": 55.1,
+      "end": 56.09,
+      "sentence": 7,
+      "emphasis": 0.598,
+      "pauseAfter": 0.55
+    },
+    {
+      "text": "Ama",
+      "start": 56.64,
+      "end": 56.92,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "hız",
+      "start": 56.92,
+      "end": 57.2,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "tek",
+      "start": 57.2,
+      "end": 57.59,
+      "sentence": 8,
+      "emphasis": 0.347,
+      "pauseAfter": 0
+    },
+    {
+      "text": "başına",
+      "start": 57.59,
+      "end": 58.03,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "yetmiyor;",
+      "start": 58.03,
+      "end": 59.21,
+      "sentence": 8,
+      "emphasis": 0.77,
+      "pauseAfter": 0.37
+    },
+    {
+      "text": "güvenlik",
+      "start": 59.58,
+      "end": 60.02,
+      "sentence": 8,
+      "emphasis": 0.45,
+      "pauseAfter": 0
+    },
+    {
+      "text": "de",
+      "start": 60.02,
+      "end": 60.24,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "en",
+      "start": 60.24,
+      "end": 60.53,
+      "sentence": 8,
+      "emphasis": 0.25,
+      "pauseAfter": 0
+    },
+    {
+      "text": "az",
+      "start": 60.53,
+      "end": 60.68,
+      "sentence": 8,
+      "emphasis": 0.35,
+      "pauseAfter": 0
+    },
+    {
+      "text": "hız",
+      "start": 60.68,
+      "end": 61.01,
+      "sentence": 8,
+      "emphasis": 0.011,
+      "pauseAfter": 0
+    },
+    {
+      "text": "kadar",
+      "start": 61.01,
+      "end": 61.56,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0
+    },
+    {
+      "text": "önemli.",
+      "start": 61.56,
+      "end": 62.77,
+      "sentence": 8,
+      "emphasis": 0.836,
+      "pauseAfter": 0.45
+    },
+    {
+      "text": "Gelecek,",
+      "start": 63.22,
+      "end": 63.85,
+      "sentence": 9,
+      "emphasis": 0.211,
+      "pauseAfter": 0.26
+    },
+    {
+      "text": "bağlantıda",
+      "start": 64.11,
+      "end": 64.97,
+      "sentence": 9,
+      "emphasis": 0.32,
+      "pauseAfter": 0
+    },
+    {
+      "text": "olanların",
+      "start": 64.97,
+      "end": 65.12,
+      "sentence": 9,
+      "emphasis": 0.22,
+      "pauseAfter": 0.4
+    },
+    {
+      "text": "olacak.",
+      "start": 65.52,
+      "end": 66.5,
+      "sentence": 9,
+      "emphasis": 0.219,
+      "pauseAfter": 0.439
+    }
+  ],
+  "captions": {
+    "mode": "phrase",
+    "position": "bottom",
+    "maxWords": 7
+  },
+  "globalFx": {},
+  "visualLeadFrames": 2,
+  "scenes": [
+    {
+      "id": "s01-title",
+      "type": "title",
+      "start": 0,
+      "end": 5.32,
+      "text": "İnternet, insanlık tarihinin en hızlı yayılan teknolojisi.",
+      "wordRange": [
+        0,
+        6
+      ],
+      "props": {
+        "title": "İnternet",
+        "subtitle": "İnsanlık tarihinin en hızlı yayılan teknolojisi.",
+        "kicker": "Bağlantılar",
+        "variant": "chars"
+      },
+      "intent": "opening line; metaphor:network"
+    },
+    {
+      "id": "s02-stat",
+      "type": "stat",
+      "start": 5.32,
+      "end": 10.38,
+      "text": "Bugün dünya nüfusunun yüzde altmış yedisi çevrimiçi.",
+      "wordRange": [
+        7,
+        13
+      ],
+      "props": {
+        "value": 67,
+        "suffix": "%",
+        "prefix": "",
+        "decimals": 0,
+        "label": "Bugün dünya nüfusunun çevrimiçi",
+        "cue": "yüzde",
+        "visual": "units"
+      },
+      "transitionIn": {
+        "kind": "wipe"
+      },
+      "intent": "number yüzde altmış yedisi"
+    },
+    {
+      "id": "s03-timeline",
+      "type": "timeline",
+      "start": 10.38,
+      "end": 24.16,
+      "text": "Her şey 1969 yılında başladı, 1991 yılında web doğdu ve 2007 yılında akıllı telefon her şeyi değiştirdi.",
+      "wordRange": [
+        14,
+        30
+      ],
+      "props": {
+        "title": "",
+        "events": [
+          {
+            "label": "1969",
+            "title": "Başladı",
+            "cue": "1969"
+          },
+          {
+            "label": "1991",
+            "title": "Web doğdu",
+            "cue": "1991"
+          },
+          {
+            "label": "2007",
+            "title": "Akıllı telefon her şeyi",
+            "cue": "2007"
+          }
+        ]
+      },
+      "transitionIn": {
+        "kind": "pixelDissolve"
+      },
+      "intent": "3 years → timeline"
+    },
+    {
+      "id": "s04-question",
+      "type": "question",
+      "start": 24.16,
+      "end": 28.83,
+      "text": "Peki bu kadar büyük bir ağ nasıl çalışıyor?",
+      "wordRange": [
+        31,
+        38
+      ],
+      "props": {
+        "question": "Peki bu kadar büyük bir ağ nasıl çalışıyor?",
+        "emphasis": [
+          "büyük"
+        ]
+      },
+      "transitionIn": {
+        "kind": "blurDissolve"
+      },
+      "intent": "rhetorical question; metaphor:growth"
+    },
+    {
+      "id": "s05-process",
+      "type": "process",
+      "start": 28.83,
+      "end": 40.065,
+      "text": "Önce veri küçük paketlere bölünüyor, sonra yönlendiriciler bu paketleri taşıyor, en sonunda da hedefte yeniden birleşiyor.",
+      "wordRange": [
+        39,
+        54
+      ],
+      "props": {
+        "steps": [
+          {
+            "title": "Veri",
+            "sub": "Önce veri küçük paketlere bölünüyor",
+            "icon": "Database",
+            "cue": "veri"
+          },
+          {
+            "title": "Yönlendiriciler",
+            "sub": "sonra yönlendiriciler bu paketleri taşıyor",
+            "icon": "Sparkles",
+            "cue": "yönlendiriciler"
+          },
+          {
+            "title": "Hedefte",
+            "sub": "en sonunda da hedefte yeniden…",
+            "icon": "Target",
+            "cue": "hedefte"
+          }
+        ]
+      },
+      "transitionIn": {
+        "kind": "wipe"
+      },
+      "intent": "sequence markers önce/sonra/sonunda/en sonunda; metaphor:convergence"
+    },
+    {
+      "id": "s06-map",
+      "type": "map",
+      "start": 40.065,
+      "end": 47.48,
+      "text": "Türkiye, Japonya ve Brezilya arasındaki bağlantılar saniyeler içinde kuruluyor.",
+      "wordRange": [
+        55,
+        63
+      ],
+      "props": {
+        "title": "Türkiye, Japonya ve Brezilya arasındaki bağlantılar saniyeler…",
+        "highlight": [
+          {
+            "name": "Turkey",
+            "cue": "türkiye"
+          },
+          {
+            "name": "Japan",
+            "cue": "japonya"
+          },
+          {
+            "name": "Brazil",
+            "cue": "brezilya"
+          }
+        ],
+        "projection": "flat"
+      },
+      "transitionIn": {
+        "kind": "pixelDissolve"
+      },
+      "intent": "geography Turkey, Japan, Brazil; metaphor:network"
+    },
+    {
+      "id": "s07-metaphor",
+      "type": "metaphor",
+      "start": 47.48,
+      "end": 52.36,
+      "text": "Bu görünmez ağ, milyarlarca insanı birbirine bağlıyor.",
+      "wordRange": [
+        64,
+        70
+      ],
+      "props": {
+        "kind": "network",
+        "title": "Bu görünmez ağ, milyarlarca insanı birbirine…",
+        "caption": "Bu görünmez ağ, milyarlarca insanı birbirine bağlıyor.",
+        "labels": [
+          "Bağlıyor",
+          "Ağ"
+        ]
+      },
+      "transitionIn": {
+        "kind": "wipe"
+      },
+      "intent": "metaphor:network"
+    },
+    {
+      "id": "s08-statement",
+      "type": "statement",
+      "start": 52.36,
+      "end": 56.365,
+      "text": "Artık hiçbir şey eskisi gibi değil.",
+      "wordRange": [
+        71,
+        76
+      ],
+      "props": {
+        "text": "Artık hiçbir şey eskisi gibi değil.",
+        "emphasis": [],
+        "variant": "center"
+      },
+      "transitionIn": {
+        "kind": "pixelDissolve"
+      },
+      "intent": "metaphor:growth (variety: metaphor→statement)"
+    },
+    {
+      "id": "s09-comparison",
+      "type": "comparison",
+      "start": 56.365,
+      "end": 62.995,
+      "text": "Ama hız tek başına yetmiyor; güvenlik de en az hız kadar önemli.",
+      "wordRange": [
+        77,
+        88
+      ],
+      "props": {
+        "left": {
+          "title": "Hız",
+          "items": [
+            "Hız tek başına yetmiyor"
+          ],
+          "tone": "neutral"
+        },
+        "right": {
+          "title": "Güvenlik",
+          "items": [
+            "Güvenlik de en az hız kadar önemli"
+          ],
+          "tone": "positive"
+        }
+      },
+      "transitionIn": {
+        "kind": "splitPanels"
+      },
+      "intent": "contrast \"ama\""
+    },
+    {
+      "id": "s10-conclusion",
+      "type": "conclusion",
+      "start": 62.995,
+      "end": 66.939,
+      "text": "Gelecek, bağlantıda olanların olacak.",
+      "wordRange": [
+        89,
+        92
+      ],
+      "props": {
+        "line": "Gelecek, bağlantıda olanların olacak.",
+        "keywords": [
+          "Yılında",
+          "Bağlantılar",
+          "Paketlere"
+        ]
+      },
+      "transitionIn": {
+        "kind": "glitch"
+      },
+      "intent": "closing line; metaphor:network"
+    }
+  ]
+}

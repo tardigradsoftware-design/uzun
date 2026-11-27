@@ -1,0 +1,50 @@
+# Motion library catalogue
+
+All components are frame-pure, theme-aware (`useTheme()`), resolution-independent (`t.u(px)` scales from a 1920 design grid) and fps-independent (`t.f(frames@30)`).
+
+## A · Typography (`src/motion/typography`)
+| Component | What it does |
+|---|---|
+| `WordReveal` | word-by-word: `rise · blur · mask · fade · slam · scale · drop · skew`; `wordStarts` locks to narration; `emphasis`; `exitAt` |
+| `CharReveal` | per-glyph spring: `rise · flip · blur · scale · track`; order `forward · reverse · center · random(seeded)`; wraps between words |
+| `MaskLines` | editorial lines rising from behind a mask, staggered; exit support |
+| `ScrambleText` | seeded glyph scramble resolving left→right (Turkish glyph set) |
+| `TypeOn` | typewriter with caret; cps or end frame |
+| `RotatingWords` | slot-machine word swap on given frames (stacked springs) |
+| `HighlightText` | timed `marker · underline · color · box · strike · circle` emphasis on body text; dims others |
+| `Misregister` | print plate offset on impact frames only |
+| `OutlineFillText` | stroke draw-on then flood fill |
+| `FitText` | single line fitted to width (`@remotion/layout-utils`) |
+| Scenes using type | `statement` (center/left/stacked/giant/split + ghost word), `title`, `question`, `quote`, `definition`, `reveal`, `conclusion` |
+
+## B · Transitions (`src/motion/transitions`)
+Custom presentations: `blurDissolve`, `zoomThrough`, `whipPan` (directional motion blur), `iris`, `shapeWipe` (polygon/star, rotating), `inkBleed` (noise blob), `glitch` (seeded slices + RGB), `splitPanels`, `lightSweep`, `perspectiveFlip`, `cube`, `maskReveal` (accent bar leads), `pixelDissolve`. Plus Remotion's built-in `slide`, `wipe`, `fade`, `cut`.
+`buildTransition({kind,durationFrames,options})` maps a semantic kind to a presentation and timing. The planner chooses by **relationship**: continuation gets a cut or dissolve; contrast gets split or whip; a section change (pause ≥0.9 s) gets the style's accent transition; a question gets blurDissolve; a reveal gets a hard cut or light sweep. The same transition is never used twice in a row.
+**Match-cut technique** (creative pass): end scene A and start scene B on a shared element (same dot, word or shape position). Use `cut` and let the element carry continuity.
+
+## C · Camera (`src/motion/camera`)
+`Camera` (keyed x/y/zoom/rotate/tilt, eased or sprung, `drift` for continuous push), `ParallaxLayer` (depth-relative counter-motion, depth-of-field blur), `rackFocus()`, `Stage3D` + `Plane3D` (CSS 3D dolly/orbit).
+
+## D · Motion graphics (`src/motion/graphics`)
+`ParticleField` (`drift · dust · flow · rise · converge · explode · orbit · stars`; analytic, seeded), `DrawPath` + `pointOnPath`, `ShapeMorph` + `SHAPES` (circle/rect/polygon/star/blob), `PulseRings`, `Orbit`, `HalftoneField` (focus-reactive), `Brackets`, `Connector` (travelling pulse), backgrounds `Grid · Aurora · Paper · Gradient · Noise · Particles` via `StyleBackground`.
+
+## E · Infographics (`src/motion/infographics`)
+`CountUp` (tr-TR formatting), `RollingDigits`, `BarChart` (vertical/horizontal, highlight series), `LineChart` (draw-on with head, area, end labels), `DonutChart`, `ProgressBar`, `UnitChart`, `Flowchart`, `Timeline` (playhead), `Comparison`, `BeforeAfter`, `StatCard`, `WorldMap` (flat/globe, highlights, pins, great-circle arcs, focus zoom).
+
+## F · Scene compositions (`src/scenes`, registry in `registry.ts`)
+`title` · `statement` · `editorial` · `definition` · `quote` · `stat` · `chart` · `process` (cards/flow/cycle) · `timeline` (giant rolling label) · `comparison` · `list` (list/grid) · `beforeAfter` · `map` · `metaphor` (growth · network · convergence · orbit · layers · pathway · ripple · gears · fragments · balance) · `question` · `reveal` · `threeD` (globe · solids · text3d) · `image` (framed · duotone · fullbleed · split) · `conclusion`.
+Every scene reads narration timing via `useSceneTiming()`: `at('word or phrase')` returns the local frame where it is spoken.
+
+## G · Effects (`src/motion/effects`)
+`FilmGrain` (24 fps seeded), `Vignette`, `LightRays`, `Glow`, `ChromaticSplit`, `Scanlines`, `Bokeh`, `Flash`, `MotionBlur` (`CameraMotionBlur`), `LightLeakFX` (WebGL), `ShaderFX` (80+ Remotion GPU effects, opt-in).
+
+## SVG and 3D
+`DrawIcon` (any Lucide icon, stroke-by-stroke), `IconBadge`, illustrations `Person · Crowd · IsoBlock · DocStack · Gear`. 3D: `ThreeStage`, `ParticleSphere`, `FloatingSolids`, `ExtrudedText` + `textToShapes` (opentype).
+
+## Design system (`src/design`)
+11 styles: **cinematic, editorial, minimalist, documentary, premium, infographic, technical, abstract, dramatic, illustrative, experimental**. Each style bundles palette, type pairing, motion personality (spring, ease, stagger, drift, energy), effects, layout and transition preferences. `resolveStyle(name, overrides)` blends; scenes can override the style per scene.
+10 palettes (one dominant accent each, WCAG contrast helpers). 17 OFL font families with Turkish coverage.
+
+## Preview
+`npm run studio` opens Remotion Studio with compositions `Storyboard` (demo), `MotionLab` and `MotionLabVertical` (15 cells covering every family).
+`npx tsx scripts/lab-stills.ts` writes stills and a contact sheet to `out/lab/`.
