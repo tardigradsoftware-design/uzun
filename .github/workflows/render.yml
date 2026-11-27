@@ -46,13 +46,13 @@ jobs:
         run: npx tsx pipeline/cli.ts stills "$SLUG" --scale 0.5
       - name: Commit previews/<slug>/
         run: |
-          D="previews/$SLUG"; rm -rf "$D"; mkdir -p "$D/stills"
+          D="previews/$SLUG"; rm -rf "$D/stills"; mkdir -p "$D/stills"
           cp projects/$SLUG/out/storyboard-contact.png "$D/contact.png"
           cp projects/$SLUG/out/stills/*.png "$D/stills/"
           cp projects/$SLUG/out/plan-qc.md "$D/plan-qc.md" || true
           git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
           git add "$D"; git diff --cached --quiet && exit 0; git commit -m "preview: $SLUG [skip ci]"
-          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; sleep $((i*4)); done; [ "$ok" = 1 ] || { echo "push failed"; exit 1; }
+          ok=0; for i in 1 2 3 4 5; do if git pull --rebase --autostash origin "${GITHUB_REF_NAME}"; then git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; else git rebase --abort || true; fi; sleep $((i*4)); done; [ "$ok" = 1 ] || { echo "push failed"; exit 1; }
 
   render:
     if: ${{ (inputs.mode || 'both') != 'preview' }}
@@ -93,7 +93,7 @@ jobs:
           '
       - name: Commit video + QC report
         run: |
-          mkdir -p "previews/$SLUG"; cp projects/$SLUG/out/*.qc.md "previews/$SLUG/" 2>/dev/null || true
+          mkdir -p "previews/$SLUG/video-qc"; cp projects/$SLUG/out/*.qc.md "previews/$SLUG/video-qc/" 2>/dev/null || true
           git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add "$DEST" "previews/$SLUG" && git commit -m "video: $DEST [skip ci]"
-          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; sleep $((i*4)); done; [ "$ok" = 1 ] || { echo "push failed"; exit 1; }
+          git add "$DEST" "previews/$SLUG/video-qc" && git commit -m "video: $DEST [skip ci]"
+          ok=0; for i in 1 2 3 4 5; do if git pull --rebase --autostash origin "${GITHUB_REF_NAME}"; then git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; else git rebase --abort || true; fi; sleep $((i*4)); done; [ "$ok" = 1 ] || { echo "push failed"; exit 1; }
