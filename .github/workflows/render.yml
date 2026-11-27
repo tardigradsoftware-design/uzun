@@ -1,0 +1,57 @@
+name: Render video
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Project slug (projects/<slug>)
+        default: vid-003
+      preset:
+        description: Render preset (draft = 960x540 fast test, 1080p30 = master)
+        default: draft
+  push:
+    branches: [ccr-07cd5752-o4r3nk]
+    paths: ['.github/workflows/render.yml', 'projects/*/work/storyboard.json']
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      SLUG: ${{ inputs.slug || 'vid-003' }}
+      PRESET: ${{ inputs.preset || 'draft' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+      - name: Install
+        run: npm ci --no-audit --no-fund
+      - name: Fonts
+        run: npx tsx scripts/sync-fonts.ts
+      - name: Chromium for Remotion
+        run: npx remotion browser ensure
+      - name: Validate storyboard
+        run: npx tsx pipeline/cli.ts validate "$SLUG"
+      - name: Render
+        run: npx tsx pipeline/cli.ts render "$SLUG" --preset "$PRESET" --out "$SLUG-$PRESET.mp4"
+      - name: Contact sheet + probe
+        run: |
+          OUT="projects/$SLUG/out"
+          ffprobe -v error -show_entries format=duration:stream=codec_name,width,height,r_frame_rate -of default=nw=1 "$OUT/$SLUG-$PRESET.mp4" | tee "$OUT/probe.txt"
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/$SLUG-$PRESET.mp4")
+          ffmpeg -v error -i "$OUT/$SLUG-$PRESET.mp4" -vf "fps=16/$D,scale=480:-2,tile=4x4:padding=4" -frames:v 1 "$OUT/contact.jpg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.SLUG }}-${{ env.PRESET }}
+          path: |
+            projects/${{ env.SLUG }}/out/*.mp4
+            projects/${{ env.SLUG }}/out/*.render.json
+            projects/${{ env.SLUG }}/out/contact.jpg
+            projects/${{ env.SLUG }}/out/probe.txt
+          retention-days: 14

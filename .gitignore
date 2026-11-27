@@ -17,3 +17,7 @@ projects/*/input/narration.*
 projects/*/out/qc-frames/
 public/projects/
 !tests/fixtures/*.wav
+# narration needed by CI renders (user-supplied, committed on purpose)
+!public/projects/
+public/projects/*
+!public/projects/vid-003/
