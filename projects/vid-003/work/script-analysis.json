@@ -1,0 +1,392 @@
+[
+  {
+    "type": "title",
+    "start": 0.31,
+    "end": 8.46,
+    "text": "Bankadan ihtiyaç, taşıt veya konut kredisi çekerken kesilen o yüksek hayat sigortası tutarını bankada bırakmak zorunda değilsin.",
+    "reason": "opening line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "title": 3,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "editorial",
+    "start": 8.62,
+    "end": 16.64,
+    "text": "Sigortacılık mevzuatına göre kredi hayat sigortası yasal olarak zorunlu değildir ve şubeye gitmeden iptal edip paranı geri alabilirsin.",
+    "reason": "narrative line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "stat",
+    "start": 16.87,
+    "end": 20.44,
+    "text": "Hiçbir detayı atlamadan beş net adımda süreci anlatıyorum.",
+    "reason": "number beş",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "stat": 2.5
+    }
+  },
+  {
+    "type": "metaphor",
+    "start": 20.73,
+    "end": 29.99,
+    "text": "Şubeye gitmeden paranı geri alabilirsin ama bankaların neredeyse tamamı dördüncü adımda göstereceğim faiz artışı blöfüyle müşteriyi vazgeçirmeye çalışıyor.",
+    "reason": "metaphor:growth",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "metaphor": 1.95,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "stat",
+    "start": 30.25,
+    "end": 33.31,
+    "text": "Birinci adım, 30 gün cayma hakkını kontrol etmek.",
+    "reason": "number 30",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "stat": 2.5
+    }
+  },
+  {
+    "type": "chart",
+    "start": 33.56,
+    "end": 44.37,
+    "text": "Krediyi çektiğin ve poliçenin kesildiği günden itibaren ilk 30 gün içinde iptal başvurusu yaparsan, tek kuruş kesinti olmadan ödediğin sigorta priminin yüzde yüzü hesabına geri yatar.",
+    "reason": "2 numbers → chart",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "chart": 2.6,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "stat",
+    "start": 44.59,
+    "end": 50.82,
+    "text": "Otuz günü geçtiysen de vazgeçme; kalan vade günlerine denk gelen tutar gün bazlı hesaplanıp iade edilir.",
+    "reason": "number Otuz",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "stat": 2.5
+    }
+  },
+  {
+    "type": "process",
+    "start": 51.08,
+    "end": 54.16,
+    "text": "İkinci adım, poliçe numaranı ve şirketi tespit etmek.",
+    "reason": "number İkinci; sequence markers ikinci/adım",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "stat": 2.5,
+      "process": 2.8
+    }
+  },
+  {
+    "type": "metaphor",
+    "start": 54.83,
+    "end": 61.49,
+    "text": "e-Devlet’e gir, arama çubuğuna Hayat Sigortası Poliçe Sorgulama yaz ve Sigorta Bilgi ve Gözetim Merkezi hizmetini aç.",
+    "reason": "metaphor:orbit",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "metaphor": 1.95
+    }
+  },
+  {
+    "type": "reveal",
+    "start": 61.68,
+    "end": 68,
+    "text": "Aktif poliçenin üzerine tıkla; poliçe numarasını, başlangıç tarihini ve sigorta şirketinin tam adını not et.",
+    "reason": "narrative line",
+    "tone": "dramatic",
+    "score": {
+      "statement": 1,
+      "reveal": 1.8
+    }
+  },
+  {
+    "type": "chart",
+    "start": 68.31,
+    "end": 80.44,
+    "text": "Banka temsilcisi sana bu sigorta kredi şartıdır, iptal edemeyiz derse vereceğin net cevap şu: 6502 sayılı kanuna göre sigorta zorunlu değildir, yazılı iptal talebimi kayıt altına alın.",
+    "reason": "2 numbers → chart",
+    "tone": "positive",
+    "score": {
+      "statement": 1,
+      "chart": 2.6,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "statement",
+    "start": 80.98,
+    "end": 84.77,
+    "text": "Şimdi şubeye gitmeden yazılı talebi gönderme adımına geçiyoruz.",
+    "reason": "narrative line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1
+    }
+  },
+  {
+    "type": "process",
+    "start": 85.16,
+    "end": 88.36,
+    "text": "Üçüncü adım, yazılı iptal ve iade talebi göndermek.",
+    "reason": "sequence markers üçüncü/adım",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "process": 2.8
+    }
+  },
+  {
+    "type": "statement",
+    "start": 88.69,
+    "end": 91.63,
+    "text": "Bankayı arayıp telefonda ikna edilmeye çalışma.",
+    "reason": "narrative line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1
+    }
+  },
+  {
+    "type": "editorial",
+    "start": 91.86,
+    "end": 100.53,
+    "text": "Doğrudan ilgili sigorta şirketinin mobil uygulamasındaki Poliçe İşlemleri bölümünden veya resmi müşteri hizmetleri e-posta adresinden yazılı başvuru yap.",
+    "reason": "narrative line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "statement",
+    "start": 100.92,
+    "end": 101.76,
+    "text": "Metne T.C.",
+    "reason": "narrative line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1
+    }
+  },
+  {
+    "type": "stat",
+    "start": 101.76,
+    "end": 113.59,
+    "text": "kimlik numaranı, poliçe numaranı, 30 gün cayma hakkın veya erken iptal hakkın kapsamında poliçenin iptalini ve prim bedelinin kendi adına kayıtlı IBAN numarana iadesini talep ettiğini yazıp gönder.",
+    "reason": "number 30",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "stat": 2.5,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "question",
+    "start": 113.9,
+    "end": 119.13,
+    "text": "Senin bankan da kredi hayat sigortasını iptal etmek istediğinde faiz artar blöfü yaptı mı?",
+    "reason": "rhetorical question",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "question": 2.6
+    }
+  },
+  {
+    "type": "statement",
+    "start": 119.47,
+    "end": 123.81,
+    "text": "Hangi bankada ne yaşadığını aşağıya yaz, diğer izleyiciler de hazırlıklı olsun.",
+    "reason": "narrative line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1
+    }
+  },
+  {
+    "type": "metaphor",
+    "start": 124.23,
+    "end": 128.28,
+    "text": "Dördüncü adım, bankanın faiz artışı blöfüne karşı önlem almak.",
+    "reason": "metaphor:growth",
+    "tone": "positive",
+    "score": {
+      "statement": 1,
+      "metaphor": 1.95
+    }
+  },
+  {
+    "type": "comparison",
+    "start": 128.61,
+    "end": 139.06,
+    "text": "Banka iptal edersen kredi faizin artar derse kredi sözleşmeni kontrol et; sözleşmede sigortalı-sigortasız faiz farkı açıkça yazmıyorsa faizi değiştiremezler.",
+    "reason": "contrast \"fark\"",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "comparison": 1.9,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "editorial",
+    "start": 139.34,
+    "end": 150.93,
+    "text": "Açıkça yazıyorsa bile bankanın pahalı poliçesini iptal edip dışarıdaki başka bir sigorta acentesinden çok daha ucuza aynı teminatlı poliçe yaptırarak bankaya dain-i mürtehin şerhiyle sunabilirsin.",
+    "reason": "narrative line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "metaphor",
+    "start": 151.4,
+    "end": 157.6,
+    "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "reason": "metaphor:convergence",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "metaphor": 1.95
+    }
+  },
+  {
+    "type": "reveal",
+    "start": 157.82,
+    "end": 164.95,
+    "text": "Süreleri ve başvuru sırasını kaçırmamak için ekrandaki kredi sigortası iade özet kartının ekran görüntüsünü alabilirsin.",
+    "reason": "narrative line",
+    "tone": "dramatic",
+    "score": {
+      "statement": 1,
+      "reveal": 1.8
+    }
+  },
+  {
+    "type": "statement",
+    "start": 165.14,
+    "end": 170.8,
+    "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "reason": "narrative line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1
+    }
+  },
+  {
+    "type": "question",
+    "start": 171.08,
+    "end": 177.66,
+    "text": "Peki sigorta şirketi veya banka 15 iş günü içinde talebini reddederse paranı zorla nasıl alacaksın?",
+    "reason": "rhetorical question; number 15",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "question": 2.6,
+      "stat": 2.5
+    }
+  },
+  {
+    "type": "stat",
+    "start": 178.13,
+    "end": 179.55,
+    "text": "Beşinci adım, B planı.",
+    "reason": "number Beşinci",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "stat": 2.5
+    }
+  },
+  {
+    "type": "stat",
+    "start": 179.82,
+    "end": 192.44,
+    "text": "Sigorta şirketi veya banka 15 iş günü içinde paranı iade etmezse, yazılı iptal talebin ve poliçe çıktınla e-Devlet üzerinden BDDK e-Şikayet ekranına ve sigortatahkim.org adresinden Sigorta",
+    "reason": "number 15",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "stat": 2.5,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "statement",
+    "start": 192.65,
+    "end": 196.7,
+    "text": "Tahkim Komisyonu’na başvurarak paranı kuruşu kuruşuna alırsın.",
+    "reason": "narrative line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1
+    }
+  },
+  {
+    "type": "chart",
+    "start": 196.84,
+    "end": 208.15,
+    "text": "Süreç takvimi nettir: Yazılı başvurudan sonra en geç 15 iş günü içinde prim iadesi hesabına yatar; ret gelirse Sigorta Tahkim süreci ortalama 2 ila 4 ayda bağlayıcı kararla sonuçlanır.",
+    "reason": "3 numbers → chart; metaphor:pathway",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "chart": 2.8000000000000003,
+      "metaphor": 1.95,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "comparison",
+    "start": 208.36,
+    "end": 218.95,
+    "text": "Kredi hayat sigortası paranı bankada bırakmadın; ama e-Devlet tarafında eski işyerlerinden kalan otomatik BES kesintilerin ve SGK şahıs ödemelerin de haberin olmadan bekliyor olabilir.",
+    "reason": "contrast \"ama\"",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "comparison": 1.9,
+      "editorial": 1.5
+    }
+  },
+  {
+    "type": "conclusion",
+    "start": 219.12,
+    "end": 225.54,
+    "text": "Ekrandaki videoda unutulmuş tüm paralarını dakikalar içinde nasıl hesabına aktaracağını anlattım, hemen kontrol et.",
+    "reason": "closing line",
+    "tone": "neutral",
+    "score": {
+      "statement": 1,
+      "conclusion": 3
+    }
+  }
+]

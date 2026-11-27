@@ -4,16 +4,16 @@ import { progress } from '../../core/timing';
 import { EaseName } from '../../core/easing';
 
 /** Locale-aware number formatting (tr-TR uses "." thousands, "," decimals). */
-export const formatNumber = (v: number, opts: { decimals?: number; locale?: string; compact?: boolean } = {}) =>
-  new Intl.NumberFormat(opts.locale ?? 'tr-TR', { maximumFractionDigits: opts.decimals ?? 0, minimumFractionDigits: opts.decimals ?? 0, notation: opts.compact ? 'compact' : 'standard' }).format(v);
+export const formatNumber = (v: number, opts: { decimals?: number; locale?: string; compact?: boolean; grouping?: boolean } = {}) =>
+  new Intl.NumberFormat(opts.locale ?? 'tr-TR', { maximumFractionDigits: opts.decimals ?? 0, minimumFractionDigits: opts.decimals ?? 0, notation: opts.compact ? 'compact' : 'standard', useGrouping: opts.grouping ?? true }).format(v);
 
 /** Count-up number with tabular numerals so width doesn't jitter. */
-export const CountUp: React.FC<{ from?: number; to: number; start?: number; duration?: number; decimals?: number; prefix?: string; suffix?: string; locale?: string; ease?: EaseName; style?: React.CSSProperties; compact?: boolean }> = ({
-  from = 0, to, start = 0, duration = 40, decimals = 0, prefix = '', suffix = '', locale, ease = 'expoOut', style, compact,
+export const CountUp: React.FC<{ from?: number; to: number; start?: number; duration?: number; decimals?: number; prefix?: string; suffix?: string; locale?: string; ease?: EaseName; style?: React.CSSProperties; compact?: boolean; grouping?: boolean }> = ({
+  from = 0, to, start = 0, duration = 40, decimals = 0, prefix = '', suffix = '', locale, ease = 'expoOut', style, compact, grouping,
 }) => {
   const frame = useCurrentFrame();
   const v = from + (to - from) * progress(frame, start, duration, ease);
-  return <span style={{ fontVariantNumeric: 'tabular-nums', ...style }}>{prefix}{formatNumber(v, { decimals, locale, compact })}{suffix}</span>;
+  return <span style={{ fontVariantNumeric: 'tabular-nums', ...style }}>{prefix}{formatNumber(v, { decimals, locale, compact, grouping })}{suffix}</span>;
 };
 
 /** Odometer-style rolling digits (each digit column spins to its value). */

@@ -34,7 +34,7 @@ export const QuestionScene: React.FC<SceneProps<{ question: string; emphasis?: s
   );
 };
 
-export const RevealScene: React.FC<SceneProps<{ word: string; kicker?: string; subline?: string; cue?: string; scramble?: boolean }>> = ({ props }) => {
+export const RevealScene: React.FC<SceneProps<{ word: string; kicker?: string; subline?: string; cue?: string; scramble?: boolean; sublineFirst?: boolean }>> = ({ props }) => {
   const t = useTheme();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -42,7 +42,7 @@ export const RevealScene: React.FC<SceneProps<{ word: string; kicker?: string; s
   const hit = at(props.cue ?? props.word, sceneIn + t.f(18));
   const p = springStep((frame - hit) / fps, SPRINGS.bouncy);
   const pre = progress(frame, sceneIn, Math.max(1, hit - sceneIn), 'cubicIn');
-  const sub = useEnter(hit + t.f(18), { y: 20 });
+  const sub = useEnter(props.sublineFirst ? sceneIn + t.f(8) : hit + t.f(18), { y: 20 });
   const kick = useEnter(sceneIn + t.f(2), { y: 10 });
   const word = t.type.uppercaseDisplay ? upper(props.word) : props.word;
   return (
@@ -55,7 +55,7 @@ export const RevealScene: React.FC<SceneProps<{ word: string; kicker?: string; s
         <div style={{ ...displayStyle(t, word.length > 12 ? 150 : 230), color: t.palette.ink, transform: `scale(${frame < hit ? 0.001 : 0.7 + 0.3 * p})`, textShadow: `0 0 ${t.u(60)}px ${alpha(t.palette.accent, 0.5)}` }}>
           {props.scramble ? <ScrambleText text={word} start={hit} resolveFrames={t.f(14)} scrambleColor={t.palette.accent} /> : word}
         </div>
-        {props.subline && <div style={{ ...bodyStyle(t, 36), color: t.palette.ink, ...sub }}>{props.subline}</div>}
+        {props.subline && <div style={{ ...bodyStyle(t, props.sublineFirst ? 46 : 36), color: t.palette.ink, maxWidth: t.u(1300), textAlign: 'center', ...sub, opacity: (sub.opacity as number) * (props.sublineFirst && frame >= hit ? 0.7 : 1) }}>{props.subline}</div>}
       </AbsoluteFill>
       <Flash at={hit} duration={t.f(10)} color={t.palette.highlight} peak={0.55} />
     </SceneShell>

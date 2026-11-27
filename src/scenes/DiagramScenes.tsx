@@ -107,7 +107,7 @@ export const TimelineScene: React.FC<SceneProps<{ title?: string; kicker?: strin
   );
 };
 
-export const ComparisonScene: React.FC<SceneProps<{ left: { title: string; items: string[]; tone?: any }; right: { title: string; items: string[]; tone?: any }; title?: string; vsLabel?: string; cue?: string }>> = ({ props }) => {
+export const ComparisonScene: React.FC<SceneProps<{ left: { title: string; items: string[]; tone?: any }; right: { title: string; items: string[]; tone?: any }; title?: string; vsLabel?: string; cue?: string; rightCue?: string }>> = ({ props }) => {
   const t = useTheme();
   const { width, height } = useVideoConfig();
   const { sceneIn, at } = useSceneTiming();
@@ -115,7 +115,7 @@ export const ComparisonScene: React.FC<SceneProps<{ left: { title: string; items
   return (
     <SceneShell>
       {props.title && <div style={{ ...headlineStyle(t, 56), textAlign: 'center', marginBottom: t.u(30), ...title }}>{props.title}</div>}
-      <Comparison left={props.left} right={props.right} width={width - t.u(t.layout.margin) * 2} height={height * 0.6} start={at(props.cue, sceneIn)} vsLabel={props.vsLabel} />
+      <Comparison left={props.left} right={props.right} width={width - t.u(t.layout.margin) * 2} height={height * 0.6} start={at(props.cue, sceneIn)} rightStart={props.rightCue ? at(props.rightCue, sceneIn + t.f(20)) : undefined} vsLabel={props.vsLabel} />
     </SceneShell>
   );
 };
@@ -131,20 +131,23 @@ export const ListScene: React.FC<SceneProps<{ title?: string; kicker?: string; i
   const grid = (props.layout ?? (n >= 4 && !t.vertical ? 'grid' : 'list')) === 'grid';
   const title = useEnter(sceneIn, { y: 24 });
   const activeIdx = cues.filter((c) => frame >= c).length - 1;
+  const big = grid && n <= 3;
   return (
     <SceneShell>
       {props.kicker && <Kicker text={props.kicker} at={sceneIn} style={{ marginBottom: t.u(16) }} />}
-      {props.title && <div style={{ ...headlineStyle(t, 60), marginBottom: t.u(50), ...title }}>{props.title}</div>}
-      <div style={{ display: 'grid', gridTemplateColumns: grid ? `repeat(${Math.min(3, Math.ceil(n / 2))}, 1fr)` : '1fr', gap: t.u(grid ? 36 : 26) }}>
+      {props.title && <div style={{ ...headlineStyle(t, big ? 72 : 60), marginBottom: t.u(50), ...title }}>{props.title}</div>}
+      <div style={{ display: 'grid', gridTemplateColumns: grid ? `repeat(${big ? n : Math.min(3, Math.ceil(n / 2))}, 1fr)` : '1fr', gap: t.u(grid ? 36 : 26) }}>
         {props.items.map((it, i) => {
-          const p = springStep((frame - cues[i]) / fps, t.motion.spring);
+          const pre = springStep((frame - sceneIn - t.f(4) - i * t.f(3)) / fps, t.motion.spring); // structure preview
+          const lit = frame >= cues[i] - t.f(2);
+          const p = lit ? 1 : pre;
           const isActive = i === activeIdx;
           return (
-            <div key={i} style={{ display: 'flex', alignItems: grid ? 'flex-start' : 'center', flexDirection: grid ? 'column' : 'row', gap: t.u(24), padding: grid ? t.u(34) : `${t.u(18)}px 0`, borderRadius: t.layout.radius, background: grid ? t.palette.surface : undefined, borderBottom: grid ? undefined : `1.5px solid ${alpha(t.palette.ink, 0.1)}`,
-              opacity: clamp(p * 2) * (activeIdx > i && !grid ? 0.55 : 1), transform: `translateY(${(1 - p) * 40}px)`, boxShadow: grid && isActive ? `0 0 0 2px ${t.palette.accent}` : undefined }}>
-              {it.icon ? <DrawIcon name={it.icon} size={t.u(grid ? 64 : 52)} color={t.palette.accent} start={cues[i]} /> : <span style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(28), color: t.palette.accent, fontWeight: 600 }}>{String(i + 1).padStart(2, '0')}</span>}
+            <div key={i} style={{ display: 'flex', alignItems: grid ? 'flex-start' : 'center', flexDirection: grid ? 'column' : 'row', gap: t.u(24), padding: grid ? t.u(big ? 54 : 34) : `${t.u(18)}px 0`, minHeight: big ? t.u(380) : undefined, justifyContent: big ? 'space-between' : undefined, borderRadius: t.layout.radius, background: grid ? t.palette.surface : undefined, borderBottom: grid ? undefined : `1.5px solid ${alpha(t.palette.ink, 0.1)}`,
+              opacity: clamp(pre * 2) * (lit ? (activeIdx > i && !grid ? 0.55 : 1) : 0.28), transform: `translateY(${(1 - p) * 40}px) scale(${lit ? 1 + 0.02 * Math.max(0, 1 - (frame - cues[i]) / t.f(10)) : 0.98})`, boxShadow: grid && isActive ? `0 0 0 2px ${t.palette.accent}` : undefined }}>
+              {it.icon ? <DrawIcon name={it.icon} size={t.u(big ? 110 : grid ? 64 : 52)} color={t.palette.accent} start={cues[i]} /> : <span style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(28), color: t.palette.accent, fontWeight: 600 }}>{String(i + 1).padStart(2, '0')}</span>}
               <div>
-                <div style={{ ...headlineStyle(t, grid ? 38 : 46) }}>{it.text}</div>
+                <div style={{ ...headlineStyle(t, big ? 54 : grid ? 38 : 46) }}>{it.text}</div>
                 {it.detail && <div style={{ ...bodyStyle(t, 26), marginTop: t.u(8) }}>{it.detail}</div>}
               </div>
             </div>

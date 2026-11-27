@@ -20,6 +20,30 @@ const SceneError: React.FC<{ type: string }> = ({ type }) => {
   return <AbsoluteFill style={{ background: t.palette.bg, color: t.palette.negative, alignItems: 'center', justifyContent: 'center', fontSize: 40 }}>Unknown scene type: {type}</AbsoluteFill>;
 };
 
+/** Persistent chapter chip ("ADIM 2/5 · Poliçeyi bul"), springs in/out at section edges, hidden over chapter cards. */
+const ChapterHUD: React.FC<{ chapters: Array<{ from: number; to: number; label: string }>; hidden: Array<[number, number]> }> = ({ chapters, hidden }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = useTheme();
+  const sec = frame / fps;
+  const ch = chapters.find((c) => sec >= c.from && sec < c.to);
+  if (!ch || hidden.some(([a, b]) => frame >= a && frame < b)) return null;
+  const hideStart = hidden.filter(([, b]) => b <= frame).map(([, b]) => b).sort((a, b) => b - a)[0] ?? 0;
+  const inAt = Math.max(Math.round(ch.from * fps), hideStart);
+  const pIn = Math.min(1, Math.max(0, (frame - inAt) / (fps * 0.35)));
+  const pOut = Math.min(1, Math.max(0, (Math.round(ch.to * fps) - frame) / (fps * 0.3)));
+  const p = Math.min(pIn, pOut);
+  const e = 1 - Math.pow(1 - p, 3);
+  const [head, ...rest] = ch.label.split('·');
+  return (
+    <div style={{ position: 'absolute', top: t.u(44), right: t.u(52), display: 'flex', alignItems: 'center', gap: t.u(12), padding: `${t.u(10)}px ${t.u(22)}px`, borderRadius: 999, background: `${t.palette.bg}D9`, border: `1px solid ${t.palette.faint}`,
+      fontFamily: `'${t.type.mono}'`, fontSize: t.u(21), letterSpacing: '0.1em', color: t.palette.muted, opacity: e, transform: `translateY(${(1 - e) * -16}px)` }}>
+      <span style={{ width: t.u(8), height: t.u(8), borderRadius: 99, background: t.palette.accent }} />
+      <span style={{ color: t.palette.accent, fontWeight: 600 }}>{head.trim()}</span>{rest.length > 0 && <span>· {rest.join('·').trim()}</span>}
+    </div>
+  );
+};
+
 const ProgressLine: React.FC = () => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
@@ -40,7 +64,7 @@ export const StoryboardVideo: React.FC<{ storyboard: Storyboard }> = ({ storyboa
 
   const tl = useMemo(() => computeTimeline(sb, baseStyle), [sb, baseStyle]);
   const scenes = useMemo(() => [...sb.scenes].sort((a, b) => a.start - b.start), [sb.scenes]);
-  const hiddenRanges = useMemo(() => tl.scenes.filter((ts, i) => scenes[i].captions === false || (scenes[i].captions === undefined && ['statement', 'question', 'quote', 'title', 'reveal', 'definition', 'conclusion'].includes(scenes[i].type))).map((ts) => [ts.boundaryStart, ts.boundaryEnd] as [number, number]), [tl, scenes]);
+  const hiddenRanges = useMemo(() => tl.scenes.filter((ts, i) => scenes[i].captions === false || (scenes[i].captions === undefined && ['statement', 'question', 'quote', 'title', 'reveal', 'definition', 'conclusion', 'chapter', 'summaryCard'].includes(scenes[i].type))).map((ts) => [ts.boundaryStart, ts.boundaryEnd] as [number, number]), [tl, scenes]);
 
   const voiceVol = sb.audio.volume ?? 1;
   const music = sb.audio.music;
@@ -73,6 +97,7 @@ export const StoryboardVideo: React.FC<{ storyboard: Storyboard }> = ({ storyboa
         <CaptionLayer sb={sb} hiddenRanges={hiddenRanges} />
         <FilmGrain amount={sb.globalFx.grain ?? baseStyle.effects.grain} />
         <Vignette amount={sb.globalFx.vignette ?? baseStyle.effects.vignette} />
+        {sb.globalFx.chapters && <ChapterHUD chapters={sb.globalFx.chapters} hidden={tl.scenes.filter((_, i) => ['chapter', 'title', 'summaryCard', 'endScreen'].includes(scenes[i].type)).map((ts) => [ts.boundaryStart - Math.round(fps * 0.4), ts.boundaryEnd + Math.round(fps * 0.1)] as [number, number])} />}
         {sb.globalFx.progressBar && <ProgressLine />}
         {sb.audio.src && <Audio src={staticFile(sb.audio.src)} volume={voiceVol} />}
         {music && (

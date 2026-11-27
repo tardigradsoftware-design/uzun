@@ -12,6 +12,7 @@ import { QuestionScene, RevealScene } from './DramaScenes';
 import { ThreeDScene } from './ThreeDScene';
 import { ImageScene } from './ImageScene';
 import { ConclusionScene } from './ConclusionScene';
+import { ChapterScene, SummaryCardScene, EndScreenScene } from './StructureScenes';
 
 export const SCENE_REGISTRY: Record<string, React.FC<SceneProps<any>>> = {
   title: TitleScene,
@@ -33,4 +34,7 @@ export const SCENE_REGISTRY: Record<string, React.FC<SceneProps<any>>> = {
   threeD: ThreeDScene,
   image: ImageScene,
   conclusion: ConclusionScene,
+  chapter: ChapterScene,
+  summaryCard: SummaryCardScene,
+  endScreen: EndScreenScene,
 };

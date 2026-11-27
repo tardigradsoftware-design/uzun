@@ -121,9 +121,10 @@ export const Timeline: React.FC<{ events: TimelineEvent[]; width: number; height
 };
 
 /** Two-sided comparison with a divider that draws, sides building row by row. */
-export const Comparison: React.FC<{ left: { title: string; items: string[]; tone?: 'negative' | 'neutral' | 'positive' }; right: { title: string; items: string[]; tone?: 'negative' | 'neutral' | 'positive' }; width: number; height: number; start?: number; rowStagger?: number; vsLabel?: string }> = ({
-  left, right, width, height, start = 0, rowStagger = 8, vsLabel = 'VS',
+export const Comparison: React.FC<{ left: { title: string; items: string[]; tone?: 'negative' | 'neutral' | 'positive' }; right: { title: string; items: string[]; tone?: 'negative' | 'neutral' | 'positive' }; width: number; height: number; start?: number; rightStart?: number; rowStagger?: number; vsLabel?: string }> = ({
+  left, right, width, height, start = 0, rightStart, rowStagger = 8, vsLabel = 'VS',
 }) => {
+  const sideStart = (i: number) => (i === 1 && rightStart !== undefined ? rightStart : start + i * 6);
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = useTheme();
@@ -131,10 +132,10 @@ export const Comparison: React.FC<{ left: { title: string; items: string[]; tone
   const div = progress(frame, Math.max(0, start - t.f(10)), t.f(20), 'cubicInOut');
   const col = (side: typeof left, sideIdx: number) => (
     <div style={{ flex: 1, padding: `0 ${t.u(60)}px`, display: 'flex', flexDirection: 'column', gap: t.u(22) }}>
-      {(() => { const p = springStep((frame - start - sideIdx * 6) / fps, t.motion.spring); return (
+      {(() => { const p = springStep((frame - sideStart(sideIdx)) / fps, t.motion.spring); return (
         <div style={{ fontFamily: `'${t.type.display}'`, fontSize: t.u(96), fontWeight: t.type.displayWeight, color: toneColor(side.tone), transform: `translateY(${(1 - p) * 30}px)`, opacity: clamp(p * 2), letterSpacing: `${t.type.displayTracking}em` }}>{side.title}</div>); })()}
       {side.items.map((it, i) => {
-        const p = springStep((frame - start - t.f(12) - i * rowStagger - sideIdx * 4) / fps, t.motion.spring);
+        const p = springStep((frame - sideStart(sideIdx) - t.f(12) - i * rowStagger) / fps, t.motion.spring);
         return (
           <div key={i} style={{ display: 'flex', alignItems: 'center', gap: t.u(16), fontFamily: `'${t.type.body}'`, fontSize: t.u(40), lineHeight: 1.3, color: t.palette.ink, transform: `translateX(${(1 - p) * (sideIdx ? 40 : -40)}px)`, opacity: clamp(p * 2) }}>
             <span style={{ width: t.u(12), height: t.u(12), borderRadius: '50%', background: toneColor(side.tone), flex: 'none' }} />{it}

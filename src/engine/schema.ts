@@ -7,7 +7,7 @@ import { z } from 'zod';
 
 export const TRANSITION_KINDS = ['cut', 'blurDissolve', 'iris', 'shapeWipe', 'zoomThrough', 'whipPan', 'glitch', 'splitPanels', 'lightSweep', 'perspectiveFlip', 'maskReveal', 'pixelDissolve', 'slide', 'wipe', 'fade', 'cube', 'inkBleed'] as const;
 export const STYLE_NAMES = ['cinematic', 'editorial', 'minimalist', 'documentary', 'premium', 'infographic', 'technical', 'abstract', 'dramatic', 'illustrative', 'experimental'] as const;
-export const SCENE_TYPES = ['title', 'statement', 'editorial', 'stat', 'chart', 'process', 'timeline', 'comparison', 'list', 'quote', 'map', 'metaphor', 'question', 'reveal', 'threeD', 'beforeAfter', 'definition', 'image', 'conclusion'] as const;
+export const SCENE_TYPES = ['title', 'statement', 'editorial', 'stat', 'chart', 'process', 'timeline', 'comparison', 'list', 'quote', 'map', 'metaphor', 'question', 'reveal', 'threeD', 'beforeAfter', 'definition', 'image', 'conclusion', 'chapter', 'summaryCard', 'endScreen'] as const;
 
 export const wordSchema = z.object({
   text: z.string(),
@@ -67,7 +67,9 @@ export const storyboardSchema = z.object({
     position: z.enum(['bottom', 'center', 'top']).default('bottom'),
     maxWords: z.number().default(7),
   }).default({ mode: 'phrase', position: 'bottom', maxWords: 7 }),
-  globalFx: z.object({ grain: z.number().optional(), vignette: z.number().optional(), progressBar: z.boolean().optional() }).default({}),
+  globalFx: z.object({ grain: z.number().optional(), vignette: z.number().optional(), progressBar: z.boolean().optional(),
+    /** persistent chapter chip (e.g. 'ADIM 2/5 · …') shown between from/to seconds, hidden over chapter scenes */
+    chapters: z.array(z.object({ from: z.number(), to: z.number(), label: z.string() })).optional() }).default({}),
   /** visual lead (frames) — visuals land slightly before the voice; ~2 frames feels "on" */
   visualLeadFrames: z.number().default(2),
   scenes: z.array(sceneSchema).min(1),

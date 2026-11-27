@@ -10,8 +10,9 @@ import { Crowd } from '../motion/svg/Illustrations';
 import { PulseRings } from '../motion/graphics/Geometry';
 import { springStep } from '../core/springs';
 import { alpha } from '../design/palettes';
+import { clamp } from '../core/timing';
 
-export const StatScene: React.FC<SceneProps<{ value: number; prefix?: string; suffix?: string; decimals?: number; label: string; context?: string; kicker?: string; cue?: string; visual?: 'rings' | 'crowd' | 'units' | 'bar' | 'none'; of?: number }>> = ({ props }) => {
+export const StatScene: React.FC<SceneProps<{ value: number; prefix?: string; suffix?: string; decimals?: number; label: string; context?: string; kicker?: string; cue?: string; visual?: 'rings' | 'crowd' | 'units' | 'bar' | 'none'; of?: number; preValue?: string }>> = ({ props }) => {
   const t = useTheme();
   const frame = useCurrentFrame();
   const { fps, width } = useVideoConfig();
@@ -22,9 +23,17 @@ export const StatScene: React.FC<SceneProps<{ value: number; prefix?: string; su
   const visual = props.visual ?? 'rings';
   const pct = props.suffix === '%' || props.prefix === '%' ? props.value / 100 : props.of ? props.value / props.of : null;
   const pop = springStep((frame - numAt) / fps, { stiffness: 200, damping: 18 });
+  const pre = props.preValue;
+  const preIn = clamp((frame - sceneIn - t.f(4)) / t.f(10));
+  const swap = clamp((frame - numAt + 4) / 6);
   const numberEl = (
-    <div style={{ ...displayStyle(t, 260), color: t.palette.accent, lineHeight: 0.9, transform: `scale(${0.9 + 0.1 * pop})`, transformOrigin: 'left bottom', opacity: Math.min(1, Math.max(0, (frame - numAt + 4) / 6)), filter: `blur(${Math.max(0, 1 - (frame - numAt + 4) / 8) * 12}px)` }}>
-      <CountUp to={props.value} prefix={props.prefix} suffix={props.suffix} decimals={props.decimals} start={numAt} duration={t.f(36)} />
+    <div style={{ position: 'relative' }}>
+      {pre && <div style={{ ...displayStyle(t, 260), color: t.palette.ink, lineHeight: 0.9, position: swap > 0 ? 'absolute' : 'relative', inset: 0, opacity: preIn * (1 - swap), transform: `translateY(${-swap * t.u(60)}px)`, filter: `blur(${swap * 10}px)`, whiteSpace: 'nowrap' }}>{pre}</div>}
+      {(!pre || swap > 0) && (
+        <div style={{ ...displayStyle(t, 260), color: t.palette.accent, lineHeight: 0.9, transform: `scale(${0.9 + 0.1 * pop})`, transformOrigin: 'left bottom', opacity: swap, filter: `blur(${Math.max(0, 1 - (frame - numAt + 4) / 8) * 12}px)` }}>
+          <CountUp to={props.value} prefix={props.prefix} suffix={props.suffix} decimals={props.decimals} start={numAt} duration={t.f(36)} />
+        </div>
+      )}
     </div>
   );
   return (

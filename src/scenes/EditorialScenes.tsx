@@ -12,7 +12,7 @@ import { progress } from '../core/timing';
 import { alpha } from '../design/palettes';
 import { upper } from '../motion/typography/split';
 
-export const EditorialScene: React.FC<SceneProps<{ kicker?: string; headline: string; body?: string; highlight?: Array<{ word: string; kind?: any }>; sideNumber?: { value: number; suffix?: string; label: string }; icon?: string; issue?: string }>> = ({ props }) => {
+export const EditorialScene: React.FC<SceneProps<{ kicker?: string; headline: string; body?: string; highlight?: Array<{ word: string; kind?: any }>; sideNumber?: { value: number; suffix?: string; prefix?: string; label: string; plain?: boolean; count?: boolean }; icon?: string; issue?: string }>> = ({ props }) => {
   const t = useTheme();
   const { sceneIn, at } = useSceneTiming();
   const lines = splitHeadline(props.headline, t.vertical ? 14 : 22);
@@ -41,7 +41,7 @@ export const EditorialScene: React.FC<SceneProps<{ kicker?: string; headline: st
             {props.icon && <DrawIcon name={props.icon} size={t.u(150)} color={t.palette.accent} start={sceneIn + t.f(14)} strokeWidth={1.4} />}
             {props.sideNumber && (
               <>
-                <div style={{ ...displayStyle(t, 160), color: t.palette.accent }}><CountUp to={props.sideNumber.value} suffix={props.sideNumber.suffix} start={sceneIn + t.f(16)} duration={t.f(40)} /></div>
+                <div style={{ ...displayStyle(t, 160), color: t.palette.accent }}>{props.sideNumber.count === false ? `${props.sideNumber.prefix ?? ''}${props.sideNumber.value}${props.sideNumber.suffix ?? ''}` : <CountUp to={props.sideNumber.value} prefix={props.sideNumber.prefix} suffix={props.sideNumber.suffix} grouping={!props.sideNumber.plain} start={sceneIn + t.f(16)} duration={t.f(40)} />}</div>
                 <div style={{ ...bodyStyle(t, 28) }}>{props.sideNumber.label}</div>
               </>
             )}
@@ -96,6 +96,7 @@ export const QuoteScene: React.FC<SceneProps<{ quote: string; author?: string; r
   const frame = useCurrentFrame();
   const { sceneIn, words } = useSceneTiming();
   const qWords = props.quote.split(/\s+/);
+  const qMap: number[] = [];
   const markP = progress(frame, sceneIn, t.f(24), 'expoOut');
   const author = useEnter((words[words.length - 1]?.f1 ?? sceneIn + t.f(40)) - t.f(10), { y: 16 });
   const emph = (props.emphasis ?? []).map((e) => e.toLocaleLowerCase('tr'));
@@ -106,7 +107,11 @@ export const QuoteScene: React.FC<SceneProps<{ quote: string; author?: string; r
         <div style={{ position: 'relative', maxWidth: t.u(1450) }}>
           <div style={{ fontFamily: `'${t.type.serif}'`, fontSize: t.u(props.quote.length > 140 ? 56 : 72), lineHeight: 1.22, color: t.palette.ink, fontStyle: 'italic', display: 'flex', flexWrap: 'wrap', columnGap: '0.25em' }}>
             {qWords.map((w, i) => {
-              const f0 = words[i]?.f0 ?? sceneIn + i * t.f(4);
+              const norm = (x: string) => x.toLocaleLowerCase('tr-TR').replace(/[^\p{L}\p{N}]+/gu, '');
+              let k = -1;
+              for (let j = 0; j < words.length; j++) if (norm(words[j].text) === norm(w) && words[j].f0 >= (qMap[i - 1] ?? -1e9)) { k = j; break; }
+              qMap[i] = k >= 0 ? words[k].f0 : (qMap[i - 1] ?? sceneIn) + t.f(4);
+              const f0 = qMap[i];
               const o = progress(frame, f0 - t.f(2), t.f(10), 'cubicOut');
               const isE = emph.some((e) => w.toLocaleLowerCase('tr').startsWith(e));
               return <span key={i} style={{ opacity: 0.18 + 0.82 * o, color: isE && o > 0.5 ? t.palette.accent : undefined }}>{w}</span>;
