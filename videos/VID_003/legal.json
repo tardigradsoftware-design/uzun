@@ -1,0 +1,166 @@
+{
+  "status": {
+    "id": "VID_003",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 15,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_003:prosedür:sigortacılık-mevzuatına-göre-kredi-hayat-sigortası-yasal-olarak-zorunlu-değildir",
+      "VID_003:süre:30-gün-",
+      "VID_003:süre:ilk-30-gün-içinde",
+      "VID_003:tutar-oran:yüzde-yüzü-hesabına",
+      "VID_003:süre:otuz-gün",
+      "VID_003:hizmet-adı:hayat-sigortası-poliçe-sorgulama",
+      "VID_003:kurum-hizmet:sigorta-bilgi-ve-gözetim-merkezi-hizmetini-aç-",
+      "VID_003:kanun:6502-sayılı-kanuna",
+      "VID_003:prosedür:banka-temsilcisi-sana-bu-sigorta-kredi-şartıdır-iptal-edemeyiz-derse-vereceğin-n",
+      "VID_003:süre:banka-15-iş-günü-içinde",
+      "VID_003:mutlak-vaat:sigorta-şirketi-veya-banka-15-iş-günü-içinde-paranı-iade-etmezse-yazılı-iptal-ta",
+      "VID_003:süre:geç-15-iş-günü-içinde",
+      "VID_003:süre:2-ila-4-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_003:prosedür:sigortacılık-mevzuatına-göre-kredi-hayat-sigortası-yasal-olarak-zorunlu-değildir",
+      "type": "prosedür",
+      "text": "Sigortacılık mevzuatına göre kredi hayat sigortası yasal olarak zorunlu değildir ve şubeye gitmeden iptal edip paranı geri alabilirsin.",
+      "sentence": "Sigortacılık mevzuatına göre kredi hayat sigortası yasal olarak zorunlu değildir ve şubeye gitmeden iptal edip paranı geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:süre:30-gün-",
+      "type": "süre",
+      "text": "30 gün",
+      "sentence": "Birinci adım, 30 gün cayma hakkını kontrol etmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:süre:ilk-30-gün-içinde",
+      "type": "süre",
+      "text": "ilk 30 gün içinde",
+      "sentence": "Krediyi çektiğin ve poliçenin kesildiği günden itibaren ilk 30 gün içinde iptal başvurusu yaparsan, tek kuruş kesinti olmadan ödediğin sigorta priminin yüzde yüzü hesabına geri yatar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:tutar-oran:yüzde-yüzü-hesabına",
+      "type": "tutar-oran",
+      "text": "yüzde yüzü hesabına",
+      "sentence": "Krediyi çektiğin ve poliçenin kesildiği günden itibaren ilk 30 gün içinde iptal başvurusu yaparsan, tek kuruş kesinti olmadan ödediğin sigorta priminin yüzde yüzü hesabına geri yatar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:mutlak-vaat:krediyi-çektiğin-ve-poliçenin-kesildiği-günden-itibaren-ilk-30-gün-içinde-iptal-",
+      "type": "mutlak-vaat",
+      "text": "Krediyi çektiğin ve poliçenin kesildiği günden itibaren ilk 30 gün içinde iptal başvurusu yaparsan, tek kuruş kesinti olmadan ödediğin sigorta priminin yüzde yüzü hesabına geri yatar.",
+      "sentence": "Krediyi çektiğin ve poliçenin kesildiği günden itibaren ilk 30 gün içinde iptal başvurusu yaparsan, tek kuruş kesinti olmadan ödediğin sigorta priminin yüzde yüzü hesabına geri yatar.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:süre:otuz-gün",
+      "type": "süre",
+      "text": "Otuz gün",
+      "sentence": "Otuz günü geçtiysen de vazgeçme; kalan vade günlerine denk gelen tutar gün bazlı hesaplanıp iade edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:hizmet-adı:hayat-sigortası-poliçe-sorgulama",
+      "type": "hizmet-adı",
+      "text": "Hayat Sigortası Poliçe Sorgulama",
+      "sentence": "e-Devlet’e gir, arama çubuğuna Hayat Sigortası Poliçe Sorgulama yaz ve Sigorta Bilgi ve Gözetim Merkezi hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:kurum-hizmet:sigorta-bilgi-ve-gözetim-merkezi-hizmetini-aç-",
+      "type": "kurum-hizmet",
+      "text": "Sigorta Bilgi ve Gözetim Merkezi hizmetini aç.",
+      "sentence": "e-Devlet’e gir, arama çubuğuna Hayat Sigortası Poliçe Sorgulama yaz ve Sigorta Bilgi ve Gözetim Merkezi hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:kanun:6502-sayılı-kanuna",
+      "type": "kanun",
+      "text": "6502 sayılı kanuna",
+      "sentence": "Banka temsilcisi sana bu sigorta kredi şartıdır, iptal edemeyiz derse vereceğin net cevap şu: 6502 sayılı kanuna göre sigorta zorunlu değildir, yazılı iptal talebimi kayıt altına alın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:prosedür:banka-temsilcisi-sana-bu-sigorta-kredi-şartıdır-iptal-edemeyiz-derse-vereceğin-n",
+      "type": "prosedür",
+      "text": "Banka temsilcisi sana bu sigorta kredi şartıdır, iptal edemeyiz derse vereceğin net cevap şu: 6502 sayılı kanuna göre sigorta zorunlu değildir, yazılı iptal talebimi kayıt altına alın.",
+      "sentence": "Banka temsilcisi sana bu sigorta kredi şartıdır, iptal edemeyiz derse vereceğin net cevap şu: 6502 sayılı kanuna göre sigorta zorunlu değildir, yazılı iptal talebimi kayıt altına alın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:süre:banka-15-iş-günü-içinde",
+      "type": "süre",
+      "text": "banka 15 iş günü içinde",
+      "sentence": "Peki sigorta şirketi veya banka 15 iş günü içinde talebini reddederse paranı zorla nasıl alacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:mutlak-vaat:sigorta-şirketi-veya-banka-15-iş-günü-içinde-paranı-iade-etmezse-yazılı-iptal-ta",
+      "type": "mutlak-vaat",
+      "text": "Sigorta şirketi veya banka 15 iş günü içinde paranı iade etmezse, yazılı iptal talebin ve poliçe çıktınla e-Devlet üzerinden BDDK e-Şikayet ekranına ve sigortatahkim.org adresinden Sigorta Tahkim Komisyonu’na başvurarak paranı kuruşu kuruşuna alırsın.",
+      "sentence": "Sigorta şirketi veya banka 15 iş günü içinde paranı iade etmezse, yazılı iptal talebin ve poliçe çıktınla e-Devlet üzerinden BDDK e-Şikayet ekranına ve sigortatahkim.org adresinden Sigorta Tahkim Komisyonu’na başvurarak paranı kuruşu kuruşuna alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:süre:geç-15-iş-günü-içinde",
+      "type": "süre",
+      "text": "geç 15 iş günü içinde",
+      "sentence": "Süreç takvimi nettir: Yazılı başvurudan sonra en geç 15 iş günü içinde prim iadesi hesabına yatar; ret gelirse Sigorta Tahkim süreci ortalama 2 ila 4 ayda bağlayıcı kararla sonuçlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi nettir: Yazılı başvurudan sonra en geç 15 iş günü içinde prim iadesi hesabına yatar; ret gelirse Sigorta Tahkim süreci ortalama 2 ila 4 ayda bağlayıcı kararla sonuçlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_003:mutlak-vaat:kredi-hayat-sigortası-paranı-bankada-bırakmadın-ama-e-devlet-tarafında-eski-işye",
+      "type": "mutlak-vaat",
+      "text": "Kredi hayat sigortası paranı bankada bırakmadın; ama e-Devlet tarafında eski işyerlerinden kalan otomatik BES kesintilerin ve SGK şahıs ödemelerin de haberin olmadan bekliyor olabilir.",
+      "sentence": "Kredi hayat sigortası paranı bankada bırakmadın; ama e-Devlet tarafında eski işyerlerinden kalan otomatik BES kesintilerin ve SGK şahıs ödemelerin de haberin olmadan bekliyor olabilir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

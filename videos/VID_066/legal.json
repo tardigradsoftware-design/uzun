@@ -1,0 +1,114 @@
+{
+  "status": {
+    "id": "VID_066",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 10,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_066:prosedür:güncel-kanuna-göre-icra-memuru-icra-hukuk-mahkemesi-hakiminin-önceden-verdiği-ya",
+      "VID_066:süre:ve-7-gün-",
+      "VID_066:süre:7-gün-içinde",
+      "VID_066:süre:tam-7-gün-içinde",
+      "VID_066:süre:sonra-7-gün-içinde",
+      "VID_066:süre:blokesini-7-gün"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_066:mutlak-vaat:birinci-adım-hakim-onayı-olmadan-eve-kesinlikle-girilemez-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, hakim onayı olmadan eve kesinlikle girilemez.",
+      "sentence": "Birinci adım, hakim onayı olmadan eve kesinlikle girilemez.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_066:prosedür:güncel-kanuna-göre-icra-memuru-icra-hukuk-mahkemesi-hakiminin-önceden-verdiği-ya",
+      "type": "prosedür",
+      "text": "Güncel kanuna göre icra memuru, İcra Hukuk Mahkemesi hakiminin önceden verdiği yazılı onay kararı olmadan konut içine haciz için giremez.",
+      "sentence": "Güncel kanuna göre icra memuru, İcra Hukuk Mahkemesi hakiminin önceden verdiği yazılı onay kararı olmadan konut içine haciz için giremez.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_066:mutlak-vaat:ailenin-ortak-kullanımı-için-lüzumlu-olan-tek-adet-buzdolabı-çamaşır-makinesi-bu",
+      "type": "mutlak-vaat",
+      "text": "Ailenin ortak kullanımı için lüzumlu olan tek adet buzdolabı, çamaşır makinesi, bulaşık makinesi, fırın, kombi, yatak, koltuk takımı, yemek masası ve televizyon kesinlikle haczedilemez.",
+      "sentence": "Ailenin ortak kullanımı için lüzumlu olan tek adet buzdolabı, çamaşır makinesi, bulaşık makinesi, fırın, kombi, yatak, koltuk takımı, yemek masası ve televizyon kesinlikle haczedilemez.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_066:süre:ve-7-gün-",
+      "type": "süre",
+      "text": "ve 7 gün",
+      "sentence": "Hakim onayı ve 7 gün şikayet kuralını unutmamak için ekrandaki ev haczi koruma kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_066:süre:7-gün-içinde",
+      "type": "süre",
+      "text": "7 gün içinde",
+      "sentence": "Beşinci adım, 7 gün içinde İcra Hukuk Mahkemesi’ne şikayet.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_066:süre:tam-7-gün-içinde",
+      "type": "süre",
+      "text": "tam 7 gün içinde",
+      "sentence": "Haciz tarihinden itibaren tam 7 gün içinde İcra Hukuk Mahkemesi’ne Haczedilemezlik Şikayeti dilekçesi vererek haksız haczi kaldırt ve eşyanı geri al.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_066:süre:sonra-7-gün-içinde",
+      "type": "süre",
+      "text": "sonra 7 gün içinde",
+      "sentence": "Süreç takvimi kesindir: Hukuka aykırı yazılan her eşya için tutanağa şerh düştükten sonra 7 gün içinde İcra Hukuk Mahkemesi’ne şikayet açtığında haciz derhal kaldırılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_066:mutlak-vaat:süreç-takvimi-kesindir-hukuka-aykırı-yazılan-her-eşya-için-tutanağa-şerh-düştükt",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi kesindir: Hukuka aykırı yazılan her eşya için tutanağa şerh düştükten sonra 7 gün içinde İcra Hukuk Mahkemesi’ne şikayet açtığında haciz derhal kaldırılır.",
+      "sentence": "Süreç takvimi kesindir: Hukuka aykırı yazılan her eşya için tutanağa şerh düştükten sonra 7 gün içinde İcra Hukuk Mahkemesi’ne şikayet açtığında haciz derhal kaldırılır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_066:süre:blokesini-7-gün",
+      "type": "süre",
+      "text": "blokesini 7 gün",
+      "sentence": "Ekrandaki videoda yasa dışı banka blokesini 7 günde kaldırmayı gösteriyorum, oradan devam et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_066:mutlak-vaat:ekrandaki-videoda-yasa-dışı-banka-blokesini-7-günde-kaldırmayı-gösteriyorum-orad",
+      "type": "mutlak-vaat",
+      "text": "Ekrandaki videoda yasa dışı banka blokesini 7 günde kaldırmayı gösteriyorum, oradan devam et.",
+      "sentence": "Ekrandaki videoda yasa dışı banka blokesini 7 günde kaldırmayı gösteriyorum, oradan devam et.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

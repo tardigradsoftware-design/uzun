@@ -1,0 +1,48 @@
+{
+  "status": {
+    "id": "VID_111",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 3,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_111:süre:geçmiş-6-ay",
+      "VID_111:süre:bir-ay-",
+      "VID_111:prosedür:haksız-ret-gelirse-sayaç-fotoğrafı-ve-geçmiş-faturalarla-e-devlet-ten-epdk-ya-ve"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_111:süre:geçmiş-6-ay",
+      "type": "süre",
+      "text": "geçmiş 6 ay",
+      "sentence": "Dağıtım şirketinin veya belediye su idaresinin online işlemler ekranından Fatura İtirazı ve Sayaç Muayene Talebi oluştur; çektiğin sayaç fotoğrafını ve geçmiş 6 aylık ortalama faturalarını ekle.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_111:süre:bir-ay-",
+      "type": "süre",
+      "text": "bir ay",
+      "sentence": "Sana da bir ay normalin üç dört katı gelen akıl almaz elektrik, su veya doğalgaz faturası oldu mu?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_111:prosedür:haksız-ret-gelirse-sayaç-fotoğrafı-ve-geçmiş-faturalarla-e-devlet-ten-epdk-ya-ve",
+      "type": "prosedür",
+      "text": "Haksız ret gelirse sayaç fotoğrafı ve geçmiş faturalarla e-Devlet’ten EPDK’ya ve Tüketici Hakem Heyeti’ne ücretsiz başvur.",
+      "sentence": "Haksız ret gelirse sayaç fotoğrafı ve geçmiş faturalarla e-Devlet’ten EPDK’ya ve Tüketici Hakem Heyeti’ne ücretsiz başvur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

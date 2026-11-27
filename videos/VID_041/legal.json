@@ -1,0 +1,165 @@
+{
+  "status": {
+    "id": "VID_041",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 15,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_041:süre:dahil-1-yıl",
+      "VID_041:süre:doldurduğunda-14-iş-günü",
+      "VID_041:süre:5-yıl",
+      "VID_041:süre:dan-15-yıl",
+      "VID_041:süre:kadar-20-iş-günü",
+      "VID_041:süre:15-yıl-",
+      "VID_041:süre:kıdemde-26-iş-günü-",
+      "VID_041:süre:sınır-20-iş-günü",
+      "VID_041:süre:az-10-gün-",
+      "VID_041:süre:itibaren-5-yıl-içinde",
+      "VID_041:süre:ödenmezse-5-yıl-içinde",
+      "VID_041:süre:videoda-5-yıl"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_041:süre:dahil-1-yıl",
+      "type": "süre",
+      "text": "dahil 1 yıl",
+      "sentence": "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:doldurduğunda-14-iş-günü",
+      "type": "süre",
+      "text": "doldurduğunda 14 iş günü",
+      "sentence": "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:5-yıl",
+      "type": "süre",
+      "text": "5 yıl",
+      "sentence": "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:dan-15-yıl",
+      "type": "süre",
+      "text": "dan 15 yıl",
+      "sentence": "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:kadar-20-iş-günü",
+      "type": "süre",
+      "text": "kadar 20 iş günü",
+      "sentence": "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:15-yıl-",
+      "type": "süre",
+      "text": "15 yıl",
+      "sentence": "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:kıdemde-26-iş-günü-",
+      "type": "süre",
+      "text": "kıdemde 26 iş günü",
+      "sentence": "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:sınır-20-iş-günü",
+      "type": "süre",
+      "text": "sınır 20 iş günü",
+      "sentence": "18 yaşından küçük ve 50 yaşından büyük çalışanlarda kıdem ne olursa olsun alt sınır 20 iş günüdür.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:mutlak-vaat:yıllık-izin-süresine-denk-gelen-ulusal-bayram-dini-bayram-ve-hafta-tatili-günler",
+      "type": "mutlak-vaat",
+      "text": "Yıllık izin süresine denk gelen ulusal bayram, dini bayram ve hafta tatili günleri yıllık izin süresinden kesinlikle düşülemez; izin süren o günler kadar otomatik uzar.",
+      "sentence": "Yıllık izin süresine denk gelen ulusal bayram, dini bayram ve hafta tatili günleri yıllık izin süresinden kesinlikle düşülemez; izin süren o günler kadar otomatik uzar.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:az-10-gün-",
+      "type": "süre",
+      "text": "az 10 gün",
+      "sentence": "İşveren iznini tek tek birer gün halinde kullanmaya zorlayamaz; karşılıklı anlaşmayla bölünse bile bir parçasının mutlaka kesintisiz en az 10 gün olması kanunen zorunludur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:mutlak-vaat:işveren-iznini-tek-tek-birer-gün-halinde-kullanmaya-zorlayamaz-karşılıklı-anlaşm",
+      "type": "mutlak-vaat",
+      "text": "İşveren iznini tek tek birer gün halinde kullanmaya zorlayamaz; karşılıklı anlaşmayla bölünse bile bir parçasının mutlaka kesintisiz en az 10 gün olması kanunen zorunludur.",
+      "sentence": "İşveren iznini tek tek birer gün halinde kullanmaya zorlayamaz; karşılıklı anlaşmayla bölünse bile bir parçasının mutlaka kesintisiz en az 10 gün olması kanunen zorunludur.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:mutlak-vaat:kullanmadığın-yıllık-izin-günleri-yıl-sonunda-kesinlikle-silinmez-sonraki-yıllar",
+      "type": "mutlak-vaat",
+      "text": "Kullanmadığın yıllık izin günleri yıl sonunda kesinlikle silinmez, sonraki yıllara eklenerek birikir.",
+      "sentence": "Kullanmadığın yıllık izin günleri yıl sonunda kesinlikle silinmez, sonraki yıllara eklenerek birikir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:itibaren-5-yıl-içinde",
+      "type": "süre",
+      "text": "itibaren 5 yıl içinde",
+      "sentence": "Ödenmezse çıkış tarihinden itibaren 5 yıl içinde arabuluculuk ve iş mahkemesiyle faiziyle alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:ödenmezse-5-yıl-içinde",
+      "type": "süre",
+      "text": "ödenmezse 5 yıl içinde",
+      "sentence": "Süreç takvimi açıktır: Biriken izin günlerin işten ayrılış gününde son brüt ücretin üzerinden hesaplanıp ödenir; ödenmezse 5 yıl içinde arabuluculukla faiziyle tahsil edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_041:süre:videoda-5-yıl",
+      "type": "süre",
+      "text": "videoda 5 yıl",
+      "sentence": "Ekrandaki videoda 5 yıllık fazla mesai alacağını nasıl ispatlayıp alacağını gösteriyorum, oradan devam et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

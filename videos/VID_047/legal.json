@@ -1,0 +1,126 @@
+{
+  "status": {
+    "id": "VID_047",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 11,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_047:süre:adımdaki-2-yıl",
+      "VID_047:hizmet-adı:genel-sağlık-sigortası-tescil-ve-prim-borcu-sorgulama",
+      "VID_047:kurum-hizmet:sosyal-güvenlik-kurumu-hizmetine-tıkla-",
+      "VID_047:süre:mezunu-2-yıl-",
+      "VID_047:süre:tam-2-yıl-boyunca",
+      "VID_047:prosedür:dördüncü-adım-ücretsiz-sağlık-için-gelir-testi-başvurusu-yapmak-",
+      "VID_047:süre:2-yıl-",
+      "VID_047:prosedür:hanedeki-kişi-başı-aylık-gelir-brüt-asgari-ücretin-üçte-birinin-altında-çıkarsa-",
+      "VID_047:süre:15-ila-30-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_047:süre:adımdaki-2-yıl",
+      "type": "süre",
+      "text": "adımdaki 2 yıl",
+      "sentence": "Özellikle yeni mezunlar ikinci adımdaki 2 yıllık muafiyet hakkını bilmediği için aslında borçsuz oldukları dönemlere faiz ödüyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:hizmet-adı:genel-sağlık-sigortası-tescil-ve-prim-borcu-sorgulama",
+      "type": "hizmet-adı",
+      "text": "Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama yaz ve Sosyal Güvenlik Kurumu hizmetine tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:kurum-hizmet:sosyal-güvenlik-kurumu-hizmetine-tıkla-",
+      "type": "kurum-hizmet",
+      "text": "Sosyal Güvenlik Kurumu hizmetine tıkla.",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama yaz ve Sosyal Güvenlik Kurumu hizmetine tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:mutlak-vaat:adına-işleyen-aylık-gss-borçları-başlangıç-tarihi-ve-gecikme-zammı-ekranda-kuruş",
+      "type": "mutlak-vaat",
+      "text": "Adına işleyen aylık GSS borçları, başlangıç tarihi ve gecikme zammı ekranda kuruşu kuruşuna listelenir.",
+      "sentence": "Adına işleyen aylık GSS borçları, başlangıç tarihi ve gecikme zammı ekranda kuruşu kuruşuna listelenir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:süre:mezunu-2-yıl-",
+      "type": "süre",
+      "text": "mezunu 2 yıl",
+      "sentence": "İkinci adım, lise ve üniversite mezunu 2 yıl muafiyetini kontrol etmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:süre:tam-2-yıl-boyunca",
+      "type": "süre",
+      "text": "tam 2 yıl boyunca",
+      "sentence": "Liseden mezun olduysan 20 yaşını, üniversiteden mezun olduysan 25 yaşını geçmemek şartıyla mezuniyet tarihinden itibaren tam 2 yıl boyunca GSS primi ödemezsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:prosedür:dördüncü-adım-ücretsiz-sağlık-için-gelir-testi-başvurusu-yapmak-",
+      "type": "prosedür",
+      "text": "Dördüncü adım, ücretsiz sağlık için Gelir Testi başvurusu yapmak.",
+      "sentence": "Dördüncü adım, ücretsiz sağlık için Gelir Testi başvurusu yapmak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:süre:2-yıl-",
+      "type": "süre",
+      "text": "2 yıl",
+      "sentence": "2 yıl mezun muafiyetini ve gelir testi şartını unutmamak için ekrandaki GSS özet kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:mutlak-vaat:hanedeki-kişi-başı-aylık-gelir-brüt-asgari-ücretin-üçte-birinin-altında-çıkarsa-",
+      "type": "mutlak-vaat",
+      "text": "Hanedeki kişi başı aylık gelir brüt asgari ücretin üçte birinin altında çıkarsa GSS primini devlet öder, hastane hizmetlerinden tamamen ücretsiz faydalanırsın ve geriye dönük borcun silinir.",
+      "sentence": "Hanedeki kişi başı aylık gelir brüt asgari ücretin üçte birinin altında çıkarsa GSS primini devlet öder, hastane hizmetlerinden tamamen ücretsiz faydalanırsın ve geriye dönük borcun silinir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:prosedür:hanedeki-kişi-başı-aylık-gelir-brüt-asgari-ücretin-üçte-birinin-altında-çıkarsa-",
+      "type": "prosedür",
+      "text": "Hanedeki kişi başı aylık gelir brüt asgari ücretin üçte birinin altında çıkarsa GSS primini devlet öder, hastane hizmetlerinden tamamen ücretsiz faydalanırsın ve geriye dönük borcun silinir.",
+      "sentence": "Hanedeki kişi başı aylık gelir brüt asgari ücretin üçte birinin altında çıkarsa GSS primini devlet öder, hastane hizmetlerinden tamamen ücretsiz faydalanırsın ve geriye dönük borcun silinir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_047:süre:15-ila-30-gün-içinde",
+      "type": "süre",
+      "text": "15 ila 30 gün içinde",
+      "sentence": "Süreç takvimi hızlıdır: Kaymakamlık gelir testi başvurusu genellikle 15 ila 30 gün içinde sonuçlanır ve gelir sınırının altında çıkarsan geçmiş GSS borçlarının tamamı silinir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

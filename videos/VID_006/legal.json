@@ -1,0 +1,167 @@
+{
+  "status": {
+    "id": "VID_006",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 15,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_006:süre:dönük-10-yıl",
+      "VID_006:kanun:6502-sayılı-kanun",
+      "VID_006:prosedür:şimdi-ücretsiz-hakem-heyeti-adımına-geçiyoruz-",
+      "VID_006:hizmet-adı:tüketici-hakem-heyetlerine-başvuru",
+      "VID_006:mutlak-vaat:açıklama-alanına-kesinti-tarihini-kartın-son-dört-hanesini-bankanın-iadeyi-redde",
+      "VID_006:süre:son-yıl",
+      "VID_006:mutlak-vaat:sadece-son-yılla-yetinmene-gerek-yok-geçmiş-yıllardaki-kesintileri-tek-hamlede-n",
+      "VID_006:süre:geçmiş-10-yıl",
+      "VID_006:süre:son-10-yıl",
+      "VID_006:prosedür:sadece-bu-yıl-değil-son-10-yılda-kesilen-tüm-kart-aidatlarının-ekstrelerini-bank",
+      "VID_006:süre:7-ila-15-iş-günü-içinde",
+      "VID_006:süre:2-ila-4-ay-içinde",
+      "VID_006:mutlak-vaat:süreç-takvimi-şöyledir-banka-yazılı-talebe-genellikle-7-ila-15-iş-günü-içinde-dö",
+      "VID_006:mutlak-vaat:ekrandaki-videoda-kredi-hayat-sigortası-parasını-kesintisiz-geri-alma-yolunu-gös"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_006:süre:dönük-10-yıl",
+      "type": "süre",
+      "text": "dönük 10 yıl",
+      "sentence": "Üstelik sadece bu yıl kesilen aidatı değil, beşinci adımda anlatacağım kuralla geriye dönük 10 yıllık tüm kart aidatlarını nakit olarak geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:mutlak-vaat:birinci-adım-kesintiyi-belgelemek-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, kesintiyi belgelemek.",
+      "sentence": "Birinci adım, kesintiyi belgelemek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:kanun:6502-sayılı-kanun",
+      "type": "kanun",
+      "text": "6502 sayılı kanun",
+      "sentence": "Metne 6502 sayılı kanun kapsamında sana eşdeğer özellikte aidatsız kart seçeneği sunulmadığını, kesilen kart aidatının puan veya harcama taahhüdü olmadan nakit olarak kartına iadesini talep ettiğini yaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:prosedür:şimdi-ücretsiz-hakem-heyeti-adımına-geçiyoruz-",
+      "type": "prosedür",
+      "text": "Şimdi ücretsiz hakem heyeti adımına geçiyoruz.",
+      "sentence": "Şimdi ücretsiz hakem heyeti adımına geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:hizmet-adı:tüketici-hakem-heyetlerine-başvuru",
+      "type": "hizmet-adı",
+      "text": "Tüketici Hakem Heyetlerine Başvuru",
+      "sentence": "e-Devlet arama çubuğuna Tüketici Hakem Heyetlerine Başvuru yaz ve Uygulamaya Git butonuna bas.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:mutlak-vaat:açıklama-alanına-kesinti-tarihini-kartın-son-dört-hanesini-bankanın-iadeyi-redde",
+      "type": "mutlak-vaat",
+      "text": "Açıklama alanına kesinti tarihini, kartın son dört hanesini, bankanın iadeyi reddettiğini ve haksız kart aidatının iadesini talep ettiğini yaz.",
+      "sentence": "Açıklama alanına kesinti tarihini, kartın son dört hanesini, bankanın iadeyi reddettiğini ve haksız kart aidatının iadesini talep ettiğini yaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:süre:son-yıl",
+      "type": "süre",
+      "text": "son yıl",
+      "sentence": "Sadece son yılla yetinmene gerek yok; geçmiş yıllardaki kesintileri tek hamlede nasıl geri alacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:mutlak-vaat:sadece-son-yılla-yetinmene-gerek-yok-geçmiş-yıllardaki-kesintileri-tek-hamlede-n",
+      "type": "mutlak-vaat",
+      "text": "Sadece son yılla yetinmene gerek yok; geçmiş yıllardaki kesintileri tek hamlede nasıl geri alacaksın?",
+      "sentence": "Sadece son yılla yetinmene gerek yok; geçmiş yıllardaki kesintileri tek hamlede nasıl geri alacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:süre:geçmiş-10-yıl",
+      "type": "süre",
+      "text": "geçmiş 10 yıl",
+      "sentence": "Beşinci adım, geçmiş 10 yıllık aidatlarını unutma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:süre:son-10-yıl",
+      "type": "süre",
+      "text": "son 10 yıl",
+      "sentence": "Sadece bu yıl değil, son 10 yılda kesilen tüm kart aidatlarının ekstrelerini bankadan isteyip tamamı için tek başvuruda ücretsiz nakit iade kararı çıkartabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:prosedür:sadece-bu-yıl-değil-son-10-yılda-kesilen-tüm-kart-aidatlarının-ekstrelerini-bank",
+      "type": "prosedür",
+      "text": "Sadece bu yıl değil, son 10 yılda kesilen tüm kart aidatlarının ekstrelerini bankadan isteyip tamamı için tek başvuruda ücretsiz nakit iade kararı çıkartabilirsin.",
+      "sentence": "Sadece bu yıl değil, son 10 yılda kesilen tüm kart aidatlarının ekstrelerini bankadan isteyip tamamı için tek başvuruda ücretsiz nakit iade kararı çıkartabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:süre:7-ila-15-iş-günü-içinde",
+      "type": "süre",
+      "text": "7 ila 15 iş günü içinde",
+      "sentence": "Süreç takvimi şöyledir: Banka yazılı talebe genellikle 7 ila 15 iş günü içinde döner; hakem heyeti başvurusu ise ortalama 2 ila 4 ay içinde kesin nakit iade kararıyla sonuçlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:süre:2-ila-4-ay-içinde",
+      "type": "süre",
+      "text": "2 ila 4 ay içinde",
+      "sentence": "Süreç takvimi şöyledir: Banka yazılı talebe genellikle 7 ila 15 iş günü içinde döner; hakem heyeti başvurusu ise ortalama 2 ila 4 ay içinde kesin nakit iade kararıyla sonuçlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:mutlak-vaat:süreç-takvimi-şöyledir-banka-yazılı-talebe-genellikle-7-ila-15-iş-günü-içinde-dö",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi şöyledir: Banka yazılı talebe genellikle 7 ila 15 iş günü içinde döner; hakem heyeti başvurusu ise ortalama 2 ila 4 ay içinde kesin nakit iade kararıyla sonuçlanır.",
+      "sentence": "Süreç takvimi şöyledir: Banka yazılı talebe genellikle 7 ila 15 iş günü içinde döner; hakem heyeti başvurusu ise ortalama 2 ila 4 ay içinde kesin nakit iade kararıyla sonuçlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_006:mutlak-vaat:ekrandaki-videoda-kredi-hayat-sigortası-parasını-kesintisiz-geri-alma-yolunu-gös",
+      "type": "mutlak-vaat",
+      "text": "Ekrandaki videoda kredi hayat sigortası parasını kesintisiz geri alma yolunu gösteriyorum, oradan devam et.",
+      "sentence": "Ekrandaki videoda kredi hayat sigortası parasını kesintisiz geri alma yolunu gösteriyorum, oradan devam et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

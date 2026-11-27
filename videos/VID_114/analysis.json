@@ -1,0 +1,148 @@
+{
+  "id": "VID_114",
+  "title": "Hastanede Bıçak Parası ve Faturasız Ödeme Talebi Nasıl Şikayet Edilir? (SABİM, GİB ve Savcılık)",
+  "anaKonu": "Hastanede Bıçak Parası ve Faturasız Ödeme Talebi Nasıl Şikayet Edilir? (SABİM, GİB ve Savcılık)",
+  "kategori": "Sağlık",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Ameliyat veya tedavi öncesinde hastalardan resmi vezne dışında elden nakit ya da şahsi bir IBAN’a 'bıçak parası', 'hoca farkı' veya 'malzeme parası' adı altında faturasız ücret talep edilmesi hem sağlık mevzuatına aykırıdır hem de kamu hastanelerinde irtikap yani ağır ceza suçudur.",
+  "kurumlar": [
+    "e-Devlet",
+    "Dijital Vergi Dairesi",
+    "Banka",
+    "Hastane"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr",
+    "dijital.gib.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "yasal sınırları net bil",
+      "cumleler": [
+        "Devlet hastanelerinde hiçbir ameliyat için ek ücret alınamaz.",
+        "Üniversite hastanelerinde öğretim üyesi farkı yalnızca resmi döner sermaye veznesine fatura ve makbuz karşılığı ödenebilir; özel hastanelerde ise alınan her kuruş için kalem kalem SUT kodlu fatura kesilmesi mecburidir."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "asla belgesiz elden nakit ödeme",
+      "cumleler": [
+        "Senden ek para istendiğinde mutlaka Bu tutarı hastane veznesinden faturalı ödeyebilir miyim diye sor.",
+        "Elden veya kişisel IBAN’a ödeme yapmaya zorlanırsan transfer açıklamasına açıkça şu tarihteki ameliyat bedeli yaz ve WhatsApp yazışmalarını sakla.",
+        "Hastanede senden bıçak parası veya elden faturasız nakit ücret isteyen kişiye asla tartışmadan vereceğin en güçlü cevap şu: Ödemeyi sadece hastane veznesine, kalem kalem SUT kodlu resmi fatura karşılığında yapıyorum.",
+        "Şimdi 184 SABİM ve CİMER’e anında ihbar açma adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "184 SABİM ve CİMER’e anında ihbar aç",
+      "cumleler": [
+        "Hastane adını, istenen tutarı, şahsi IBAN bilgisini ve yazışmaları 184 Sağlık Bakanlığı hattına ve e-Devlet CİMER’e yükleyip acil denetim iste.",
+        "Nasıl davrandığınızı aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "faturasız ödeme için Maliye GİB ihbarı yap",
+      "cumleler": [
+        "Özel hastane veya klinik elden alıp fatura kesmediyse 189 VİMER hattına veya Dijital Vergi Dairesi İhbar Bildirimi ekranına başvur; ağır vergi incelemesi başlatılır.",
+        "184 SABİM, 189 VİMER ve TCK 250 adımlarını unutmamak için ekrandaki hasta güvenliği kartının ekran görüntüsünü alabilirsin.",
+        "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+        "Kamu görevlisinin bıçak parası istemesi hangi ağır ceza suçunu oluşturur ve paranı nasıl geri alırsın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "savcılık ve iade talebi",
+      "cumleler": [
+        "Kamu görevlisinin bıçak parası talebi TCK 250 kapsamında ağır suçtur; kanıtlarınla doğrudan Cumhuriyet Başsavcılığı’na başvur, ödediğin haksız tutarı ise faiziyle geri al.",
+        "Süreç takvimi acildir: 184 SABİM, 189 Maliye VİMER ve savcılık şikayeti aynı gün soruşturma başlatır; ödenmiş haksız tutarlar ise resmi fatura yoksa banka veya şahit kanıtıyla geri alınır.",
+        "Hastanede bıçak parası ve faturasız elden ödeme dayatmasına karşı SABİM, GİB ve savcılık şikayet yollarını öğrendin; özel hastanelerin acil servislerinde faturalı bile olsa muayene ve tahlil ücreti alması tamamen yasaktır.",
+        "Ekrandaki videoda acil servis ücretini geri alma rehberini gösteriyorum, hemen oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Dijital Vergi Dairesi İhbar Bildirimi"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Fatura",
+    "Makbuz"
+  ],
+  "onemliSureler": [],
+  "hesaplamalar": [
+    "Ameliyat veya tedavi öncesinde hastalardan resmi vezne dışında elden nakit ya da şahsi bir IBAN’a 'bıçak parası', 'hoca farkı' veya 'malzeme parası' adı altında faturasız ücret talep edilmesi hem sağlık mevzuatına aykırıdır hem de kamu hastanelerinde irtikap yani ağır ceza suçudur.",
+    "Bıçak parası istendiğinde tartışmak yerine ikinci adımda vereceğim o tek cümleyi soran hastalar, çoğu zaman talebin anında geri çekildiğini görüyor.",
+    "Hastane adını, istenen tutarı, şahsi IBAN bilgisini ve yazışmaları 184 Sağlık Bakanlığı hattına ve e-Devlet CİMER’e yükleyip acil denetim iste.",
+    "Kamu görevlisinin bıçak parası talebi TCK 250 kapsamında ağır suçtur; kanıtlarınla doğrudan Cumhuriyet Başsavcılığı’na başvur, ödediğin haksız tutarı ise faiziyle geri al.",
+    "Süreç takvimi acildir: 184 SABİM, 189 Maliye VİMER ve savcılık şikayeti aynı gün soruşturma başlatır; ödenmiş haksız tutarlar ise resmi fatura yoksa banka veya şahit kanıtıyla geri alınır."
+  ],
+  "kritikUyarilar": [
+    "Ameliyat veya tedavi öncesinde hastalardan resmi vezne dışında elden nakit ya da şahsi bir IBAN’a 'bıçak parası', 'hoca farkı' veya 'malzeme parası' adı altında faturasız ücret talep edilmesi hem sağlık mevzuatına aykırıdır hem de kamu hastanelerinde irtikap yani ağır ceza suçudur.",
+    "İkinci adım, asla belgesiz elden nakit ödeme.",
+    "Elden veya kişisel IBAN’a ödeme yapmaya zorlanırsan transfer açıklamasına açıkça şu tarihteki ameliyat bedeli yaz ve WhatsApp yazışmalarını sakla.",
+    "Hastanede senden bıçak parası veya elden faturasız nakit ücret isteyen kişiye asla tartışmadan vereceğin en güçlü cevap şu: Ödemeyi sadece hastane veznesine, kalem kalem SUT kodlu resmi fatura karşılığında yapıyorum.",
+    "Kamu görevlisinin bıçak parası istemesi hangi ağır ceza suçunu oluşturur ve paranı nasıl geri alırsın?"
+  ],
+  "dogruUygulamalar": [
+    "Elden veya kişisel IBAN’a ödeme yapmaya zorlanırsan transfer açıklamasına açıkça şu tarihteki ameliyat bedeli yaz ve WhatsApp yazışmalarını sakla.",
+    "Şimdi 184 SABİM ve CİMER’e anında ihbar açma adımına geçiyoruz.",
+    "Hastane adını, istenen tutarı, şahsi IBAN bilgisini ve yazışmaları 184 Sağlık Bakanlığı hattına ve e-Devlet CİMER’e yükleyip acil denetim iste.",
+    "Nasıl davrandığınızı aşağıya yaz.",
+    "Özel hastane veya klinik elden alıp fatura kesmediyse 189 VİMER hattına veya Dijital Vergi Dairesi İhbar Bildirimi ekranına başvur; ağır vergi incelemesi başlatılır.",
+    "Kamu görevlisinin bıçak parası talebi TCK 250 kapsamında ağır suçtur; kanıtlarınla doğrudan Cumhuriyet Başsavcılığı’na başvur, ödediğin haksız tutarı ise faiziyle geri al."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "184 SABİM, 189 VİMER ve TCK 250 adımlarını unutmamak için ekrandaki hasta güvenliği kartının ekran görüntüsünü alabilirsin.",
+    "Kamu görevlisinin bıçak parası istemesi hangi ağır ceza suçunu oluşturur ve paranı nasıl geri alırsın?"
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: yasal sınırları net bil",
+    "Adım 2: asla belgesiz elden nakit ödeme",
+    "Adım 3: 184 SABİM ve CİMER’e anında ihbar aç",
+    "Adım 4: faturasız ödeme için Maliye GİB ihbarı yap",
+    "Adım 5: savcılık ve iade talebi"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Kendini korumanın beş net adımını anlatıyorum.",
+    "Hastanede senden bıçak parası veya elden faturasız nakit ücret isteyen kişiye asla tartışmadan vereceğin en güçlü cevap şu: Ödemeyi sadece hastane veznesine, kalem kalem SUT kodlu resmi fatura karşılığında yapıyorum.",
+    "Nasıl davrandığınızı aşağıya yaz.",
+    "184 SABİM, 189 VİMER ve TCK 250 adımlarını unutmamak için ekrandaki hasta güvenliği kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Ekrandaki videoda acil servis ücretini geri alma rehberini gösteriyorum, hemen oradan devam et."
+  ],
+  "cumleler": [
+    "Ameliyat veya tedavi öncesinde hastalardan resmi vezne dışında elden nakit ya da şahsi bir IBAN’a 'bıçak parası', 'hoca farkı' veya 'malzeme parası' adı altında faturasız ücret talep edilmesi hem sağlık mevzuatına aykırıdır hem de kamu hastanelerinde irtikap yani ağır ceza suçudur.",
+    "Kendini korumanın beş net adımını anlatıyorum.",
+    "Bıçak parası istendiğinde tartışmak yerine ikinci adımda vereceğim o tek cümleyi soran hastalar, çoğu zaman talebin anında geri çekildiğini görüyor.",
+    "Birinci adım, yasal sınırları net bil.",
+    "Devlet hastanelerinde hiçbir ameliyat için ek ücret alınamaz.",
+    "Üniversite hastanelerinde öğretim üyesi farkı yalnızca resmi döner sermaye veznesine fatura ve makbuz karşılığı ödenebilir; özel hastanelerde ise alınan her kuruş için kalem kalem SUT kodlu fatura kesilmesi mecburidir.",
+    "İkinci adım, asla belgesiz elden nakit ödeme.",
+    "Senden ek para istendiğinde mutlaka Bu tutarı hastane veznesinden faturalı ödeyebilir miyim diye sor.",
+    "Elden veya kişisel IBAN’a ödeme yapmaya zorlanırsan transfer açıklamasına açıkça şu tarihteki ameliyat bedeli yaz ve WhatsApp yazışmalarını sakla.",
+    "Hastanede senden bıçak parası veya elden faturasız nakit ücret isteyen kişiye asla tartışmadan vereceğin en güçlü cevap şu: Ödemeyi sadece hastane veznesine, kalem kalem SUT kodlu resmi fatura karşılığında yapıyorum.",
+    "Şimdi 184 SABİM ve CİMER’e anında ihbar açma adımına geçiyoruz.",
+    "Üçüncü adım, 184 SABİM ve CİMER’e anında ihbar aç.",
+    "Hastane adını, istenen tutarı, şahsi IBAN bilgisini ve yazışmaları 184 Sağlık Bakanlığı hattına ve e-Devlet CİMER’e yükleyip acil denetim iste.",
+    "Senin veya bir yakınının ameliyat öncesi doktor ya da hastane çalışanı tarafından elden bıçak parası istendiği oldu mu?",
+    "Nasıl davrandığınızı aşağıya yaz.",
+    "Dördüncü adım, faturasız ödeme için Maliye GİB ihbarı yap.",
+    "Özel hastane veya klinik elden alıp fatura kesmediyse 189 VİMER hattına veya Dijital Vergi Dairesi İhbar Bildirimi ekranına başvur; ağır vergi incelemesi başlatılır.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "184 SABİM, 189 VİMER ve TCK 250 adımlarını unutmamak için ekrandaki hasta güvenliği kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Kamu görevlisinin bıçak parası istemesi hangi ağır ceza suçunu oluşturur ve paranı nasıl geri alırsın?",
+    "Beşinci adım, savcılık ve iade talebi.",
+    "Kamu görevlisinin bıçak parası talebi TCK 250 kapsamında ağır suçtur; kanıtlarınla doğrudan Cumhuriyet Başsavcılığı’na başvur, ödediğin haksız tutarı ise faiziyle geri al.",
+    "Süreç takvimi acildir: 184 SABİM, 189 Maliye VİMER ve savcılık şikayeti aynı gün soruşturma başlatır; ödenmiş haksız tutarlar ise resmi fatura yoksa banka veya şahit kanıtıyla geri alınır.",
+    "Hastanede bıçak parası ve faturasız elden ödeme dayatmasına karşı SABİM, GİB ve savcılık şikayet yollarını öğrendin; özel hastanelerin acil servislerinde faturalı bile olsa muayene ve tahlil ücreti alması tamamen yasaktır.",
+    "Ekrandaki videoda acil servis ücretini geri alma rehberini gösteriyorum, hemen oradan devam et."
+  ]
+}

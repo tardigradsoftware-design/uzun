@@ -1,0 +1,28 @@
+{
+  "status": {
+    "id": "VID_029",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 1,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_029:mutlak-vaat:dolandırıcı-seni-tekrar-arayıp-işleminiz-askıda-kaldı-parayı-kurtarmak-için-şu-k"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_029:mutlak-vaat:dolandırıcı-seni-tekrar-arayıp-işleminiz-askıda-kaldı-parayı-kurtarmak-için-şu-k",
+      "type": "mutlak-vaat",
+      "text": "Dolandırıcı seni tekrar arayıp işleminiz askıda kaldı, parayı kurtarmak için şu kodu söyleyin derse telefonu anında kapat; ikinci kez para kurtarma vaadi her zaman ikinci soygundur.",
+      "sentence": "Dolandırıcı seni tekrar arayıp işleminiz askıda kaldı, parayı kurtarmak için şu kodu söyleyin derse telefonu anında kapat; ikinci kez para kurtarma vaadi her zaman ikinci soygundur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

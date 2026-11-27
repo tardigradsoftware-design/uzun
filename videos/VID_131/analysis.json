@@ -1,0 +1,148 @@
+{
+  "id": "VID_131",
+  "title": "Kapıda Ödeme Dolandırıcılığında Para Nasıl Geri Alınır? Kargo Blokajı ve Savcılık Rehberi",
+  "anaKonu": "Kapıda Ödeme Dolandırıcılığında Para Nasıl Geri Alınır? Kargo Blokajı ve Savcılık Rehberi",
+  "kategori": "Kişisel Veri ve Güvenlik",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Instagram ve Facebook reklamlarında piyasanın çok altında satılan ürünlerde en sık yaşanan tuzak kapıda ödeme dolandırıcılığıdır.",
+  "kurumlar": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti",
+    "İcra Dairesi"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "kutuyu açarken kesinlikle kesintisiz video çek",
+      "cumleler": [
+        "Kapıda ödemeli kargolarda kurye ödeme almadan kutuyu açtırmaz; ödemeyi yapıp tahsilat fişini aldığın an, daha kapıda veya masada kargo barkodunu net göstererek kutuyu açarken baştan sona video kaydet."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "ilk 2 saatte kargo şirketinin genel merkezini ara",
+      "cumleler": [
+        "Kargo firmaları kapıda tahsil ettikleri parayı göndericiye genellikle 2 ila 7 gün sonra aktarır.",
+        "Hemen kargo şirketinin çağrı merkezini ara, gönderi takip numaranı ver, dolandırıcılık yapıldığını bildirip Tahsilatlı Kargo Ödeme Blokajı koyulmasını talep et ve kayıt numarası al.",
+        "Kargo şubesi sana paketi açmışsın, paranı satıcıya gönderdik, bizim yapacağımız bir şey yok derse vereceğin net cevap şu: Paranın satıcı hesabına aktarılmasını durdurmak için genel merkezden resmi ödeme blokajı kaydı açıyorum ve savcılık ihbarımı ekliyorum.",
+        "Şimdi satıcının gerçek firma bilgisini öğrenme adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "göndericinin gerçek firma adını ve vergi bilgisini iste",
+      "cumleler": [
+        "Kargo firması gönderici bilgilerini saklayamaz; kargo teslim fişindeki veya çağrı merkezindeki gönderici unvanını ve adresini mutlaka al.",
+        "Paranı kurtarabildin mi, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "aynı gün karakola veya savcılığa suç duyurusu yap",
+      "cumleler": [
+        "Açılış videon, kargo fişin, reklamın ekran görüntüsü ve kargo blokaj kaydınla Cumhuriyet Başsavcılığı’na dolandırıcılık suç duyurusunda bulun; savcılık yazısı kargo şirketine ulaştığında bloke edilen para doğrudan sana iade edilir.",
+        "İlk 2 saat kargo blokajı sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+        "Gönderici aktif bir ticari işletmeyse savcılık dışında paranı icrayla almak için hangi e-Devlet ekranına başvuracaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "e-Devlet Tüketici Hakem Heyeti başvurusu",
+      "cumleler": [
+        "Gönderici aktif bir şahıs veya şirketse aynı belgelerle e-Devlet’ten Tüketici Hakem Heyeti’ne bedel iadesi başvurusu açarak paranı icra yoluyla da tahsil edebilirsin.",
+        "Süreç takvimi saatlerle yarışır: İlk 2 saatte kargo genel merkezinden blokaj koydurup aynı gün savcılığa başvurduğunda para dolandırıcıya aktarılmadan hesapta dondurulur.",
+        "Kapıda ödeme dolandırıcılığında kargo ödeme blokajıyla paranı kurtarmayı öğrendin; normal güvenilir e-ticaret alışverişlerinde kutu kırık veya eksik geldiğinde kurye tutanak tutmadan gitse bile paranı satıcıdan eksiksiz alma hakkın var.",
+        "Ekrandaki videoda hasarlı kargo iade adımlarını gösteriyorum, oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Devlet"
+  ],
+  "doldurulacakAlanlar": [
+    "Kargo firması gönderici"
+  ],
+  "gerekliBelgeler": [
+    "Tutanak"
+  ],
+  "onemliSureler": [
+    "birkaç gün içinde",
+    "ilk 2 saat",
+    "2 ila 7 gün sonra",
+    "İlk 2 saat"
+  ],
+  "hesaplamalar": [
+    "Burada zamanla yarışıyorsun: Kargo şirketleri tahsil ettikleri parayı birkaç gün içinde satıcıya aktarır, bu yüzden ikinci adımdaki ilk 2 saat hamlesi her şeyi kurtarır."
+  ],
+  "kritikUyarilar": [
+    "Instagram ve Facebook reklamlarında piyasanın çok altında satılan ürünlerde en sık yaşanan tuzak kapıda ödeme dolandırıcılığıdır.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Birinci adım, kutuyu açarken kesinlikle kesintisiz video çek.",
+    "Kapıda ödemeli kargolarda kurye ödeme almadan kutuyu açtırmaz; ödemeyi yapıp tahsilat fişini aldığın an, daha kapıda veya masada kargo barkodunu net göstererek kutuyu açarken baştan sona video kaydet.",
+    "Hemen kargo şirketinin çağrı merkezini ara, gönderi takip numaranı ver, dolandırıcılık yapıldığını bildirip Tahsilatlı Kargo Ödeme Blokajı koyulmasını talep et ve kayıt numarası al.",
+    "Kargo şubesi sana paketi açmışsın, paranı satıcıya gönderdik, bizim yapacağımız bir şey yok derse vereceğin net cevap şu: Paranın satıcı hesabına aktarılmasını durdurmak için genel merkezden resmi ödeme blokajı kaydı açıyorum ve savcılık ihbarımı ekliyorum.",
+    "Üçüncü adım, göndericinin gerçek firma adını ve vergi bilgisini iste.",
+    "Paranı kurtarabildin mi, aşağıya yaz.",
+    "Açılış videon, kargo fişin, reklamın ekran görüntüsü ve kargo blokaj kaydınla Cumhuriyet Başsavcılığı’na dolandırıcılık suç duyurusunda bulun; savcılık yazısı kargo şirketine ulaştığında bloke edilen para doğrudan sana iade edilir.",
+    "Gönderici aktif bir şahıs veya şirketse aynı belgelerle e-Devlet’ten Tüketici Hakem Heyeti’ne bedel iadesi başvurusu açarak paranı icra yoluyla da tahsil edebilirsin."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Açılış videon, kargo fişin, reklamın ekran görüntüsü ve kargo blokaj kaydınla Cumhuriyet Başsavcılığı’na dolandırıcılık suç duyurusunda bulun; savcılık yazısı kargo şirketine ulaştığında bloke edilen para doğrudan sana iade edilir.",
+    "İlk 2 saat kargo blokajı sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: kutuyu açarken kesinlikle kesintisiz video çek",
+    "Adım 2: ilk 2 saatte kargo şirketinin genel merkezini ara",
+    "Adım 3: göndericinin gerçek firma adını ve vergi bilgisini iste",
+    "Adım 4: aynı gün karakola veya savcılığa suç duyurusu yap",
+    "Adım 5: e-Devlet Tüketici Hakem Heyeti başvurusu"
+  ],
+  "mutlakIfadeler": [
+    "Birinci adım, kutuyu açarken kesinlikle kesintisiz video çek."
+  ],
+  "cagriCumleleri": [
+    "Parayı kuryeye ödedikten sonra kutudan alakasız veya bozuk çöp ürün çıktığında paranı kurtarmanın beş acil adımını anlatıyorum.",
+    "Kargo şubesi sana paketi açmışsın, paranı satıcıya gönderdik, bizim yapacağımız bir şey yok derse vereceğin net cevap şu: Paranın satıcı hesabına aktarılmasını durdurmak için genel merkezden resmi ödeme blokajı kaydı açıyorum ve savcılık ihbarımı ekliyorum.",
+    "Paranı kurtarabildin mi, aşağıya yaz.",
+    "Açılış videon, kargo fişin, reklamın ekran görüntüsü ve kargo blokaj kaydınla Cumhuriyet Başsavcılığı’na dolandırıcılık suç duyurusunda bulun; savcılık yazısı kargo şirketine ulaştığında bloke edilen para doğrudan sana iade edilir.",
+    "İlk 2 saat kargo blokajı sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Ekrandaki videoda hasarlı kargo iade adımlarını gösteriyorum, oradan devam et."
+  ],
+  "cumleler": [
+    "Instagram ve Facebook reklamlarında piyasanın çok altında satılan ürünlerde en sık yaşanan tuzak kapıda ödeme dolandırıcılığıdır.",
+    "Parayı kuryeye ödedikten sonra kutudan alakasız veya bozuk çöp ürün çıktığında paranı kurtarmanın beş acil adımını anlatıyorum.",
+    "Burada zamanla yarışıyorsun: Kargo şirketleri tahsil ettikleri parayı birkaç gün içinde satıcıya aktarır, bu yüzden ikinci adımdaki ilk 2 saat hamlesi her şeyi kurtarır.",
+    "Birinci adım, kutuyu açarken kesinlikle kesintisiz video çek.",
+    "Kapıda ödemeli kargolarda kurye ödeme almadan kutuyu açtırmaz; ödemeyi yapıp tahsilat fişini aldığın an, daha kapıda veya masada kargo barkodunu net göstererek kutuyu açarken baştan sona video kaydet.",
+    "İkinci adım, ilk 2 saatte kargo şirketinin genel merkezini ara.",
+    "Kargo firmaları kapıda tahsil ettikleri parayı göndericiye genellikle 2 ila 7 gün sonra aktarır.",
+    "Hemen kargo şirketinin çağrı merkezini ara, gönderi takip numaranı ver, dolandırıcılık yapıldığını bildirip Tahsilatlı Kargo Ödeme Blokajı koyulmasını talep et ve kayıt numarası al.",
+    "Kargo şubesi sana paketi açmışsın, paranı satıcıya gönderdik, bizim yapacağımız bir şey yok derse vereceğin net cevap şu: Paranın satıcı hesabına aktarılmasını durdurmak için genel merkezden resmi ödeme blokajı kaydı açıyorum ve savcılık ihbarımı ekliyorum.",
+    "Şimdi satıcının gerçek firma bilgisini öğrenme adımına geçiyoruz.",
+    "Üçüncü adım, göndericinin gerçek firma adını ve vergi bilgisini iste.",
+    "Kargo firması gönderici bilgilerini saklayamaz; kargo teslim fişindeki veya çağrı merkezindeki gönderici unvanını ve adresini mutlaka al.",
+    "Senin veya bir yakınının kapıda ödeme alışverişinde kutudan tamamen alakasız veya bozuk bir ürün çıktığı oldu mu?",
+    "Paranı kurtarabildin mi, aşağıya yaz.",
+    "Dördüncü adım, aynı gün karakola veya savcılığa suç duyurusu yap.",
+    "Açılış videon, kargo fişin, reklamın ekran görüntüsü ve kargo blokaj kaydınla Cumhuriyet Başsavcılığı’na dolandırıcılık suç duyurusunda bulun; savcılık yazısı kargo şirketine ulaştığında bloke edilen para doğrudan sana iade edilir.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "İlk 2 saat kargo blokajı sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Gönderici aktif bir ticari işletmeyse savcılık dışında paranı icrayla almak için hangi e-Devlet ekranına başvuracaksın?",
+    "Beşinci adım, e-Devlet Tüketici Hakem Heyeti başvurusu.",
+    "Gönderici aktif bir şahıs veya şirketse aynı belgelerle e-Devlet’ten Tüketici Hakem Heyeti’ne bedel iadesi başvurusu açarak paranı icra yoluyla da tahsil edebilirsin.",
+    "Süreç takvimi saatlerle yarışır: İlk 2 saatte kargo genel merkezinden blokaj koydurup aynı gün savcılığa başvurduğunda para dolandırıcıya aktarılmadan hesapta dondurulur.",
+    "Kapıda ödeme dolandırıcılığında kargo ödeme blokajıyla paranı kurtarmayı öğrendin; normal güvenilir e-ticaret alışverişlerinde kutu kırık veya eksik geldiğinde kurye tutanak tutmadan gitse bile paranı satıcıdan eksiksiz alma hakkın var.",
+    "Ekrandaki videoda hasarlı kargo iade adımlarını gösteriyorum, oradan devam et."
+  ]
+}

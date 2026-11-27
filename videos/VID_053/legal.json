@@ -1,0 +1,47 @@
+{
+  "status": {
+    "id": "VID_053",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 3,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_053:prosedür:bunu-kibarca-reddetme-hakkın-vardır-",
+      "VID_053:prosedür:mümkünse-renkli-değil-siyah-beyaz-fotokopi-ver-işlemin-için-zorunlu-değilse-kiml"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_053:mutlak-vaat:kişisel-verileri-koruma-kurulu-nun-kesin-ilke-kararına-göre-otel-pansiyon-ve-gün",
+      "type": "mutlak-vaat",
+      "text": "Kişisel Verileri Koruma Kurulu’nun kesin ilke kararına göre otel, pansiyon ve günlük kiralık işletmeler kimliğini sadece Emniyet Kimlik Bildirim Sistemi’ne girmek için görebilir; kimlik fotokopini çekip dosyalaması kesinlikle yasaktır.",
+      "sentence": "Kişisel Verileri Koruma Kurulu’nun kesin ilke kararına göre otel, pansiyon ve günlük kiralık işletmeler kimliğini sadece Emniyet Kimlik Bildirim Sistemi’ne girmek için görebilir; kimlik fotokopini çekip dosyalaması kesinlikle yasaktır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_053:prosedür:bunu-kibarca-reddetme-hakkın-vardır-",
+      "type": "prosedür",
+      "text": "Bunu kibarca reddetme hakkın vardır.",
+      "sentence": "Bunu kibarca reddetme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_053:prosedür:mümkünse-renkli-değil-siyah-beyaz-fotokopi-ver-işlemin-için-zorunlu-değilse-kiml",
+      "type": "prosedür",
+      "text": "Mümkünse renkli değil siyah-beyaz fotokopi ver; işlemin için zorunlu değilse kimliğin arka yüzündeki çip ve ek bilgileri paylaşma.",
+      "sentence": "Mümkünse renkli değil siyah-beyaz fotokopi ver; işlemin için zorunlu değilse kimliğin arka yüzündeki çip ve ek bilgileri paylaşma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "status": {
+    "id": "VID_079",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 6,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_079:hizmet-adı:çalışma-hayatım",
+      "VID_079:kurum-hizmet:sosyal-güvenlik-kurumu-hizmetini-aç-",
+      "VID_079:hizmet-adı:sgk-tescil-ve-hizmet-dökümü",
+      "VID_079:süre:başına-720-gün",
+      "VID_079:süre:çocukta-2160-gün-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_079:hizmet-adı:çalışma-hayatım",
+      "type": "hizmet-adı",
+      "text": "Çalışma Hayatım",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Çalışma Hayatım yaz ve Sosyal Güvenlik Kurumu hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_079:kurum-hizmet:sosyal-güvenlik-kurumu-hizmetini-aç-",
+      "type": "kurum-hizmet",
+      "text": "Sosyal Güvenlik Kurumu hizmetini aç.",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Çalışma Hayatım yaz ve Sosyal Güvenlik Kurumu hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_079:mutlak-vaat:üst-menüdeki-emeklilik-sekmesine-tıkla-ilk-sigorta-giriş-tarihin-toplam-prim-gün",
+      "type": "mutlak-vaat",
+      "text": "Üst menüdeki Emeklilik sekmesine tıkla; ilk sigorta giriş tarihin, toplam prim günün ve emekliliğine kalan kesin yıl ile gün sayısı otomatik hesaplanır.",
+      "sentence": "Üst menüdeki Emeklilik sekmesine tıkla; ilk sigorta giriş tarihin, toplam prim günün ve emekliliğine kalan kesin yıl ile gün sayısı otomatik hesaplanır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_079:hizmet-adı:sgk-tescil-ve-hizmet-dökümü",
+      "type": "hizmet-adı",
+      "text": "SGK Tescil ve Hizmet Dökümü",
+      "sentence": "Arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, Tüm Döküm seçeneğiyle tüm çalışma geçmişini aç ve her satırın en soluna bak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_079:süre:başına-720-gün",
+      "type": "süre",
+      "text": "başına 720 gün",
+      "sentence": "Erkekler için Askerlik Borçlanması, kadınlar için sigorta girişinden sonra doğan çocuk başına 720 güne kadar toplam 3 çocukta 2160 gün Doğum Borçlanması başvurusunu e-Devlet üzerinden şubeye gitmeden doğrudan yapabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_079:süre:çocukta-2160-gün-",
+      "type": "süre",
+      "text": "çocukta 2160 gün",
+      "sentence": "Erkekler için Askerlik Borçlanması, kadınlar için sigorta girişinden sonra doğan çocuk başına 720 güne kadar toplam 3 çocukta 2160 gün Doğum Borçlanması başvurusunu e-Devlet üzerinden şubeye gitmeden doğrudan yapabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

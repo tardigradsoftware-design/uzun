@@ -1,0 +1,67 @@
+{
+  "status": {
+    "id": "VID_190",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 5,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_190:prosedür:birinci-adım-sut-kapsamındaki-temel-sarf-malzemeleri-ücretsizdir-",
+      "VID_190:kanun:sağlık-uygulama-tebliği-ne-göre-sgk-nın-paket-işlem-bedeli-içinde-zaten-ödediği-",
+      "VID_190:kanun:sağlık-uygulama-tebliği-gereği-kalem-kalem-sut-kodlu-ve-barkodlu-malzeme-faturam",
+      "VID_190:süre:2-ila-4-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_190:prosedür:birinci-adım-sut-kapsamındaki-temel-sarf-malzemeleri-ücretsizdir-",
+      "type": "prosedür",
+      "text": "Birinci adım, SUT kapsamındaki temel sarf malzemeleri ücretsizdir.",
+      "sentence": "Birinci adım, SUT kapsamındaki temel sarf malzemeleri ücretsizdir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_190:kanun:sağlık-uygulama-tebliği-ne-göre-sgk-nın-paket-işlem-bedeli-içinde-zaten-ödediği-",
+      "type": "kanun",
+      "text": "Sağlık Uygulama Tebliği’ne göre SGK’nın paket işlem bedeli içinde zaten ödediği serum",
+      "sentence": "Sağlık Uygulama Tebliği’ne göre SGK’nın paket işlem bedeli içinde zaten ödediği serum, enjektör, eldiven, dikiş ipi, standart laboratuvar tahlili ve temel ameliyat malzemeleri için özel hastane hastadan tek kuruş ek ücret isteyemez.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_190:mutlak-vaat:sağlık-uygulama-tebliği-ne-göre-sgk-nın-paket-işlem-bedeli-içinde-zaten-ödediği-",
+      "type": "mutlak-vaat",
+      "text": "Sağlık Uygulama Tebliği’ne göre SGK’nın paket işlem bedeli içinde zaten ödediği serum, enjektör, eldiven, dikiş ipi, standart laboratuvar tahlili ve temel ameliyat malzemeleri için özel hastane hastadan tek kuruş ek ücret isteyemez.",
+      "sentence": "Sağlık Uygulama Tebliği’ne göre SGK’nın paket işlem bedeli içinde zaten ödediği serum, enjektör, eldiven, dikiş ipi, standart laboratuvar tahlili ve temel ameliyat malzemeleri için özel hastane hastadan tek kuruş ek ücret isteyemez.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_190:kanun:sağlık-uygulama-tebliği-gereği-kalem-kalem-sut-kodlu-ve-barkodlu-malzeme-faturam",
+      "type": "kanun",
+      "text": "Sağlık Uygulama Tebliği gereği kalem kalem SUT kodlu ve barkodlu malzeme faturamı vermek zorundasınız",
+      "sentence": "Özel hastane mali işleri sana bu ameliyat paket fiyattır, tek satır fatura kesiyoruz, malzeme dökümü veremeyiz derse vereceğin net cevap şu: Sağlık Uygulama Tebliği gereği kalem kalem SUT kodlu ve barkodlu malzeme faturamı vermek zorundasınız, SGK’nın ödediği malzemeye ikinci kez ödeme yapmıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_190:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi nettir: Barkodlu faturan ve e-Nabız kaydınla SGK ve e-Devlet TÜBİS başvurusu açıldığında mükerrer tahsil edilen tüm malzeme paraları ortalama 2 ila 4 ayda hesabına iade edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

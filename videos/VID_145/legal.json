@@ -1,0 +1,58 @@
+{
+  "status": {
+    "id": "VID_145",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_145:hizmet-adı:mevduat-katılım-fonu-hesabı-bulunan-banka-sorgulama",
+      "VID_145:kurum-hizmet:türkiye-bankalar-birliği-hizmetine-tıkla-",
+      "VID_145:prosedür:hesapların-yanında-adına-açık-tüm-kredi-kartlarını-ve-kredi-limitlerini-aynı-gün",
+      "VID_145:süre:ve-10-yıldır"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_145:hizmet-adı:mevduat-katılım-fonu-hesabı-bulunan-banka-sorgulama",
+      "type": "hizmet-adı",
+      "text": "Mevduat Katılım Fonu Hesabı Bulunan Banka Sorgulama",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Mevduat Katılım Fonu Hesabı Bulunan Banka Sorgulama yaz ve Türkiye Bankalar Birliği hizmetine tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_145:kurum-hizmet:türkiye-bankalar-birliği-hizmetine-tıkla-",
+      "type": "kurum-hizmet",
+      "text": "Türkiye Bankalar Birliği hizmetine tıkla.",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Mevduat Katılım Fonu Hesabı Bulunan Banka Sorgulama yaz ve Türkiye Bankalar Birliği hizmetine tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_145:prosedür:hesapların-yanında-adına-açık-tüm-kredi-kartlarını-ve-kredi-limitlerini-aynı-gün",
+      "type": "prosedür",
+      "text": "Hesapların yanında adına açık tüm kredi kartlarını ve kredi limitlerini aynı gün hangi ücretsiz e-Devlet ekranından göreceksin?",
+      "sentence": "Hesapların yanında adına açık tüm kredi kartlarını ve kredi limitlerini aynı gün hangi ücretsiz e-Devlet ekranından göreceksin?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_145:süre:ve-10-yıldır",
+      "type": "süre",
+      "text": "ve 10 yıldır",
+      "sentence": "e-Devlet’ten Türkiye’deki tüm bankalarda adına açık hesapları tek ekranda taramayı öğrendin; açık hesaplarını temizlerken eski işyerlerinden kalan otomatik BES birikimleri, SGK şahıs ödemeleri ve 10 yıldır bekleyen zamanaşımı hesaplarını da kontrol etmeyi unutma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "status": {
+    "id": "VID_089",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 3,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_089:süre:15-ila-45-gün-içinde",
+      "VID_089:süre:son-5-yıl"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_089:mutlak-vaat:dilekçelerim-sekmesinden-başvurunun-aşamasını-izle-vergi-dairesi-teyidi-tamamlad",
+      "type": "mutlak-vaat",
+      "text": "Dilekçelerim sekmesinden başvurunun aşamasını izle; vergi dairesi teyidi tamamladığında tutar kesintisiz şekilde doğrudan banka hesabına yatırılır.",
+      "sentence": "Dilekçelerim sekmesinden başvurunun aşamasını izle; vergi dairesi teyidi tamamladığında tutar kesintisiz şekilde doğrudan banka hesabına yatırılır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_089:süre:15-ila-45-gün-içinde",
+      "type": "süre",
+      "text": "15 ila 45 gün içinde",
+      "sentence": "Süreç takvimi nettir: Dijital Vergi Dairesi üzerinden gönderilen iade dilekçeleri vergi dairesinin yoğunluğuna göre genellikle 15 ila 45 gün içinde onaylanıp doğrudan IBAN hesabına aktarılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_089:süre:son-5-yıl",
+      "type": "süre",
+      "text": "son 5 yıl",
+      "sentence": "Fazla veya mükerrer ödediğin vergi, pasaport ve IMEI harçlarını Dijital Vergi Dairesi’nden IBAN’ına geri çekmeyi öğrendin; eğer şartları taşıyan tek bir konutun varsa belediyeye son 5 yılda ödediğin emlak vergilerini de geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

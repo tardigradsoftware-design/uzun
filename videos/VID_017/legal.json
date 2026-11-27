@@ -1,0 +1,48 @@
+{
+  "status": {
+    "id": "VID_017",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 3,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_017:prosedür:ücretsiz-deneme-diye-başlattığın-veya-uzun-süre-önce-unuttuğun-dijital-uygulamal",
+      "VID_017:süre:3-ila-7-iş-günü",
+      "VID_017:süre:30-ila-45-gün"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_017:prosedür:ücretsiz-deneme-diye-başlattığın-veya-uzun-süre-önce-unuttuğun-dijital-uygulamal",
+      "type": "prosedür",
+      "text": "Ücretsiz deneme diye başlattığın veya uzun süre önce unuttuğun dijital uygulamalar her ay kredi kartından habersizce yüzlerce lira çekmeye devam eder.",
+      "sentence": "Ücretsiz deneme diye başlattığın veya uzun süre önce unuttuğun dijital uygulamalar her ay kredi kartından habersizce yüzlerce lira çekmeye devam eder.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_017:süre:3-ila-7-iş-günü",
+      "type": "süre",
+      "text": "3 ila 7 iş günü",
+      "sentence": "Süreç takvimi nettir: Uygulama mağazası iadeleri genellikle 3 ila 7 iş gününde kartına döner; banka harcama itirazları ise 30 ila 45 günde sonuçlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_017:süre:30-ila-45-gün",
+      "type": "süre",
+      "text": "30 ila 45 gün",
+      "sentence": "Süreç takvimi nettir: Uygulama mağazası iadeleri genellikle 3 ila 7 iş gününde kartına döner; banka harcama itirazları ise 30 ila 45 günde sonuçlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

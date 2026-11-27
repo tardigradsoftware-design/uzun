@@ -1,0 +1,57 @@
+{
+  "status": {
+    "id": "VID_173",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_173:prosedür:sepet-ekranında-senin-açık-onayın-olmadan-kendiliğinden-tikli-gelen-sigorta-ekst",
+      "VID_173:hizmet-adı:reklam-kurulu-başvuru",
+      "VID_173:süre:2-ila-4-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_173:mutlak-vaat:sepet-ekranında-senin-açık-onayın-olmadan-kendiliğinden-tikli-gelen-sigorta-ekst",
+      "type": "mutlak-vaat",
+      "text": "Sepet ekranında senin açık onayın olmadan kendiliğinden tikli gelen sigorta, ekstra garanti, hızlı kargo veya bağış kutucukları kesinlikle yasaktır; bu yüzden haberin olmadan ödediğin ek bedeli geri isteme hakkın vardır.",
+      "sentence": "Sepet ekranında senin açık onayın olmadan kendiliğinden tikli gelen sigorta, ekstra garanti, hızlı kargo veya bağış kutucukları kesinlikle yasaktır; bu yüzden haberin olmadan ödediğin ek bedeli geri isteme hakkın vardır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_173:prosedür:sepet-ekranında-senin-açık-onayın-olmadan-kendiliğinden-tikli-gelen-sigorta-ekst",
+      "type": "prosedür",
+      "text": "Sepet ekranında senin açık onayın olmadan kendiliğinden tikli gelen sigorta, ekstra garanti, hızlı kargo veya bağış kutucukları kesinlikle yasaktır; bu yüzden haberin olmadan ödediğin ek bedeli geri isteme hakkın vardır.",
+      "sentence": "Sepet ekranında senin açık onayın olmadan kendiliğinden tikli gelen sigorta, ekstra garanti, hızlı kargo veya bağış kutucukları kesinlikle yasaktır; bu yüzden haberin olmadan ödediğin ek bedeli geri isteme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_173:hizmet-adı:reklam-kurulu-başvuru",
+      "type": "hizmet-adı",
+      "text": "Reklam Kurulu Başvuru",
+      "sentence": "e-Devlet arama çubuğuna Reklam Kurulu Başvuru yaz, Ticaret Bakanlığı ekranından aldatıcı fiyat gösterimi ve karanlık tasarım şikayeti açıp ekran görüntülerini yükle; firmaya milyonlarca liraya varan idari para cezası kesilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_173:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi nettir: Reklam Kurulu gizli ücret koyan firmaya ağır idari ceza keserken, cebinden fazladan çıkan tutar e-Devlet TÜBİS kararıyla ortalama 2 ila 4 ayda hesabına iade edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

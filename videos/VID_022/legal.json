@@ -1,0 +1,116 @@
+{
+  "status": {
+    "id": "VID_022",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 10,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_022:süre:kaçırdığı-1-ay",
+      "VID_022:süre:bir-ay",
+      "VID_022:süre:bir-ay-içinde",
+      "VID_022:süre:gelirse-7-gün-içinde",
+      "VID_022:süre:tam-7-gün-içinde",
+      "VID_022:süre:7-gün-",
+      "VID_022:süre:itibaren-7-gün-içinde",
+      "VID_022:süre:videoda-1-yıl"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_022:mutlak-vaat:yargıtay-a-göre-tahliye-taahhütnamesi-kira-sözleşmesiyle-aynı-gün-veya-daha-önce",
+      "type": "mutlak-vaat",
+      "text": "Yargıtay’a göre tahliye taahhütnamesi kira sözleşmesiyle aynı gün veya daha önce imzalandıysa kiracının iradesi baskı altında olduğu için kesinlikle geçersizdir.",
+      "sentence": "Yargıtay’a göre tahliye taahhütnamesi kira sözleşmesiyle aynı gün veya daha önce imzalandıysa kiracının iradesi baskı altında olduğu için kesinlikle geçersizdir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_022:süre:kaçırdığı-1-ay",
+      "type": "süre",
+      "text": "kaçırdığı 1 ay",
+      "sentence": "Şimdi ev sahiplerinin sıkça kaçırdığı 1 aylık süreye bakıyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_022:süre:bir-ay",
+      "type": "süre",
+      "text": "bir ay",
+      "sentence": "Üçüncü adım, bir aylık hak düşürücü süreyi kontrol etmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_022:süre:bir-ay-içinde",
+      "type": "süre",
+      "text": "bir ay içinde",
+      "sentence": "Ev sahibi taahhütnamede yazan tahliye tarihinden itibaren tam bir ay içinde icra takibi başlatmaz veya tahliye davası açmazsa, o taahhütname artık hukuken geçersiz hale gelir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_022:süre:gelirse-7-gün-içinde",
+      "type": "süre",
+      "text": "gelirse 7 gün içinde",
+      "sentence": "Dördüncü adım, icra tahliye emri gelirse 7 gün içinde itiraz etmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_022:süre:tam-7-gün-içinde",
+      "type": "süre",
+      "text": "tam 7 gün içinde",
+      "sentence": "Tebligatı aldığın günden itibaren tam 7 gün içinde ilgili icra dairesine yazılı dilekçe ver.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_022:süre:7-gün-",
+      "type": "süre",
+      "text": "7 gün",
+      "sentence": "7 gün icra itirazı ve geçersizlik şartlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_022:süre:itibaren-7-gün-içinde",
+      "type": "süre",
+      "text": "itibaren 7 gün içinde",
+      "sentence": "Süreç takvimi kritiktir: İcra ödeme emrinden itibaren 7 gün içinde itiraz ettiğin an tahliye takibi derhal durur ve mahkeme kesin karar verene kadar kimse seni evinden çıkaramaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_022:mutlak-vaat:süreç-takvimi-kritiktir-icra-ödeme-emrinden-itibaren-7-gün-içinde-itiraz-ettiğin",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi kritiktir: İcra ödeme emrinden itibaren 7 gün içinde itiraz ettiğin an tahliye takibi derhal durur ve mahkeme kesin karar verene kadar kimse seni evinden çıkaramaz.",
+      "sentence": "Süreç takvimi kritiktir: İcra ödeme emrinden itibaren 7 gün içinde itiraz ettiğin an tahliye takibi derhal durur ve mahkeme kesin karar verene kadar kimse seni evinden çıkaramaz.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_022:süre:videoda-1-yıl",
+      "type": "süre",
+      "text": "videoda 1 yıl",
+      "sentence": "Ekrandaki videoda 1 yıllık kira tazminatını nasıl alacağını anlattım, mutlaka izle.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "status": {
+    "id": "VID_143",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 15,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_143:süre:tazminatında-1-yıl",
+      "VID_143:kanun:3308-sayılı-mesleki-eğitim-kanunu",
+      "VID_143:prosedür:3308-sayılı-mesleki-eğitim-kanunu-madde-25-e-göre-20-ve-üzeri-personel-çalıştıra",
+      "VID_143:süre:1-yıl-",
+      "VID_143:kanun:3308-sayılı-kanuna",
+      "VID_143:süre:sadece-3-gün-",
+      "VID_143:prosedür:işveren-sana-stajyersin-veya-haftada-sadece-3-gün-part-time-geliyorsun-sana-maaş",
+      "VID_143:süre:da-1-yıl",
+      "VID_143:süre:gibi-14-iş-günü-",
+      "VID_143:süre:üzerinden-1-yıl",
+      "VID_143:süre:ayda-30-gün",
+      "VID_143:prosedür:staj-ücretin-veya-part-time-alacakların-ödenmezse-hangi-iki-ücretsiz-yoldan-faiz",
+      "VID_143:prosedür:staj-sözleşmen-ve-bordrolarınla-alo-170-e-ihbar-yapabilir-ödenmeyen-ücretlerin-i",
+      "VID_143:prosedür:süreç-takvimi-nettir-ödenmeyen-staj-ücretleri-ve-part-time-alacakları-alo-170-de"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_143:süre:tazminatında-1-yıl",
+      "type": "süre",
+      "text": "tazminatında 1 yıl",
+      "sentence": "Part-time çalışanların çoğu haftada az gün çalıştığı için kıdem tazminatında 1 yılı doldurmasının yıllar süreceğini sanıyor; ikinci adımda bu hesabın doğrusunu göreceksin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:kanun:3308-sayılı-mesleki-eğitim-kanunu",
+      "type": "kanun",
+      "text": "3308 sayılı Mesleki Eğitim Kanunu",
+      "sentence": "3308 sayılı Mesleki Eğitim Kanunu madde 25’e göre 20 ve üzeri personel çalıştıran işletmelerde zorunlu staj yapan lise ve üniversite öğrencilerine net asgari ücretin en az yüzde 30’u, 20’den az çalışanı olan yerlerde en az yüzde 15’i tutarında her ay maaş ödenmesi kesinlikle zorunludur; işveren gönüllü staj gibi gösterip ücretsiz çalıştıramaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:mutlak-vaat:3308-sayılı-mesleki-eğitim-kanunu-madde-25-e-göre-20-ve-üzeri-personel-çalıştıra",
+      "type": "mutlak-vaat",
+      "text": "3308 sayılı Mesleki Eğitim Kanunu madde 25’e göre 20 ve üzeri personel çalıştıran işletmelerde zorunlu staj yapan lise ve üniversite öğrencilerine net asgari ücretin en az yüzde 30’u, 20’den az çalışanı olan yerlerde en az yüzde 15’i tutarında her ay maaş ödenmesi kesinlikle zorunludur; işveren gönüllü staj gibi gösterip ücretsiz çalıştıramaz.",
+      "sentence": "3308 sayılı Mesleki Eğitim Kanunu madde 25’e göre 20 ve üzeri personel çalıştıran işletmelerde zorunlu staj yapan lise ve üniversite öğrencilerine net asgari ücretin en az yüzde 30’u, 20’den az çalışanı olan yerlerde en az yüzde 15’i tutarında her ay maaş ödenmesi kesinlikle zorunludur; işveren gönüllü staj gibi gösterip ücretsiz çalıştıramaz.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:prosedür:3308-sayılı-mesleki-eğitim-kanunu-madde-25-e-göre-20-ve-üzeri-personel-çalıştıra",
+      "type": "prosedür",
+      "text": "3308 sayılı Mesleki Eğitim Kanunu madde 25’e göre 20 ve üzeri personel çalıştıran işletmelerde zorunlu staj yapan lise ve üniversite öğrencilerine net asgari ücretin en az yüzde 30’u, 20’den az çalışanı olan yerlerde en az yüzde 15’i tutarında her ay maaş ödenmesi kesinlikle zorunludur; işveren gönüllü staj gibi gösterip ücretsiz çalıştıramaz.",
+      "sentence": "3308 sayılı Mesleki Eğitim Kanunu madde 25’e göre 20 ve üzeri personel çalıştıran işletmelerde zorunlu staj yapan lise ve üniversite öğrencilerine net asgari ücretin en az yüzde 30’u, 20’den az çalışanı olan yerlerde en az yüzde 15’i tutarında her ay maaş ödenmesi kesinlikle zorunludur; işveren gönüllü staj gibi gösterip ücretsiz çalıştıramaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:süre:1-yıl-",
+      "type": "süre",
+      "text": "1 yıl",
+      "sentence": "Haftada 30 saate kadar kısmi süreli çalışsan bile aynı işyerinde sözleşme başlangıcından itibaren 1 takvim yılını doldurduğunda işveren seni haksız çıkarırsa kıdem ve ihbar tazminatı almaya hak kazanırsın; 1 yıl hesabında çalıştığın gün sayısı değil, sözleşmenin toplam süresi baz alınır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:kanun:3308-sayılı-kanuna",
+      "type": "kanun",
+      "text": "3308 sayılı kanuna",
+      "sentence": "İşveren sana stajyersin veya haftada sadece 3 gün part-time geliyorsun, sana maaş, yıllık izin ve kıdem tazminatı düşmez derse vereceğin net cevap şu: 3308 sayılı kanuna göre stajyer maaşı zorunludur ve part-time çalışan da takvim yılıyla tam yıllık izin ve kıdem tazminatı alır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:süre:sadece-3-gün-",
+      "type": "süre",
+      "text": "sadece 3 gün",
+      "sentence": "İşveren sana stajyersin veya haftada sadece 3 gün part-time geliyorsun, sana maaş, yıllık izin ve kıdem tazminatı düşmez derse vereceğin net cevap şu: 3308 sayılı kanuna göre stajyer maaşı zorunludur ve part-time çalışan da takvim yılıyla tam yıllık izin ve kıdem tazminatı alır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:prosedür:işveren-sana-stajyersin-veya-haftada-sadece-3-gün-part-time-geliyorsun-sana-maaş",
+      "type": "prosedür",
+      "text": "İşveren sana stajyersin veya haftada sadece 3 gün part-time geliyorsun, sana maaş, yıllık izin ve kıdem tazminatı düşmez derse vereceğin net cevap şu: 3308 sayılı kanuna göre stajyer maaşı zorunludur ve part-time çalışan da takvim yılıyla tam yıllık izin ve kıdem tazminatı alır.",
+      "sentence": "İşveren sana stajyersin veya haftada sadece 3 gün part-time geliyorsun, sana maaş, yıllık izin ve kıdem tazminatı düşmez derse vereceğin net cevap şu: 3308 sayılı kanuna göre stajyer maaşı zorunludur ve part-time çalışan da takvim yılıyla tam yıllık izin ve kıdem tazminatı alır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:süre:da-1-yıl",
+      "type": "süre",
+      "text": "da 1 yıl",
+      "sentence": "Kısmi süreli çalışan da 1 yılını doldurduğunda tam zamanlı çalışan gibi 14 iş günü ücretli yıllık izin kazanır; izin günü yarıya düşürülmez.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:süre:gibi-14-iş-günü-",
+      "type": "süre",
+      "text": "gibi 14 iş günü",
+      "sentence": "Kısmi süreli çalışan da 1 yılını doldurduğunda tam zamanlı çalışan gibi 14 iş günü ücretli yıllık izin kazanır; izin günü yarıya düşürülmez.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:süre:üzerinden-1-yıl",
+      "type": "süre",
+      "text": "üzerinden 1 yıl",
+      "sentence": "Part-time çalışanların da takvim yılı üzerinden 1 yılı doldurduklarında tam kıdem tazminatı ve yıllık izin hakkı olduğunu daha önce biliyor muydun?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:süre:ayda-30-gün",
+      "type": "süre",
+      "text": "Ayda 30 gün",
+      "sentence": "Ayda 30 günden az prim yatan part-time çalışanlarda kalan günler için GSS borcu çıkabilir; e-Devlet GSS borç ekranını mutlaka takip et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:prosedür:staj-ücretin-veya-part-time-alacakların-ödenmezse-hangi-iki-ücretsiz-yoldan-faiz",
+      "type": "prosedür",
+      "text": "Staj ücretin veya part-time alacakların ödenmezse hangi iki ücretsiz yoldan faiziyle tahsil edeceksin?",
+      "sentence": "Staj ücretin veya part-time alacakların ödenmezse hangi iki ücretsiz yoldan faiziyle tahsil edeceksin?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:prosedür:staj-sözleşmen-ve-bordrolarınla-alo-170-e-ihbar-yapabilir-ödenmeyen-ücretlerin-i",
+      "type": "prosedür",
+      "text": "Staj sözleşmen ve bordrolarınla ALO 170’e ihbar yapabilir, ödenmeyen ücretlerin için arabuluculuğa ücretsiz başvurup faiziyle alabilirsin.",
+      "sentence": "Staj sözleşmen ve bordrolarınla ALO 170’e ihbar yapabilir, ödenmeyen ücretlerin için arabuluculuğa ücretsiz başvurup faiziyle alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_143:prosedür:süreç-takvimi-nettir-ödenmeyen-staj-ücretleri-ve-part-time-alacakları-alo-170-de",
+      "type": "prosedür",
+      "text": "Süreç takvimi nettir: Ödenmeyen staj ücretleri ve part-time alacakları ALO 170 denetimi ve 3 ila 4 haftalık ücretsiz arabuluculuk süreciyle faiziyle tahsil edilir.",
+      "sentence": "Süreç takvimi nettir: Ödenmeyen staj ücretleri ve part-time alacakları ALO 170 denetimi ve 3 ila 4 haftalık ücretsiz arabuluculuk süreciyle faiziyle tahsil edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

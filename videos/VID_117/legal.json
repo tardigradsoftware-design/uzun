@@ -1,0 +1,107 @@
+{
+  "status": {
+    "id": "VID_117",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 9,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_117:süre:ve-5-gün-",
+      "VID_117:süre:tam-5-gün",
+      "VID_117:süre:sanıp-7-gün",
+      "VID_117:süre:5-gün-",
+      "VID_117:süre:5-gün",
+      "VID_117:süre:itibaren-5-gün-içinde",
+      "VID_117:süre:icrasında-5-gün-içinde",
+      "VID_117:süre:ve-7-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_117:süre:ve-5-gün-",
+      "type": "süre",
+      "text": "ve 5 gün",
+      "sentence": "Senet icrasında yapılan en ölümcül hata normal icra sanıp icra dairesine dilekçe vermektir; o dilekçe geçersiz sayılır ve 5 gün dolunca haciz başlar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_117:süre:tam-5-gün",
+      "type": "süre",
+      "text": "tam 5 gün",
+      "sentence": "Örnek No 7 değil de Örnek No 10 yazıyorsa bu kambiyo takibidir ve tebligatı aldığın günden itibaren itiraz süren tam 5 gündür.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_117:süre:sanıp-7-gün",
+      "type": "süre",
+      "text": "sanıp 7 gün",
+      "sentence": "Çoğu mağdur gelen zarfı normal icra sanıp 7 günüm var diyerek rahat davranıyor ve icra dairesine dilekçe veriyor; oysa Örnek No 10 senet icrasında 5. gün dolduğu saniye haciz kesinleşir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_117:mutlak-vaat:çoğu-mağdur-gelen-zarfı-normal-icra-sanıp-7-günüm-var-diyerek-rahat-davranıyor-v",
+      "type": "mutlak-vaat",
+      "text": "Çoğu mağdur gelen zarfı normal icra sanıp 7 günüm var diyerek rahat davranıyor ve icra dairesine dilekçe veriyor; oysa Örnek No 10 senet icrasında 5. gün dolduğu saniye haciz kesinleşir.",
+      "sentence": "Çoğu mağdur gelen zarfı normal icra sanıp 7 günüm var diyerek rahat davranıyor ve icra dairesine dilekçe veriyor; oysa Örnek No 10 senet icrasında 5. gün dolduğu saniye haciz kesinleşir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_117:süre:5-gün-",
+      "type": "süre",
+      "text": "5 gün",
+      "sentence": "5 gün ve doğrudan mahkeme kuralını biliyor muydun, aşağıya yaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_117:süre:5-gün",
+      "type": "süre",
+      "text": "5 gün",
+      "sentence": "5 günlük süreyi kaçırdıysan ama imza sahte veya borç zaten ödendiyse paranı hangi davayla kurtaracaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_117:süre:itibaren-5-gün-içinde",
+      "type": "süre",
+      "text": "itibaren 5 gün içinde",
+      "sentence": "Süreç takvimi çok sıkıdır: Tebliğden itibaren 5 gün içinde doğrudan İcra Hukuk Mahkemesi’ne geçici durdurma talepli itiraz dilekçesi verildiğinde takip durur ve imza kriminal incelemeye gider.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_117:süre:icrasında-5-gün-içinde",
+      "type": "süre",
+      "text": "icrasında 5 gün içinde",
+      "sentence": "Örnek No 10 sahte senet icrasında 5 gün içinde doğrudan İcra Hukuk Mahkemesi’ne itiraz etmeyi öğrendin; eğer gelen icra ödeme emri senet değil de Örnek No 7 ilamsız icra ise prosedür tamamen farklıdır ve 7 gün içinde icra dairesine verilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_117:süre:ve-7-gün-içinde",
+      "type": "süre",
+      "text": "ve 7 gün içinde",
+      "sentence": "Örnek No 10 sahte senet icrasında 5 gün içinde doğrudan İcra Hukuk Mahkemesi’ne itiraz etmeyi öğrendin; eğer gelen icra ödeme emri senet değil de Örnek No 7 ilamsız icra ise prosedür tamamen farklıdır ve 7 gün içinde icra dairesine verilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

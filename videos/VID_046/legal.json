@@ -1,0 +1,246 @@
+{
+  "status": {
+    "id": "VID_046",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 23,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_046:süre:bir-ay",
+      "VID_046:kanun:türk-borçlar-kanunu-madde-351-kiracıya-çok-net-bir-zaman-ve-usul-kalkanı-verir",
+      "VID_046:süre:adımdaki-1-ay",
+      "VID_046:süre:malikin-1-ay",
+      "VID_046:süre:tam-1-ay-içinde",
+      "VID_046:süre:bir-gün-",
+      "VID_046:süre:bir-ay-içinde",
+      "VID_046:süre:altı-ay-",
+      "VID_046:süre:şimdi-6-ay",
+      "VID_046:süre:6-ay",
+      "VID_046:süre:tam-6-ay-",
+      "VID_046:prosedür:ihtarname-zamanında-eline-ulaşsa-bile-seni-anında-çıkaramaz-kanuna-göre-tapu-dev",
+      "VID_046:süre:1-ay-",
+      "VID_046:süre:ve-6-ay-",
+      "VID_046:süre:3-yıl-",
+      "VID_046:süre:sonra-3-yıl-içinde",
+      "VID_046:süre:da-1-yıl",
+      "VID_046:süre:sonra-1-ay-içinde",
+      "VID_046:süre:az-6-ay-",
+      "VID_046:süre:satıldığında-1-ay-",
+      "VID_046:süre:sana-1-yıl"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_046:süre:bir-ay",
+      "type": "süre",
+      "text": "bir ay",
+      "sentence": "Kiralık oturduğun ev satıldı diye yeni ev sahibinin telefon açıp 'evi aldım, bir aya boşalt' baskısına boyun eğmek zorunda değilsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:kanun:türk-borçlar-kanunu-madde-351-kiracıya-çok-net-bir-zaman-ve-usul-kalkanı-verir",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu madde 351 kiracıya çok net bir zaman ve usul kalkanı verir",
+      "sentence": "Türk Borçlar Kanunu madde 351 kiracıya çok net bir zaman ve usul kalkanı verir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:adımdaki-1-ay",
+      "type": "süre",
+      "text": "adımdaki 1 ay",
+      "sentence": "Yeni ev sahiplerinin büyük kısmı ikinci adımdaki 1 aylık noter ihtarı süresini kaçırdığı için o yıl tahliye hakkını tamamen kaybediyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:malikin-1-ay",
+      "type": "süre",
+      "text": "malikin 1 ay",
+      "sentence": "İkinci adım, yeni malikin 1 aylık noter ihtarı şartını kontrol etmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:tam-1-ay-içinde",
+      "type": "süre",
+      "text": "tam 1 ay içinde",
+      "sentence": "Bunun için de tapuyu devraldığı tarihten itibaren tam 1 ay içinde sana noterden yazılı ihtarname göndermek zorundadır; tapudan sonra bir ayı bir gün bile geçirirse bu özel hakkını kaybeder ve kira dönem sonunu beklemek zorunda kalır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:bir-gün-",
+      "type": "süre",
+      "text": "bir gün",
+      "sentence": "Bunun için de tapuyu devraldığı tarihten itibaren tam 1 ay içinde sana noterden yazılı ihtarname göndermek zorundadır; tapudan sonra bir ayı bir gün bile geçirirse bu özel hakkını kaybeder ve kira dönem sonunu beklemek zorunda kalır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:bir-ay-içinde",
+      "type": "süre",
+      "text": "bir ay içinde",
+      "sentence": "Yeni ev sahibi seni arayıp evi yeni aldım, bir ay içinde boşalt yoksa kiranı üç katına çıkarırım derse vereceğin net cevap şu: Tapu devrinden itibaren bir ay içinde noter ihtarı çekilse bile kanunen altı ay oturma hakkım vardır, yasal prosedüre uyun.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:altı-ay-",
+      "type": "süre",
+      "text": "altı ay",
+      "sentence": "Yeni ev sahibi seni arayıp evi yeni aldım, bir ay içinde boşalt yoksa kiranı üç katına çıkarırım derse vereceğin net cevap şu: Tapu devrinden itibaren bir ay içinde noter ihtarı çekilse bile kanunen altı ay oturma hakkım vardır, yasal prosedüre uyun.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:şimdi-6-ay",
+      "type": "süre",
+      "text": "Şimdi 6 ay",
+      "sentence": "Şimdi 6 aylık kesin kalkanın detayına geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:mutlak-vaat:şimdi-6-aylık-kesin-kalkanın-detayına-geçiyoruz-",
+      "type": "mutlak-vaat",
+      "text": "Şimdi 6 aylık kesin kalkanın detayına geçiyoruz.",
+      "sentence": "Şimdi 6 aylık kesin kalkanın detayına geçiyoruz.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:6-ay",
+      "type": "süre",
+      "text": "6 ay",
+      "sentence": "Üçüncü adım, 6 aylık kesin oturma süresini bilmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:mutlak-vaat:üçüncü-adım-6-aylık-kesin-oturma-süresini-bilmek-",
+      "type": "mutlak-vaat",
+      "text": "Üçüncü adım, 6 aylık kesin oturma süresini bilmek.",
+      "sentence": "Üçüncü adım, 6 aylık kesin oturma süresini bilmek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:tam-6-ay-",
+      "type": "süre",
+      "text": "tam 6 ay",
+      "sentence": "İhtarname zamanında eline ulaşsa bile seni anında çıkaramaz; kanuna göre tapu devrinden itibaren tam 6 ay dolmadan tahliye davası dahi açılamaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:prosedür:ihtarname-zamanında-eline-ulaşsa-bile-seni-anında-çıkaramaz-kanuna-göre-tapu-dev",
+      "type": "prosedür",
+      "text": "İhtarname zamanında eline ulaşsa bile seni anında çıkaramaz; kanuna göre tapu devrinden itibaren tam 6 ay dolmadan tahliye davası dahi açılamaz.",
+      "sentence": "İhtarname zamanında eline ulaşsa bile seni anında çıkaramaz; kanuna göre tapu devrinden itibaren tam 6 ay dolmadan tahliye davası dahi açılamaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:1-ay-",
+      "type": "süre",
+      "text": "1 ay",
+      "sentence": "1 ay ihtar ve 6 ay kuralını unutmamak için ekrandaki kiracı kalkanı kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:ve-6-ay-",
+      "type": "süre",
+      "text": "ve 6 ay",
+      "sentence": "1 ay ihtar ve 6 ay kuralını unutmamak için ekrandaki kiracı kalkanı kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:3-yıl-",
+      "type": "süre",
+      "text": "3 yıl",
+      "sentence": "Beşinci adım, 3 yıl yeniden kiralama yasağını unutma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:sonra-3-yıl-içinde",
+      "type": "süre",
+      "text": "sonra 3 yıl içinde",
+      "sentence": "Yeni ev sahibi ihtiyaç nedeniyle tahliye ettirdikten sonra 3 yıl içinde evi başkasına kiraya verirse ona karşı da 1 yıllık kira bedeli tutarında tazminat davası açabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:da-1-yıl",
+      "type": "süre",
+      "text": "da 1 yıl",
+      "sentence": "Yeni ev sahibi ihtiyaç nedeniyle tahliye ettirdikten sonra 3 yıl içinde evi başkasına kiraya verirse ona karşı da 1 yıllık kira bedeli tutarında tazminat davası açabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:sonra-1-ay-içinde",
+      "type": "süre",
+      "text": "sonra 1 ay içinde",
+      "sentence": "Süreç takvimi nettir: Yeni malik tapudan sonra 1 ay içinde noter ihtarı çekmezse o yıl tahliye hakkını kaybeder; ihtar çekse bile en az 6 ay oturma ve ardından dava süreci boyunca evde kalma güvencen sürer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:az-6-ay-",
+      "type": "süre",
+      "text": "az 6 ay",
+      "sentence": "Süreç takvimi nettir: Yeni malik tapudan sonra 1 ay içinde noter ihtarı çekmezse o yıl tahliye hakkını kaybeder; ihtar çekse bile en az 6 ay oturma ve ardından dava süreci boyunca evde kalma güvencen sürer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:satıldığında-1-ay-",
+      "type": "süre",
+      "text": "satıldığında 1 ay",
+      "sentence": "Oturduğun ev satıldığında 1 ay ihtar ve 6 ay oturma kalkanını öğrendin; eğer yeni ev sahibi ihtiyaç gerekçesiyle seni çıkardıktan sonra 3 yıl içinde evi başkasına daha pahalıya kiralarsa sana 1 yıllık kira tazminatı ödemek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_046:süre:sana-1-yıl",
+      "type": "süre",
+      "text": "sana 1 yıl",
+      "sentence": "Oturduğun ev satıldığında 1 ay ihtar ve 6 ay oturma kalkanını öğrendin; eğer yeni ev sahibi ihtiyaç gerekçesiyle seni çıkardıktan sonra 3 yıl içinde evi başkasına daha pahalıya kiralarsa sana 1 yıllık kira tazminatı ödemek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

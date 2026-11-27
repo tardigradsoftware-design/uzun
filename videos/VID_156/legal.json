@@ -1,0 +1,166 @@
+{
+  "status": {
+    "id": "VID_156",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 15,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_156:tutar-oran:5-milyon",
+      "VID_156:tutar-oran:1-milyon",
+      "VID_156:süre:dairesi-5-yıl-",
+      "VID_156:süre:5-yıl-içinde",
+      "VID_156:süre:birebir-ay",
+      "VID_156:süre:ki-5-yıl-boyunca",
+      "VID_156:süre:taramaları-5-yıl-",
+      "VID_156:süre:göstermenin-5-yıl-",
+      "VID_156:süre:ve-15-gün-",
+      "VID_156:süre:15-gün-içinde",
+      "VID_156:süre:zammını-15-gün-içinde",
+      "VID_156:süre:verip-15-gün-içinde",
+      "VID_156:süre:göstermenin-5-yıl"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_156:tutar-oran:5-milyon",
+      "type": "tutar-oran",
+      "text": "5 milyon",
+      "sentence": "Gayrimenkul alım satımında yüzde 4’lük tapu harcından kaçmak için 5 milyon liralık evi tapuda 1 milyon lira göstermek, artık banka kredi kayıtları ve yapay zeka destekli Maliye denetimleriyle anında yakalanıyor ve hem alıcıya hem satıcıya ağır cezalar kesiliyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:tutar-oran:1-milyon",
+      "type": "tutar-oran",
+      "text": "1 milyon",
+      "sentence": "Gayrimenkul alım satımında yüzde 4’lük tapu harcından kaçmak için 5 milyon liralık evi tapuda 1 milyon lira göstermek, artık banka kredi kayıtları ve yapay zeka destekli Maliye denetimleriyle anında yakalanıyor ve hem alıcıya hem satıcıya ağır cezalar kesiliyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:mutlak-vaat:birinci-adım-düşük-beyanın-üç-büyük-tehlikesini-bil-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, düşük beyanın üç büyük tehlikesini bil.",
+      "sentence": "Birinci adım, düşük beyanın üç büyük tehlikesini bil.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:dairesi-5-yıl-",
+      "type": "süre",
+      "text": "dairesi 5 yıl",
+      "sentence": "İlk tehlike: Vergi dairesi 5 yıl geriye dönük tarama yaptığında eksik harç farkına ek olarak vergi ziyaı cezası ve yüksek gecikme faizi keser.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:5-yıl-içinde",
+      "type": "süre",
+      "text": "5 yıl içinde",
+      "sentence": "İkinci tehlike: 5 yıl içinde evi gerçek bedelden satarsan kağıt üstünde dev bir kar çıkmış görünür ve çok ağır Değer Artış Kazancı Gelir Vergisi ödersin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:birebir-ay",
+      "type": "süre",
+      "text": "birebir ay",
+      "sentence": "Tapu devrinde banka transfer tutarınla tapu satış bedeli birebir aynı olsun ki 5 yıl boyunca kafan rahat olsun.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:ki-5-yıl-boyunca",
+      "type": "süre",
+      "text": "ki 5 yıl boyunca",
+      "sentence": "Tapu devrinde banka transfer tutarınla tapu satış bedeli birebir aynı olsun ki 5 yıl boyunca kafan rahat olsun.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:taramaları-5-yıl-",
+      "type": "süre",
+      "text": "taramaları 5 yıl",
+      "sentence": "Emlakçı veya satıcı sana herkes tapuda bedeli düşük gösteriyor, boşuna fazla tapu harcı ödeme, Maliye kimseyi bulamaz derse vereceğin net cevap şu: Banka kredisi ve rayiç taramaları 5 yıl geriye dönük yakalıyor, düşük gösterirsek iki tarafa da ağır vergi ziyaı cezası çıkar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:göstermenin-5-yıl-",
+      "type": "süre",
+      "text": "göstermenin 5 yıl",
+      "sentence": "Tapuda satış bedelini düşük göstermenin 5 yıl geriye dönük tarandığını ve Maliye çağırmadan pişmanlık dilekçesiyle vergi cezasının sıfırlanabildiğini biliyor muydun?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:ve-15-gün-",
+      "type": "süre",
+      "text": "ve 15 gün",
+      "sentence": "VUK 371 pişmanlık ve 15 gün ödeme kuralını unutmamak için ekrandaki tapu vergisi kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:15-gün-içinde",
+      "type": "süre",
+      "text": "15 gün içinde",
+      "sentence": "Beşinci adım, 15 gün içinde ödeme şartı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:zammını-15-gün-içinde",
+      "type": "süre",
+      "text": "zammını 15 gün içinde",
+      "sentence": "Pişmanlık dilekçen onaylandıktan sonra çıkan eksik harç farkını ve düşük pişmanlık zammını 15 gün içinde ödediğin an dosya tamamen temizlenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:verip-15-gün-içinde",
+      "type": "süre",
+      "text": "verip 15 gün içinde",
+      "sentence": "Süreç takvimi kesindir: Maliye tebligatı gelmeden VUK 371 pişmanlık dilekçesini verip 15 gün içinde harç farkını ödediğinde vergi ziyaı cezası tamamen sıfırlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:mutlak-vaat:süreç-takvimi-kesindir-maliye-tebligatı-gelmeden-vuk-371-pişmanlık-dilekçesini-v",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi kesindir: Maliye tebligatı gelmeden VUK 371 pişmanlık dilekçesini verip 15 gün içinde harç farkını ödediğinde vergi ziyaı cezası tamamen sıfırlanır.",
+      "sentence": "Süreç takvimi kesindir: Maliye tebligatı gelmeden VUK 371 pişmanlık dilekçesini verip 15 gün içinde harç farkını ödediğinde vergi ziyaı cezası tamamen sıfırlanır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_156:süre:göstermenin-5-yıl",
+      "type": "süre",
+      "text": "göstermenin 5 yıl",
+      "sentence": "Tapuda satış bedelini düşük göstermenin 5 yıllık vergi riskini ve VUK 371 pişmanlık dilekçesiyle sıfır cezayla düzeltme yolunu öğrendin; tapu işlemin temizlendikten sonra mülkünü sahte vekaletle habersiz satışa karşı kilitlemen de şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

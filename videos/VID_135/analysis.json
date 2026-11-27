@@ -1,0 +1,151 @@
+{
+  "id": "VID_135",
+  "title": "Pert (Ağır Hasarlı) Araç Rayiç Bedeline İtiraz Nasıl Yapılır? İhtirazi Kayıt ve Tahkim Rehberi",
+  "anaKonu": "Pert (Ağır Hasarlı) Araç Rayiç Bedeline İtiraz Nasıl Yapılır? İhtirazi Kayıt ve Tahkim Rehberi",
+  "kategori": "Sigorta",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Kaza veya sel-yangın sonrası aracın tam hasarlı yani pert olduğunda sigorta şirketleri genellikle ilk teklifte piyasa değerinin yüzde 20 ila 30 altında bir rakam önerir ve bunu kabul etmen için acele ettirir.",
+  "kurumlar": [
+    "Sigorta Tahkim Komisyonu",
+    "Sigorta şirketi"
+  ],
+  "internetSiteleri": [
+    "sigortatahkim.org"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "düşük teklifli mutabakatnameyi asla imzalama",
+      "cumleler": [
+        "Sigorta şirketinin gönderdiği rayiç bedel mutabakatnamesini imzalarsan o rakamı kesin kabul etmiş sayılırsın; düşük teklifi e-posta ile yazılı olarak reddet."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "aracının gerçek piyasa değerini belgele",
+      "cumleler": [
+        "Aynı marka, model, yıl, donanım paketi, kilometre ve kaza öncesi hasarsızlık durumuna sahip en az 5-6 güncel ikinci el araç ilanının ekran görüntüsünü ve Kasko Değer Listesi rakamını PDF yap.",
+        "Sigorta şirketi sana aracının pert bedeli bu, hemen şu ibranameyi imzalayıp gönder ki paran yarın yatsın yoksa aylarca beklersin derse vereceğin net cevap şu: Düşük teklif için tam ibra imzalamıyorum, fazlaya ilişkin tüm haklarım saklıdır şerhiyle kısmi ödememi alıp kalan farkı Tahkim’den tahsil edeceğim.",
+        "Şimdi bu altın ihtirazi kayıt taktiğine geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "ihtirazi kayıtla kısmi ödeme alma taktiği",
+      "cumleler": [
+        "Acil nakde ihtiyacın varsa sigorta şirketine Fazlaya ilişkin tüm talep ve dava haklarım saklı kalmak kaydıyla teklif edilen tutarın kısmi ödeme olarak IBAN’ıma yatırılmasını talep ediyorum yaz; böylece teklif edilen parayı hemen alırsın ama kalan farkı isteme hakkın yanmaz.",
+        "Farkı Tahkim’den alabildiniz mi, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "15 iş günü sonra Sigorta Tahkim Komisyonu’na başvur",
+      "cumleler": [
+        "Aradaki farkı ödemezlerse sigortatahkim.org üzerinden online başvuru açıp emsal ilanlarını, eksper raporunu ve ihtirazi kayıt yazını yükle.",
+        "İhtirazi kayıt cümlesini ve Tahkim adımlarını unutmamak için ekrandaki pert araç kartının ekran görüntüsünü alabilirsin.",
+        "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+        "15 iş günü sonunda aradaki fark yatmazsa hangi online kurumdan bağımsız bilirkişi raporu çıkartacaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "bağımsız bilirkişiyle farkı faiziyle tahsil et",
+      "cumleler": [
+        "Tahkim bilirkişisi kaza tarihindeki gerçek ikinci el piyasa rayicini belirler ve sigorta şirketi aradaki tüm farkı yasal faiziyle hesabına öder.",
+        "Süreç takvimi nettir: İhtirazi kayıtla ilk teklif 1 hafta içinde hesabına yatar; kalan gerçek piyasa farkı ise 15 iş günü sonrası açılan Sigorta Tahkim’de ortalama 2 ila 4 ayda faiziyle ödenir.",
+        "Pert yani ağır hasarlı aracın için sigortanın düşük rayiç teklifini ihtirazi kayıt ve Tahkim ile gerçek piyasa değerine çıkarmayı öğrendin; aracın pert olmayıp haftalarca serviste yattığı kazalarda ise araçsız kaldığın her gün için günlük ikame araç parası alabilirsin.",
+        "Ekrandaki videoda araç mahrumiyet bedelini anlattım, hemen izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "İbraname",
+    "Rapor"
+  ],
+  "onemliSureler": [
+    "5-6 gün",
+    "15 iş günü sonra",
+    "15 iş günü",
+    "teklif 1 hafta içinde",
+    "ise 15 iş günü sonra",
+    "2 ila 4 ay"
+  ],
+  "hesaplamalar": [
+    "Kaza veya sel-yangın sonrası aracın tam hasarlı yani pert olduğunda sigorta şirketleri genellikle ilk teklifte piyasa değerinin yüzde 20 ila 30 altında bir rakam önerir ve bunu kabul etmen için acele ettirir.",
+    "Beşinci adım, bağımsız bilirkişiyle farkı faiziyle tahsil et.",
+    "Tahkim bilirkişisi kaza tarihindeki gerçek ikinci el piyasa rayicini belirler ve sigorta şirketi aradaki tüm farkı yasal faiziyle hesabına öder.",
+    "Süreç takvimi nettir: İhtirazi kayıtla ilk teklif 1 hafta içinde hesabına yatar; kalan gerçek piyasa farkı ise 15 iş günü sonrası açılan Sigorta Tahkim’de ortalama 2 ila 4 ayda faiziyle ödenir."
+  ],
+  "kritikUyarilar": [
+    "Acil paraya ihtiyacın olsa bile düşük teklifli mutabakatnameyi imzalama; üçüncü adımdaki ihtirazi kayıt taktiğiyle hem parayı hemen alır hem kalan farkı söke söke tahsil edersin.",
+    "Birinci adım, düşük teklifli mutabakatnameyi asla imzalama."
+  ],
+  "dogruUygulamalar": [
+    "Sigorta şirketinin gönderdiği rayiç bedel mutabakatnamesini imzalarsan o rakamı kesin kabul etmiş sayılırsın; düşük teklifi e-posta ile yazılı olarak reddet.",
+    "Sigorta şirketi sana aracının pert bedeli bu, hemen şu ibranameyi imzalayıp gönder ki paran yarın yatsın yoksa aylarca beklersin derse vereceğin net cevap şu: Düşük teklif için tam ibra imzalamıyorum, fazlaya ilişkin tüm haklarım saklıdır şerhiyle kısmi ödememi alıp kalan farkı Tahkim’den tahsil edeceğim.",
+    "Acil nakde ihtiyacın varsa sigorta şirketine Fazlaya ilişkin tüm talep ve dava haklarım saklı kalmak kaydıyla teklif edilen tutarın kısmi ödeme olarak IBAN’ıma yatırılmasını talep ediyorum yaz; böylece teklif edilen parayı hemen alırsın ama kalan farkı isteme hakkın yanmaz.",
+    "Farkı Tahkim’den alabildiniz mi, aşağıya yaz.",
+    "Dördüncü adım, 15 iş günü sonra Sigorta Tahkim Komisyonu’na başvur.",
+    "Aradaki farkı ödemezlerse sigortatahkim.org üzerinden online başvuru açıp emsal ilanlarını, eksper raporunu ve ihtirazi kayıt yazını yükle."
+  ],
+  "yanlisUygulamalar": [
+    "Acil paraya ihtiyacın olsa bile düşük teklifli mutabakatnameyi imzalama; üçüncü adımdaki ihtirazi kayıt taktiğiyle hem parayı hemen alır hem kalan farkı söke söke tahsil edersin.",
+    "Birinci adım, düşük teklifli mutabakatnameyi asla imzalama."
+  ],
+  "olasiSonuclar": [
+    "Acil nakde ihtiyacın varsa sigorta şirketine Fazlaya ilişkin tüm talep ve dava haklarım saklı kalmak kaydıyla teklif edilen tutarın kısmi ödeme olarak IBAN’ıma yatırılmasını talep ediyorum yaz; böylece teklif edilen parayı hemen alırsın ama kalan farkı isteme hakkın yanmaz.",
+    "İhtirazi kayıt cümlesini ve Tahkim adımlarını unutmamak için ekrandaki pert araç kartının ekran görüntüsünü alabilirsin.",
+    "Süreç takvimi nettir: İhtirazi kayıtla ilk teklif 1 hafta içinde hesabına yatar; kalan gerçek piyasa farkı ise 15 iş günü sonrası açılan Sigorta Tahkim’de ortalama 2 ila 4 ayda faiziyle ödenir.",
+    "Pert yani ağır hasarlı aracın için sigortanın düşük rayiç teklifini ihtirazi kayıt ve Tahkim ile gerçek piyasa değerine çıkarmayı öğrendin; aracın pert olmayıp haftalarca serviste yattığı kazalarda ise araçsız kaldığın her gün için günlük ikame araç parası alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: düşük teklifli mutabakatnameyi asla imzalama",
+    "Adım 2: aracının gerçek piyasa değerini belgele",
+    "Adım 3: ihtirazi kayıtla kısmi ödeme alma taktiği",
+    "Adım 4: 15 iş günü sonra Sigorta Tahkim Komisyonu’na başvur",
+    "Adım 5: bağımsız bilirkişiyle farkı faiziyle tahsil et"
+  ],
+  "mutlakIfadeler": [
+    "Sigorta şirketinin gönderdiği rayiç bedel mutabakatnamesini imzalarsan o rakamı kesin kabul etmiş sayılırsın; düşük teklifi e-posta ile yazılı olarak reddet."
+  ],
+  "cagriCumleleri": [
+    "Gerçek piyasa değerini almanın beş net adımını anlatıyorum.",
+    "Aynı marka, model, yıl, donanım paketi, kilometre ve kaza öncesi hasarsızlık durumuna sahip en az 5-6 güncel ikinci el araç ilanının ekran görüntüsünü ve Kasko Değer Listesi rakamını PDF yap.",
+    "Sigorta şirketi sana aracının pert bedeli bu, hemen şu ibranameyi imzalayıp gönder ki paran yarın yatsın yoksa aylarca beklersin derse vereceğin net cevap şu: Düşük teklif için tam ibra imzalamıyorum, fazlaya ilişkin tüm haklarım saklıdır şerhiyle kısmi ödememi alıp kalan farkı Tahkim’den tahsil edeceğim.",
+    "Acil nakde ihtiyacın varsa sigorta şirketine Fazlaya ilişkin tüm talep ve dava haklarım saklı kalmak kaydıyla teklif edilen tutarın kısmi ödeme olarak IBAN’ıma yatırılmasını talep ediyorum yaz; böylece teklif edilen parayı hemen alırsın ama kalan farkı isteme hakkın yanmaz.",
+    "Farkı Tahkim’den alabildiniz mi, aşağıya yaz.",
+    "İhtirazi kayıt cümlesini ve Tahkim adımlarını unutmamak için ekrandaki pert araç kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda araç mahrumiyet bedelini anlattım, hemen izle."
+  ],
+  "cumleler": [
+    "Kaza veya sel-yangın sonrası aracın tam hasarlı yani pert olduğunda sigorta şirketleri genellikle ilk teklifte piyasa değerinin yüzde 20 ila 30 altında bir rakam önerir ve bunu kabul etmen için acele ettirir.",
+    "Gerçek piyasa değerini almanın beş net adımını anlatıyorum.",
+    "Acil paraya ihtiyacın olsa bile düşük teklifli mutabakatnameyi imzalama; üçüncü adımdaki ihtirazi kayıt taktiğiyle hem parayı hemen alır hem kalan farkı söke söke tahsil edersin.",
+    "Birinci adım, düşük teklifli mutabakatnameyi asla imzalama.",
+    "Sigorta şirketinin gönderdiği rayiç bedel mutabakatnamesini imzalarsan o rakamı kesin kabul etmiş sayılırsın; düşük teklifi e-posta ile yazılı olarak reddet.",
+    "İkinci adım, aracının gerçek piyasa değerini belgele.",
+    "Aynı marka, model, yıl, donanım paketi, kilometre ve kaza öncesi hasarsızlık durumuna sahip en az 5-6 güncel ikinci el araç ilanının ekran görüntüsünü ve Kasko Değer Listesi rakamını PDF yap.",
+    "Sigorta şirketi sana aracının pert bedeli bu, hemen şu ibranameyi imzalayıp gönder ki paran yarın yatsın yoksa aylarca beklersin derse vereceğin net cevap şu: Düşük teklif için tam ibra imzalamıyorum, fazlaya ilişkin tüm haklarım saklıdır şerhiyle kısmi ödememi alıp kalan farkı Tahkim’den tahsil edeceğim.",
+    "Şimdi bu altın ihtirazi kayıt taktiğine geçiyoruz.",
+    "Üçüncü adım, ihtirazi kayıtla kısmi ödeme alma taktiği.",
+    "Acil nakde ihtiyacın varsa sigorta şirketine Fazlaya ilişkin tüm talep ve dava haklarım saklı kalmak kaydıyla teklif edilen tutarın kısmi ödeme olarak IBAN’ıma yatırılmasını talep ediyorum yaz; böylece teklif edilen parayı hemen alırsın ama kalan farkı isteme hakkın yanmaz.",
+    "Senin veya bir yakınının pert olan aracına sigorta şirketi piyasa değerinin ne kadar altında teklif verdi?",
+    "Farkı Tahkim’den alabildiniz mi, aşağıya yaz.",
+    "Dördüncü adım, 15 iş günü sonra Sigorta Tahkim Komisyonu’na başvur.",
+    "Aradaki farkı ödemezlerse sigortatahkim.org üzerinden online başvuru açıp emsal ilanlarını, eksper raporunu ve ihtirazi kayıt yazını yükle.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "İhtirazi kayıt cümlesini ve Tahkim adımlarını unutmamak için ekrandaki pert araç kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "15 iş günü sonunda aradaki fark yatmazsa hangi online kurumdan bağımsız bilirkişi raporu çıkartacaksın?",
+    "Beşinci adım, bağımsız bilirkişiyle farkı faiziyle tahsil et.",
+    "Tahkim bilirkişisi kaza tarihindeki gerçek ikinci el piyasa rayicini belirler ve sigorta şirketi aradaki tüm farkı yasal faiziyle hesabına öder.",
+    "Süreç takvimi nettir: İhtirazi kayıtla ilk teklif 1 hafta içinde hesabına yatar; kalan gerçek piyasa farkı ise 15 iş günü sonrası açılan Sigorta Tahkim’de ortalama 2 ila 4 ayda faiziyle ödenir.",
+    "Pert yani ağır hasarlı aracın için sigortanın düşük rayiç teklifini ihtirazi kayıt ve Tahkim ile gerçek piyasa değerine çıkarmayı öğrendin; aracın pert olmayıp haftalarca serviste yattığı kazalarda ise araçsız kaldığın her gün için günlük ikame araç parası alabilirsin.",
+    "Ekrandaki videoda araç mahrumiyet bedelini anlattım, hemen izle."
+  ]
+}

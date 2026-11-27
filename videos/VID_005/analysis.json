@@ -1,0 +1,164 @@
+{
+  "id": "VID_005",
+  "title": "İnternet Cayma Bedeli Ödemeden İptal Nasıl Edilir? e-Devlet Abonelik Fesih Rehberi",
+  "anaKonu": "İnternet Cayma Bedeli Ödemeden İptal Nasıl Edilir? e-Devlet Abonelik Fesih Rehberi",
+  "kategori": "Telekom ve Abonelik",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "İnternet veya telefon aboneliğini kapatırken önüne konulan yüksek cayma bedelini ödemek zorunda değilsin.",
+  "kurumlar": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti",
+    "BTK",
+    "Banka",
+    "Operatör"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [
+    "6502 sayılı Tüketici Kanunu"
+  ],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "cezasız çıkış hakkı veren üç yasal gerekçeden hangisine girdiğini belirlemek",
+      "cumleler": [
+        "Taahhüt sözleşmen 12 aydan uzunsa, operatörün altyapısının bulunmadığı bir adrese taşınıyorsan veya sözleşmede vaat edilen internet hızını alamadığın sürekli kopma ve hizmet ayıbı varsa kanunen tek kuruş cayma bedeli ödemeden çıkabilirsin."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "reddedilemez kanıt dosyanı hazırlamak",
+      "cumleler": [
+        "Sözlü şikayetler geçersizdir.",
+        "Taşınıyorsan e-Devlet’ten Yerleşim Yeri Belgesi indir ve yeni adresinde altyapı olmadığına dair operatör sorgu ekranının görüntüsünü al.",
+        "Hız veya kopma sorunu yaşıyorsan farklı günlerde üç kez hız testi yapıp tarihli ekran görüntüsü kaydet ve operatörden aldığın arıza takip numaralarını tek klasörde topla.",
+        "Müşteri temsilcisi sana taahhüdün bitmedi, binlerce lira cayma bedeli çıkmadan iptal edemeyiz derse vereceğin net cevap şu: Hizmet ayıplı olduğu için e-Devlet üzerinden fesih hakkımı kullanıyorum, görüşmeyi kayıt altında tutun.",
+        "Şimdi çağrı merkezini tamamen aşan e-Devlet adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "müşteri hizmetlerini aramadan e-Devlet’ten resmi fesih başlatmak",
+      "cumleler": [
+        "e-Devlet’e gir, arama çubuğuna Abonelik Fesih Başvurusu yaz ve BTK hizmetini aç.",
+        "Listeden internet veya GSM operatörünü seç, abonelik numaranın yanındaki Fesih Başvurusu Yap butonuna bas, gerekçeni seçip onayla.",
+        "Bu işlem resmi bildirim sayılır ve operatör 24 saat içinde ücretlendirmeyi durdurup iptal sürecini başlatmak zorundadır."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "modem iadesi tuzağını engellemek",
+      "cumleler": [
+        "Kiralık modem veya TV kutusu varsa, fesih sonrası belirlenen süre içinde yetkili bayiye teslim et ve üzerinde cihaz seri numarası yazan ıslak imzalı teslim fişini mutlaka sakla; yoksa cihaz bedeli fatura edilir.",
+        "Fesih adımlarını ve 24 saat kuralını kaçırmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+        "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "son faturaya yine de cayma bedeli yansıtılırsa B planı",
+      "cumleler": [
+        "Fatura PDF’ini, fesih kaydını ve kanıtlarını e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından yükle, faturadaki vergi numarasıyla operatörü seç ve haksız cayma bedelinin iptalini talep et; ücretsiz bu kararla ceza tamamen silinir.",
+        "Süreç takvimi nettir: e-Devlet fesih onayından itibaren 24 saat içinde ücretlendirme durur, cihaz iadesi tamamlandığında dosya sıfır cezayla kapanır.",
+        "İnternet operatörünün haksız cayma bedelini ödemekten kurtuldun; bankaların da kredi çekerken zorunluymuş gibi kestiği binlerce liralık hayat sigortası ücretini aynı netlikle geri alabilirsin.",
+        "Ekrandaki videoda şubeye bile gitmeden kredi sigortası iadesini nasıl alacağını adım adım anlattım, hemen incele."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Abonelik Fesih Başvurusu",
+    "BTK",
+    "Fesih Başvurusu Yap"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Fatura",
+    "Sözleşme",
+    "Karar"
+  ],
+  "onemliSureler": [
+    "sözleşmen 12 ay",
+    "onay",
+    "operatör 24 saat içinde",
+    "ve 24 saat",
+    "itibaren 24 saat içinde"
+  ],
+  "hesaplamalar": [
+    "Taahhüt sözleşmen 12 aydan uzunsa, operatörün altyapısının bulunmadığı bir adrese taşınıyorsan veya sözleşmede vaat edilen internet hızını alamadığın sürekli kopma ve hizmet ayıbı varsa kanunen tek kuruş cayma bedeli ödemeden çıkabilirsin.",
+    "Müşteri temsilcisi sana taahhüdün bitmedi, binlerce lira cayma bedeli çıkmadan iptal edemeyiz derse vereceğin net cevap şu: Hizmet ayıplı olduğu için e-Devlet üzerinden fesih hakkımı kullanıyorum, görüşmeyi kayıt altında tutun.",
+    "Bu işlem resmi bildirim sayılır ve operatör 24 saat içinde ücretlendirmeyi durdurup iptal sürecini başlatmak zorundadır.",
+    "Beşinci adım, son faturaya yine de cayma bedeli yansıtılırsa B planı.",
+    "Süreç takvimi nettir: e-Devlet fesih onayından itibaren 24 saat içinde ücretlendirme durur, cihaz iadesi tamamlandığında dosya sıfır cezayla kapanır."
+  ],
+  "kritikUyarilar": [
+    "Çağrı merkeziyle saatlerce ikna görüşmesi yapmadan, 6502 sayılı Tüketici Kanunu’nun verdiği hakla cezasız çıkış sürecini beş net adımda eksiksiz anlatıyorum.",
+    "Birinci adım, cezasız çıkış hakkı veren üç yasal gerekçeden hangisine girdiğini belirlemek.",
+    "Hangi operatörde ne kadar ceza istediklerini aşağıya yaz, herkes görsün.",
+    "Fatura PDF’ini, fesih kaydını ve kanıtlarını e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından yükle, faturadaki vergi numarasıyla operatörü seç ve haksız cayma bedelinin iptalini talep et; ücretsiz bu kararla ceza tamamen silinir.",
+    "Süreç takvimi nettir: e-Devlet fesih onayından itibaren 24 saat içinde ücretlendirme durur, cihaz iadesi tamamlandığında dosya sıfır cezayla kapanır."
+  ],
+  "dogruUygulamalar": [
+    "Taşınıyorsan e-Devlet’ten Yerleşim Yeri Belgesi indir ve yeni adresinde altyapı olmadığına dair operatör sorgu ekranının görüntüsünü al.",
+    "e-Devlet’e gir, arama çubuğuna Abonelik Fesih Başvurusu yaz ve BTK hizmetini aç.",
+    "Listeden internet veya GSM operatörünü seç, abonelik numaranın yanındaki Fesih Başvurusu Yap butonuna bas, gerekçeni seçip onayla.",
+    "Hangi operatörde ne kadar ceza istediklerini aşağıya yaz, herkes görsün.",
+    "Kiralık modem veya TV kutusu varsa, fesih sonrası belirlenen süre içinde yetkili bayiye teslim et ve üzerinde cihaz seri numarası yazan ıslak imzalı teslim fişini mutlaka sakla; yoksa cihaz bedeli fatura edilir.",
+    "Fatura PDF’ini, fesih kaydını ve kanıtlarını e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından yükle, faturadaki vergi numarasıyla operatörü seç ve haksız cayma bedelinin iptalini talep et; ücretsiz bu kararla ceza tamamen silinir."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Fesih adımlarını ve 24 saat kuralını kaçırmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+    "İnternet operatörünün haksız cayma bedelini ödemekten kurtuldun; bankaların da kredi çekerken zorunluymuş gibi kestiği binlerce liralık hayat sigortası ücretini aynı netlikle geri alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: cezasız çıkış hakkı veren üç yasal gerekçeden hangisine girdiğini belirlemek",
+    "Adım 2: reddedilemez kanıt dosyanı hazırlamak",
+    "Adım 3: müşteri hizmetlerini aramadan e-Devlet’ten resmi fesih başlatmak",
+    "Adım 4: modem iadesi tuzağını engellemek",
+    "Adım 5: son faturaya yine de cayma bedeli yansıtılırsa B planı"
+  ],
+  "mutlakIfadeler": [
+    "Taahhüt sözleşmen 12 aydan uzunsa, operatörün altyapısının bulunmadığı bir adrese taşınıyorsan veya sözleşmede vaat edilen internet hızını alamadığın sürekli kopma ve hizmet ayıbı varsa kanunen tek kuruş cayma bedeli ödemeden çıkabilirsin."
+  ],
+  "cagriCumleleri": [
+    "Çağrı merkeziyle saatlerce ikna görüşmesi yapmadan, 6502 sayılı Tüketici Kanunu’nun verdiği hakla cezasız çıkış sürecini beş net adımda eksiksiz anlatıyorum.",
+    "Hız veya kopma sorunu yaşıyorsan farklı günlerde üç kez hız testi yapıp tarihli ekran görüntüsü kaydet ve operatörden aldığın arıza takip numaralarını tek klasörde topla.",
+    "Müşteri temsilcisi sana taahhüdün bitmedi, binlerce lira cayma bedeli çıkmadan iptal edemeyiz derse vereceğin net cevap şu: Hizmet ayıplı olduğu için e-Devlet üzerinden fesih hakkımı kullanıyorum, görüşmeyi kayıt altında tutun.",
+    "Hangi operatörde ne kadar ceza istediklerini aşağıya yaz, herkes görsün.",
+    "Fesih adımlarını ve 24 saat kuralını kaçırmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda şubeye bile gitmeden kredi sigortası iadesini nasıl alacağını adım adım anlattım, hemen incele."
+  ],
+  "cumleler": [
+    "İnternet veya telefon aboneliğini kapatırken önüne konulan yüksek cayma bedelini ödemek zorunda değilsin.",
+    "Çağrı merkeziyle saatlerce ikna görüşmesi yapmadan, 6502 sayılı Tüketici Kanunu’nun verdiği hakla cezasız çıkış sürecini beş net adımda eksiksiz anlatıyorum.",
+    "Çağrı merkeziyle saatlerce ikna görüşmesi yapmana gerek yok; fakat dördüncü adımdaki modem teslim tuzağını atlayanlara aylar sonra cihaz faturası kesiliyor.",
+    "Birinci adım, cezasız çıkış hakkı veren üç yasal gerekçeden hangisine girdiğini belirlemek.",
+    "Taahhüt sözleşmen 12 aydan uzunsa, operatörün altyapısının bulunmadığı bir adrese taşınıyorsan veya sözleşmede vaat edilen internet hızını alamadığın sürekli kopma ve hizmet ayıbı varsa kanunen tek kuruş cayma bedeli ödemeden çıkabilirsin.",
+    "İkinci adım, reddedilemez kanıt dosyanı hazırlamak.",
+    "Sözlü şikayetler geçersizdir.",
+    "Taşınıyorsan e-Devlet’ten Yerleşim Yeri Belgesi indir ve yeni adresinde altyapı olmadığına dair operatör sorgu ekranının görüntüsünü al.",
+    "Hız veya kopma sorunu yaşıyorsan farklı günlerde üç kez hız testi yapıp tarihli ekran görüntüsü kaydet ve operatörden aldığın arıza takip numaralarını tek klasörde topla.",
+    "Müşteri temsilcisi sana taahhüdün bitmedi, binlerce lira cayma bedeli çıkmadan iptal edemeyiz derse vereceğin net cevap şu: Hizmet ayıplı olduğu için e-Devlet üzerinden fesih hakkımı kullanıyorum, görüşmeyi kayıt altında tutun.",
+    "Şimdi çağrı merkezini tamamen aşan e-Devlet adımına geçiyoruz.",
+    "Üçüncü adım, müşteri hizmetlerini aramadan e-Devlet’ten resmi fesih başlatmak.",
+    "e-Devlet’e gir, arama çubuğuna Abonelik Fesih Başvurusu yaz ve BTK hizmetini aç.",
+    "Listeden internet veya GSM operatörünü seç, abonelik numaranın yanındaki Fesih Başvurusu Yap butonuna bas, gerekçeni seçip onayla.",
+    "Bu işlem resmi bildirim sayılır ve operatör 24 saat içinde ücretlendirmeyi durdurup iptal sürecini başlatmak zorundadır.",
+    "Senin internet veya telefon operatörün de iptal etmek istediğinde yüksek cayma bedeli çıkardı mı?",
+    "Hangi operatörde ne kadar ceza istediklerini aşağıya yaz, herkes görsün.",
+    "Dördüncü adım, modem iadesi tuzağını engellemek.",
+    "Kiralık modem veya TV kutusu varsa, fesih sonrası belirlenen süre içinde yetkili bayiye teslim et ve üzerinde cihaz seri numarası yazan ıslak imzalı teslim fişini mutlaka sakla; yoksa cihaz bedeli fatura edilir.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Fesih adımlarını ve 24 saat kuralını kaçırmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Peki resmi fesih yapmana rağmen son faturaya hala cayma bedeli yansıtılırsa onu nasıl sildireceksin?",
+    "Beşinci adım, son faturaya yine de cayma bedeli yansıtılırsa B planı.",
+    "Fatura PDF’ini, fesih kaydını ve kanıtlarını e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından yükle, faturadaki vergi numarasıyla operatörü seç ve haksız cayma bedelinin iptalini talep et; ücretsiz bu kararla ceza tamamen silinir.",
+    "Süreç takvimi nettir: e-Devlet fesih onayından itibaren 24 saat içinde ücretlendirme durur, cihaz iadesi tamamlandığında dosya sıfır cezayla kapanır.",
+    "İnternet operatörünün haksız cayma bedelini ödemekten kurtuldun; bankaların da kredi çekerken zorunluymuş gibi kestiği binlerce liralık hayat sigortası ücretini aynı netlikle geri alabilirsin.",
+    "Ekrandaki videoda şubeye bile gitmeden kredi sigortası iadesini nasıl alacağını adım adım anlattım, hemen incele."
+  ]
+}

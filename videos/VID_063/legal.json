@@ -1,0 +1,84 @@
+{
+  "status": {
+    "id": "VID_063",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 7,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_063:prosedür:anayasa-ve-meb-okul-öncesi-ve-ilköğretim-kurumları-yönetmeliği-ne-göre-devlet-ok",
+      "VID_063:prosedür:okul-adını-istenen-tutarı-ve-kanıtları-yükleyip-çocuğunun-ücretsiz-kaydının-yapı",
+      "VID_063:prosedür:kayıt-dönemi-bitiyorsa-ikametgah-belgenle-ilçe-milli-eğitim-müdürlüğü-öğrenci-iş"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_063:mutlak-vaat:tek-kuruş-ödemeden-kaydını-yaptırmanın-ve-bu-usulsüzlüğü-durdurmanın-beş-net-adı",
+      "type": "mutlak-vaat",
+      "text": "Tek kuruş ödemeden kaydını yaptırmanın ve bu usulsüzlüğü durdurmanın beş net adımını anlatıyorum.",
+      "sentence": "Tek kuruş ödemeden kaydını yaptırmanın ve bu usulsüzlüğü durdurmanın beş net adımını anlatıyorum.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_063:mutlak-vaat:birinci-adım-milli-eğitim-mevzuatındaki-kesin-yasağı-bilmek-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, Milli Eğitim mevzuatındaki kesin yasağı bilmek.",
+      "sentence": "Birinci adım, Milli Eğitim mevzuatındaki kesin yasağı bilmek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_063:mutlak-vaat:anayasa-ve-meb-okul-öncesi-ve-ilköğretim-kurumları-yönetmeliği-ne-göre-devlet-ok",
+      "type": "mutlak-vaat",
+      "text": "Anayasa ve MEB Okul Öncesi ve İlköğretim Kurumları Yönetmeliği’ne göre devlet okullarında kayıt tamamen ücretsizdir.",
+      "sentence": "Anayasa ve MEB Okul Öncesi ve İlköğretim Kurumları Yönetmeliği’ne göre devlet okullarında kayıt tamamen ücretsizdir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_063:prosedür:anayasa-ve-meb-okul-öncesi-ve-ilköğretim-kurumları-yönetmeliği-ne-göre-devlet-ok",
+      "type": "prosedür",
+      "text": "Anayasa ve MEB Okul Öncesi ve İlköğretim Kurumları Yönetmeliği’ne göre devlet okullarında kayıt tamamen ücretsizdir.",
+      "sentence": "Anayasa ve MEB Okul Öncesi ve İlköğretim Kurumları Yönetmeliği’ne göre devlet okullarında kayıt tamamen ücretsizdir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_063:mutlak-vaat:okul-yöneticisi-sana-bu-bağışı-yatırmazsan-çocuğunun-sınıf-kaydını-kesinleştirem",
+      "type": "mutlak-vaat",
+      "text": "Okul yöneticisi sana bu bağışı yatırmazsan çocuğunun sınıf kaydını kesinleştiremeyiz, diğer tüm veliler ödedi derse tartışmadan soracağın o tek soru şu: İstenen bu tutar için zorunlu kayıt ücretidir yazılı resmi makbuz kesebilir misiniz?",
+      "sentence": "Okul yöneticisi sana bu bağışı yatırmazsan çocuğunun sınıf kaydını kesinleştiremeyiz, diğer tüm veliler ödedi derse tartışmadan soracağın o tek soru şu: İstenen bu tutar için zorunlu kayıt ücretidir yazılı resmi makbuz kesebilir misiniz?",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_063:prosedür:okul-adını-istenen-tutarı-ve-kanıtları-yükleyip-çocuğunun-ücretsiz-kaydının-yapı",
+      "type": "prosedür",
+      "text": "Okul adını, istenen tutarı ve kanıtları yükleyip çocuğunun ücretsiz kaydının yapılmasını ve ilgililer hakkında inceleme başlatılmasını talep et.",
+      "sentence": "Okul adını, istenen tutarı ve kanıtları yükleyip çocuğunun ücretsiz kaydının yapılmasını ve ilgililer hakkında inceleme başlatılmasını talep et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_063:prosedür:kayıt-dönemi-bitiyorsa-ikametgah-belgenle-ilçe-milli-eğitim-müdürlüğü-öğrenci-iş",
+      "type": "prosedür",
+      "text": "Kayıt dönemi bitiyorsa ikametgah belgenle İlçe Milli Eğitim Müdürlüğü Öğrenci İşleri’ne gidip kaydın aynı gün ücretsiz tamamlanmasını sağla.",
+      "sentence": "Kayıt dönemi bitiyorsa ikametgah belgenle İlçe Milli Eğitim Müdürlüğü Öğrenci İşleri’ne gidip kaydın aynı gün ücretsiz tamamlanmasını sağla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

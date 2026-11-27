@@ -1,0 +1,134 @@
+{
+  "id": "VID_112",
+  "title": "IBAN Kiralama ve Hesap Kullandırma Suçu Nedir? Tuzağa Düşüldüyse Acil Savcılık Rehberi",
+  "anaKonu": "IBAN Kiralama ve Hesap Kullandırma Suçu Nedir? Tuzağa Düşüldüyse Acil Savcılık Rehberi",
+  "kategori": "Kira ve Konut",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Özellikle gençleri ve öğrencileri hedef alan IBAN kiralama veya hesaba gelen parayı komisyon karşılığı aktarma teklifleri, Türk Ceza Kanunu madde 158 kapsamında bilişim sistemleri aracılığıyla nitelikli dolandırıcılık suçuna ortaklık sayılır ve her bir mağdur için ayrı ayrı hapis cezası doğurur.",
+  "kurumlar": [
+    "Banka"
+  ],
+  "internetSiteleri": [],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "kırmızı çizgiyi net bilmek",
+      "cumleler": [
+        "Hiçbir tanıdığın, arkadaşın veya internetten iş teklifi yapan kişi adına kendi banka hesabına para kabul edip başka hesaba veya kripto cüzdanına gönderme; ben sadece hesabımı verdim, haberim yoktu savunması mahkemelerde tek başına beraat sağlamaz."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "bilmeden para aldıysan ilk saniyede hareket et",
+      "cumleler": [
+        "Hesabına tanımadığın bir kişiden para geldiğini ve aracı edildiğini fark ettiğin an o parayı kesinlikle üçüncü bir kişiye aktarma veya nakit çekip verme.",
+        "Sana kolay para teklif eden kişi sadece 10 dakikalığına hesabımdan para geçsin, hiçbir riski yok, kendi aramızda hallediyoruz derse vereceğin tek net cevap şu: Başkasının parası için hesabımı asla kullandırmıyorum.",
+        "Şimdi bilmeden para geldiyse parayı nasıl güvenli iade edeceğine geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "parayı geldiği hesaba açıklamalı iade et veya bankayı bilgilendir",
+      "cumleler": [
+        "Kendi bankanı arayıp hesabına bilgisi dışında şüpheli kaynaklı para geldiğini bildir, kayıt numarası al ve parayı sadece gönderen asıl kişiye iade edilmesi için bloke ettir.",
+        "Aşağıya yaz, gençler bu ağır ceza tuzağını görsün."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "derhal Cumhuriyet Başsavcılığı’na kendin ihbarda bulun",
+      "cumleler": [
+        "Mağdur şikayet etmeden önce sen bizzat savcılığa gidip elindeki tüm WhatsApp yazışmalarını, seni yönlendiren kişinin telefon numarasını ve dekontları sunarak suç duyurusunda bulun.",
+        "IBAN kiralama kırmızı çizgilerini unutmamak için ekrandaki güvenlik uyarı kartının ekran görüntüsünü alabilirsin.",
+        "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+        "Soruşturma başlamadan önce kendi rızanla savcılığa gidip delil sunman mahkemede neyi değiştirir?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "etkin pişmanlık ve şüpheden kurtulma",
+      "cumleler": [
+        "Savcılık soruşturması başlamadan kendi rızanla gidip gerçeği delilleriyle ihbar etmen, suç kastının olmadığını ispatlamanı ve ağır ceza riskinden korunmanı sağlayan en güçlü hukuki hamledir.",
+        "Süreç hayati önem taşır: Bilmeden hesabına şüpheli para geldiği ilk saat içinde parayı geldiği hesaba açıklamalı geri gönderip savcılığa kendi rızanla başvurduğunda ceza dosyasından kendini koruma şansın en yüksek seviyede olur.",
+        "IBAN kiralama tuzağının neden ağır ceza suçu olduğunu ve bilmeden içine düştüysen kendini savcılık ihbarıyla nasıl koruyacağını öğrendin; eğer dolandırıcılıkta parayı gönderen mağdur konumundaysan ilk 24 saatteki bloke hamlesi her şeyi belirler.",
+        "Ekrandaki videoda acil para kurtarma planını anlattım, mutlaka izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Banka dekontu"
+  ],
+  "onemliSureler": [
+    "konumunday",
+    "ilk 24 saat"
+  ],
+  "hesaplamalar": [
+    "Mahkemelerde 'arkadaşıma iyilik yaptım, hesabıma gelen paradan haberim yoktu' savunması tek başına beraat getirmiyor; dördüncü adımdaki hamle bu yüzden hayati önem taşır."
+  ],
+  "kritikUyarilar": [
+    "Özellikle gençleri ve öğrencileri hedef alan IBAN kiralama veya hesaba gelen parayı komisyon karşılığı aktarma teklifleri, Türk Ceza Kanunu madde 158 kapsamında bilişim sistemleri aracılığıyla nitelikli dolandırıcılık suçuna ortaklık sayılır ve her bir mağdur için ayrı ayrı hapis cezası doğurur.",
+    "Sana kolay para teklif eden kişi sadece 10 dakikalığına hesabımdan para geçsin, hiçbir riski yok, kendi aramızda hallediyoruz derse vereceğin tek net cevap şu: Başkasının parası için hesabımı asla kullandırmıyorum.",
+    "Aşağıya yaz, gençler bu ağır ceza tuzağını görsün.",
+    "IBAN kiralama kırmızı çizgilerini unutmamak için ekrandaki güvenlik uyarı kartının ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Savcılık soruşturması başlamadan kendi rızanla gidip gerçeği delilleriyle ihbar etmen, suç kastının olmadığını ispatlamanı ve ağır ceza riskinden korunmanı sağlayan en güçlü hukuki hamledir.",
+    "Süreç hayati önem taşır: Bilmeden hesabına şüpheli para geldiği ilk saat içinde parayı geldiği hesaba açıklamalı geri gönderip savcılığa kendi rızanla başvurduğunda ceza dosyasından kendini koruma şansın en yüksek seviyede olur.",
+    "IBAN kiralama tuzağının neden ağır ceza suçu olduğunu ve bilmeden içine düştüysen kendini savcılık ihbarıyla nasıl koruyacağını öğrendin; eğer dolandırıcılıkta parayı gönderen mağdur konumundaysan ilk 24 saatteki bloke hamlesi her şeyi belirler."
+  ],
+  "dogruUygulamalar": [
+    "Aşağıya yaz, gençler bu ağır ceza tuzağını görsün.",
+    "Mağdur şikayet etmeden önce sen bizzat savcılığa gidip elindeki tüm WhatsApp yazışmalarını, seni yönlendiren kişinin telefon numarasını ve dekontları sunarak suç duyurusunda bulun."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "IBAN kiralama kırmızı çizgilerini unutmamak için ekrandaki güvenlik uyarı kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: kırmızı çizgiyi net bilmek",
+    "Adım 2: bilmeden para aldıysan ilk saniyede hareket et",
+    "Adım 3: parayı geldiği hesaba açıklamalı iade et veya bankayı bilgilendir",
+    "Adım 4: derhal Cumhuriyet Başsavcılığı’na kendin ihbarda bulun",
+    "Adım 5: etkin pişmanlık ve şüpheden kurtulma"
+  ],
+  "mutlakIfadeler": [
+    "Hesabına tanımadığın bir kişiden para geldiğini ve aracı edildiğini fark ettiğin an o parayı kesinlikle üçüncü bir kişiye aktarma veya nakit çekip verme."
+  ],
+  "cagriCumleleri": [
+    "Kendini korumanın ve bu tuzağa bilmeden düştüysen yapman gereken beş kritik adımı anlatıyorum.",
+    "Sana kolay para teklif eden kişi sadece 10 dakikalığına hesabımdan para geçsin, hiçbir riski yok, kendi aramızda hallediyoruz derse vereceğin tek net cevap şu: Başkasının parası için hesabımı asla kullandırmıyorum.",
+    "Aşağıya yaz, gençler bu ağır ceza tuzağını görsün.",
+    "IBAN kiralama kırmızı çizgilerini unutmamak için ekrandaki güvenlik uyarı kartının ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Ekrandaki videoda acil para kurtarma planını anlattım, mutlaka izle."
+  ],
+  "cumleler": [
+    "Özellikle gençleri ve öğrencileri hedef alan IBAN kiralama veya hesaba gelen parayı komisyon karşılığı aktarma teklifleri, Türk Ceza Kanunu madde 158 kapsamında bilişim sistemleri aracılığıyla nitelikli dolandırıcılık suçuna ortaklık sayılır ve her bir mağdur için ayrı ayrı hapis cezası doğurur.",
+    "Kendini korumanın ve bu tuzağa bilmeden düştüysen yapman gereken beş kritik adımı anlatıyorum.",
+    "Mahkemelerde 'arkadaşıma iyilik yaptım, hesabıma gelen paradan haberim yoktu' savunması tek başına beraat getirmiyor; dördüncü adımdaki hamle bu yüzden hayati önem taşır.",
+    "Birinci adım, kırmızı çizgiyi net bilmek.",
+    "Hiçbir tanıdığın, arkadaşın veya internetten iş teklifi yapan kişi adına kendi banka hesabına para kabul edip başka hesaba veya kripto cüzdanına gönderme; ben sadece hesabımı verdim, haberim yoktu savunması mahkemelerde tek başına beraat sağlamaz.",
+    "İkinci adım, bilmeden para aldıysan ilk saniyede hareket et.",
+    "Hesabına tanımadığın bir kişiden para geldiğini ve aracı edildiğini fark ettiğin an o parayı kesinlikle üçüncü bir kişiye aktarma veya nakit çekip verme.",
+    "Sana kolay para teklif eden kişi sadece 10 dakikalığına hesabımdan para geçsin, hiçbir riski yok, kendi aramızda hallediyoruz derse vereceğin tek net cevap şu: Başkasının parası için hesabımı asla kullandırmıyorum.",
+    "Şimdi bilmeden para geldiyse parayı nasıl güvenli iade edeceğine geçiyoruz.",
+    "Üçüncü adım, parayı geldiği hesaba açıklamalı iade et veya bankayı bilgilendir.",
+    "Kendi bankanı arayıp hesabına bilgisi dışında şüpheli kaynaklı para geldiğini bildir, kayıt numarası al ve parayı sadece gönderen asıl kişiye iade edilmesi için bloke ettir.",
+    "Senin veya bir yakınının karşısına sosyal medyada yüksek komisyonlu IBAN kiralama veya evden para transferi ilanı çıktı mı?",
+    "Aşağıya yaz, gençler bu ağır ceza tuzağını görsün.",
+    "Dördüncü adım, derhal Cumhuriyet Başsavcılığı’na kendin ihbarda bulun.",
+    "Mağdur şikayet etmeden önce sen bizzat savcılığa gidip elindeki tüm WhatsApp yazışmalarını, seni yönlendiren kişinin telefon numarasını ve dekontları sunarak suç duyurusunda bulun.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "IBAN kiralama kırmızı çizgilerini unutmamak için ekrandaki güvenlik uyarı kartının ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Soruşturma başlamadan önce kendi rızanla savcılığa gidip delil sunman mahkemede neyi değiştirir?",
+    "Beşinci adım, etkin pişmanlık ve şüpheden kurtulma.",
+    "Savcılık soruşturması başlamadan kendi rızanla gidip gerçeği delilleriyle ihbar etmen, suç kastının olmadığını ispatlamanı ve ağır ceza riskinden korunmanı sağlayan en güçlü hukuki hamledir.",
+    "Süreç hayati önem taşır: Bilmeden hesabına şüpheli para geldiği ilk saat içinde parayı geldiği hesaba açıklamalı geri gönderip savcılığa kendi rızanla başvurduğunda ceza dosyasından kendini koruma şansın en yüksek seviyede olur.",
+    "IBAN kiralama tuzağının neden ağır ceza suçu olduğunu ve bilmeden içine düştüysen kendini savcılık ihbarıyla nasıl koruyacağını öğrendin; eğer dolandırıcılıkta parayı gönderen mağdur konumundaysan ilk 24 saatteki bloke hamlesi her şeyi belirler.",
+    "Ekrandaki videoda acil para kurtarma planını anlattım, mutlaka izle."
+  ]
+}

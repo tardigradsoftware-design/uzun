@@ -3,7 +3,7 @@
  * Every script is kept VERBATIM (narration must not be altered).
  */
 import ExcelJS from 'exceljs';
-import { existsSync, writeFileSync } from 'node:fs';
+import { existsSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from '../lib/paths';
 
@@ -30,7 +30,7 @@ async function readSheet(file: string): Promise<Array<Record<string, string>>> {
 }
 
 export async function importDataset() {
-  const src = join(ROOT, 'data', 'source');
+  const src = join(ROOT, 'input'); // original Excel files — read-only, never written
   const long = await readSheet(join(src, 'uzun_tts.xlsx'));
   const metaFile = join(src, 'toplu_seneryolar.xlsx');
   const meta = existsSync(metaFile) ? await readSheet(metaFile) : [];
@@ -44,11 +44,12 @@ export async function importDataset() {
       longTags: m['uzun video etiketler'] || undefined, shortTags: m['shorts etiketler'] || undefined,
       longHashtags: m['uzun video hastaglar'] || undefined, shortHashtags: m['shorts hastaglar'] || undefined,
       endScreenId: m['end_screen_id'] || undefined,
-      audio: { long: `uzun sesler/${id}_uzun.mp3`, short: `kisa sesler/${id}_kisa.mp3` },
+      audio: { long: `input/voiceovers/${id}_uzun.mp3`, short: `input/voiceovers/${id}_kisa.mp3` },
     };
   });
-  writeFileSync(join(ROOT, 'data', 'scripts.json'), JSON.stringify(records, null, 2));
+  mkdirSync(join(ROOT, 'storyboards'), { recursive: true });
+  writeFileSync(join(ROOT, 'storyboards', 'scripts.json'), JSON.stringify(records, null, 2));
   return records;
 }
 
-if (require.main === module) importDataset().then((r) => console.log(`${r.length} scripts → data/scripts.json`));
+if (require.main === module) importDataset().then((r) => console.log(`${r.length} scripts → storyboards/scripts.json`));

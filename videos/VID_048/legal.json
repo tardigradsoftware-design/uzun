@@ -1,0 +1,56 @@
+{
+  "status": {
+    "id": "VID_048",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_048:kanun:türk-borçlar-kanunu-na-göre-aracını-ve-anahtarını-teslim-ettiğin-an-saklama-sözl",
+      "VID_048:süre:2-ila-4-ay-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_048:mutlak-vaat:birinci-adım-aracı-kesinlikle-yerinden-oynatmadan-delil-toplamak-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, aracı kesinlikle yerinden oynatmadan delil toplamak.",
+      "sentence": "Birinci adım, aracı kesinlikle yerinden oynatmadan delil toplamak.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_048:mutlak-vaat:giriş-fişini-vale-biletini-veya-ödeme-slipini-sakla-aracın-hasarlı-yerini-plakas",
+      "type": "mutlak-vaat",
+      "text": "Giriş fişini, vale biletini veya ödeme slipini sakla; aracın hasarlı yerini, plakasını ve işletmenin tabelasını aynı kesintisiz videoda çek.",
+      "sentence": "Giriş fişini, vale biletini veya ödeme slipini sakla; aracın hasarlı yerini, plakasını ve işletmenin tabelasını aynı kesintisiz videoda çek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_048:kanun:türk-borçlar-kanunu-na-göre-aracını-ve-anahtarını-teslim-ettiğin-an-saklama-sözl",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu’na göre aracını ve anahtarını teslim ettiğin an Saklama Sözleşmesi kurulur",
+      "sentence": "Türk Borçlar Kanunu’na göre aracını ve anahtarını teslim ettiğin an Saklama Sözleşmesi kurulur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_048:süre:2-ila-4-ay-içinde",
+      "type": "süre",
+      "text": "2 ila 4 ay içinde",
+      "sentence": "Süreç takvimi şöyledir: Olay yeri polis tutanağı ve yetkili servis faturasıyla yapılan TÜBİS veya arabuluculuk başvurusu ortalama 2 ila 4 ay içinde hem tamir masrafını hem değer kaybını tahsil ettirir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

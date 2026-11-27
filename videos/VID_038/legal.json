@@ -1,0 +1,106 @@
+{
+  "status": {
+    "id": "VID_038",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 9,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_038:mutlak-vaat:kanunun-satıcıya-yüklediği-kesin-teslim-sorumluluğunu-kullanarak-paranı-kuruşu-k",
+      "VID_038:kanun:6502-sayılı-kanuna",
+      "VID_038:prosedür:satıcı-sana-kargo-tutanağı-tutturmamışsın-ürün-kırık-geldiyse-kargo-şirketiyle-k",
+      "VID_038:prosedür:6502-sayılı-kanuna-göre-mal-sana-hasarsız-teslim-edilene-kadar-taşıma-sırasındak",
+      "VID_038:prosedür:beşinci-adım-ücretsiz-karar-ve-kesin-tahsilat-",
+      "VID_038:süre:2-ila-4-ay-içinde",
+      "VID_038:süre:videoda-14-gün-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_038:mutlak-vaat:kanunun-satıcıya-yüklediği-kesin-teslim-sorumluluğunu-kullanarak-paranı-kuruşu-k",
+      "type": "mutlak-vaat",
+      "text": "Kanunun satıcıya yüklediği kesin teslim sorumluluğunu kullanarak paranı kuruşu kuruşuna geri almanın beş net adımını anlatıyorum.",
+      "sentence": "Kanunun satıcıya yüklediği kesin teslim sorumluluğunu kullanarak paranı kuruşu kuruşuna geri almanın beş net adımını anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_038:mutlak-vaat:ikinci-adım-kurye-gittikten-sonra-açıyorsan-kesintisiz-video-çek-",
+      "type": "mutlak-vaat",
+      "text": "İkinci adım, kurye gittikten sonra açıyorsan kesintisiz video çek.",
+      "sentence": "İkinci adım, kurye gittikten sonra açıyorsan kesintisiz video çek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_038:kanun:6502-sayılı-kanuna",
+      "type": "kanun",
+      "text": "6502 sayılı kanuna",
+      "sentence": "Satıcı sana kargo tutanağı tutturmamışsın, ürün kırık geldiyse kargo şirketiyle kendin uğraş derse vereceğin net cevap şu: 6502 sayılı kanuna göre ürün sağlam teslim edilene kadar tüm sorumluluk satıcıya aittir, açılış videomla resmi iade talebimi açıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_038:prosedür:satıcı-sana-kargo-tutanağı-tutturmamışsın-ürün-kırık-geldiyse-kargo-şirketiyle-k",
+      "type": "prosedür",
+      "text": "Satıcı sana kargo tutanağı tutturmamışsın, ürün kırık geldiyse kargo şirketiyle kendin uğraş derse vereceğin net cevap şu: 6502 sayılı kanuna göre ürün sağlam teslim edilene kadar tüm sorumluluk satıcıya aittir, açılış videomla resmi iade talebimi açıyorum.",
+      "sentence": "Satıcı sana kargo tutanağı tutturmamışsın, ürün kırık geldiyse kargo şirketiyle kendin uğraş derse vereceğin net cevap şu: 6502 sayılı kanuna göre ürün sağlam teslim edilene kadar tüm sorumluluk satıcıya aittir, açılış videomla resmi iade talebimi açıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_038:prosedür:6502-sayılı-kanuna-göre-mal-sana-hasarsız-teslim-edilene-kadar-taşıma-sırasındak",
+      "type": "prosedür",
+      "text": "6502 sayılı kanuna göre mal sana hasarsız teslim edilene kadar taşıma sırasındaki tüm kayıp ve hasardan satıcı sorumludur.",
+      "sentence": "6502 sayılı kanuna göre mal sana hasarsız teslim edilene kadar taşıma sırasındaki tüm kayıp ve hasardan satıcı sorumludur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_038:mutlak-vaat:beşinci-adım-ücretsiz-karar-ve-kesin-tahsilat-",
+      "type": "mutlak-vaat",
+      "text": "Beşinci adım, ücretsiz karar ve kesin tahsilat.",
+      "sentence": "Beşinci adım, ücretsiz karar ve kesin tahsilat.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_038:prosedür:beşinci-adım-ücretsiz-karar-ve-kesin-tahsilat-",
+      "type": "prosedür",
+      "text": "Beşinci adım, ücretsiz karar ve kesin tahsilat.",
+      "sentence": "Beşinci adım, ücretsiz karar ve kesin tahsilat.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_038:süre:2-ila-4-ay-içinde",
+      "type": "süre",
+      "text": "2 ila 4 ay içinde",
+      "sentence": "Süreç takvimi nettir: Açılış videosuyla e-Devlet TÜBİS’e başvurduğunda ortalama 2 ila 4 ay içinde kargo şirketiyle hiç uğraşmadan satıcıdan tam para iadesi veya yenisiyle değişim kararı çıkar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_038:süre:videoda-14-gün-",
+      "type": "süre",
+      "text": "videoda 14 gün",
+      "sentence": "Ekrandaki videoda 14 gün cayma hakkını nasıl kullanacağını gösteriyorum, oradan devam et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

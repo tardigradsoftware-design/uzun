@@ -1,0 +1,176 @@
+{
+  "status": {
+    "id": "VID_179",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 16,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_179:prosedür:çocukla-kişisel-ilişki-hakkını-ücretsiz-ve-çocuğu-yıpratmadan-kullanmanın-beş-ne",
+      "VID_179:prosedür:birinci-adım-adli-destek-ve-mağdur-hizmetleri-müdürlüğü-ne-yani-adm-ye-ücretsiz-",
+      "VID_179:prosedür:eski-eşin-sana-mahkeme-gününde-de-olsa-çocuğu-göstermiyorum-gücün-yetiyorsa-icra",
+      "VID_179:prosedür:çocuk-tesliminde-pahalı-ve-yıpratıcı-icra-memuru-döneminin-kalkıp-tamamen-ücrets",
+      "VID_179:süre:3-ay-içinde",
+      "VID_179:süre:hakkında-3-gün",
+      "VID_179:süre:den-10-gün",
+      "VID_179:süre:3-10-gün-",
+      "VID_179:prosedür:ücretsiz-adm-başvurusu-ve-3-10-gün-disiplin-hapsi-kuralını-unutmamak-için-ekrand",
+      "VID_179:süre:getirmezse-3-ay-içinde",
+      "VID_179:süre:3-ila-10-gün-",
+      "VID_179:prosedür:süreç-takvimi-etkilidir-adm-üzerinden-yapılan-ücretsiz-teslimlerde-eski-eş-çocuğ",
+      "VID_179:süre:ödenmiyorsa-3-ay",
+      "VID_179:prosedür:çocuğunu-görmeni-engelleyen-eski-eşe-karşı-artık-icra-harcı-ödemeden-ücretsiz-ad"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_179:prosedür:çocukla-kişisel-ilişki-hakkını-ücretsiz-ve-çocuğu-yıpratmadan-kullanmanın-beş-ne",
+      "type": "prosedür",
+      "text": "Çocukla kişisel ilişki hakkını ücretsiz ve çocuğu yıpratmadan kullanmanın beş net adımını anlatıyorum.",
+      "sentence": "Çocukla kişisel ilişki hakkını ücretsiz ve çocuğu yıpratmadan kullanmanın beş net adımını anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:mutlak-vaat:eski-pahalı-ve-yıpratıcı-icra-memuru-dönemi-tamamen-bitti-artık-devletin-çocuk-d",
+      "type": "mutlak-vaat",
+      "text": "Eski pahalı ve yıpratıcı icra memuru dönemi tamamen bitti; artık devletin çocuk dostu merkezlerinde tek kuruş ödemeden uzman psikolog eşliğinde hakkını kullanabilirsin.",
+      "sentence": "Eski pahalı ve yıpratıcı icra memuru dönemi tamamen bitti; artık devletin çocuk dostu merkezlerinde tek kuruş ödemeden uzman psikolog eşliğinde hakkını kullanabilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:prosedür:birinci-adım-adli-destek-ve-mağdur-hizmetleri-müdürlüğü-ne-yani-adm-ye-ücretsiz-",
+      "type": "prosedür",
+      "text": "Birinci adım, Adli Destek ve Mağdur Hizmetleri Müdürlüğü’ne yani ADM’ye ücretsiz başvur.",
+      "sentence": "Birinci adım, Adli Destek ve Mağdur Hizmetleri Müdürlüğü’ne yani ADM’ye ücretsiz başvur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:prosedür:eski-eşin-sana-mahkeme-gününde-de-olsa-çocuğu-göstermiyorum-gücün-yetiyorsa-icra",
+      "type": "prosedür",
+      "text": "Eski eşin sana mahkeme gününde de olsa çocuğu göstermiyorum, gücün yetiyorsa icra memuru getirip al derse vereceğin net cevap şu: Artık icra harcı ödemeden Adli Destek ve Mağdur Hizmetleri Müdürlüğü’ne ücretsiz başvuruyorum, karar ihlalinde doğrudan disiplin hapsi doğar.",
+      "sentence": "Eski eşin sana mahkeme gününde de olsa çocuğu göstermiyorum, gücün yetiyorsa icra memuru getirip al derse vereceğin net cevap şu: Artık icra harcı ödemeden Adli Destek ve Mağdur Hizmetleri Müdürlüğü’ne ücretsiz başvuruyorum, karar ihlalinde doğrudan disiplin hapsi doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:mutlak-vaat:çocuk-tesliminde-pahalı-ve-yıpratıcı-icra-memuru-döneminin-kalkıp-tamamen-ücrets",
+      "type": "mutlak-vaat",
+      "text": "Çocuk tesliminde pahalı ve yıpratıcı icra memuru döneminin kalkıp tamamen ücretsiz ADM sistemine geçildiğini daha önce biliyor muydun?",
+      "sentence": "Çocuk tesliminde pahalı ve yıpratıcı icra memuru döneminin kalkıp tamamen ücretsiz ADM sistemine geçildiğini daha önce biliyor muydun?",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:prosedür:çocuk-tesliminde-pahalı-ve-yıpratıcı-icra-memuru-döneminin-kalkıp-tamamen-ücrets",
+      "type": "prosedür",
+      "text": "Çocuk tesliminde pahalı ve yıpratıcı icra memuru döneminin kalkıp tamamen ücretsiz ADM sistemine geçildiğini daha önce biliyor muydun?",
+      "sentence": "Çocuk tesliminde pahalı ve yıpratıcı icra memuru döneminin kalkıp tamamen ücretsiz ADM sistemine geçildiğini daha önce biliyor muydun?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:süre:3-ay-içinde",
+      "type": "süre",
+      "text": "3 ay içinde",
+      "sentence": "Dördüncü adım, 3 ay içinde disiplin hapsi şikayeti.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:süre:hakkında-3-gün",
+      "type": "süre",
+      "text": "hakkında 3 gün",
+      "sentence": "Düzenlenen tutanakla Aile Mahkemesi’ne şikayette bulunduğunda, mahkeme kararını ihlal eden ebeveyn hakkında 3 günden 10 güne kadar disiplin hapsi cezası verilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:süre:den-10-gün",
+      "type": "süre",
+      "text": "den 10 gün",
+      "sentence": "Düzenlenen tutanakla Aile Mahkemesi’ne şikayette bulunduğunda, mahkeme kararını ihlal eden ebeveyn hakkında 3 günden 10 güne kadar disiplin hapsi cezası verilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:süre:3-10-gün-",
+      "type": "süre",
+      "text": "3-10 gün",
+      "sentence": "Ücretsiz ADM başvurusu ve 3-10 gün disiplin hapsi kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:prosedür:ücretsiz-adm-başvurusu-ve-3-10-gün-disiplin-hapsi-kuralını-unutmamak-için-ekrand",
+      "type": "prosedür",
+      "text": "Ücretsiz ADM başvurusu ve 3-10 gün disiplin hapsi kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "sentence": "Ücretsiz ADM başvurusu ve 3-10 gün disiplin hapsi kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:süre:getirmezse-3-ay-içinde",
+      "type": "süre",
+      "text": "getirmezse 3 ay içinde",
+      "sentence": "Süreç takvimi etkilidir: ADM üzerinden yapılan ücretsiz teslimlerde eski eş çocuğu getirmezse 3 ay içinde şikayetle 3 ila 10 gün disiplin hapsi çıkar ve tekrarında velayet değiştirme davası açılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:süre:3-ila-10-gün-",
+      "type": "süre",
+      "text": "3 ila 10 gün",
+      "sentence": "Süreç takvimi etkilidir: ADM üzerinden yapılan ücretsiz teslimlerde eski eş çocuğu getirmezse 3 ay içinde şikayetle 3 ila 10 gün disiplin hapsi çıkar ve tekrarında velayet değiştirme davası açılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:prosedür:süreç-takvimi-etkilidir-adm-üzerinden-yapılan-ücretsiz-teslimlerde-eski-eş-çocuğ",
+      "type": "prosedür",
+      "text": "Süreç takvimi etkilidir: ADM üzerinden yapılan ücretsiz teslimlerde eski eş çocuğu getirmezse 3 ay içinde şikayetle 3 ila 10 gün disiplin hapsi çıkar ve tekrarında velayet değiştirme davası açılır.",
+      "sentence": "Süreç takvimi etkilidir: ADM üzerinden yapılan ücretsiz teslimlerde eski eş çocuğu getirmezse 3 ay içinde şikayetle 3 ila 10 gün disiplin hapsi çıkar ve tekrarında velayet değiştirme davası açılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:süre:ödenmiyorsa-3-ay",
+      "type": "süre",
+      "text": "ödenmiyorsa 3 ay",
+      "sentence": "Çocuğunu görmeni engelleyen eski eşe karşı artık icra harcı ödemeden ücretsiz ADM ve disiplin hapsi yolunu öğrendin; eğer boşanma sonrası hükmedilen iştirak nafakası da aylardır ödenmiyorsa 3 aya kadar tazyik hapsi ve emekli maaşı haczi hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_179:prosedür:çocuğunu-görmeni-engelleyen-eski-eşe-karşı-artık-icra-harcı-ödemeden-ücretsiz-ad",
+      "type": "prosedür",
+      "text": "Çocuğunu görmeni engelleyen eski eşe karşı artık icra harcı ödemeden ücretsiz ADM ve disiplin hapsi yolunu öğrendin; eğer boşanma sonrası hükmedilen iştirak nafakası da aylardır ödenmiyorsa 3 aya kadar tazyik hapsi ve emekli maaşı haczi hakkın vardır.",
+      "sentence": "Çocuğunu görmeni engelleyen eski eşe karşı artık icra harcı ödemeden ücretsiz ADM ve disiplin hapsi yolunu öğrendin; eğer boşanma sonrası hükmedilen iştirak nafakası da aylardır ödenmiyorsa 3 aya kadar tazyik hapsi ve emekli maaşı haczi hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

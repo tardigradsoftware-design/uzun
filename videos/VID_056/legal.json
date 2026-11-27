@@ -1,0 +1,77 @@
+{
+  "status": {
+    "id": "VID_056",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 6,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_056:süre:kritik-6-ay",
+      "VID_056:süre:6-ay",
+      "VID_056:süre:itibaren-6-ay-içinde",
+      "VID_056:süre:6-ay-",
+      "VID_056:süre:6-ay-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_056:mutlak-vaat:ikinci-adım-profil-linkini-ve-kesintisiz-ekran-videosunu-kaydetmek-",
+      "type": "mutlak-vaat",
+      "text": "İkinci adım, profil linkini ve kesintisiz ekran videosunu kaydetmek.",
+      "sentence": "İkinci adım, profil linkini ve kesintisiz ekran videosunu kaydetmek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_056:süre:kritik-6-ay",
+      "type": "süre",
+      "text": "kritik 6 ay",
+      "sentence": "Şimdi davayı yakabilecek en kritik 6 aylık süreye geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_056:süre:6-ay",
+      "type": "süre",
+      "text": "6 ay",
+      "sentence": "Üçüncü adım, 6 aylık hak düşürücü süreyi sakın kaçırmamak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_056:süre:itibaren-6-ay-içinde",
+      "type": "süre",
+      "text": "itibaren 6 ay içinde",
+      "sentence": "Türk Ceza Kanunu’na göre hakaret şikayete bağlıdır; paylaşımı ve faili öğrendiğin günden itibaren 6 ay içinde Cumhuriyet Başsavcılığı’na suç duyurusu yapmazsan şikayet hakkın tamamen düşer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_056:süre:6-ay-",
+      "type": "süre",
+      "text": "6 ay",
+      "sentence": "6 ay süresi ve e-Tespit adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_056:süre:6-ay-içinde",
+      "type": "süre",
+      "text": "6 ay içinde",
+      "sentence": "Süreç takvimi nettir: 6 ay içinde yapılan savcılık şikayeti sonrası fail tespit edildiğinde uzlaşma masasında veya hukuk davasında manevi tazminat hakkın doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

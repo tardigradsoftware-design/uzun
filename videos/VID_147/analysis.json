@@ -1,0 +1,152 @@
+{
+  "id": "VID_147",
+  "title": "Google Arama Sonuçlarından İsim, Haber ve Fotoğraf Nasıl Silinir? KVKK Unutulma Hakkı Rehberi",
+  "anaKonu": "Google Arama Sonuçlarından İsim, Haber ve Fotoğraf Nasıl Silinir? KVKK Unutulma Hakkı Rehberi",
+  "kategori": "Kişisel Veri ve Güvenlik",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Adını ve soyadını Google’da arattığında iş başvurularını veya özel hayatını zedeleyen eski haberler, beraatle sonuçlanmış eski yargılama kayıtları ya da izinsiz yayınlanmış fotoğraf ve adres bilgilerin çıkıyorsa bunları arama sonuçlarından kaldırabilirsin.",
+  "kurumlar": [
+    "e-Devlet",
+    "KVKK",
+    "Noter"
+  ],
+  "internetSiteleri": [
+    "kvkk.gov.tr",
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "önce ilgili web sitesine yazılı başvuru yap",
+      "cumleler": [
+        "Kişisel Verileri Koruma Kurulu’nun Unutulma Hakkı kararına göre arama motoruna gitmeden önce içeriğin yayınlandığı haber sitesinin veya platformun künyesindeki iletişim e-postasına KVKK madde 11 gereği içeriğin silinmesi ya da adının haberden anonimleştirilmesi talebi gönder ve ekran görüntüsünü al."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "Google Kişisel Bilgileri Kaldırma Formu’nu doldur",
+      "cumleler": [
+        "Tarayıcıdan Google Yardım Kişisel Bilgileri Kaldırma ve Türkiye Yasal Kaldırma İsteği formuna gir.",
+        "Kaldırılmasını istediğin tam URL bağlantısını, adının geçtiği arama kelimesini ve güncelliğini yitirme ya da beraat gerekçeni belgelerinle yükle.",
+        "Haber sitesi yöneticisi sana o haber yıllar önce yayınlandı, arşivimizden silemeyiz veya kaldırmak için yüksek ilan ücreti ödemen gerekir derse vereceğin net cevap şu: KVKK Unutulma Hakkı gereği beraat ettiğim veya güncelliğini yitiren içeriği 30 gün içinde kaldırmazsanız KVKK ve Sulh Ceza’ya başvuruyorum.",
+        "Şimdi dilekçede vurgulayacağın KVKK kriterlerine geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "KVKK kriterlerini dilekçende vurgula",
+      "cumleler": [
+        "İçeriğin üzerinden uzun zaman geçtiğini, artık kamu yararı taşımadığını, özel hayatını ve iş itibarını ağır şekilde zedelediğini açıkça belirt; beraat kararın varsa mutlaka PDF ekle.",
+        "Sen kendi adını Google’da arattığında karşına çıkmamasını istediğin eski bir haber, fotoğraf veya kayıtla karşılaştın mı?",
+        "Aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "30 gün içinde reddedilirse KVKK’ya şikayet et",
+      "cumleler": [
+        "Arama motoru veya site 30 gün içinde kaldırmazsa sikayet.kvkk.gov.tr adresine e-Devlet’le girip başvuru kayıtlarınla Unutulma Hakkı şikayeti oluştur.",
+        "Unutulma Hakkı 3 aşamalı kaldırma sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+        "İçerik iftira veya özel hayat ihlali taşıyorsa 30 günü beklemeden 24 saat içinde nasıl erişim engeli alacaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "acil kişilik hakkı saldırısında Sulh Ceza Hakimliği",
+      "cumleler": [
+        "İftira, sahte haber veya özel hayat ihlali varsa beklemeksizin nöbetçi Sulh Ceza Hakimliği’ne başvurup 24 saat içinde erişim engeli ve içerik kaldırma kararı aldır.",
+        "Süreç takvimi nettir: Site başvurusunun ardından Google kaldırma formu birkaç haftada sonuçlanır; acil iftira ve kişilik hakkı ihlallerinde ise Sulh Ceza Hakimliği 24 saat içinde erişim engeli verir.",
+        "KVKK Unutulma Hakkı ile Google arama sonuçlarından adını, eski haberleri ve beraat ettiğin kayıtları sildirmeyi öğrendin; eğer internette güncelliğini yitirmiş eski bir haber değil de aktif hakaret, iftira veya şantaj saldırısı varsa önce noter e-Tespit ile delil dondurman gerekir.",
+        "Ekrandaki videoda kesin delil ve erişim engeli yolunu anlattım, hemen izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Dilekçe",
+    "Karar"
+  ],
+  "onemliSureler": [
+    "içeriği 30 gün içinde",
+    "30 gün içinde",
+    "site 30 gün içinde",
+    "taşıyorsa 30 gün",
+    "beklemeden 24 saat içinde",
+    "başvurup 24 saat içinde",
+    "birkaç hafta",
+    "Hakimliği 24 saat içinde"
+  ],
+  "hesaplamalar": [
+    "Haber sitesi yöneticisi sana o haber yıllar önce yayınlandı, arşivimizden silemeyiz veya kaldırmak için yüksek ilan ücreti ödemen gerekir derse vereceğin net cevap şu: KVKK Unutulma Hakkı gereği beraat ettiğim veya güncelliğini yitiren içeriği 30 gün içinde kaldırmazsanız KVKK ve Sulh Ceza’ya başvuruyorum."
+  ],
+  "kritikUyarilar": [
+    "Haber sitesi yöneticisi sana o haber yıllar önce yayınlandı, arşivimizden silemeyiz veya kaldırmak için yüksek ilan ücreti ödemen gerekir derse vereceğin net cevap şu: KVKK Unutulma Hakkı gereği beraat ettiğim veya güncelliğini yitiren içeriği 30 gün içinde kaldırmazsanız KVKK ve Sulh Ceza’ya başvuruyorum.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Beşinci adım, acil kişilik hakkı saldırısında Sulh Ceza Hakimliği.",
+    "İftira, sahte haber veya özel hayat ihlali varsa beklemeksizin nöbetçi Sulh Ceza Hakimliği’ne başvurup 24 saat içinde erişim engeli ve içerik kaldırma kararı aldır.",
+    "Süreç takvimi nettir: Site başvurusunun ardından Google kaldırma formu birkaç haftada sonuçlanır; acil iftira ve kişilik hakkı ihlallerinde ise Sulh Ceza Hakimliği 24 saat içinde erişim engeli verir."
+  ],
+  "dogruUygulamalar": [
+    "Birinci adım, önce ilgili web sitesine yazılı başvuru yap.",
+    "Kişisel Verileri Koruma Kurulu’nun Unutulma Hakkı kararına göre arama motoruna gitmeden önce içeriğin yayınlandığı haber sitesinin veya platformun künyesindeki iletişim e-postasına KVKK madde 11 gereği içeriğin silinmesi ya da adının haberden anonimleştirilmesi talebi gönder ve ekran görüntüsünü al.",
+    "Tarayıcıdan Google Yardım Kişisel Bilgileri Kaldırma ve Türkiye Yasal Kaldırma İsteği formuna gir.",
+    "Kaldırılmasını istediğin tam URL bağlantısını, adının geçtiği arama kelimesini ve güncelliğini yitirme ya da beraat gerekçeni belgelerinle yükle.",
+    "İçeriğin üzerinden uzun zaman geçtiğini, artık kamu yararı taşımadığını, özel hayatını ve iş itibarını ağır şekilde zedelediğini açıkça belirt; beraat kararın varsa mutlaka PDF ekle.",
+    "Aşağıya yaz."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Unutulma Hakkı 3 aşamalı kaldırma sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Süreç takvimi nettir: Site başvurusunun ardından Google kaldırma formu birkaç haftada sonuçlanır; acil iftira ve kişilik hakkı ihlallerinde ise Sulh Ceza Hakimliği 24 saat içinde erişim engeli verir."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: önce ilgili web sitesine yazılı başvuru yap",
+    "Adım 2: Google Kişisel Bilgileri Kaldırma Formu’nu doldur",
+    "Adım 3: KVKK kriterlerini dilekçende vurgula",
+    "Adım 4: 30 gün içinde reddedilirse KVKK’ya şikayet et",
+    "Adım 5: acil kişilik hakkı saldırısında Sulh Ceza Hakimliği"
+  ],
+  "mutlakIfadeler": [
+    "Ekrandaki videoda kesin delil ve erişim engeli yolunu anlattım, hemen izle."
+  ],
+  "cagriCumleleri": [
+    "KVKK Unutulma Hakkı çerçevesindeki beş net adımı anlatıyorum.",
+    "Kişisel Verileri Koruma Kurulu’nun Unutulma Hakkı kararına göre arama motoruna gitmeden önce içeriğin yayınlandığı haber sitesinin veya platformun künyesindeki iletişim e-postasına KVKK madde 11 gereği içeriğin silinmesi ya da adının haberden anonimleştirilmesi talebi gönder ve ekran görüntüsünü al.",
+    "Haber sitesi yöneticisi sana o haber yıllar önce yayınlandı, arşivimizden silemeyiz veya kaldırmak için yüksek ilan ücreti ödemen gerekir derse vereceğin net cevap şu: KVKK Unutulma Hakkı gereği beraat ettiğim veya güncelliğini yitiren içeriği 30 gün içinde kaldırmazsanız KVKK ve Sulh Ceza’ya başvuruyorum.",
+    "Aşağıya yaz.",
+    "Unutulma Hakkı 3 aşamalı kaldırma sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Ekrandaki videoda kesin delil ve erişim engeli yolunu anlattım, hemen izle."
+  ],
+  "cumleler": [
+    "Adını ve soyadını Google’da arattığında iş başvurularını veya özel hayatını zedeleyen eski haberler, beraatle sonuçlanmış eski yargılama kayıtları ya da izinsiz yayınlanmış fotoğraf ve adres bilgilerin çıkıyorsa bunları arama sonuçlarından kaldırabilirsin.",
+    "KVKK Unutulma Hakkı çerçevesindeki beş net adımı anlatıyorum.",
+    "Doğrudan Google’a başvurup ilk adımdaki web sitesi başvurusunu atlayanların KVKK şikayetleri usulden reddedilebiliyor; sırayı bozmadan ilerlemen şart.",
+    "Birinci adım, önce ilgili web sitesine yazılı başvuru yap.",
+    "Kişisel Verileri Koruma Kurulu’nun Unutulma Hakkı kararına göre arama motoruna gitmeden önce içeriğin yayınlandığı haber sitesinin veya platformun künyesindeki iletişim e-postasına KVKK madde 11 gereği içeriğin silinmesi ya da adının haberden anonimleştirilmesi talebi gönder ve ekran görüntüsünü al.",
+    "İkinci adım, Google Kişisel Bilgileri Kaldırma Formu’nu doldur.",
+    "Tarayıcıdan Google Yardım Kişisel Bilgileri Kaldırma ve Türkiye Yasal Kaldırma İsteği formuna gir.",
+    "Kaldırılmasını istediğin tam URL bağlantısını, adının geçtiği arama kelimesini ve güncelliğini yitirme ya da beraat gerekçeni belgelerinle yükle.",
+    "Haber sitesi yöneticisi sana o haber yıllar önce yayınlandı, arşivimizden silemeyiz veya kaldırmak için yüksek ilan ücreti ödemen gerekir derse vereceğin net cevap şu: KVKK Unutulma Hakkı gereği beraat ettiğim veya güncelliğini yitiren içeriği 30 gün içinde kaldırmazsanız KVKK ve Sulh Ceza’ya başvuruyorum.",
+    "Şimdi dilekçede vurgulayacağın KVKK kriterlerine geçiyoruz.",
+    "Üçüncü adım, KVKK kriterlerini dilekçende vurgula.",
+    "İçeriğin üzerinden uzun zaman geçtiğini, artık kamu yararı taşımadığını, özel hayatını ve iş itibarını ağır şekilde zedelediğini açıkça belirt; beraat kararın varsa mutlaka PDF ekle.",
+    "Sen kendi adını Google’da arattığında karşına çıkmamasını istediğin eski bir haber, fotoğraf veya kayıtla karşılaştın mı?",
+    "Aşağıya yaz.",
+    "Dördüncü adım, 30 gün içinde reddedilirse KVKK’ya şikayet et.",
+    "Arama motoru veya site 30 gün içinde kaldırmazsa sikayet.kvkk.gov.tr adresine e-Devlet’le girip başvuru kayıtlarınla Unutulma Hakkı şikayeti oluştur.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Unutulma Hakkı 3 aşamalı kaldırma sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "İçerik iftira veya özel hayat ihlali taşıyorsa 30 günü beklemeden 24 saat içinde nasıl erişim engeli alacaksın?",
+    "Beşinci adım, acil kişilik hakkı saldırısında Sulh Ceza Hakimliği.",
+    "İftira, sahte haber veya özel hayat ihlali varsa beklemeksizin nöbetçi Sulh Ceza Hakimliği’ne başvurup 24 saat içinde erişim engeli ve içerik kaldırma kararı aldır.",
+    "Süreç takvimi nettir: Site başvurusunun ardından Google kaldırma formu birkaç haftada sonuçlanır; acil iftira ve kişilik hakkı ihlallerinde ise Sulh Ceza Hakimliği 24 saat içinde erişim engeli verir.",
+    "KVKK Unutulma Hakkı ile Google arama sonuçlarından adını, eski haberleri ve beraat ettiğin kayıtları sildirmeyi öğrendin; eğer internette güncelliğini yitirmiş eski bir haber değil de aktif hakaret, iftira veya şantaj saldırısı varsa önce noter e-Tespit ile delil dondurman gerekir.",
+    "Ekrandaki videoda kesin delil ve erişim engeli yolunu anlattım, hemen izle."
+  ]
+}

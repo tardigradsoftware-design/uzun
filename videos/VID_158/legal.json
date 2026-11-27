@@ -1,0 +1,77 @@
+{
+  "status": {
+    "id": "VID_158",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 6,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_158:süre:fazla-7-iş-günü-",
+      "VID_158:süre:masak-7-iş-günü-",
+      "VID_158:süre:reddederse-7-gün-içinde",
+      "VID_158:süre:1-ila-3-gün",
+      "VID_158:süre:blokesini-7-gün"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_158:süre:fazla-7-iş-günü-",
+      "type": "süre",
+      "text": "fazla 7 iş günü",
+      "sentence": "MASAK kaynaklı şüpheli işlem incelemesinde işlemler genellikle en fazla 7 iş günü süreyle askıya alınır; bu sürede suç unsuru bulunmazsa veya savcılıktan yeni el koyma kararı gelmezse bloke kendiliğinden kalkar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_158:süre:masak-7-iş-günü-",
+      "type": "süre",
+      "text": "MASAK 7 iş günü",
+      "sentence": "MASAK 7 iş günü ve bloke kaldırma sırasını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_158:süre:reddederse-7-gün-içinde",
+      "type": "süre",
+      "text": "reddederse 7 gün içinde",
+      "sentence": "Savcılık talebini reddederse 7 gün içinde Sulh Ceza Hakimliği’ne itiraz ederek özellikle maaş ve geçim hesabındaki haksız blokenin kaldırılmasını talep et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_158:süre:1-ila-3-gün",
+      "type": "süre",
+      "text": "1 ila 3 gün",
+      "sentence": "Süreç takvimi kaynağa göre değişir: MASAK geçici ertelemesi en fazla 7 iş günü sürer, vergi e-haczi ödeme veya yapılandırmayla 1 ila 3 günde kalkar, savcılık tedbirine ise Sulh Ceza’dan itiraz edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_158:süre:blokesini-7-gün",
+      "type": "süre",
+      "text": "blokesini 7 gün",
+      "sentence": "Ekrandaki videoda icra banka blokesini 7 günde kaldırmayı gösteriyorum, oradan devam et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_158:mutlak-vaat:ekrandaki-videoda-icra-banka-blokesini-7-günde-kaldırmayı-gösteriyorum-oradan-de",
+      "type": "mutlak-vaat",
+      "text": "Ekrandaki videoda icra banka blokesini 7 günde kaldırmayı gösteriyorum, oradan devam et.",
+      "sentence": "Ekrandaki videoda icra banka blokesini 7 günde kaldırmayı gösteriyorum, oradan devam et.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "status": {
+    "id": "VID_015",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 2,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_015:süre:birebir-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_015:süre:birebir-ay",
+      "type": "süre",
+      "text": "birebir ay",
+      "sentence": "Panik anında ses birebir aynı olduğu için mantık kilitleniyor; bu yüzden ilk adımda kuracağın 10 saniyelik aile protokolü tek kesin kalkandır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_015:mutlak-vaat:panik-anında-ses-birebir-aynı-olduğu-için-mantık-kilitleniyor-bu-yüzden-ilk-adım",
+      "type": "mutlak-vaat",
+      "text": "Panik anında ses birebir aynı olduğu için mantık kilitleniyor; bu yüzden ilk adımda kuracağın 10 saniyelik aile protokolü tek kesin kalkandır.",
+      "sentence": "Panik anında ses birebir aynı olduğu için mantık kilitleniyor; bu yüzden ilk adımda kuracağın 10 saniyelik aile protokolü tek kesin kalkandır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

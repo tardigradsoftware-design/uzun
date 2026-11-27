@@ -1,0 +1,196 @@
+{
+  "status": {
+    "id": "VID_170",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 18,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_170:süre:adımdaki-7-gün",
+      "VID_170:süre:az-7-gün",
+      "VID_170:süre:az-7-gün-",
+      "VID_170:süre:7-gün-",
+      "VID_170:süre:ve-15-gün-",
+      "VID_170:süre:itibaren-15-gün-içinde",
+      "VID_170:süre:tam-15-gün-içinde",
+      "VID_170:süre:15-gün-",
+      "VID_170:süre:ve-60-gün-",
+      "VID_170:süre:için-60-gün-içinde",
+      "VID_170:süre:60-gün-içinde",
+      "VID_170:süre:itibaren-60-gün-içinde",
+      "VID_170:süre:15-gün-içinde",
+      "VID_170:süre:kalkmazsa-60-gün-içinde",
+      "VID_170:süre:karşı-7-gün-",
+      "VID_170:prosedür:üniversitede-haksız-kopya-veya-disiplin-cezasına-karşı-7-gün-savunma-15-gün-rekt"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_170:süre:adımdaki-7-gün",
+      "type": "süre",
+      "text": "adımdaki 7 gün",
+      "sentence": "Soruşturma açıldığında panikle aynı gün savunma yazıp veren öğrenciler, ilk adımdaki 7 günlük yasal hazırlanma ve dosya inceleme hakkını kendi elleriyle yakıyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:az-7-gün",
+      "type": "süre",
+      "text": "az 7 gün",
+      "sentence": "Birinci adım, en az 7 günlük yazılı savunma hakkını bil.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:az-7-gün-",
+      "type": "süre",
+      "text": "az 7 gün",
+      "sentence": "Yükseköğretim Kanunu madde 54’e göre soruşturmacı sana suçlamayı açıkça bildirmeden ve hazırlanman için en az 7 gün süre tanımadan kesinlikle ceza veremez; savunma alınmadan verilen ceza doğrudan iptal sebebidir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:mutlak-vaat:yükseköğretim-kanunu-madde-54-e-göre-soruşturmacı-sana-suçlamayı-açıkça-bildirme",
+      "type": "mutlak-vaat",
+      "text": "Yükseköğretim Kanunu madde 54’e göre soruşturmacı sana suçlamayı açıkça bildirmeden ve hazırlanman için en az 7 gün süre tanımadan kesinlikle ceza veremez; savunma alınmadan verilen ceza doğrudan iptal sebebidir.",
+      "sentence": "Yükseköğretim Kanunu madde 54’e göre soruşturmacı sana suçlamayı açıkça bildirmeden ve hazırlanman için en az 7 gün süre tanımadan kesinlikle ceza veremez; savunma alınmadan verilen ceza doğrudan iptal sebebidir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:7-gün-",
+      "type": "süre",
+      "text": "7 gün",
+      "sentence": "7 gün savunma ve 15 gün itiraz hakkını biliyor muydun, aşağıya yaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:ve-15-gün-",
+      "type": "süre",
+      "text": "ve 15 gün",
+      "sentence": "7 gün savunma ve 15 gün itiraz hakkını biliyor muydun, aşağıya yaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:itibaren-15-gün-içinde",
+      "type": "süre",
+      "text": "itibaren 15 gün içinde",
+      "sentence": "Dördüncü adım, ceza tebliğinden itibaren 15 gün içinde üst kurula itiraz et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:tam-15-gün-içinde",
+      "type": "süre",
+      "text": "tam 15 gün içinde",
+      "sentence": "Aleyhine kınama veya uzaklaştırma cezası çıkarsa, kararın sana tebliğ edildiği günden itibaren tam 15 gün içinde Üniversite Yönetim Kurulu’na yani Rektörlüğe yazılı itiraz dilekçesi ver ve kayıt numaranı al; itiraz üzerine daha ağır ceza verilemez.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:15-gün-",
+      "type": "süre",
+      "text": "15 gün",
+      "sentence": "7 gün savunma, 15 gün itiraz ve 60 gün dava takvimini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:ve-60-gün-",
+      "type": "süre",
+      "text": "ve 60 gün",
+      "sentence": "7 gün savunma, 15 gün itiraz ve 60 gün dava takvimini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:için-60-gün-içinde",
+      "type": "süre",
+      "text": "için 60 gün içinde",
+      "sentence": "Uzaklaştırma yüzünden dönem kaybetmemek ve bursunun kesilmemesi için 60 gün içinde hangi acil davayı açacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:60-gün-içinde",
+      "type": "süre",
+      "text": "60 gün içinde",
+      "sentence": "Beşinci adım, 60 gün içinde İdare Mahkemesi’ne yürütmeyi durdurma davası.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:itibaren-60-gün-içinde",
+      "type": "süre",
+      "text": "itibaren 60 gün içinde",
+      "sentence": "Uzaklaştırma yüzünden dönem kaybetmemek için ret cevabından itibaren 60 gün içinde İdare Mahkemesi’nde Yürütmeyi Durdurma talepli iptal davası açarak okuluna ve bursuna kesintisiz devam et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:mutlak-vaat:uzaklaştırma-yüzünden-dönem-kaybetmemek-için-ret-cevabından-itibaren-60-gün-için",
+      "type": "mutlak-vaat",
+      "text": "Uzaklaştırma yüzünden dönem kaybetmemek için ret cevabından itibaren 60 gün içinde İdare Mahkemesi’nde Yürütmeyi Durdurma talepli iptal davası açarak okuluna ve bursuna kesintisiz devam et.",
+      "sentence": "Uzaklaştırma yüzünden dönem kaybetmemek için ret cevabından itibaren 60 gün içinde İdare Mahkemesi’nde Yürütmeyi Durdurma talepli iptal davası açarak okuluna ve bursuna kesintisiz devam et.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:15-gün-içinde",
+      "type": "süre",
+      "text": "15 gün içinde",
+      "sentence": "Süreç takvimi nettir: 15 gün içinde Rektörlüğe itiraz edilir; ceza kalkmazsa 60 gün içinde İdare Mahkemesi’nden yürütmeyi durdurma kararı alınarak dönem ve burs kaybı önlenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:kalkmazsa-60-gün-içinde",
+      "type": "süre",
+      "text": "kalkmazsa 60 gün içinde",
+      "sentence": "Süreç takvimi nettir: 15 gün içinde Rektörlüğe itiraz edilir; ceza kalkmazsa 60 gün içinde İdare Mahkemesi’nden yürütmeyi durdurma kararı alınarak dönem ve burs kaybı önlenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:süre:karşı-7-gün-",
+      "type": "süre",
+      "text": "karşı 7 gün",
+      "sentence": "Üniversitede haksız kopya veya disiplin cezasına karşı 7 gün savunma, 15 gün Rektörlük itirazı ve yürütmeyi durdurma yolunu öğrendin; hocayla yaşanan anlaşmazlık notuna yansır ve kağıdını göstermeyi reddederse de bağımsız komisyon incelemesi isteme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_170:prosedür:üniversitede-haksız-kopya-veya-disiplin-cezasına-karşı-7-gün-savunma-15-gün-rekt",
+      "type": "prosedür",
+      "text": "Üniversitede haksız kopya veya disiplin cezasına karşı 7 gün savunma, 15 gün Rektörlük itirazı ve yürütmeyi durdurma yolunu öğrendin; hocayla yaşanan anlaşmazlık notuna yansır ve kağıdını göstermeyi reddederse de bağımsız komisyon incelemesi isteme hakkın vardır.",
+      "sentence": "Üniversitede haksız kopya veya disiplin cezasına karşı 7 gün savunma, 15 gün Rektörlük itirazı ve yürütmeyi durdurma yolunu öğrendin; hocayla yaşanan anlaşmazlık notuna yansır ve kağıdını göstermeyi reddederse de bağımsız komisyon incelemesi isteme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

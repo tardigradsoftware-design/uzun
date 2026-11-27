@@ -1,0 +1,77 @@
+{
+  "status": {
+    "id": "VID_135",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 6,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_135:süre:5-6-gün",
+      "VID_135:süre:15-iş-günü-sonra",
+      "VID_135:süre:15-iş-günü-",
+      "VID_135:süre:ise-15-iş-günü-sonra",
+      "VID_135:süre:2-ila-4-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_135:mutlak-vaat:sigorta-şirketinin-gönderdiği-rayiç-bedel-mutabakatnamesini-imzalarsan-o-rakamı-",
+      "type": "mutlak-vaat",
+      "text": "Sigorta şirketinin gönderdiği rayiç bedel mutabakatnamesini imzalarsan o rakamı kesin kabul etmiş sayılırsın; düşük teklifi e-posta ile yazılı olarak reddet.",
+      "sentence": "Sigorta şirketinin gönderdiği rayiç bedel mutabakatnamesini imzalarsan o rakamı kesin kabul etmiş sayılırsın; düşük teklifi e-posta ile yazılı olarak reddet.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_135:süre:5-6-gün",
+      "type": "süre",
+      "text": "5-6 gün",
+      "sentence": "Aynı marka, model, yıl, donanım paketi, kilometre ve kaza öncesi hasarsızlık durumuna sahip en az 5-6 güncel ikinci el araç ilanının ekran görüntüsünü ve Kasko Değer Listesi rakamını PDF yap.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_135:süre:15-iş-günü-sonra",
+      "type": "süre",
+      "text": "15 iş günü sonra",
+      "sentence": "Dördüncü adım, 15 iş günü sonra Sigorta Tahkim Komisyonu’na başvur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_135:süre:15-iş-günü-",
+      "type": "süre",
+      "text": "15 iş günü",
+      "sentence": "15 iş günü sonunda aradaki fark yatmazsa hangi online kurumdan bağımsız bilirkişi raporu çıkartacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_135:süre:ise-15-iş-günü-sonra",
+      "type": "süre",
+      "text": "ise 15 iş günü sonra",
+      "sentence": "Süreç takvimi nettir: İhtirazi kayıtla ilk teklif 1 hafta içinde hesabına yatar; kalan gerçek piyasa farkı ise 15 iş günü sonrası açılan Sigorta Tahkim’de ortalama 2 ila 4 ayda faiziyle ödenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_135:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi nettir: İhtirazi kayıtla ilk teklif 1 hafta içinde hesabına yatar; kalan gerçek piyasa farkı ise 15 iş günü sonrası açılan Sigorta Tahkim’de ortalama 2 ila 4 ayda faiziyle ödenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "status": {
+    "id": "VID_075",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 18,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_075:prosedür:tüm-resmi-devlet-evraklarını-anında-cebine-sms-olarak-düşüren-ücretsiz-ptt-uets-",
+      "VID_075:süre:adımdaki-5-gün-",
+      "VID_075:hizmet-adı:ptt-ulusal-elektronik-tebligat-sistemi",
+      "VID_075:prosedür:ikinci-adım-ücretsiz-bireysel-elektronik-tebligat-adresi-açmak-",
+      "VID_075:prosedür:açılan-ptt-uets-ekranında-bireysel-başvuru-sekmesine-tıkla-e-devlet-ten-çekilen-",
+      "VID_075:prosedür:birçok-kişi-uets-sadece-avukatlar-ve-şirketler-içindir-sanıp-bu-ücretsiz-ekranı-",
+      "VID_075:prosedür:cep-telefonu-numaranı-ve-aktif-e-posta-adresini-tek-kullanımlık-kodla-doğrula-ar",
+      "VID_075:prosedür:sen-daha-önce-ücretsiz-ptt-uets-elektronik-tebligat-adresini-açtın-mı-",
+      "VID_075:süre:beş-gün-",
+      "VID_075:süre:beşinci-gün",
+      "VID_075:süre:ve-5-gün-",
+      "VID_075:süre:ki-7-gün",
+      "VID_075:süre:veya-15-gün",
+      "VID_075:süre:bir-gün-",
+      "VID_075:süre:ilk-7-gün",
+      "VID_075:prosedür:ücretsiz-ptt-uets-sistemiyle-tüm-resmi-tebligatları-anında-sms-olarak-almayı-kur"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_075:prosedür:tüm-resmi-devlet-evraklarını-anında-cebine-sms-olarak-düşüren-ücretsiz-ptt-uets-",
+      "type": "prosedür",
+      "text": "Tüm resmi devlet evraklarını anında cebine SMS olarak düşüren ücretsiz PTT UETS sistemini kurmanın beş net adımını anlatıyorum.",
+      "sentence": "Tüm resmi devlet evraklarını anında cebine SMS olarak düşüren ücretsiz PTT UETS sistemini kurmanın beş net adımını anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:süre:adımdaki-5-gün-",
+      "type": "süre",
+      "text": "adımdaki 5 gün",
+      "sentence": "Ancak sistemi açıp SMS bildirimini aktif etmezsen dördüncü adımdaki 5 gün kuralı aleyhine işler ve hiç okumadığın tebligat hukuken tebliğ edilmiş sayılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:hizmet-adı:ptt-ulusal-elektronik-tebligat-sistemi",
+      "type": "hizmet-adı",
+      "text": "PTT Ulusal Elektronik Tebligat Sistemi",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna PTT Ulusal Elektronik Tebligat Sistemi yaz, çıkan hizmette Uygulamaya Git butonuna bas.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:prosedür:ikinci-adım-ücretsiz-bireysel-elektronik-tebligat-adresi-açmak-",
+      "type": "prosedür",
+      "text": "İkinci adım, ücretsiz bireysel elektronik tebligat adresi açmak.",
+      "sentence": "İkinci adım, ücretsiz bireysel elektronik tebligat adresi açmak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:mutlak-vaat:açılan-ptt-uets-ekranında-bireysel-başvuru-sekmesine-tıkla-e-devlet-ten-çekilen-",
+      "type": "mutlak-vaat",
+      "text": "Açılan PTT UETS ekranında Bireysel Başvuru sekmesine tıkla, e-Devlet’ten çekilen kimlik ve adres bilgilerini doğrula, kullanıcı sözleşmesini onaylayıp kişisel UETS adresini tamamen ücretsiz oluştur.",
+      "sentence": "Açılan PTT UETS ekranında Bireysel Başvuru sekmesine tıkla, e-Devlet’ten çekilen kimlik ve adres bilgilerini doğrula, kullanıcı sözleşmesini onaylayıp kişisel UETS adresini tamamen ücretsiz oluştur.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:prosedür:açılan-ptt-uets-ekranında-bireysel-başvuru-sekmesine-tıkla-e-devlet-ten-çekilen-",
+      "type": "prosedür",
+      "text": "Açılan PTT UETS ekranında Bireysel Başvuru sekmesine tıkla, e-Devlet’ten çekilen kimlik ve adres bilgilerini doğrula, kullanıcı sözleşmesini onaylayıp kişisel UETS adresini tamamen ücretsiz oluştur.",
+      "sentence": "Açılan PTT UETS ekranında Bireysel Başvuru sekmesine tıkla, e-Devlet’ten çekilen kimlik ve adres bilgilerini doğrula, kullanıcı sözleşmesini onaylayıp kişisel UETS adresini tamamen ücretsiz oluştur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:prosedür:birçok-kişi-uets-sadece-avukatlar-ve-şirketler-içindir-sanıp-bu-ücretsiz-ekranı-",
+      "type": "prosedür",
+      "text": "Birçok kişi UETS sadece avukatlar ve şirketler içindir sanıp bu ücretsiz ekranı hiç açmıyor; oysa bireysel açmadığında muhtara bırakılan tek bir tebligat yüzünden haberin olmadan icra ve dava sürelerini kaçırabilirsin.",
+      "sentence": "Birçok kişi UETS sadece avukatlar ve şirketler içindir sanıp bu ücretsiz ekranı hiç açmıyor; oysa bireysel açmadığında muhtara bırakılan tek bir tebligat yüzünden haberin olmadan icra ve dava sürelerini kaçırabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:prosedür:cep-telefonu-numaranı-ve-aktif-e-posta-adresini-tek-kullanımlık-kodla-doğrula-ar",
+      "type": "prosedür",
+      "text": "Cep telefonu numaranı ve aktif e-posta adresini tek kullanımlık kodla doğrula, ardından Yeni tebligat geldiğinde ücretsiz SMS ve e-posta gönder kutucuklarının ikisini de mutlaka açıp kaydet.",
+      "sentence": "Cep telefonu numaranı ve aktif e-posta adresini tek kullanımlık kodla doğrula, ardından Yeni tebligat geldiğinde ücretsiz SMS ve e-posta gönder kutucuklarının ikisini de mutlaka açıp kaydet.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:prosedür:sen-daha-önce-ücretsiz-ptt-uets-elektronik-tebligat-adresini-açtın-mı-",
+      "type": "prosedür",
+      "text": "Sen daha önce ücretsiz PTT UETS elektronik tebligat adresini açtın mı?",
+      "sentence": "Sen daha önce ücretsiz PTT UETS elektronik tebligat adresini açtın mı?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:süre:beş-gün-",
+      "type": "süre",
+      "text": "beş gün",
+      "sentence": "Dördüncü adım, hayati beş gün kuralını kesinlikle unutma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:mutlak-vaat:dördüncü-adım-hayati-beş-gün-kuralını-kesinlikle-unutma-",
+      "type": "mutlak-vaat",
+      "text": "Dördüncü adım, hayati beş gün kuralını kesinlikle unutma.",
+      "sentence": "Dördüncü adım, hayati beş gün kuralını kesinlikle unutma.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:süre:beşinci-gün",
+      "type": "süre",
+      "text": "beşinci gün",
+      "sentence": "Tebligat Kanunu’na göre UETS hesabına düşen bir resmi evrakı sen sisteme girip açmasan bile, hesabına ulaştığı günü izleyen beşinci günün sonunda hukuken okunmuş ve tebliğ edilmiş sayılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:süre:ve-5-gün-",
+      "type": "süre",
+      "text": "ve 5 gün",
+      "sentence": "UETS kurulumu ve 5 gün kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:süre:ki-7-gün",
+      "type": "süre",
+      "text": "ki 7 gün",
+      "sentence": "Telefonuna PTT UETS bildirimi geldiği gün e-Devlet’ten hesabına girip PDF evrakı indir ki 7 günlük icra veya 15 günlük ceza itiraz süreni tek gün kaybetmeden kullanabilesin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:süre:veya-15-gün",
+      "type": "süre",
+      "text": "veya 15 gün",
+      "sentence": "Telefonuna PTT UETS bildirimi geldiği gün e-Devlet’ten hesabına girip PDF evrakı indir ki 7 günlük icra veya 15 günlük ceza itiraz süreni tek gün kaybetmeden kullanabilesin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:süre:bir-gün-",
+      "type": "süre",
+      "text": "bir gün",
+      "sentence": "Ücretsiz PTT UETS sistemiyle tüm resmi tebligatları anında SMS olarak almayı kurdun; peki bir gün cebine haksız bir icra ödeme emri SMS’i düşerse ilk 7 günde ne yapacağını şimdiden bilmen şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:süre:ilk-7-gün",
+      "type": "süre",
+      "text": "ilk 7 gün",
+      "sentence": "Ücretsiz PTT UETS sistemiyle tüm resmi tebligatları anında SMS olarak almayı kurdun; peki bir gün cebine haksız bir icra ödeme emri SMS’i düşerse ilk 7 günde ne yapacağını şimdiden bilmen şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_075:prosedür:ücretsiz-ptt-uets-sistemiyle-tüm-resmi-tebligatları-anında-sms-olarak-almayı-kur",
+      "type": "prosedür",
+      "text": "Ücretsiz PTT UETS sistemiyle tüm resmi tebligatları anında SMS olarak almayı kurdun; peki bir gün cebine haksız bir icra ödeme emri SMS’i düşerse ilk 7 günde ne yapacağını şimdiden bilmen şart.",
+      "sentence": "Ücretsiz PTT UETS sistemiyle tüm resmi tebligatları anında SMS olarak almayı kurdun; peki bir gün cebine haksız bir icra ödeme emri SMS’i düşerse ilk 7 günde ne yapacağını şimdiden bilmen şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

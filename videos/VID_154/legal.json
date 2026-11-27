@@ -1,0 +1,123 @@
+{
+  "status": {
+    "id": "VID_154",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 11,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_154:kanun:türk-borçlar-kanunu-madde-299-a-göre-kira-sözleşmesi-hiçbir-yazılı-veya-noter-şa",
+      "VID_154:süre:ve-5-yıl-",
+      "VID_154:süre:ile-10-yıl",
+      "VID_154:prosedür:bundan-sonraki-yeni-kiralamalarda-hiçbir-tarih-veya-tutar-tartışması-yaşamamak-i",
+      "VID_154:süre:birebir-ay",
+      "VID_154:süre:ve-5-gün-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_154:mutlak-vaat:kira-sözleşmesi-yaparken-noter-onayı-bulunmaması-yazılı-kontratın-kaybolması-vey",
+      "type": "mutlak-vaat",
+      "text": "Kira sözleşmesi yaparken noter onayı bulunmaması, yazılı kontratın kaybolması veya baştan sadece sözlü anlaşmayla eve girilmesi kiracının yasal haklarını kesinlikle ortadan kaldırmaz.",
+      "sentence": "Kira sözleşmesi yaparken noter onayı bulunmaması, yazılı kontratın kaybolması veya baştan sadece sözlü anlaşmayla eve girilmesi kiracının yasal haklarını kesinlikle ortadan kaldırmaz.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:kanun:türk-borçlar-kanunu-madde-299-a-göre-kira-sözleşmesi-hiçbir-yazılı-veya-noter-şa",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu madde 299’a göre kira sözleşmesi hiçbir yazılı veya noter şartına bağlı değildir",
+      "sentence": "Türk Borçlar Kanunu madde 299’a göre kira sözleşmesi hiçbir yazılı veya noter şartına bağlı değildir; evin anahtarının verilip kira ödenmesiyle sözlü kira sözleşmesi hukuken tam olarak kurulmuş sayılır ve 5 yıl ile 10 yıllık tüm kiracı korumaları aynen geçerlidir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:süre:ve-5-yıl-",
+      "type": "süre",
+      "text": "ve 5 yıl",
+      "sentence": "Türk Borçlar Kanunu madde 299’a göre kira sözleşmesi hiçbir yazılı veya noter şartına bağlı değildir; evin anahtarının verilip kira ödenmesiyle sözlü kira sözleşmesi hukuken tam olarak kurulmuş sayılır ve 5 yıl ile 10 yıllık tüm kiracı korumaları aynen geçerlidir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:süre:ile-10-yıl",
+      "type": "süre",
+      "text": "ile 10 yıl",
+      "sentence": "Türk Borçlar Kanunu madde 299’a göre kira sözleşmesi hiçbir yazılı veya noter şartına bağlı değildir; evin anahtarının verilip kira ödenmesiyle sözlü kira sözleşmesi hukuken tam olarak kurulmuş sayılır ve 5 yıl ile 10 yıllık tüm kiracı korumaları aynen geçerlidir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:mutlak-vaat:düzenli-banka-dekontları-mahkemede-kira-ilişkisinin-başlangıç-tarihinin-ve-kira-",
+      "type": "mutlak-vaat",
+      "text": "Düzenli banka dekontları mahkemede kira ilişkisinin, başlangıç tarihinin ve kira tutarının tartışmasız kesin delilidir.",
+      "sentence": "Düzenli banka dekontları mahkemede kira ilişkisinin, başlangıç tarihinin ve kira tutarının tartışmasız kesin delilidir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:mutlak-vaat:ev-sahibin-sana-elinde-yazılı-kira-kontratın-yok-yarın-çık-yoksa-polis-çağırıp-i",
+      "type": "mutlak-vaat",
+      "text": "Ev sahibin sana elinde yazılı kira kontratın yok, yarın çık yoksa polis çağırıp işgalci diye attırırım derse vereceğin net cevap şu: Banka kira dekontlarım, ikametgahım ve adıma kayıtlı faturalarım yasal kira sözleşmesinin kesin ispatıdır, beni mahkeme kararı olmadan çıkaramazsın.",
+      "sentence": "Ev sahibin sana elinde yazılı kira kontratın yok, yarın çık yoksa polis çağırıp işgalci diye attırırım derse vereceğin net cevap şu: Banka kira dekontlarım, ikametgahım ve adıma kayıtlı faturalarım yasal kira sözleşmesinin kesin ispatıdır, beni mahkeme kararı olmadan çıkaramazsın.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:prosedür:bundan-sonraki-yeni-kiralamalarda-hiçbir-tarih-veya-tutar-tartışması-yaşamamak-i",
+      "type": "prosedür",
+      "text": "Bundan sonraki yeni kiralamalarda hiçbir tarih veya tutar tartışması yaşamamak için hangi ücretsiz devlet sistemini kullanmalısın?",
+      "sentence": "Bundan sonraki yeni kiralamalarda hiçbir tarih veya tutar tartışması yaşamamak için hangi ücretsiz devlet sistemini kullanmalısın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:süre:birebir-ay",
+      "type": "süre",
+      "text": "birebir ay",
+      "sentence": "Hukuki kural kesindir: Düzenli banka kira dekontları ve ikametgah kaydı seni yazılı sözleşmeli kiracıyla birebir aynı yasal güvenceye alır ve kaymakamlık işgal talebini anında reddeder.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:mutlak-vaat:hukuki-kural-kesindir-düzenli-banka-kira-dekontları-ve-ikametgah-kaydı-seni-yazı",
+      "type": "mutlak-vaat",
+      "text": "Hukuki kural kesindir: Düzenli banka kira dekontları ve ikametgah kaydı seni yazılı sözleşmeli kiracıyla birebir aynı yasal güvenceye alır ve kaymakamlık işgal talebini anında reddeder.",
+      "sentence": "Hukuki kural kesindir: Düzenli banka kira dekontları ve ikametgah kaydı seni yazılı sözleşmeli kiracıyla birebir aynı yasal güvenceye alır ve kaymakamlık işgal talebini anında reddeder.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:mutlak-vaat:yazılı-kontratın-olmasa-bile-sözlü-kira-sözleşmesini-banka-dekontları-ve-fatural",
+      "type": "mutlak-vaat",
+      "text": "Yazılı kontratın olmasa bile sözlü kira sözleşmesini banka dekontları ve faturalarla nasıl ispatlayacağını öğrendin; tam da bu yüzden kiranı kesinlikle elden değil bankadan ödemen hayati önem taşır, çünkü güncel yasayla elden ödeyen kiracıya da ağır vergi cezası kesiliyor.",
+      "sentence": "Yazılı kontratın olmasa bile sözlü kira sözleşmesini banka dekontları ve faturalarla nasıl ispatlayacağını öğrendin; tam da bu yüzden kiranı kesinlikle elden değil bankadan ödemen hayati önem taşır, çünkü güncel yasayla elden ödeyen kiracıya da ağır vergi cezası kesiliyor.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_154:süre:ve-5-gün-",
+      "type": "süre",
+      "text": "ve 5 gün",
+      "sentence": "Ekrandaki videoda elden kira cezasını ve 5 gün kalkanını anlattım, hemen bak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

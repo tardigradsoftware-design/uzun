@@ -1,0 +1,57 @@
+{
+  "status": {
+    "id": "VID_139",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_139:prosedür:avukat-tutacak-veya-mahkeme-harcı-ödeyecek-bütçen-yoksa-bile-dördüncü-adımdaki-ü",
+      "VID_139:prosedür:dördüncü-adım-maddi-imkanın-yoksa-ücretsiz-adli-yardım-iste-",
+      "VID_139:prosedür:avukat-tutacak-ve-mahkeme-harcı-ödeyecek-gelirin-yoksa-önce-ilindeki-baro-adli-y"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_139:prosedür:avukat-tutacak-veya-mahkeme-harcı-ödeyecek-bütçen-yoksa-bile-dördüncü-adımdaki-ü",
+      "type": "prosedür",
+      "text": "Avukat tutacak veya mahkeme harcı ödeyecek bütçen yoksa bile dördüncü adımdaki ücretsiz adli yardım yoluyla hakkını sıfır masrafla arayabilirsin.",
+      "sentence": "Avukat tutacak veya mahkeme harcı ödeyecek bütçen yoksa bile dördüncü adımdaki ücretsiz adli yardım yoluyla hakkını sıfır masrafla arayabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_139:mutlak-vaat:eşin-sana-boşanma-davası-açmadığın-sürece-benden-tek-kuruş-nafaka-alamazsın-evi-",
+      "type": "mutlak-vaat",
+      "text": "Eşin sana boşanma davası açmadığın sürece benden tek kuruş nafaka alamazsın, evi ben geçindirmek zorunda değilim derse bilmen gereken net kanun maddesi şu: TMK madde 197 gereği haklı sebeple ayrı yaşarken boşanmadan da Aile Mahkemesi’nden bağımsız tedbir nafakası bağlatabilirsin.",
+      "sentence": "Eşin sana boşanma davası açmadığın sürece benden tek kuruş nafaka alamazsın, evi ben geçindirmek zorunda değilim derse bilmen gereken net kanun maddesi şu: TMK madde 197 gereği haklı sebeple ayrı yaşarken boşanmadan da Aile Mahkemesi’nden bağımsız tedbir nafakası bağlatabilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_139:prosedür:dördüncü-adım-maddi-imkanın-yoksa-ücretsiz-adli-yardım-iste-",
+      "type": "prosedür",
+      "text": "Dördüncü adım, maddi imkanın yoksa ücretsiz adli yardım iste.",
+      "sentence": "Dördüncü adım, maddi imkanın yoksa ücretsiz adli yardım iste.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_139:prosedür:avukat-tutacak-ve-mahkeme-harcı-ödeyecek-gelirin-yoksa-önce-ilindeki-baro-adli-y",
+      "type": "prosedür",
+      "text": "Avukat tutacak ve mahkeme harcı ödeyecek gelirin yoksa önce ilindeki Baro Adli Yardım Bürosu’na başvurarak ücretsiz avukat ve yargılama harç muafiyeti talep et.",
+      "sentence": "Avukat tutacak ve mahkeme harcı ödeyecek gelirin yoksa önce ilindeki Baro Adli Yardım Bürosu’na başvurarak ücretsiz avukat ve yargılama harç muafiyeti talep et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

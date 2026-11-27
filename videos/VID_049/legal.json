@@ -1,0 +1,117 @@
+{
+  "status": {
+    "id": "VID_049",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 10,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_049:süre:15-gün",
+      "VID_049:süre:iki-ay",
+      "VID_049:hizmet-adı:hgs-ihlalli-geçiş-bilgileri-sorgulama",
+      "VID_049:süre:15-gün-içinde",
+      "VID_049:süre:tam-15-gün-içinde",
+      "VID_049:süre:15-gün-",
+      "VID_049:süre:15-ila-30-gün-içinde",
+      "VID_049:süre:cezasını-15-gün-",
+      "VID_049:süre:videoda-15-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_049:süre:15-gün",
+      "type": "süre",
+      "text": "15 gün",
+      "sentence": "15 günlük yasal süreyi kullanmanın ve hatalı plaka cezasını online sildirmenin beş net adımını anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_049:süre:iki-ay",
+      "type": "süre",
+      "text": "iki ay",
+      "sentence": "Birinci adım, ihlalli geçişleri iki ayrı kanaldan eksiksiz sorgulamak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_049:hizmet-adı:hgs-ihlalli-geçiş-bilgileri-sorgulama",
+      "type": "hizmet-adı",
+      "text": "HGS İhlalli Geçiş Bilgileri Sorgulama",
+      "sentence": "Devlet otoyolları ve köprüleri için e-Devlet arama çubuğuna HGS İhlalli Geçiş Bilgileri Sorgulama yazıp plakanı kontrol et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_049:mutlak-vaat:ancak-osmangazi-yavuz-sultan-selim-kuzey-marmara-avrasya-tüneli-ve-çanakkale-gib",
+      "type": "mutlak-vaat",
+      "text": "Ancak Osmangazi, Yavuz Sultan Selim, Kuzey Marmara, Avrasya Tüneli ve Çanakkale gibi yap-işlet-devret özel otoyolları her zaman e-Devlet’te anlık görünmeyebilir; bu yüzden ilgili özel otoyolun kendi web sitesindeki İhlalli Geçiş Sorgulama ekranını da mutlaka kontrol et.",
+      "sentence": "Ancak Osmangazi, Yavuz Sultan Selim, Kuzey Marmara, Avrasya Tüneli ve Çanakkale gibi yap-işlet-devret özel otoyolları her zaman e-Devlet’te anlık görünmeyebilir; bu yüzden ilgili özel otoyolun kendi web sitesindeki İhlalli Geçiş Sorgulama ekranını da mutlaka kontrol et.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_049:süre:15-gün-içinde",
+      "type": "süre",
+      "text": "15 gün içinde",
+      "sentence": "İkinci adım, 15 gün içinde cezasız ödeme kuralını uygulamak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_049:süre:tam-15-gün-içinde",
+      "type": "süre",
+      "text": "tam 15 gün içinde",
+      "sentence": "Kaçak geçiş yaptığın tarihten itibaren tam 15 gün içinde HGS hesabına bakiye yüklersen veya ilgili sitenin online ödeme ekranından yalnızca normal geçiş ücretini ödersen 4 kat idari para cezası kanunen otomatik olarak sıfırlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_049:süre:15-gün-",
+      "type": "süre",
+      "text": "15 gün",
+      "sentence": "15 gün kuralını ve iki sorgu kanalını unutmamak için ekrandaki HGS özet kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_049:süre:15-ila-30-gün-içinde",
+      "type": "süre",
+      "text": "15 ila 30 gün içinde",
+      "sentence": "Süreç takvimi nettir: 15 gün içinde sadece geçiş ücretini ödediğinde ceza anında sıfırlanır; hatalı plaka itirazları ise Karayolları incelemesiyle genellikle 15 ila 30 gün içinde iptal edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_049:süre:cezasını-15-gün-",
+      "type": "süre",
+      "text": "cezasını 15 gün",
+      "sentence": "HGS kaçak geçiş cezasını 15 gün kuralıyla sıfırlamayı ve hatalı plaka itirazını öğrendin; sürücülerin karşılaştığı bir diğer yüksek maliyet ise levhasız radar ve haksız trafik cezalarıdır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_049:süre:videoda-15-gün-içinde",
+      "type": "süre",
+      "text": "videoda 15 gün içinde",
+      "sentence": "Ekrandaki videoda 15 gün içinde UYAP’tan ceza iptalini adım adım anlattım, hemen oradan devam et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

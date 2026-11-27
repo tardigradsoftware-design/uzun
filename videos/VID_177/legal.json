@@ -1,0 +1,46 @@
+{
+  "status": {
+    "id": "VID_177",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 3,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_177:süre:1-ila-3-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_177:mutlak-vaat:dördüncü-adım-karar-kesinleşince-ilan-ve-nüfus-güncellemesi-",
+      "type": "mutlak-vaat",
+      "text": "Dördüncü adım, karar kesinleşince ilan ve nüfus güncellemesi.",
+      "sentence": "Dördüncü adım, karar kesinleşince ilan ve nüfus güncellemesi.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_177:mutlak-vaat:mahkeme-talebini-kabul-ettiğinde-karar-basın-ilan-kurumu-nda-yayınlanır-ve-kesin",
+      "type": "mutlak-vaat",
+      "text": "Mahkeme talebini kabul ettiğinde karar Basın İlan Kurumu’nda yayınlanır ve kesinleşme şerhiyle birlikte otomatik olarak Nüfus ve Vatandaşlık İşleri sistemine işlenir.",
+      "sentence": "Mahkeme talebini kabul ettiğinde karar Basın İlan Kurumu’nda yayınlanır ve kesinleşme şerhiyle birlikte otomatik olarak Nüfus ve Vatandaşlık İşleri sistemine işlenir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_177:süre:1-ila-3-ay",
+      "type": "süre",
+      "text": "1 ila 3 ay",
+      "sentence": "Süreç takvimi hızlıdır: İki şahit ve haklı sebeple Asliye Hukuk Mahkemesi’nde açılan isim değiştirme davası genellikle 1 ila 3 ayda tek celsede sonuçlanır ve nüfusa otomatik işlenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

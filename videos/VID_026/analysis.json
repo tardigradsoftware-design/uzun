@@ -1,0 +1,159 @@
+{
+  "id": "VID_026",
+  "title": "Haksız İcra Ödeme Emrine İtiraz Nasıl Yapılır? 7 Gün Kuralı ve UYAP Dilekçe Rehberi",
+  "anaKonu": "Haksız İcra Ödeme Emrine İtiraz Nasıl Yapılır? 7 Gün Kuralı ve UYAP Dilekçe Rehberi",
+  "kategori": "İcra ve Borç",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Postadan, muhtardan veya e-Tebligattan adına haksız bir icra ödeme emri geldiyse ve bu borç sana ait değilse, zamanaşımına uğradıysa ya da zaten ödediysen sadece yedi günün var.",
+  "kurumlar": [
+    "e-Devlet",
+    "UYAP Vatandaş Portalı",
+    "İcra Dairesi",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "uyap.gov.tr",
+    "turkiye.gov.tr",
+    "vatandas.uyap.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "süreyi ve evrak türünü kontrol etmek",
+      "cumleler": [
+        "Ödeme emrinin sağ üst köşesinde Örnek No 7 yazıyorsa bu ilamsız icradır ve tebligatı teslim aldığın günü izleyen günden itibaren tam 7 takvim günü süren vardır.",
+        "Evrakın üstündeki icra dairesi adını, dosya esas numarasını ve alacaklı bilgisini hemen not et."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "itiraz dilekçesinde asla atlanmaması gereken cümleyi yazmak",
+      "cumleler": [
+        "Dilekçeye sadece borcum yoktur yazmak yetmez; mutlaka şu tam cümleyi yaz: Yukarıda esas numarası yazılı icra dosyasında borca, borcun tamamına, işlemiş ve işleyecek faize, faiz oranına ve tüm ferilerine açıkça itiraz ediyorum.",
+        "Eğer sahte bir sözleşme veya senede dayanıyorsa imzaya da açıkça itiraz ettiğini ayrıca belirt.",
+        "Alacaklı avukatı seni arayıp itiraz edersen masrafların katlanır, hemen şu hesaba indirimli ödeme yap kapatalım derse vereceğin net cevap şu: Borç bana ait değil, 7 günlük yasal süremde resmi itiraz dilekçemi sunuyorum.",
+        "Şimdi e-imza veya mobil imzayla UYAP’tan anında durdurma adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "e-imza veya mobil imzan varsa UYAP’tan göndermek",
+      "cumleler": [
+        "vatandas.uyap.gov.tr adresine giriş yap, Dosya İşlemleri menüsünden ilgili icra dosyasını seç, Evrak Gönder sekmesine tıkla, itiraz dilekçeni yükleyip e-imzayla onayla.",
+        "Sana da hiç haberin olmayan eski bir abonelik veya tanımadığın bir firma adına haksız icra ödeme emri geldi mi?",
+        "Nasıl çözdüğünü aşağıya yaz, herkes bilsin."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "e-imzan yoksa adliyeden ücretsiz vermek",
+      "cumleler": [
+        "Kimliğin ve dilekçenle takibin açıldığı icra dairesine, başka şehirdeyse bulunduğun adliyedeki Nöbetçi İcra Dairesi’ne gidip muhabere yoluyla gönderim yaptır ve tarihli alındı belgeni sakla.",
+        "7 gün kuralını ve kilit itiraz cümlesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "takip durduktan sonraki süreç",
+      "cumleler": [
+        "İtirazın sisteme işlendiği saniye icra takibi kendiliğinden durur, haciz yapılamaz; alacaklı haklı olduğunu iddia ediyorsa mahkemede dava açıp borcu ispatlamak zorunda kalır.",
+        "Süreç takvimi anlıktır: 7 gün içinde itiraz dilekçen sisteme işlendiği saniye icra takibi kesin olarak durur; karşı taraf 1 yıl içinde dava açıp borcu ispatlayamazsa dosya tamamen düşer.",
+        "Gelen haksız icra ödeme emrini 7 günde nasıl durduracağını öğrendin; ama asıl tehlike tebligatın eski adresine gidip senin hiç haberin olmadan o 7 günün geçmesidir.",
+        "Ekrandaki videoda e-Devlet’ten gizli icra ve davaları ayda bir nasıl kontrol edeceğini gösteriyorum, hemen oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Dosya İşlemleri",
+    "Evrak Gönder"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Dilekçe",
+    "İcra ödeme emri",
+    "Sözleşme"
+  ],
+  "onemliSureler": [
+    "bir gün",
+    "7 gün",
+    "onay",
+    "7 gün içinde",
+    "taraf 1 yıl içinde",
+    "emrini 7 gün",
+    "o 7 gün"
+  ],
+  "hesaplamalar": [
+    "Yedi günü bir gün bile geçirirsen borçlu olmasan bile takip kesinleşir ve maaşına ya da banka hesaplarına haciz gelir.",
+    "Dilekçeye sadece borcum yoktur yazmak yetmiyor; ikinci adımda vereceğim tam hukuki cümleyi eksiksiz yazmazsan faiz ve feriler kesinleşebilir.",
+    "Alacaklı avukatı seni arayıp itiraz edersen masrafların katlanır, hemen şu hesaba indirimli ödeme yap kapatalım derse vereceğin net cevap şu: Borç bana ait değil, 7 günlük yasal süremde resmi itiraz dilekçemi sunuyorum."
+  ],
+  "kritikUyarilar": [
+    "İkinci adım, itiraz dilekçesinde asla atlanmaması gereken cümleyi yazmak.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Ödeme emrinin sağ üst köşesinde Örnek No 7 yazıyorsa bu ilamsız icradır ve tebligatı teslim aldığın günü izleyen günden itibaren tam 7 takvim günü süren vardır.",
+    "Evrakın üstündeki icra dairesi adını, dosya esas numarasını ve alacaklı bilgisini hemen not et.",
+    "Dilekçeye sadece borcum yoktur yazmak yetmez; mutlaka şu tam cümleyi yaz: Yukarıda esas numarası yazılı icra dosyasında borca, borcun tamamına, işlemiş ve işleyecek faize, faiz oranına ve tüm ferilerine açıkça itiraz ediyorum.",
+    "vatandas.uyap.gov.tr adresine giriş yap, Dosya İşlemleri menüsünden ilgili icra dosyasını seç, Evrak Gönder sekmesine tıkla, itiraz dilekçeni yükleyip e-imzayla onayla.",
+    "Nasıl çözdüğünü aşağıya yaz, herkes bilsin.",
+    "Kimliğin ve dilekçenle takibin açıldığı icra dairesine, başka şehirdeyse bulunduğun adliyedeki Nöbetçi İcra Dairesi’ne gidip muhabere yoluyla gönderim yaptır ve tarihli alındı belgeni sakla."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "7 gün kuralını ve kilit itiraz cümlesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: süreyi ve evrak türünü kontrol etmek",
+    "Adım 2: itiraz dilekçesinde asla atlanmaması gereken cümleyi yazmak",
+    "Adım 3: e-imza veya mobil imzan varsa UYAP’tan göndermek",
+    "Adım 4: e-imzan yoksa adliyeden ücretsiz vermek",
+    "Adım 5: takip durduktan sonraki süreç"
+  ],
+  "mutlakIfadeler": [
+    "Yedi günü bir gün bile geçirirsen borçlu olmasan bile takip kesinleşir ve maaşına ya da banka hesaplarına haciz gelir.",
+    "Dilekçeye sadece borcum yoktur yazmak yetmiyor; ikinci adımda vereceğim tam hukuki cümleyi eksiksiz yazmazsan faiz ve feriler kesinleşebilir.",
+    "Süreç takvimi anlıktır: 7 gün içinde itiraz dilekçen sisteme işlendiği saniye icra takibi kesin olarak durur; karşı taraf 1 yıl içinde dava açıp borcu ispatlayamazsa dosya tamamen düşer."
+  ],
+  "cagriCumleleri": [
+    "İcrayı tek hamlede durdurmanın beş net adımını anlatıyorum.",
+    "Dilekçeye sadece borcum yoktur yazmak yetmez; mutlaka şu tam cümleyi yaz: Yukarıda esas numarası yazılı icra dosyasında borca, borcun tamamına, işlemiş ve işleyecek faize, faiz oranına ve tüm ferilerine açıkça itiraz ediyorum.",
+    "Alacaklı avukatı seni arayıp itiraz edersen masrafların katlanır, hemen şu hesaba indirimli ödeme yap kapatalım derse vereceğin net cevap şu: Borç bana ait değil, 7 günlük yasal süremde resmi itiraz dilekçemi sunuyorum.",
+    "Nasıl çözdüğünü aşağıya yaz, herkes bilsin.",
+    "7 gün kuralını ve kilit itiraz cümlesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Ekrandaki videoda e-Devlet’ten gizli icra ve davaları ayda bir nasıl kontrol edeceğini gösteriyorum, hemen oradan devam et."
+  ],
+  "cumleler": [
+    "Postadan, muhtardan veya e-Tebligattan adına haksız bir icra ödeme emri geldiyse ve bu borç sana ait değilse, zamanaşımına uğradıysa ya da zaten ödediysen sadece yedi günün var.",
+    "Yedi günü bir gün bile geçirirsen borçlu olmasan bile takip kesinleşir ve maaşına ya da banka hesaplarına haciz gelir.",
+    "İcrayı tek hamlede durdurmanın beş net adımını anlatıyorum.",
+    "Dilekçeye sadece borcum yoktur yazmak yetmiyor; ikinci adımda vereceğim tam hukuki cümleyi eksiksiz yazmazsan faiz ve feriler kesinleşebilir.",
+    "Birinci adım, süreyi ve evrak türünü kontrol etmek.",
+    "Ödeme emrinin sağ üst köşesinde Örnek No 7 yazıyorsa bu ilamsız icradır ve tebligatı teslim aldığın günü izleyen günden itibaren tam 7 takvim günü süren vardır.",
+    "Evrakın üstündeki icra dairesi adını, dosya esas numarasını ve alacaklı bilgisini hemen not et.",
+    "İkinci adım, itiraz dilekçesinde asla atlanmaması gereken cümleyi yazmak.",
+    "Dilekçeye sadece borcum yoktur yazmak yetmez; mutlaka şu tam cümleyi yaz: Yukarıda esas numarası yazılı icra dosyasında borca, borcun tamamına, işlemiş ve işleyecek faize, faiz oranına ve tüm ferilerine açıkça itiraz ediyorum.",
+    "Eğer sahte bir sözleşme veya senede dayanıyorsa imzaya da açıkça itiraz ettiğini ayrıca belirt.",
+    "Alacaklı avukatı seni arayıp itiraz edersen masrafların katlanır, hemen şu hesaba indirimli ödeme yap kapatalım derse vereceğin net cevap şu: Borç bana ait değil, 7 günlük yasal süremde resmi itiraz dilekçemi sunuyorum.",
+    "Şimdi e-imza veya mobil imzayla UYAP’tan anında durdurma adımına geçiyoruz.",
+    "Üçüncü adım, e-imza veya mobil imzan varsa UYAP’tan göndermek.",
+    "vatandas.uyap.gov.tr adresine giriş yap, Dosya İşlemleri menüsünden ilgili icra dosyasını seç, Evrak Gönder sekmesine tıkla, itiraz dilekçeni yükleyip e-imzayla onayla.",
+    "Sana da hiç haberin olmayan eski bir abonelik veya tanımadığın bir firma adına haksız icra ödeme emri geldi mi?",
+    "Nasıl çözdüğünü aşağıya yaz, herkes bilsin.",
+    "Dördüncü adım, e-imzan yoksa adliyeden ücretsiz vermek.",
+    "Kimliğin ve dilekçenle takibin açıldığı icra dairesine, başka şehirdeyse bulunduğun adliyedeki Nöbetçi İcra Dairesi’ne gidip muhabere yoluyla gönderim yaptır ve tarihli alındı belgeni sakla.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "7 gün kuralını ve kilit itiraz cümlesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Peki itiraz dilekçen sisteme işlendiği saniye icra dosyasına tam olarak ne olur?",
+    "Beşinci adım, takip durduktan sonraki süreç.",
+    "İtirazın sisteme işlendiği saniye icra takibi kendiliğinden durur, haciz yapılamaz; alacaklı haklı olduğunu iddia ediyorsa mahkemede dava açıp borcu ispatlamak zorunda kalır.",
+    "Süreç takvimi anlıktır: 7 gün içinde itiraz dilekçen sisteme işlendiği saniye icra takibi kesin olarak durur; karşı taraf 1 yıl içinde dava açıp borcu ispatlayamazsa dosya tamamen düşer.",
+    "Gelen haksız icra ödeme emrini 7 günde nasıl durduracağını öğrendin; ama asıl tehlike tebligatın eski adresine gidip senin hiç haberin olmadan o 7 günün geçmesidir.",
+    "Ekrandaki videoda e-Devlet’ten gizli icra ve davaları ayda bir nasıl kontrol edeceğini gösteriyorum, hemen oradan devam et."
+  ]
+}

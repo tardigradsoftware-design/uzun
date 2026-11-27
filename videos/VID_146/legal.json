@@ -1,0 +1,38 @@
+{
+  "status": {
+    "id": "VID_146",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 2,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_146:hizmet-adı:vefat-eden-kişiye-ait-hayat-sigortası-poliçe-sorgulama",
+      "VID_146:süre:çıkarsa-3-ay-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_146:hizmet-adı:vefat-eden-kişiye-ait-hayat-sigortası-poliçe-sorgulama",
+      "type": "hizmet-adı",
+      "text": "Vefat Eden Kişiye Ait Hayat Sigortası Poliçe Sorgulama",
+      "sentence": "e-Devlet arama çubuğuna Vefat Eden Kişiye Ait Hayat Sigortası Poliçe Sorgulama yaz ve SBM ekranından adına düzenlenmiş tazminatlı hayat sigortası olup olmadığına bak; varsa sigorta şirketine başvurup poliçe tazminatını al.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_146:süre:çıkarsa-3-ay-içinde",
+      "type": "süre",
+      "text": "çıkarsa 3 ay içinde",
+      "sentence": "Vefat eden bir yakınının tüm bankalardaki paralarını, BES birikimini ve hayat sigortasını tek tek şube dolaşmadan nasıl tespit edeceğini öğrendin; ancak sorgulama sonunda mal varlığından çok daha ağır banka ve icra borçları çıkarsa 3 ay içinde reddi miras yapman hayati önem taşır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "status": {
+    "id": "VID_011",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 8,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_011:hizmet-adı:ticari-elektronik-ileti-yönetim-sistemi",
+      "VID_011:kurum-hizmet:ticaret-bakanlığı-na-ait-hizmete-tıkla-",
+      "VID_011:süre:üç-iş-günü-içinde",
+      "VID_011:prosedür:yasal-olarak-şirketler-bu-reddi-en-geç-üç-iş-günü-içinde-sistemlerine-uygulayıp-",
+      "VID_011:süre:üç-iş-günü-",
+      "VID_011:hizmet-adı:ticari-elektronik-ileti-şikayet-sistemi",
+      "VID_011:süre:ve-3-iş-günü-",
+      "VID_011:süre:geç-3-iş-günü-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_011:hizmet-adı:ticari-elektronik-ileti-yönetim-sistemi",
+      "type": "hizmet-adı",
+      "text": "Ticari Elektronik İleti Yönetim Sistemi",
+      "sentence": "turkiye.gov.tr adresine giriş yap, arama çubuğuna Ticari Elektronik İleti Yönetim Sistemi yaz ve Ticaret Bakanlığı’na ait hizmete tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_011:kurum-hizmet:ticaret-bakanlığı-na-ait-hizmete-tıkla-",
+      "type": "kurum-hizmet",
+      "text": "Ticaret Bakanlığı’na ait hizmete tıkla.",
+      "sentence": "turkiye.gov.tr adresine giriş yap, arama çubuğuna Ticari Elektronik İleti Yönetim Sistemi yaz ve Ticaret Bakanlığı’na ait hizmete tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_011:süre:üç-iş-günü-içinde",
+      "type": "süre",
+      "text": "üç iş günü içinde",
+      "sentence": "Yasal olarak şirketler bu reddi en geç üç iş günü içinde sistemlerine uygulayıp sana ulaşmayı durdurmak zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_011:prosedür:yasal-olarak-şirketler-bu-reddi-en-geç-üç-iş-günü-içinde-sistemlerine-uygulayıp-",
+      "type": "prosedür",
+      "text": "Yasal olarak şirketler bu reddi en geç üç iş günü içinde sistemlerine uygulayıp sana ulaşmayı durdurmak zorundadır.",
+      "sentence": "Yasal olarak şirketler bu reddi en geç üç iş günü içinde sistemlerine uygulayıp sana ulaşmayı durdurmak zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_011:süre:üç-iş-günü-",
+      "type": "süre",
+      "text": "Üç iş günü",
+      "sentence": "Üç iş günü geçtikten sonra aynı firmadan tekrar reklam gelirse mesajın tarihini, saatini ve gönderen başlığını gösteren ekran görüntüsü al.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_011:hizmet-adı:ticari-elektronik-ileti-şikayet-sistemi",
+      "type": "hizmet-adı",
+      "text": "Ticari Elektronik İleti Şikayet Sistemi",
+      "sentence": "e-Devlet arama çubuğuna Ticari Elektronik İleti Şikayet Sistemi yaz, yeni şikayet oluştur, firma bilgilerini ve ekran görüntüsünü yükleyip gönder; firmaya yüksek idari para cezası kesilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_011:süre:ve-3-iş-günü-",
+      "type": "süre",
+      "text": "ve 3 iş günü",
+      "sentence": "Şikayet sırasını ve 3 iş günü kuralını unutmamak için ekrandaki İYS kontrol kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_011:süre:geç-3-iş-günü-içinde",
+      "type": "süre",
+      "text": "geç 3 iş günü içinde",
+      "sentence": "Süreç takvimi nettir: İYS üzerinden reddettiğin izinler en geç 3 iş günü içinde tüm firmalar için hukuken bağlayıcı hale gelir; ihlal eden firmalara Ticaret Bakanlığı doğrudan idari ceza keser.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

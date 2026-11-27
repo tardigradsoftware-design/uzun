@@ -1,0 +1,126 @@
+{
+  "status": {
+    "id": "VID_144",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 11,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_144:süre:tam-3-gün",
+      "VID_144:süre:tam-3-gün-",
+      "VID_144:süre:vefatında-3-gün-",
+      "VID_144:süre:halinde-3-gün-",
+      "VID_144:süre:şimdi-10-gün",
+      "VID_144:süre:da-10-gün-",
+      "VID_144:süre:tam-10-gün-",
+      "VID_144:süre:yaparsa-5-yıl-içinde",
+      "VID_144:mutlak-vaat:hukuki-kural-nettir-olay-günü-yazılı-e-posta-ile-mazeret-iznini-kayda-geçirdiğin"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_144:mutlak-vaat:özel-sektörde-çalışanların-düğün-vefat-evlat-edinme-ve-çocuk-sağlığı-gibi-kritik",
+      "type": "mutlak-vaat",
+      "text": "Özel sektörde çalışanların düğün, vefat, evlat edinme ve çocuk sağlığı gibi kritik hayat olaylarında yıllık izninden ve maaşından tek kuruş kesilmeden kullanabileceği ücretli mazeret izinleri vardır.",
+      "sentence": "Özel sektörde çalışanların düğün, vefat, evlat edinme ve çocuk sağlığı gibi kritik hayat olaylarında yıllık izninden ve maaşından tek kuruş kesilmeden kullanabileceği ücretli mazeret izinleri vardır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:süre:tam-3-gün",
+      "type": "süre",
+      "text": "tam 3 gün",
+      "sentence": "İşçinin kendi evlenmesi halinde tam 3 gün, evlat edinmesi halinde yine tam 3 gün ücretli izin hakkı vardır; işveren bu günleri yıllık izninden düşemez.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:süre:tam-3-gün-",
+      "type": "süre",
+      "text": "tam 3 gün",
+      "sentence": "İşçinin kendi evlenmesi halinde tam 3 gün, evlat edinmesi halinde yine tam 3 gün ücretli izin hakkı vardır; işveren bu günleri yıllık izninden düşemez.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:süre:vefatında-3-gün-",
+      "type": "süre",
+      "text": "vefatında 3 gün",
+      "sentence": "İkinci adım, birinci derece yakının vefatında 3 gün ölüm izni.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:süre:halinde-3-gün-",
+      "type": "süre",
+      "text": "halinde 3 gün",
+      "sentence": "Anne, baba, eş, kardeş veya çocuğun vefatı halinde 3 gün ücretli mazeret izni zorunludur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:süre:şimdi-10-gün",
+      "type": "süre",
+      "text": "Şimdi 10 gün",
+      "sentence": "Şimdi 10 günlük engelli çocuk tedavi iznine geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:süre:da-10-gün-",
+      "type": "süre",
+      "text": "da 10 gün",
+      "sentence": "Üçüncü adım, engelli veya süreğen hastalığı olan çocuk için yılda 10 gün izin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:süre:tam-10-gün-",
+      "type": "süre",
+      "text": "tam 10 gün",
+      "sentence": "En az yüzde 70 oranında engelli veya süreğen hastalığı bulunan çocuğunun tedavisinde, hastalık raporuna dayalı olarak ebeveynlerden birine yıl içinde toptan veya bölüm bölüm tam 10 gün ücretli izin verilmesi kanunen mecburidir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:mutlak-vaat:maaş-bordronda-kesinti-veya-yıllık-izin-bakiyende-haksız-düşüş-görürsen-yazılı-d",
+      "type": "mutlak-vaat",
+      "text": "Maaş bordronda kesinti veya yıllık izin bakiyende haksız düşüş görürsen yazılı düzeltme iste; düzeltilmezse ALO 170’e bildir ve işten ayrılışta tüm eksik izin ve ücretlerini arabuluculukla tahsil et.",
+      "sentence": "Maaş bordronda kesinti veya yıllık izin bakiyende haksız düşüş görürsen yazılı düzeltme iste; düzeltilmezse ALO 170’e bildir ve işten ayrılışta tüm eksik izin ve ücretlerini arabuluculukla tahsil et.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:süre:yaparsa-5-yıl-içinde",
+      "type": "süre",
+      "text": "yaparsa 5 yıl içinde",
+      "sentence": "Hukuki kural nettir: Olay günü yazılı e-posta ile mazeret iznini kayda geçirdiğinde işveren kesinti yapamaz; yaparsa 5 yıl içinde arabuluculukla ücret karşılığını faiziyle alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_144:mutlak-vaat:hukuki-kural-nettir-olay-günü-yazılı-e-posta-ile-mazeret-iznini-kayda-geçirdiğin",
+      "type": "mutlak-vaat",
+      "text": "Hukuki kural nettir: Olay günü yazılı e-posta ile mazeret iznini kayda geçirdiğinde işveren kesinti yapamaz; yaparsa 5 yıl içinde arabuluculukla ücret karşılığını faiziyle alırsın.",
+      "sentence": "Hukuki kural nettir: Olay günü yazılı e-posta ile mazeret iznini kayda geçirdiğinde işveren kesinti yapamaz; yaparsa 5 yıl içinde arabuluculukla ücret karşılığını faiziyle alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

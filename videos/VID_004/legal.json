@@ -1,0 +1,97 @@
+{
+  "status": {
+    "id": "VID_004",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 8,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_004:mutlak-vaat:özel-hastanenin-acil-servisine-başvurduğunda-senden-muayene-tahlil-röntgen-veya-",
+      "VID_004:kanun:sağlık-uygulama-tebliği-ne-göre-hastanenin-sgk-anlaşması-olsun-ya-da-olmasın",
+      "VID_004:kanun:sağlık-uygulama-tebliği-ne-aykırı-olarak-şu-tutarda-haksız-ilave-ücret-alındığın",
+      "VID_004:mutlak-vaat:peki-çift-denetime-rağmen-hastane-iadeyi-geciktirirse-kesin-sonuç-aldıran-b-plan",
+      "VID_004:süre:7-ila-15-gün-içinde",
+      "VID_004:süre:2-ila-4-ay",
+      "VID_004:mutlak-vaat:süreç-takvimi-şöyledir-184-sabim-ve-cimer-çifte-kaydı-açıldığında-hastaneler-gen"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_004:mutlak-vaat:özel-hastanenin-acil-servisine-başvurduğunda-senden-muayene-tahlil-röntgen-veya-",
+      "type": "mutlak-vaat",
+      "text": "Özel hastanenin acil servisine başvurduğunda senden muayene, tahlil, röntgen veya serum adı altında ücret alındıysa, ödediğin parayı kuruşu kuruşuna geri alabilirsin.",
+      "sentence": "Özel hastanenin acil servisine başvurduğunda senden muayene, tahlil, röntgen veya serum adı altında ücret alındıysa, ödediğin parayı kuruşu kuruşuna geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_004:kanun:sağlık-uygulama-tebliği-ne-göre-hastanenin-sgk-anlaşması-olsun-ya-da-olmasın",
+      "type": "kanun",
+      "text": "Sağlık Uygulama Tebliği’ne göre hastanenin SGK anlaşması olsun ya da olmasın",
+      "sentence": "Sağlık Uygulama Tebliği’ne göre hastanenin SGK anlaşması olsun ya da olmasın, acil hallerde hiçbir özel hastane vatandaştan tek kuruş ilave ücret isteyemez.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_004:mutlak-vaat:sağlık-uygulama-tebliği-ne-göre-hastanenin-sgk-anlaşması-olsun-ya-da-olmasın-aci",
+      "type": "mutlak-vaat",
+      "text": "Sağlık Uygulama Tebliği’ne göre hastanenin SGK anlaşması olsun ya da olmasın, acil hallerde hiçbir özel hastane vatandaştan tek kuruş ilave ücret isteyemez.",
+      "sentence": "Sağlık Uygulama Tebliği’ne göre hastanenin SGK anlaşması olsun ya da olmasın, acil hallerde hiçbir özel hastane vatandaştan tek kuruş ilave ücret isteyemez.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_004:kanun:sağlık-uygulama-tebliği-ne-aykırı-olarak-şu-tutarda-haksız-ilave-ücret-alındığın",
+      "type": "kanun",
+      "text": "Sağlık Uygulama Tebliği’ne aykırı olarak şu tutarda haksız ilave ücret alındığını",
+      "sentence": "Metin kutusuna şu tarihte şu hastanenin acil servisine başvurduğunu, Sağlık Uygulama Tebliği’ne aykırı olarak şu tutarda haksız ilave ücret alındığını, tutarın kendi IBAN numarana iadesini ve hastaneye yaptırım uygulanmasını talep ettiğini yaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_004:mutlak-vaat:peki-çift-denetime-rağmen-hastane-iadeyi-geciktirirse-kesin-sonuç-aldıran-b-plan",
+      "type": "mutlak-vaat",
+      "text": "Peki çift denetime rağmen hastane iadeyi geciktirirse kesin sonuç aldıran B planı nedir?",
+      "sentence": "Peki çift denetime rağmen hastane iadeyi geciktirirse kesin sonuç aldıran B planı nedir?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_004:süre:7-ila-15-gün-içinde",
+      "type": "süre",
+      "text": "7 ila 15 gün içinde",
+      "sentence": "Süreç takvimi şöyledir: 184 SABİM ve CİMER çifte kaydı açıldığında hastaneler genellikle 7 ila 15 gün içinde seni arayıp iade teklif eder; hakem heyeti yolu ise ortalama 2 ila 4 ayda kesin iadeyle biter.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_004:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi şöyledir: 184 SABİM ve CİMER çifte kaydı açıldığında hastaneler genellikle 7 ila 15 gün içinde seni arayıp iade teklif eder; hakem heyeti yolu ise ortalama 2 ila 4 ayda kesin iadeyle biter.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_004:mutlak-vaat:süreç-takvimi-şöyledir-184-sabim-ve-cimer-çifte-kaydı-açıldığında-hastaneler-gen",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi şöyledir: 184 SABİM ve CİMER çifte kaydı açıldığında hastaneler genellikle 7 ila 15 gün içinde seni arayıp iade teklif eder; hakem heyeti yolu ise ortalama 2 ila 4 ayda kesin iadeyle biter.",
+      "sentence": "Süreç takvimi şöyledir: 184 SABİM ve CİMER çifte kaydı açıldığında hastaneler genellikle 7 ila 15 gün içinde seni arayıp iade teklif eder; hakem heyeti yolu ise ortalama 2 ila 4 ayda kesin iadeyle biter.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

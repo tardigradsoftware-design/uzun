@@ -1,0 +1,126 @@
+{
+  "status": {
+    "id": "VID_020",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 11,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_020:prosedür:ikinci-adım-havalimanında-ücretsiz-bakım-ve-kanıt-toplamak-",
+      "VID_020:prosedür:ayrıca-2-saati-aşan-gecikmede-ücretsiz-yemek-içecek-ertesi-güne-sarkan-uçuşta-üc",
+      "VID_020:süre:30-gün-içinde",
+      "VID_020:hizmet-adı:sivil-havacılık-genel-müdürlüğü-yolcu-hakları-başvurusu",
+      "VID_020:prosedür:havayolundan-aldığın-takip-numarası-biniş-kartın-ve-ret-cevabını-yükleyip-ücrets",
+      "VID_020:süre:havayolu-30-gün-içinde",
+      "VID_020:süre:süresi-30-gün",
+      "VID_020:süre:2-ila-4-ay-içinde",
+      "VID_020:süre:hak-14-gün"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_020:prosedür:ikinci-adım-havalimanında-ücretsiz-bakım-ve-kanıt-toplamak-",
+      "type": "prosedür",
+      "text": "İkinci adım, havalimanında ücretsiz bakım ve kanıt toplamak.",
+      "sentence": "İkinci adım, havalimanında ücretsiz bakım ve kanıt toplamak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:mutlak-vaat:biniş-kartını-kesinlikle-atma-uçuş-bilgi-panosundaki-rötar-veya-iptal-saatini-fo",
+      "type": "mutlak-vaat",
+      "text": "Biniş kartını kesinlikle atma; uçuş bilgi panosundaki rötar veya iptal saatini fotoğrafla ve havayolu bankosundan gecikme nedenini gösteren yazılı belge al.",
+      "sentence": "Biniş kartını kesinlikle atma; uçuş bilgi panosundaki rötar veya iptal saatini fotoğrafla ve havayolu bankosundan gecikme nedenini gösteren yazılı belge al.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:prosedür:ayrıca-2-saati-aşan-gecikmede-ücretsiz-yemek-içecek-ertesi-güne-sarkan-uçuşta-üc",
+      "type": "prosedür",
+      "text": "Ayrıca 2 saati aşan gecikmede ücretsiz yemek-içecek, ertesi güne sarkan uçuşta ücretsiz otel ve transfer istemek yasal hakkındır.",
+      "sentence": "Ayrıca 2 saati aşan gecikmede ücretsiz yemek-içecek, ertesi güne sarkan uçuşta ücretsiz otel ve transfer istemek yasal hakkındır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:süre:30-gün-içinde",
+      "type": "süre",
+      "text": "30 gün içinde",
+      "sentence": "Dördüncü adım, 30 gün içinde cevap gelmezse veya reddedilirse SHGM’ye başvurmak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:hizmet-adı:sivil-havacılık-genel-müdürlüğü-yolcu-hakları-başvurusu",
+      "type": "hizmet-adı",
+      "text": "Sivil Havacılık Genel Müdürlüğü Yolcu Hakları Başvurusu",
+      "sentence": "e-Devlet arama çubuğuna Sivil Havacılık Genel Müdürlüğü Yolcu Hakları Başvurusu yaz ve Uygulamaya Git butonuna bas.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:prosedür:havayolundan-aldığın-takip-numarası-biniş-kartın-ve-ret-cevabını-yükleyip-ücrets",
+      "type": "prosedür",
+      "text": "Havayolundan aldığın takip numarası, biniş kartın ve ret cevabını yükleyip ücretsiz şikayet aç.",
+      "sentence": "Havayolundan aldığın takip numarası, biniş kartın ve ret cevabını yükleyip ücretsiz şikayet aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:süre:havayolu-30-gün-içinde",
+      "type": "süre",
+      "text": "havayolu 30 gün içinde",
+      "sentence": "Peki havayolu 30 gün içinde reddederse veya hiç dönüş yapmazsa hangi iki resmi kurumdan paranı zorla alacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:mutlak-vaat:shgm-incelemesi-sonrası-havayolu-hala-ödeme-yapmazsa-verilen-haklılık-raporuyla-",
+      "type": "mutlak-vaat",
+      "text": "SHGM incelemesi sonrası havayolu hala ödeme yapmazsa verilen haklılık raporuyla e-Devlet’ten Tüketici Hakem Heyeti’ne başvurup paranı kesin olarak tahsil edersin.",
+      "sentence": "SHGM incelemesi sonrası havayolu hala ödeme yapmazsa verilen haklılık raporuyla e-Devlet’ten Tüketici Hakem Heyeti’ne başvurup paranı kesin olarak tahsil edersin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:süre:süresi-30-gün",
+      "type": "süre",
+      "text": "süresi 30 gün",
+      "sentence": "Süreç takvimi nettir: Havayolunun yasal cevap süresi 30 gündür; ödeme gelmezse SHGM ve hakem heyeti üzerinden ortalama 2 ila 4 ay içinde 600 Euro’ya kadar karşılığı TL nakit hesabına yatar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:süre:2-ila-4-ay-içinde",
+      "type": "süre",
+      "text": "2 ila 4 ay içinde",
+      "sentence": "Süreç takvimi nettir: Havayolunun yasal cevap süresi 30 gündür; ödeme gelmezse SHGM ve hakem heyeti üzerinden ortalama 2 ila 4 ay içinde 600 Euro’ya kadar karşılığı TL nakit hesabına yatar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_020:süre:hak-14-gün",
+      "type": "süre",
+      "text": "hak 14 gün",
+      "sentence": "Uçuş rötarı ve iptalinde 600 Euro’ya kadar nakit tazminat hakkını artık biliyorsun; seyahat dışındaki günlük internet alışverişlerinde de satıcıların en sık ihlal ettiği hak 14 günlük koşulsuz iadedir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

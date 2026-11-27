@@ -1,0 +1,247 @@
+{
+  "status": {
+    "id": "VID_040",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 23,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_040:süre:bir-gün-",
+      "VID_040:süre:çalışan-30-gün",
+      "VID_040:süre:son-120-gün-",
+      "VID_040:süre:son-üç-yıl-içinde",
+      "VID_040:süre:az-600-gün-",
+      "VID_040:süre:son-üç-yıl",
+      "VID_040:süre:da-600-gün-",
+      "VID_040:süre:varsa-6-ay",
+      "VID_040:süre:900-gün-",
+      "VID_040:süre:varsa-8-ay",
+      "VID_040:süre:1080-gün-",
+      "VID_040:süre:tam-10-ay-",
+      "VID_040:süre:30-gün",
+      "VID_040:süre:geç-30-gün-içinde",
+      "VID_040:süre:ilk-30-gün",
+      "VID_040:hizmet-adı:işsizlik-ödeneği-başvurusu",
+      "VID_040:kurum-hizmet:işkur-hizmetine-tıkla-",
+      "VID_040:prosedür:başvuru-sonucunu-e-devlet-te-işsizlik-ödeneği-ödeme-bilgileri-ekranından-gör-ona",
+      "VID_040:süre:900-1080-gün-",
+      "VID_040:süre:ve-30-gün-",
+      "VID_040:süre:girersen-15-gün-içinde",
+      "VID_040:süre:maaşına-30-gün-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_040:süre:bir-gün-",
+      "type": "süre",
+      "text": "bir gün",
+      "sentence": "Kendi kusurun dışında işten çıkarıldığında yeni bir iş bulana kadar geçimini sağlayan işsizlik maaşını tek bir gün bile kaybetmeden almanın beş net adımını eksiksiz anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:çalışan-30-gün",
+      "type": "süre",
+      "text": "çalışan 30 gün",
+      "sentence": "Birçok çalışan 30 günlük süreyi birkaç gün kaçırdığı için hak ettiği maaşın önemli bir kısmını kaybediyor; başvuruyu 2 dakikada tamamlamanın yolunu gösteriyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:son-120-gün-",
+      "type": "süre",
+      "text": "son 120 gün",
+      "sentence": "İşten kendi isteğin ve kusurun dışında çıkarılmış olmalısın yani çıkış kodun hak kazandıran kodlarda olmalı, işten ayrılmadan önceki son 120 gün kesintisiz hizmet akdine tabi çalışmış olmalısın ve son üç yıl içinde en az 600 gün işsizlik sigortası primin yatmış olmalı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:son-üç-yıl-içinde",
+      "type": "süre",
+      "text": "son üç yıl içinde",
+      "sentence": "İşten kendi isteğin ve kusurun dışında çıkarılmış olmalısın yani çıkış kodun hak kazandıran kodlarda olmalı, işten ayrılmadan önceki son 120 gün kesintisiz hizmet akdine tabi çalışmış olmalısın ve son üç yıl içinde en az 600 gün işsizlik sigortası primin yatmış olmalı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:az-600-gün-",
+      "type": "süre",
+      "text": "az 600 gün",
+      "sentence": "İşten kendi isteğin ve kusurun dışında çıkarılmış olmalısın yani çıkış kodun hak kazandıran kodlarda olmalı, işten ayrılmadan önceki son 120 gün kesintisiz hizmet akdine tabi çalışmış olmalısın ve son üç yıl içinde en az 600 gün işsizlik sigortası primin yatmış olmalı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:mutlak-vaat:işten-kendi-isteğin-ve-kusurun-dışında-çıkarılmış-olmalısın-yani-çıkış-kodun-hak",
+      "type": "mutlak-vaat",
+      "text": "İşten kendi isteğin ve kusurun dışında çıkarılmış olmalısın yani çıkış kodun hak kazandıran kodlarda olmalı, işten ayrılmadan önceki son 120 gün kesintisiz hizmet akdine tabi çalışmış olmalısın ve son üç yıl içinde en az 600 gün işsizlik sigortası primin yatmış olmalı.",
+      "sentence": "İşten kendi isteğin ve kusurun dışında çıkarılmış olmalısın yani çıkış kodun hak kazandıran kodlarda olmalı, işten ayrılmadan önceki son 120 gün kesintisiz hizmet akdine tabi çalışmış olmalısın ve son üç yıl içinde en az 600 gün işsizlik sigortası primin yatmış olmalı.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:son-üç-yıl",
+      "type": "süre",
+      "text": "Son üç yıl",
+      "sentence": "Son üç yılda 600 gün primin varsa 6 ay, 900 gün varsa 8 ay, 1080 gün ve üzeri varsa tam 10 ay işsizlik maaşı alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:da-600-gün-",
+      "type": "süre",
+      "text": "da 600 gün",
+      "sentence": "Son üç yılda 600 gün primin varsa 6 ay, 900 gün varsa 8 ay, 1080 gün ve üzeri varsa tam 10 ay işsizlik maaşı alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:varsa-6-ay",
+      "type": "süre",
+      "text": "varsa 6 ay",
+      "sentence": "Son üç yılda 600 gün primin varsa 6 ay, 900 gün varsa 8 ay, 1080 gün ve üzeri varsa tam 10 ay işsizlik maaşı alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:900-gün-",
+      "type": "süre",
+      "text": "900 gün",
+      "sentence": "Son üç yılda 600 gün primin varsa 6 ay, 900 gün varsa 8 ay, 1080 gün ve üzeri varsa tam 10 ay işsizlik maaşı alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:varsa-8-ay",
+      "type": "süre",
+      "text": "varsa 8 ay",
+      "sentence": "Son üç yılda 600 gün primin varsa 6 ay, 900 gün varsa 8 ay, 1080 gün ve üzeri varsa tam 10 ay işsizlik maaşı alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:1080-gün-",
+      "type": "süre",
+      "text": "1080 gün",
+      "sentence": "Son üç yılda 600 gün primin varsa 6 ay, 900 gün varsa 8 ay, 1080 gün ve üzeri varsa tam 10 ay işsizlik maaşı alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:tam-10-ay-",
+      "type": "süre",
+      "text": "tam 10 ay",
+      "sentence": "Son üç yılda 600 gün primin varsa 6 ay, 900 gün varsa 8 ay, 1080 gün ve üzeri varsa tam 10 ay işsizlik maaşı alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:30-gün",
+      "type": "süre",
+      "text": "30 gün",
+      "sentence": "İkinci adım, 30 günlük altın süreyi sakın kaçırmamak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:geç-30-gün-içinde",
+      "type": "süre",
+      "text": "geç 30 gün içinde",
+      "sentence": "İşten çıkış tarihini izleyen günden itibaren en geç 30 gün içinde başvurunu yapmalısın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:ilk-30-gün",
+      "type": "süre",
+      "text": "ilk 30 gün",
+      "sentence": "Çoğu çalışan nasıl olsa kıdem tazminatım var veya yeni iş bulurum diyerek ilk 30 günü geçiriyor; oysa 30. günden sonra geciktiğin her gün hak ettiğin toplam işsizlik maaşından doğrudan kesilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:hizmet-adı:işsizlik-ödeneği-başvurusu",
+      "type": "hizmet-adı",
+      "text": "İşsizlik Ödeneği Başvurusu",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna İşsizlik Ödeneği Başvurusu yaz ve İŞKUR hizmetine tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:kurum-hizmet:işkur-hizmetine-tıkla-",
+      "type": "kurum-hizmet",
+      "text": "İŞKUR hizmetine tıkla.",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna İşsizlik Ödeneği Başvurusu yaz ve İŞKUR hizmetine tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:prosedür:başvuru-sonucunu-e-devlet-te-işsizlik-ödeneği-ödeme-bilgileri-ekranından-gör-ona",
+      "type": "prosedür",
+      "text": "Başvuru sonucunu e-Devlet’te İşsizlik Ödeneği Ödeme Bilgileri ekranından gör; onaylandığında her ayın 5’inde paran hesabına yatar ve maaş aldığın tüm aylar boyunca sen ve ailen ücretsiz Genel Sağlık Sigortası’ndan yararlanırsın.",
+      "sentence": "Başvuru sonucunu e-Devlet’te İşsizlik Ödeneği Ödeme Bilgileri ekranından gör; onaylandığında her ayın 5’inde paran hesabına yatar ve maaş aldığın tüm aylar boyunca sen ve ailen ücretsiz Genel Sağlık Sigortası’ndan yararlanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:900-1080-gün-",
+      "type": "süre",
+      "text": "900-1080 gün",
+      "sentence": "600-900-1080 gün tablosunu ve 30 gün kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:ve-30-gün-",
+      "type": "süre",
+      "text": "ve 30 gün",
+      "sentence": "600-900-1080 gün tablosunu ve 30 gün kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:girersen-15-gün-içinde",
+      "type": "süre",
+      "text": "girersen 15 gün içinde",
+      "sentence": "Maaş alırken yeniden sigortalı işe girersen 15 gün içinde İŞKUR’a veya e-Devlet’ten bildir ki yersiz ödeme faizi çıkmasın; kullanmadığın kalan aylar yeni bir işsizlikte hakkın olarak saklı kalır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_040:süre:maaşına-30-gün-",
+      "type": "süre",
+      "text": "maaşına 30 gün",
+      "sentence": "İşsizlik maaşına 30 gün dolmadan e-Devlet’ten nasıl başvuracağını öğrendin; ancak işverenin SGK çıkış kodunu hatalı girdiyse başvurun sistemden otomatik reddedilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

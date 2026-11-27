@@ -1,0 +1,28 @@
+{
+  "status": {
+    "id": "VID_181",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 1,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_181:kanun:5846-sayılı-fikir-ve-sanat-eserleri-kanunu"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_181:kanun:5846-sayılı-fikir-ve-sanat-eserleri-kanunu",
+      "type": "kanun",
+      "text": "5846 sayılı Fikir ve Sanat Eserleri Kanunu",
+      "sentence": "Fotoğrafçı, içerik üreticisi, grafik tasarımcı, yazar veya müzisyen olarak ürettiğin özgün eserler başka markalar ve büyük sayfalar tarafından kaynak bile gösterilmeden kopyalanıp reklamlarda kullanılıyorsa 5846 sayılı Fikir ve Sanat Eserleri Kanunu sana çok ağır bir yaptırım gücü verir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

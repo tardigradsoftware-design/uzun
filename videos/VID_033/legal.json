@@ -1,0 +1,134 @@
+{
+  "status": {
+    "id": "VID_033",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 12,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_033:kanun:türk-borçlar-kanunu-madde-342-kapsamında-depozitonu-güncel-değeriyle-eksiksiz-ge",
+      "VID_033:tutar-oran:yüzde-yüz-koruyacak",
+      "VID_033:süre:sahibi-3-ay-",
+      "VID_033:süre:3-ay-",
+      "VID_033:süre:sonra-3-ay-içinde",
+      "VID_033:süre:itibaren-3-ay-içinde",
+      "VID_033:süre:bir-1-yıl",
+      "VID_033:prosedür:taşınırken-depozitonu-güncel-değeriyle-eksiksiz-geri-almanın-yolunu-öğrendin-eğe"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_033:kanun:türk-borçlar-kanunu-madde-342-kapsamında-depozitonu-güncel-değeriyle-eksiksiz-ge",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu madde 342 kapsamında depozitonu güncel değeriyle eksiksiz geri almanın beş net adımını anlatıyorum",
+      "sentence": "Türk Borçlar Kanunu madde 342 kapsamında depozitonu güncel değeriyle eksiksiz geri almanın beş net adımını anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:mutlak-vaat:birinci-adım-normal-eskime-ile-kiracı-hasarını-kesin-ayırmak-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, normal eskime ile kiracı hasarını kesin ayırmak.",
+      "sentence": "Birinci adım, normal eskime ile kiracı hasarını kesin ayırmak.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:mutlak-vaat:evde-normal-yaşam-sonucu-oluşan-duvar-sararması-parke-aşınması-güneş-solması-vey",
+      "type": "mutlak-vaat",
+      "text": "Evde normal yaşam sonucu oluşan duvar sararması, parke aşınması, güneş solması veya kombi ve tesisat yıpranması normal eskimedir ve depozitodan tek kuruş kesilemez.",
+      "sentence": "Evde normal yaşam sonucu oluşan duvar sararması, parke aşınması, güneş solması veya kombi ve tesisat yıpranması normal eskimedir ve depozitodan tek kuruş kesilemez.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:mutlak-vaat:eşyalar-çıkınca-evin-tüm-odalarını-mutfak-dolaplarını-banyoyu-kombiyi-ve-elektri",
+      "type": "mutlak-vaat",
+      "text": "Eşyalar çıkınca evin tüm odalarını, mutfak dolaplarını, banyoyu, kombiyi ve elektrik-su-doğalgaz sayaçlarını günün tarihini söyleyerek tek kesintisiz videoya kaydet.",
+      "sentence": "Eşyalar çıkınca evin tüm odalarını, mutfak dolaplarını, banyoyu, kombiyi ve elektrik-su-doğalgaz sayaçlarını günün tarihini söyleyerek tek kesintisiz videoya kaydet.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:tutar-oran:yüzde-yüz-koruyacak",
+      "type": "tutar-oran",
+      "text": "yüzde yüz koruyacak",
+      "sentence": "Şimdi anahtarı bırakırken kendini yüzde yüz koruyacak belgeye geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:mutlak-vaat:şimdi-anahtarı-bırakırken-kendini-yüzde-yüz-koruyacak-belgeye-geçiyoruz-",
+      "type": "mutlak-vaat",
+      "text": "Şimdi anahtarı bırakırken kendini yüzde yüz koruyacak belgeye geçiyoruz.",
+      "sentence": "Şimdi anahtarı bırakırken kendini yüzde yüz koruyacak belgeye geçiyoruz.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:süre:sahibi-3-ay-",
+      "type": "süre",
+      "text": "sahibi 3 ay",
+      "sentence": "Peki ev sahibi 3 ay geçmesine rağmen depozitonu iade etmezse paranı faiziyle nasıl alacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:süre:3-ay-",
+      "type": "süre",
+      "text": "3 ay",
+      "sentence": "Beşinci adım, 3 ay kuralı ve icra.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:süre:sonra-3-ay-içinde",
+      "type": "süre",
+      "text": "sonra 3 ay içinde",
+      "sentence": "Ev sahibi anahtar tesliminden sonra 3 ay içinde hasar davası veya icra bildirimi yapmazsa depozitoyu tutamaz; noter ihtarı, zorunlu kira arabuluculuğu ve icra takibiyle paranı faiziyle tahsil edersin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:süre:itibaren-3-ay-içinde",
+      "type": "süre",
+      "text": "itibaren 3 ay içinde",
+      "sentence": "Süreç takvimi nettir: Anahtar tesliminden itibaren 3 ay içinde ev sahibi haklı bir dava açmazsa banka veya icra yoluyla güncel kira bedeli üzerinden depozitonu faiziyle geri alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:süre:bir-1-yıl",
+      "type": "süre",
+      "text": "bir 1 yıl",
+      "sentence": "Taşınırken depozitonu güncel değeriyle eksiksiz geri almanın yolunu öğrendin; eğer evden ev sahibinin 'kendim oturacağım' baskısıyla çıktıysan ve evi başkasına kiraladıysa depozitodan çok daha büyük bir 1 yıllık kira tazminatı hakkın var.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_033:prosedür:taşınırken-depozitonu-güncel-değeriyle-eksiksiz-geri-almanın-yolunu-öğrendin-eğe",
+      "type": "prosedür",
+      "text": "Taşınırken depozitonu güncel değeriyle eksiksiz geri almanın yolunu öğrendin; eğer evden ev sahibinin 'kendim oturacağım' baskısıyla çıktıysan ve evi başkasına kiraladıysa depozitodan çok daha büyük bir 1 yıllık kira tazminatı hakkın var.",
+      "sentence": "Taşınırken depozitonu güncel değeriyle eksiksiz geri almanın yolunu öğrendin; eğer evden ev sahibinin 'kendim oturacağım' baskısıyla çıktıysan ve evi başkasına kiraladıysa depozitodan çok daha büyük bir 1 yıllık kira tazminatı hakkın var.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

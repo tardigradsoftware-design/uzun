@@ -1,0 +1,58 @@
+{
+  "status": {
+    "id": "VID_028",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_028:mutlak-vaat:mobil-bankacılıktan-para-gönderirken-tek-bir-rakam-hatasıyla-yanlış-ıban-a-eft-v",
+      "VID_028:kanun:türk-borçlar-kanunu-sebepsiz-zenginleşme-hükümlerine-dayanarak-dekontunla-icra-t",
+      "VID_028:süre:3-ila-7-iş-günü",
+      "VID_028:prosedür:yanlış-ıban-a-giden-eft-veya-fast-parasını-yasal-yolla-nasıl-geri-alacağını-öğre"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_028:mutlak-vaat:mobil-bankacılıktan-para-gönderirken-tek-bir-rakam-hatasıyla-yanlış-ıban-a-eft-v",
+      "type": "mutlak-vaat",
+      "text": "Mobil bankacılıktan para gönderirken tek bir rakam hatasıyla yanlış IBAN’a EFT veya FAST yaptıysan ve alıcı parayı geri göndermiyorsa paranı yasal yoldan kuruşu kuruşuna geri alabilirsin.",
+      "sentence": "Mobil bankacılıktan para gönderirken tek bir rakam hatasıyla yanlış IBAN’a EFT veya FAST yaptıysan ve alıcı parayı geri göndermiyorsa paranı yasal yoldan kuruşu kuruşuna geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_028:kanun:türk-borçlar-kanunu-sebepsiz-zenginleşme-hükümlerine-dayanarak-dekontunla-icra-t",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu Sebepsiz Zenginleşme hükümlerine dayanarak dekontunla icra takibi başlatıp paranı yasal faizi ve tüm takip masraflarıyla birlikte tahsil edebilirsin",
+      "sentence": "Türk Borçlar Kanunu Sebepsiz Zenginleşme hükümlerine dayanarak dekontunla icra takibi başlatıp paranı yasal faizi ve tüm takip masraflarıyla birlikte tahsil edebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_028:süre:3-ila-7-iş-günü",
+      "type": "süre",
+      "text": "3 ila 7 iş günü",
+      "sentence": "Süreç takvimi şöyledir: Banka karşı tarafa genellikle 3 ila 7 iş gününde ulaşır; iade olmazsa savcılık soruşturması ve ilamsız icra takibiyle para yasal faiziyle tahsil edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_028:prosedür:yanlış-ıban-a-giden-eft-veya-fast-parasını-yasal-yolla-nasıl-geri-alacağını-öğre",
+      "type": "prosedür",
+      "text": "Yanlış IBAN’a giden EFT veya FAST parasını yasal yolla nasıl geri alacağını öğrendin; eğer para transferi değil de kredi kartından haberin olmadan internet alışverişi çekildiyse çok daha hızlı çalışan ters ibraz hakkın var.",
+      "sentence": "Yanlış IBAN’a giden EFT veya FAST parasını yasal yolla nasıl geri alacağını öğrendin; eğer para transferi değil de kredi kartından haberin olmadan internet alışverişi çekildiyse çok daha hızlı çalışan ters ibraz hakkın var.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

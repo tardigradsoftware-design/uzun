@@ -1,0 +1,158 @@
+{
+  "status": {
+    "id": "VID_133",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 14,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_133:süre:düzeltmeyenler-5-yıl-",
+      "VID_133:süre:5-yıl-",
+      "VID_133:süre:fazla-5-yıl-boyunca",
+      "VID_133:süre:bu-5-yıl",
+      "VID_133:prosedür:ikinci-adım-e-devlet-ten-sicil-durumunu-ücretsiz-kontrol-etmek-",
+      "VID_133:hizmet-adı:risk-merkezi-raporu-başvurusu",
+      "VID_133:süre:sonra-5-yıl-",
+      "VID_133:süre:borcunu-5-yıl",
+      "VID_133:süre:son-ödeme-gün",
+      "VID_133:süre:3-ay-",
+      "VID_133:süre:itirazıyla-15-iş-günü",
+      "VID_133:süre:6-ila-12-ay-içinde",
+      "VID_133:süre:listesinden-5-yıl-",
+      "VID_133:prosedür:ekrandaki-videoda-e-devlet-ten-ücretsiz-risk-merkezi-raporuyla-hatalı-kayıtları-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_133:süre:düzeltmeyenler-5-yıl-",
+      "type": "süre",
+      "text": "düzeltmeyenler 5 yıl",
+      "sentence": "Çoğu kişi borcu ödeyince kaydın ertesi gün silindiğini ya da ömür boyu kaldığını sanıyor; üçüncü adımdaki kapanış tarihi hatasını düzeltmeyenler 5 yıl geçse de ret yiyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:5-yıl-",
+      "type": "süre",
+      "text": "5 yıl",
+      "sentence": "Birinci adım, 5 yıl kuralını doğru bilmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:fazla-5-yıl-boyunca",
+      "type": "süre",
+      "text": "fazla 5 yıl boyunca",
+      "sentence": "Bankacılık mevzuatına göre yasal takibe düşen bir kredi veya kredi kartı borcunun tamamı ödendiği tarihten itibaren en fazla 5 yıl boyunca Risk Merkezi kayıtlarında görünür; 5 yıl dolduğu gün o olumsuz kayıt sistemden kalıcı olarak silinir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:bu-5-yıl",
+      "type": "süre",
+      "text": "bu 5 yıl",
+      "sentence": "Borç ödenmediği sürece ise bu 5 yıllık süre başlamaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:prosedür:ikinci-adım-e-devlet-ten-sicil-durumunu-ücretsiz-kontrol-etmek-",
+      "type": "prosedür",
+      "text": "İkinci adım, e-Devlet’ten sicil durumunu ücretsiz kontrol etmek.",
+      "sentence": "İkinci adım, e-Devlet’ten sicil durumunu ücretsiz kontrol etmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:hizmet-adı:risk-merkezi-raporu-başvurusu",
+      "type": "hizmet-adı",
+      "text": "Risk Merkezi Raporu Başvurusu",
+      "sentence": "e-Devlet arama çubuğuna Risk Merkezi Raporu Başvurusu yaz ve son raporu indir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:sonra-5-yıl-",
+      "type": "süre",
+      "text": "sonra 5 yıl",
+      "sentence": "Birçok kişi eski borcunu tamamen kapatmasına rağmen bir kez kara listeye girdim, ömür boyu kredi çıkmaz sanıp pes ediyor; oysa borç kapandıktan sonra 5 yıl dolunca kayıt silinir ve kapalı kaydı güncelleyerek notunu hızla yükseltebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:borcunu-5-yıl",
+      "type": "süre",
+      "text": "Borcunu 5 yıl",
+      "sentence": "Borcunu 5 yıldan önce ödediğin halde banka sisteme kapanış tarihi girmeyi unuttuysa hala kara listede görünürsün; bankadan Borcu Yoktur yazısı alıp riskmerkezi.org üzerinden kaydın silinmesi için itiraz aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:son-ödeme-gün",
+      "type": "süre",
+      "text": "son ödeme gün",
+      "sentence": "Borcun kapandıktan sonra kredi notunu hızla yükseltmek için en etkili yöntem, blokeli düşük limitli bir kredi kartı alıp her ay limitinin en fazla yüzde 30’unu kullanmak ve ekstreyi asgari değil tam olarak son ödeme gününden önce kapatmaktır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:3-ay-",
+      "type": "süre",
+      "text": "3 ay",
+      "sentence": "Ret aldıktan sonra aynı hafta 5 farklı bankaya başvurmak kredi notunu daha da düşürür; 3 ay düzenli ödeme sonrası tek seferde başvur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:itirazıyla-15-iş-günü",
+      "type": "süre",
+      "text": "itirazıyla 15 iş günü",
+      "sentence": "Süreç takvimi şöyledir: Hatalı kapanış tarihi banka itirazıyla 15 iş gününde düzeltilir; ardından düşük limitli düzenli ödemelerle kredi notu genellikle 6 ila 12 ay içinde belirgin biçimde toparlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:6-ila-12-ay-içinde",
+      "type": "süre",
+      "text": "6 ila 12 ay içinde",
+      "sentence": "Süreç takvimi şöyledir: Hatalı kapanış tarihi banka itirazıyla 15 iş gününde düzeltilir; ardından düşük limitli düzenli ödemelerle kredi notu genellikle 6 ila 12 ay içinde belirgin biçimde toparlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:süre:listesinden-5-yıl-",
+      "type": "süre",
+      "text": "listesinden 5 yıl",
+      "sentence": "Banka kara listesinden 5 yıl kuralıyla çıkıp kredi sicilini yeniden inşa etmeyi öğrendin; borcunu kapattığın halde bir banka kaydını sistemde hala açık unuttuysa notun boşuna düşük kalır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_133:prosedür:ekrandaki-videoda-e-devlet-ten-ücretsiz-risk-merkezi-raporuyla-hatalı-kayıtları-",
+      "type": "prosedür",
+      "text": "Ekrandaki videoda e-Devlet’ten ücretsiz Risk Merkezi raporuyla hatalı kayıtları nasıl düzelttireceğini gösteriyorum, hemen kontrol et.",
+      "sentence": "Ekrandaki videoda e-Devlet’ten ücretsiz Risk Merkezi raporuyla hatalı kayıtları nasıl düzelttireceğini gösteriyorum, hemen kontrol et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "VID_186",
+  "title": "Hatalı MTV Borcu Silme ve %5 Kasko Değeri MTV İndirimi Nasıl Alınır? (Dijital Vergi Dairesi)",
+  "anaKonu": "Hatalı MTV Borcu Silme ve %5 Kasko Değeri MTV İndirimi Nasıl Alınır? (Dijital Vergi Dairesi)",
+  "kategori": "Vergi",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Çalınan, trafikten çekilen, hurdaya ayrılan, kasko değeri yüksek göründüğü için üst dilimden vergilendirilen veya yanlış motor hacmiyle kaydedilen araçlarda vatandaşlara yıllarca haksız MTV borcu çıkabiliyor.",
+  "kurumlar": [
+    "e-Devlet",
+    "Dijital Vergi Dairesi",
+    "Noter"
+  ],
+  "internetSiteleri": [
+    "gib.gov.tr",
+    "turkiye.gov.tr",
+    "dijital.gib.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "kasko değeri yüzde 5 indirim hakkını kontrol et",
+      "cumleler": [
+        "Aracının yıllık MTV tutarı, Türkiye Sigorta Birliği’nin açıkladığı o yılki Kasko Değer Listesi bedelinin yüzde 5’ini aşıyorsa, bir alt kademeden daha düşük MTV ödeme hakkın vardır; çoğu sürücü bunu bilmediği için fazla vergi öder."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "çalınan veya hurda araçta vergi durdurma",
+      "cumleler": [
+        "Aracın çalındıysa karakol tutanağından 1 ay sonra trafikten kaydını çalıntı olarak düşürttüğün an MTV işlemeyi durdurur; pert veya hurdaya ayrılan araçta hurda belgeni vergi dairesine işleterek eski borçları temizle.",
+        "Birçok araç sahibi vergi dairesinin çıkardığı MTV rakamını hiç sorgulamadan her Ocak ve Temmuz’da otomatik ödüyor; oysa aracının kasko değeri düşük kaldığında yüzde 5 sınırı sayesinde bir alt dilimden ödeyip son 5 yılın fazlasını bile geri alabilirsin.",
+        "Şimdi Dijital Vergi Dairesi dilekçe adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "Dijital Vergi Dairesi’ne girip dilekçe oluştur",
+      "cumleler": [
+        "dijital.gib.gov.tr adresine e-Devlet şifrenle giriş yap, Dilekçelerim ve Yeni Dilekçe Oluştur menüsüne tıkla.",
+        "Sen aracının MTV tutarını kasko değerinin yüzde 5’iyle hiç karşılaştırdın mı?",
+        "Bir alt dilimden indirim hakkın çıkıp çıkmadığını kontrol edip aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "doğru dilekçe türünü seç",
+      "cumleler": [
+        "Kasko değer indirimi için Kasko Değerine Göre MTV Düzeltme Talebi’ni, hatalı hacim veya satılmış-hurda araç için Motorlu Taşıtlar Vergisi Terkin ve Düzeltme Dilekçesi’ni seçip ruhsat veya noter satış senedini PDF yükle.",
+        "Yüzde 5 kasko indirimi ve Dijital Vergi Dairesi yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+        "Geçmiş yıllarda kasko indirimini bilmeden fazla ödediğin MTV’leri kaç yıl geriye dönük IBAN’ına alabilirsin?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "son 5 yılın fazla MTV’sini IBAN’ına geri al",
+      "cumleler": [
+        "Geçmiş yıllarda kasko indirimi hakkın varken ya da yanlış motor hacmiyle fazla MTV ödediysen, aynı ekrandan 5 yıllık düzeltme ve nakit iade talebi açıp paranı hesabına çek.",
+        "Süreç takvimi nettir: Dijital Vergi Dairesi’nden gönderilen kasko indirimi ve düzeltme dilekçesi genellikle 15 ila 30 gün içinde onaylanır ve son 5 yılın fazla MTV’si IBAN’ına iade edilir.",
+        "MTV’de yüzde 5 kasko değeri indirimini, hatalı borç sildirmeyi ve son 5 yılın fazla MTV’sini geri almayı öğrendin; aynı Dijital Vergi Dairesi dilekçe ekranından yanlışlıkla iki kez ödediğin pasaport, IMEI, tapu harcı veya trafik cezalarını da IBAN’ına geri çekebilirsin.",
+        "Ekrandaki videoda fazla ödenen harç iadesini gösteriyorum, hemen bak."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Dilekçelerim ve Yeni Dilekçe Oluştur"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Dilekçe",
+    "Tapu belgesi"
+  ],
+  "onemliSureler": [
+    "tutanağından 1 ay sonra",
+    "son 5 yıl",
+    "ekrandan 5 yıl",
+    "15 ila 30 gün içinde",
+    "onay"
+  ],
+  "hesaplamalar": [
+    "Yüz binlerce araç sahibi ilk adımda göreceğin yüzde 5 kasko değeri sınırını bilmediği için yıllarca bir üst dilimden gereksiz yere yüksek MTV ödüyor.",
+    "Birinci adım, kasko değeri yüzde 5 indirim hakkını kontrol et.",
+    "Aracının yıllık MTV tutarı, Türkiye Sigorta Birliği’nin açıkladığı o yılki Kasko Değer Listesi bedelinin yüzde 5’ini aşıyorsa, bir alt kademeden daha düşük MTV ödeme hakkın vardır; çoğu sürücü bunu bilmediği için fazla vergi öder.",
+    "Birçok araç sahibi vergi dairesinin çıkardığı MTV rakamını hiç sorgulamadan her Ocak ve Temmuz’da otomatik ödüyor; oysa aracının kasko değeri düşük kaldığında yüzde 5 sınırı sayesinde bir alt dilimden ödeyip son 5 yılın fazlasını bile geri alabilirsin.",
+    "Sen aracının MTV tutarını kasko değerinin yüzde 5’iyle hiç karşılaştırdın mı?",
+    "Yüzde 5 kasko indirimi ve Dijital Vergi Dairesi yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "MTV’de yüzde 5 kasko değeri indirimini, hatalı borç sildirmeyi ve son 5 yılın fazla MTV’sini geri almayı öğrendin; aynı Dijital Vergi Dairesi dilekçe ekranından yanlışlıkla iki kez ödediğin pasaport, IMEI, tapu harcı veya trafik cezalarını da IBAN’ına geri çekebilirsin."
+  ],
+  "kritikUyarilar": [
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "MTV’de yüzde 5 kasko değeri indirimini, hatalı borç sildirmeyi ve son 5 yılın fazla MTV’sini geri almayı öğrendin; aynı Dijital Vergi Dairesi dilekçe ekranından yanlışlıkla iki kez ödediğin pasaport, IMEI, tapu harcı veya trafik cezalarını da IBAN’ına geri çekebilirsin."
+  ],
+  "dogruUygulamalar": [
+    "Birinci adım, kasko değeri yüzde 5 indirim hakkını kontrol et.",
+    "dijital.gib.gov.tr adresine e-Devlet şifrenle giriş yap, Dilekçelerim ve Yeni Dilekçe Oluştur menüsüne tıkla.",
+    "Bir alt dilimden indirim hakkın çıkıp çıkmadığını kontrol edip aşağıya yaz.",
+    "Kasko değer indirimi için Kasko Değerine Göre MTV Düzeltme Talebi’ni, hatalı hacim veya satılmış-hurda araç için Motorlu Taşıtlar Vergisi Terkin ve Düzeltme Dilekçesi’ni seçip ruhsat veya noter satış senedini PDF yükle."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Birçok araç sahibi vergi dairesinin çıkardığı MTV rakamını hiç sorgulamadan her Ocak ve Temmuz’da otomatik ödüyor; oysa aracının kasko değeri düşük kaldığında yüzde 5 sınırı sayesinde bir alt dilimden ödeyip son 5 yılın fazlasını bile geri alabilirsin.",
+    "Yüzde 5 kasko indirimi ve Dijital Vergi Dairesi yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Geçmiş yıllarda kasko indirimini bilmeden fazla ödediğin MTV’leri kaç yıl geriye dönük IBAN’ına alabilirsin?",
+    "Süreç takvimi nettir: Dijital Vergi Dairesi’nden gönderilen kasko indirimi ve düzeltme dilekçesi genellikle 15 ila 30 gün içinde onaylanır ve son 5 yılın fazla MTV’si IBAN’ına iade edilir."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: kasko değeri yüzde 5 indirim hakkını kontrol et",
+    "Adım 2: çalınan veya hurda araçta vergi durdurma",
+    "Adım 3: Dijital Vergi Dairesi’ne girip dilekçe oluştur",
+    "Adım 4: doğru dilekçe türünü seç",
+    "Adım 5: son 5 yılın fazla MTV’sini IBAN’ına geri al"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Hatalı MTV’yi sildirmenin ve fazla ödediğini geri almanın beş net adımını anlatıyorum.",
+    "Bir alt dilimden indirim hakkın çıkıp çıkmadığını kontrol edip aşağıya yaz.",
+    "Yüzde 5 kasko indirimi ve Dijital Vergi Dairesi yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Ekrandaki videoda fazla ödenen harç iadesini gösteriyorum, hemen bak."
+  ],
+  "cumleler": [
+    "Çalınan, trafikten çekilen, hurdaya ayrılan, kasko değeri yüksek göründüğü için üst dilimden vergilendirilen veya yanlış motor hacmiyle kaydedilen araçlarda vatandaşlara yıllarca haksız MTV borcu çıkabiliyor.",
+    "Hatalı MTV’yi sildirmenin ve fazla ödediğini geri almanın beş net adımını anlatıyorum.",
+    "Yüz binlerce araç sahibi ilk adımda göreceğin yüzde 5 kasko değeri sınırını bilmediği için yıllarca bir üst dilimden gereksiz yere yüksek MTV ödüyor.",
+    "Birinci adım, kasko değeri yüzde 5 indirim hakkını kontrol et.",
+    "Aracının yıllık MTV tutarı, Türkiye Sigorta Birliği’nin açıkladığı o yılki Kasko Değer Listesi bedelinin yüzde 5’ini aşıyorsa, bir alt kademeden daha düşük MTV ödeme hakkın vardır; çoğu sürücü bunu bilmediği için fazla vergi öder.",
+    "İkinci adım, çalınan veya hurda araçta vergi durdurma.",
+    "Aracın çalındıysa karakol tutanağından 1 ay sonra trafikten kaydını çalıntı olarak düşürttüğün an MTV işlemeyi durdurur; pert veya hurdaya ayrılan araçta hurda belgeni vergi dairesine işleterek eski borçları temizle.",
+    "Birçok araç sahibi vergi dairesinin çıkardığı MTV rakamını hiç sorgulamadan her Ocak ve Temmuz’da otomatik ödüyor; oysa aracının kasko değeri düşük kaldığında yüzde 5 sınırı sayesinde bir alt dilimden ödeyip son 5 yılın fazlasını bile geri alabilirsin.",
+    "Şimdi Dijital Vergi Dairesi dilekçe adımına geçiyoruz.",
+    "Üçüncü adım, Dijital Vergi Dairesi’ne girip dilekçe oluştur.",
+    "dijital.gib.gov.tr adresine e-Devlet şifrenle giriş yap, Dilekçelerim ve Yeni Dilekçe Oluştur menüsüne tıkla.",
+    "Sen aracının MTV tutarını kasko değerinin yüzde 5’iyle hiç karşılaştırdın mı?",
+    "Bir alt dilimden indirim hakkın çıkıp çıkmadığını kontrol edip aşağıya yaz.",
+    "Dördüncü adım, doğru dilekçe türünü seç.",
+    "Kasko değer indirimi için Kasko Değerine Göre MTV Düzeltme Talebi’ni, hatalı hacim veya satılmış-hurda araç için Motorlu Taşıtlar Vergisi Terkin ve Düzeltme Dilekçesi’ni seçip ruhsat veya noter satış senedini PDF yükle.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Yüzde 5 kasko indirimi ve Dijital Vergi Dairesi yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Geçmiş yıllarda kasko indirimini bilmeden fazla ödediğin MTV’leri kaç yıl geriye dönük IBAN’ına alabilirsin?",
+    "Beşinci adım, son 5 yılın fazla MTV’sini IBAN’ına geri al.",
+    "Geçmiş yıllarda kasko indirimi hakkın varken ya da yanlış motor hacmiyle fazla MTV ödediysen, aynı ekrandan 5 yıllık düzeltme ve nakit iade talebi açıp paranı hesabına çek.",
+    "Süreç takvimi nettir: Dijital Vergi Dairesi’nden gönderilen kasko indirimi ve düzeltme dilekçesi genellikle 15 ila 30 gün içinde onaylanır ve son 5 yılın fazla MTV’si IBAN’ına iade edilir.",
+    "MTV’de yüzde 5 kasko değeri indirimini, hatalı borç sildirmeyi ve son 5 yılın fazla MTV’sini geri almayı öğrendin; aynı Dijital Vergi Dairesi dilekçe ekranından yanlışlıkla iki kez ödediğin pasaport, IMEI, tapu harcı veya trafik cezalarını da IBAN’ına geri çekebilirsin.",
+    "Ekrandaki videoda fazla ödenen harç iadesini gösteriyorum, hemen bak."
+  ]
+}

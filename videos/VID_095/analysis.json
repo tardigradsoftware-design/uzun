@@ -1,0 +1,152 @@
+{
+  "id": "VID_095",
+  "title": "Hasta Hakları Nelerdir? e-Nabız Gizlilik Kilidi, Hekim Seçme ve Dosya Alma Rehberi",
+  "anaKonu": "Hasta Hakları Nelerdir? e-Nabız Gizlilik Kilidi, Hekim Seçme ve Dosya Alma Rehberi",
+  "kategori": "Sağlık",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Devlet ya da özel bir hastanede muayene veya tedavi görürken doktorun ya da sekreterin senin açık rızan olmadan sağlık bilgilerini ailene, eşine veya işverenine vermesi kesinlikle yasaktır.",
+  "kurumlar": [
+    "MHRS",
+    "e-Nabız",
+    "Hastane"
+  ],
+  "internetSiteleri": [],
+  "mobilUygulamalar": [
+    "MHRS",
+    "e-Nabız"
+  ],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "telefonuna gelen SMS kodunu söylemeden hiçbir hekimin geçmiş sağlık verilerini görmesini kalıcı olarak engelleyebilirsin",
+      "cumleler": []
+    },
+    {
+      "no": 1,
+      "baslik": "e-Nabız gizlilik kilidini hemen aktif etmek",
+      "cumleler": [
+        "Telefonundan e-Nabız’a gir, sağ üstten Profil Düzenle menüsüne tıkla ve Paylaşım Seçenekleri sekmesini aç.",
+        "Verilerimi Kimler Görebilir ayarını Tüm Hekimler yerine Hiçbir Hekim Görmesin veya Yalnızca SMS Doğrulama Koduyla Görsün konumuna getirip kaydet.",
+        "Artık telefonuna gelen kodu söylemeden hiçbir doktor eski tanı, psikiyatri kaydı veya reçetelerini göremez."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "hekim seçme ve değiştirme hakkını kullanmak",
+      "cumleler": [
+        "Devlet hastanelerinde de MHRS üzerinden dilediğin uzman hekimi seçebilir; tedavi sırasında güven veya iletişim sorunu yaşarsan hastane başhekimliğine bildirerek hekimini değiştirme hakkını kullanabilirsin.",
+        "Hastane bankosu sana başka doktora geçemezsin veya kendi tıbbi dosyanın kopyasını veremeyiz derse vereceğin net cevap şu: Hasta Hakları Yönetmeliği gereği hekim seçme ve tüm tıbbi kayıtlarımın örneğini ücretsiz alma hakkım vardır.",
+        "Şimdi tüm tıbbi dosyanın örneğini alma adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "tüm tıbbi dosyanın örneğini ücretsiz almak",
+      "cumleler": [
+        "Tahlil sonuçların, MR ve röntgen görüntülerin, ameliyat raporun ve epikrizin tamamen sana aittir; hastane arşivinden yazılı taleple tamamının kopyasını ücretsiz alma hakkın vardır.",
+        "Sen e-Nabız’daki gizlilik ayarlarından geçmiş sağlık verilerini SMS koduyla kilitleme özelliğini daha önce biliyor muydun?",
+        "Aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "aydınlatılmış onam ve tedaviyi reddetme hakkı",
+      "cumleler": [
+        "Doktor yapılacak her işlemin risklerini ve alternatiflerini senin anlayacağın dilde anlatmak zorundadır; acil hayati durumlar dışında istemediğin bir tedaviyi yazılı olarak reddedebilirsin.",
+        "e-Nabız gizlilik menü yolunu unutmamak için ekrandaki hasta hakları kartının ekran görüntüsünü alabilirsin.",
+        "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+        "Hastanede mahremiyet ihlali veya kaba muamele yaşarsan aynı gün hangi iki yere kayıt açacaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "hak ihlalinde anında başvuru kanalı",
+      "cumleler": [
+        "Mahremiyet ihlali, kaba tutum veya dosya verilmemesi durumunda her hastanede bulunan Hasta Hakları Birimi’ne tutanak tuttur ve 184 SABİM hattına kayıt aç.",
+        "Kontrol anlıktır: e-Nabız gizlilik kilidini açtığın saniye SMS kodunu paylaşmadığın hiçbir hekim geçmiş kayıtlarını göremez; ihlallerde ise 184 SABİM aynı gün kayıt açar.",
+        "e-Nabız gizlilik kilidini açıp hekim seçme ve tıbbi dosya alma haklarını öğrendin; özel hastanelerin acil servisine başvurduğunda senden muayene veya tahlil ücreti kesilmesinin de tamamen yasak olduğunu unutma.",
+        "Ekrandaki videoda acil servis faturanı nasıl geri alacağını gösteriyorum, hemen oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Profil Düzenle"
+  ],
+  "doldurulacakAlanlar": [
+    "açık rızan olmadan sağlık"
+  ],
+  "gerekliBelgeler": [
+    "Fatura",
+    "Tutanak",
+    "Rapor"
+  ],
+  "onemliSureler": [],
+  "hesaplamalar": [],
+  "kritikUyarilar": [
+    "Doktor yapılacak her işlemin risklerini ve alternatiflerini senin anlayacağın dilde anlatmak zorundadır; acil hayati durumlar dışında istemediğin bir tedaviyi yazılı olarak reddedebilirsin."
+  ],
+  "dogruUygulamalar": [
+    "İlk adımda açacağın tek bir e-Nabız ayarıyla, telefonuna gelen SMS kodunu söylemeden hiçbir hekimin geçmiş sağlık verilerini görmesini kalıcı olarak engelleyebilirsin.",
+    "Telefonundan e-Nabız’a gir, sağ üstten Profil Düzenle menüsüne tıkla ve Paylaşım Seçenekleri sekmesini aç.",
+    "İkinci adım, hekim seçme ve değiştirme hakkını kullanmak.",
+    "Devlet hastanelerinde de MHRS üzerinden dilediğin uzman hekimi seçebilir; tedavi sırasında güven veya iletişim sorunu yaşarsan hastane başhekimliğine bildirerek hekimini değiştirme hakkını kullanabilirsin.",
+    "Hastane bankosu sana başka doktora geçemezsin veya kendi tıbbi dosyanın kopyasını veremeyiz derse vereceğin net cevap şu: Hasta Hakları Yönetmeliği gereği hekim seçme ve tüm tıbbi kayıtlarımın örneğini ücretsiz alma hakkım vardır.",
+    "Tahlil sonuçların, MR ve röntgen görüntülerin, ameliyat raporun ve epikrizin tamamen sana aittir; hastane arşivinden yazılı taleple tamamının kopyasını ücretsiz alma hakkın vardır.",
+    "Aşağıya yaz.",
+    "Doktor yapılacak her işlemin risklerini ve alternatiflerini senin anlayacağın dilde anlatmak zorundadır; acil hayati durumlar dışında istemediğin bir tedaviyi yazılı olarak reddedebilirsin.",
+    "Hastanede mahremiyet ihlali veya kaba muamele yaşarsan aynı gün hangi iki yere kayıt açacaksın?",
+    "Kontrol anlıktır: e-Nabız gizlilik kilidini açtığın saniye SMS kodunu paylaşmadığın hiçbir hekim geçmiş kayıtlarını göremez; ihlallerde ise 184 SABİM aynı gün kayıt açar.",
+    "e-Nabız gizlilik kilidini açıp hekim seçme ve tıbbi dosya alma haklarını öğrendin; özel hastanelerin acil servisine başvurduğunda senden muayene veya tahlil ücreti kesilmesinin de tamamen yasak olduğunu unutma."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "e-Nabız gizlilik menü yolunu unutmamak için ekrandaki hasta hakları kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: telefonuna gelen SMS kodunu söylemeden hiçbir hekimin geçmiş sağlık verilerini görmesini kalıcı olarak engelleyebilirsin",
+    "Adım 1: e-Nabız gizlilik kilidini hemen aktif etmek",
+    "Adım 2: hekim seçme ve değiştirme hakkını kullanmak",
+    "Adım 3: tüm tıbbi dosyanın örneğini ücretsiz almak",
+    "Adım 4: aydınlatılmış onam ve tedaviyi reddetme hakkı",
+    "Adım 5: hak ihlalinde anında başvuru kanalı"
+  ],
+  "mutlakIfadeler": [
+    "Devlet ya da özel bir hastanede muayene veya tedavi görürken doktorun ya da sekreterin senin açık rızan olmadan sağlık bilgilerini ailene, eşine veya işverenine vermesi kesinlikle yasaktır."
+  ],
+  "cagriCumleleri": [
+    "Hasta Hakları Yönetmeliği’nin sana verdiği güçlü yetkileri kullanmanın ve sağlık verilerini kilitlemenin beş net adımını anlatıyorum.",
+    "Aşağıya yaz.",
+    "e-Nabız gizlilik menü yolunu unutmamak için ekrandaki hasta hakları kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda acil servis faturanı nasıl geri alacağını gösteriyorum, hemen oradan devam et."
+  ],
+  "cumleler": [
+    "Devlet ya da özel bir hastanede muayene veya tedavi görürken doktorun ya da sekreterin senin açık rızan olmadan sağlık bilgilerini ailene, eşine veya işverenine vermesi kesinlikle yasaktır.",
+    "Hasta Hakları Yönetmeliği’nin sana verdiği güçlü yetkileri kullanmanın ve sağlık verilerini kilitlemenin beş net adımını anlatıyorum.",
+    "İlk adımda açacağın tek bir e-Nabız ayarıyla, telefonuna gelen SMS kodunu söylemeden hiçbir hekimin geçmiş sağlık verilerini görmesini kalıcı olarak engelleyebilirsin.",
+    "Birinci adım, e-Nabız gizlilik kilidini hemen aktif etmek.",
+    "Telefonundan e-Nabız’a gir, sağ üstten Profil Düzenle menüsüne tıkla ve Paylaşım Seçenekleri sekmesini aç.",
+    "Verilerimi Kimler Görebilir ayarını Tüm Hekimler yerine Hiçbir Hekim Görmesin veya Yalnızca SMS Doğrulama Koduyla Görsün konumuna getirip kaydet.",
+    "Artık telefonuna gelen kodu söylemeden hiçbir doktor eski tanı, psikiyatri kaydı veya reçetelerini göremez.",
+    "İkinci adım, hekim seçme ve değiştirme hakkını kullanmak.",
+    "Devlet hastanelerinde de MHRS üzerinden dilediğin uzman hekimi seçebilir; tedavi sırasında güven veya iletişim sorunu yaşarsan hastane başhekimliğine bildirerek hekimini değiştirme hakkını kullanabilirsin.",
+    "Hastane bankosu sana başka doktora geçemezsin veya kendi tıbbi dosyanın kopyasını veremeyiz derse vereceğin net cevap şu: Hasta Hakları Yönetmeliği gereği hekim seçme ve tüm tıbbi kayıtlarımın örneğini ücretsiz alma hakkım vardır.",
+    "Şimdi tüm tıbbi dosyanın örneğini alma adımına geçiyoruz.",
+    "Üçüncü adım, tüm tıbbi dosyanın örneğini ücretsiz almak.",
+    "Tahlil sonuçların, MR ve röntgen görüntülerin, ameliyat raporun ve epikrizin tamamen sana aittir; hastane arşivinden yazılı taleple tamamının kopyasını ücretsiz alma hakkın vardır.",
+    "Sen e-Nabız’daki gizlilik ayarlarından geçmiş sağlık verilerini SMS koduyla kilitleme özelliğini daha önce biliyor muydun?",
+    "Aşağıya yaz.",
+    "Dördüncü adım, aydınlatılmış onam ve tedaviyi reddetme hakkı.",
+    "Doktor yapılacak her işlemin risklerini ve alternatiflerini senin anlayacağın dilde anlatmak zorundadır; acil hayati durumlar dışında istemediğin bir tedaviyi yazılı olarak reddedebilirsin.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "e-Nabız gizlilik menü yolunu unutmamak için ekrandaki hasta hakları kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Hastanede mahremiyet ihlali veya kaba muamele yaşarsan aynı gün hangi iki yere kayıt açacaksın?",
+    "Beşinci adım, hak ihlalinde anında başvuru kanalı.",
+    "Mahremiyet ihlali, kaba tutum veya dosya verilmemesi durumunda her hastanede bulunan Hasta Hakları Birimi’ne tutanak tuttur ve 184 SABİM hattına kayıt aç.",
+    "Kontrol anlıktır: e-Nabız gizlilik kilidini açtığın saniye SMS kodunu paylaşmadığın hiçbir hekim geçmiş kayıtlarını göremez; ihlallerde ise 184 SABİM aynı gün kayıt açar.",
+    "e-Nabız gizlilik kilidini açıp hekim seçme ve tıbbi dosya alma haklarını öğrendin; özel hastanelerin acil servisine başvurduğunda senden muayene veya tahlil ücreti kesilmesinin de tamamen yasak olduğunu unutma.",
+    "Ekrandaki videoda acil servis faturanı nasıl geri alacağını gösteriyorum, hemen oradan devam et."
+  ]
+}

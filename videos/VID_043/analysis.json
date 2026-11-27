@@ -1,0 +1,138 @@
+{
+  "id": "VID_043",
+  "title": "Çalınan Instagram ve WhatsApp Hesabı Nasıl Kurtarılır? Hukuki Korunma Rehberi",
+  "anaKonu": "Çalınan Instagram ve WhatsApp Hesabı Nasıl Kurtarılır? Hukuki Korunma Rehberi",
+  "kategori": "Kişisel Veri ve Güvenlik",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Instagram, WhatsApp veya X hesabın çalındığında dolandırıcılar dakikalar içinde senin profilinden yakınlarına sahte yatırım, çekiliş veya acil borç mesajları atıp para toplamaya başlar.",
+  "kurumlar": [
+    "e-Devlet",
+    "BTK"
+  ],
+  "internetSiteleri": [
+    "instagram.com",
+    "whatsapp.com",
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "ilk beş dakikada resmi kurtarma sayfasını başlatmak",
+      "cumleler": [
+        "Instagram çalındıysa tarayıcıdan instagram.com/hacked adresine gir, Hesabım başkasının eline geçti seçeneğine tıkla.",
+        "Dolandırıcı e-postanı ve telefonunu değiştirmiş olsa bile Eski bilgilerini gir ve daha önce profilinde yüzünün göründüğü fotoğraflar varsa Video Selfie Doğrulaması göndererek hesabı kilitle ve geri al.",
+        "WhatsApp çalındıysa hattınla uygulamaya tekrar giriş yapıp SMS koduyla oturumu zorla düşür ve support@whatsapp.com adresine telefon numaranla acil dondurma maili at."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "ana e-posta ve bağlı tüm hesapları güvenceye almak",
+      "cumleler": [
+        "Hesabına bağlı Gmail veya iCloud şifreni derhal değiştir, tüm açık cihaz oturumlarından çıkış yap ve SMS yerine kimlik doğrulama uygulaması tabanlı iki faktörlü korumayı aç.",
+        "Çoğu mağdur hesabı geri alınca olay bitti sanıp karakola gitmiyor; oysa hesabın çalıntı olduğu o iki saatte takipçilerinden para toplandıysa resmi tutanağın yoksa şüpheli olarak ifadeye çağrılırsın.",
+        "Şimdi yakınlarını uyarıp dolandırıcılık delillerini dondurma adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "yakınlarını uyar ve dolandırıcılık delillerini topla",
+      "cumleler": [
+        "Aileni ve arkadaşlarını telefonla ya da başka bir kanaldan hemen uyar.",
+        "Çalınan hesabından arkadaşlarına atılan para isteme mesajlarının ve paylaşılan IBAN numaralarının ekran görüntülerini al.",
+        "Nasıl kurtardığınızı aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "aynı gün karakol veya savcılığa resmi tutanak tutturmak",
+      "cumleler": [
+        "Bu adım hukuken hayati önem taşır; en yakın polis merkezine veya Cumhuriyet Başsavcılığı’na gidip hesabının tam hangi tarih ve saatte ele geçirildiğini, atılan mesajların sana ait olmadığını resmi tutanağa bağlat.",
+        "İlk 1 saat acil müdahale sırasını unutmamak için ekrandaki hesap kurtarma kartının ekran görüntüsünü alabilirsin.",
+        "Karakoldan veya savcılıktan aldığın o saatli tutanak ileride seni tam olarak nasıl koruyacak?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "ifade tutanağını saklamak",
+      "cumleler": [
+        "İleride çalınan hesabından dolandırılan biri seni şikayet ederse elindeki bu saatli tutanak seni soruşturmadan anında aklar.",
+        "Süreç takvimi acildir: İlk 1 saatte hesap kurtarma ve aynı gün alınan polis veya savcılık tutanağı, ileride açılabilecek tüm dolandırıcılık soruşturmalarında seni tek belgede aklar.",
+        "Çalınan sosyal medya hesabını kurtarıp kendini hukuken aklama yolunu öğrendin; kimlik veya dijital güvenlik ihlali yaşandığında adına gizli telefon hattı açılıp açılmadığını kontrol etmek de hayati önem taşır.",
+        "Ekrandaki videoda e-Devlet BTK hat sorgulamayı 1 dakikada nasıl yapacağını gösteriyorum, hemen bak."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [
+    "değiştirmiş olsa bile Eski"
+  ],
+  "gerekliBelgeler": [
+    "Tutanak"
+  ],
+  "onemliSureler": [
+    "iki saat",
+    "İlk 1 saat"
+  ],
+  "hesaplamalar": [
+    "İkinci adım, ana e-posta ve bağlı tüm hesapları güvenceye almak."
+  ],
+  "kritikUyarilar": [
+    "Şimdi yakınlarını uyarıp dolandırıcılık delillerini dondurma adımına geçiyoruz.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Instagram çalındıysa tarayıcıdan instagram.com/hacked adresine gir, Hesabım başkasının eline geçti seçeneğine tıkla.",
+    "Dolandırıcı e-postanı ve telefonunu değiştirmiş olsa bile Eski bilgilerini gir ve daha önce profilinde yüzünün göründüğü fotoğraflar varsa Video Selfie Doğrulaması göndererek hesabı kilitle ve geri al.",
+    "Nasıl kurtardığınızı aşağıya yaz."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "İlk 1 saat acil müdahale sırasını unutmamak için ekrandaki hesap kurtarma kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: ilk beş dakikada resmi kurtarma sayfasını başlatmak",
+    "Adım 2: ana e-posta ve bağlı tüm hesapları güvenceye almak",
+    "Adım 3: yakınlarını uyar ve dolandırıcılık delillerini topla",
+    "Adım 4: aynı gün karakol veya savcılığa resmi tutanak tutturmak",
+    "Adım 5: ifade tutanağını saklamak"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Hem hesabını geri almanın hem de hakkında dolandırıcılık soruşturması açılmasını önlemenin beş acil adımını anlatıyorum.",
+    "Nasıl kurtardığınızı aşağıya yaz.",
+    "İlk 1 saat acil müdahale sırasını unutmamak için ekrandaki hesap kurtarma kartının ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda e-Devlet BTK hat sorgulamayı 1 dakikada nasıl yapacağını gösteriyorum, hemen bak."
+  ],
+  "cumleler": [
+    "Instagram, WhatsApp veya X hesabın çalındığında dolandırıcılar dakikalar içinde senin profilinden yakınlarına sahte yatırım, çekiliş veya acil borç mesajları atıp para toplamaya başlar.",
+    "Hem hesabını geri almanın hem de hakkında dolandırıcılık soruşturması açılmasını önlemenin beş acil adımını anlatıyorum.",
+    "Sadece hesabı geri almaya odaklanıp dördüncü adımdaki resmi tutanağı atlayanlar, aylar sonra kendi profilinden dolandırılan kişilerin şikayetiyle ifade vermek zorunda kalıyor.",
+    "Birinci adım, ilk beş dakikada resmi kurtarma sayfasını başlatmak.",
+    "Instagram çalındıysa tarayıcıdan instagram.com/hacked adresine gir, Hesabım başkasının eline geçti seçeneğine tıkla.",
+    "Dolandırıcı e-postanı ve telefonunu değiştirmiş olsa bile Eski bilgilerini gir ve daha önce profilinde yüzünün göründüğü fotoğraflar varsa Video Selfie Doğrulaması göndererek hesabı kilitle ve geri al.",
+    "WhatsApp çalındıysa hattınla uygulamaya tekrar giriş yapıp SMS koduyla oturumu zorla düşür ve support@whatsapp.com adresine telefon numaranla acil dondurma maili at.",
+    "İkinci adım, ana e-posta ve bağlı tüm hesapları güvenceye almak.",
+    "Hesabına bağlı Gmail veya iCloud şifreni derhal değiştir, tüm açık cihaz oturumlarından çıkış yap ve SMS yerine kimlik doğrulama uygulaması tabanlı iki faktörlü korumayı aç.",
+    "Çoğu mağdur hesabı geri alınca olay bitti sanıp karakola gitmiyor; oysa hesabın çalıntı olduğu o iki saatte takipçilerinden para toplandıysa resmi tutanağın yoksa şüpheli olarak ifadeye çağrılırsın.",
+    "Şimdi yakınlarını uyarıp dolandırıcılık delillerini dondurma adımına geçiyoruz.",
+    "Üçüncü adım, yakınlarını uyar ve dolandırıcılık delillerini topla.",
+    "Aileni ve arkadaşlarını telefonla ya da başka bir kanaldan hemen uyar.",
+    "Çalınan hesabından arkadaşlarına atılan para isteme mesajlarının ve paylaşılan IBAN numaralarının ekran görüntülerini al.",
+    "Senin veya yakın çevrenden birinin sosyal medya hesabı çalınıp adına sahte yatırım ya da acil borç mesajı atıldığı oldu mu?",
+    "Nasıl kurtardığınızı aşağıya yaz.",
+    "Dördüncü adım, aynı gün karakol veya savcılığa resmi tutanak tutturmak.",
+    "Bu adım hukuken hayati önem taşır; en yakın polis merkezine veya Cumhuriyet Başsavcılığı’na gidip hesabının tam hangi tarih ve saatte ele geçirildiğini, atılan mesajların sana ait olmadığını resmi tutanağa bağlat.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "İlk 1 saat acil müdahale sırasını unutmamak için ekrandaki hesap kurtarma kartının ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Karakoldan veya savcılıktan aldığın o saatli tutanak ileride seni tam olarak nasıl koruyacak?",
+    "Beşinci adım, ifade tutanağını saklamak.",
+    "İleride çalınan hesabından dolandırılan biri seni şikayet ederse elindeki bu saatli tutanak seni soruşturmadan anında aklar.",
+    "Süreç takvimi acildir: İlk 1 saatte hesap kurtarma ve aynı gün alınan polis veya savcılık tutanağı, ileride açılabilecek tüm dolandırıcılık soruşturmalarında seni tek belgede aklar.",
+    "Çalınan sosyal medya hesabını kurtarıp kendini hukuken aklama yolunu öğrendin; kimlik veya dijital güvenlik ihlali yaşandığında adına gizli telefon hattı açılıp açılmadığını kontrol etmek de hayati önem taşır.",
+    "Ekrandaki videoda e-Devlet BTK hat sorgulamayı 1 dakikada nasıl yapacağını gösteriyorum, hemen bak."
+  ]
+}

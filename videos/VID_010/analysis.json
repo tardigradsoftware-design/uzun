@@ -1,0 +1,158 @@
+{
+  "id": "VID_010",
+  "title": "Web Tapu İşlem Yapılmaz Beyanı Nasıl Konulur? Tapu Dolandırıcılığına Karşı Kilit Rehberi",
+  "anaKonu": "Web Tapu İşlem Yapılmaz Beyanı Nasıl Konulur? Tapu Dolandırıcılığına Karşı Kilit Rehberi",
+  "kategori": "Tapu ve Gayrimenkul",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Adına kayıtlı bir ev, arsa veya tarla varsa, sahte kimlik ya da sahte vekaletname kullanılarak haberin olmadan satılmasını Web Tapu üzerinden bir dakikada tamamen engelleyebilirsin.",
+  "kurumlar": [
+    "e-Devlet",
+    "Web Tapu",
+    "Tapu ve Kadastro (TKGM)",
+    "Noter"
+  ],
+  "internetSiteleri": [
+    "tkgm.gov.tr",
+    "turkiye.gov.tr",
+    "webtapu.tkgm.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "Web Tapu portalına giriş yapmak",
+      "cumleler": [
+        "Tarayıcından webtapu.tkgm.gov.tr adresine gir.",
+        "Ana ekranda Bireysel Giriş sekmesine tıkla ve e-Devlet ile Giriş butonuna basarak T.C. kimlik numaran ve e-Devlet şifrenle oturum aç."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "Beyan İşlemleri menüsünü bulmak",
+      "cumleler": [
+        "Açılan panelin sol tarafındaki ana menüde aşağı in ve Beyan İşlemleri başlığına tıkla.",
+        "Altında açılan seçeneklerden İşlem Yapılmaz Beyan Tesisi sekmesine bas.",
+        "Çoğu mülk sahibi tapu senedim kasamda duruyor, benden habersiz kimse satamaz diye düşünüyor; oysa sahte vekaletle yapılan satışlarda tapu senedinin elinde olması seni korumaz.",
+        "Şimdi koruma altına alacağın tüm taşınmazları seçme adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "koruma altına alacağın taşınmazları seçmek",
+      "cumleler": [
+        "Karşına Türkiye genelinde adına kayıtlı tüm ev, dükkan, arsa ve hisseli tapuların listesi gelecek.",
+        "Kilitlemek istediğin taşınmazın yanındaki kutucuğu işaretle; birden fazla mülkün varsa her biri için ayrı ayrı seçip Beyan Koy butonuna tıkla.",
+        "Bu ayarı ilk kez duyuyorsan aşağıya yaz, ne kadar kişinin bu riskten habersiz olduğunu görelim."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "SMS doğrulamasıyla kilidi mühürlemek",
+      "cumleler": [
+        "e-Devlet sisteminde kayıtlı cep telefonuna gelen tek kullanımlık SMS doğrulama kodunu ekrandaki kutuya yazıp Onayla butonuna bas.",
+        "Tapu kütüğüne İşlem Yapılmaz Beyanı anında ve tamamen ücretsiz işlenir.",
+        "Menü yolunu unutmamak için ekrandaki Web Tapu güvenlik kilidi özet kartının ekran görüntüsünü alabilirsin.",
+        "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "bu kilidin nasıl çalıştığını ve nasıl kaldırılacağını bilmek",
+      "cumleler": [
+        "Kilit aktifken noterden düzenlenmiş vekaletnameyle bile kimse senin adına satış, devir veya ipotek işlemi başlatamaz.",
+        "İleride mülkünü kendin satacağın zaman tapu müdürlüğüne bizzat kimliğinle giderek veya Web Tapu’daki Beyan Kaldırma adımıyla kilidi dakikalar içinde kaldırabilirsin.",
+        "İşlem takvimi anlıktır: SMS onayını girdiğin saniye tapu kütüğüne resmi şerh işlenir ve sen bizzat kaldırmadığın sürece hiçbir vekaletle satış işlemi başlatılamaz.",
+        "Tapulu mülkünü sahte vekalet ve habersiz satışa karşı tamamen kilitledin; ancak kimlik bilgilerin sızdıysa dolandırıcılar bu kez senin adına şirket kurup ağır vergi borcu çıkarabilir.",
+        "Ekrandaki videoda e-Devlet MERSİS şirket kilidini 1 dakikada nasıl açacağını gösteriyorum, güvenliğini hemen tamamla."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Bireysel Giriş",
+    "Giriş",
+    "Beyan İşlemleri",
+    "İşlem Yapılmaz Beyan Tesisi",
+    "Beyan Koy",
+    "Onayla"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Tapu belgesi"
+  ],
+  "onemliSureler": [
+    "Onay",
+    "onay"
+  ],
+  "hesaplamalar": [],
+  "kritikUyarilar": [
+    "Bu ayarı ilk kez duyuyorsan aşağıya yaz, ne kadar kişinin bu riskten habersiz olduğunu görelim."
+  ],
+  "dogruUygulamalar": [
+    "Üstelik işlem tamamen ücretsiz ve bir dakika sürüyor; ama sadece bir taşınmazı seçip diğer hisseli mülklerini açık bırakan çok kişi var.",
+    "Tarayıcından webtapu.tkgm.gov.tr adresine gir.",
+    "Ana ekranda Bireysel Giriş sekmesine tıkla ve e-Devlet ile Giriş butonuna basarak T.C. kimlik numaran ve e-Devlet şifrenle oturum aç.",
+    "Açılan panelin sol tarafındaki ana menüde aşağı in ve Beyan İşlemleri başlığına tıkla.",
+    "Altında açılan seçeneklerden İşlem Yapılmaz Beyan Tesisi sekmesine bas.",
+    "Şimdi koruma altına alacağın tüm taşınmazları seçme adımına geçiyoruz.",
+    "Üçüncü adım, koruma altına alacağın taşınmazları seçmek.",
+    "Kilitlemek istediğin taşınmazın yanındaki kutucuğu işaretle; birden fazla mülkün varsa her biri için ayrı ayrı seçip Beyan Koy butonuna tıkla.",
+    "Senin veya ailende tapu güvenlik kilidini daha önce açan var mı?",
+    "Bu ayarı ilk kez duyuyorsan aşağıya yaz, ne kadar kişinin bu riskten habersiz olduğunu görelim.",
+    "e-Devlet sisteminde kayıtlı cep telefonuna gelen tek kullanımlık SMS doğrulama kodunu ekrandaki kutuya yazıp Onayla butonuna bas.",
+    "Ekrandaki videoda e-Devlet MERSİS şirket kilidini 1 dakikada nasıl açacağını gösteriyorum, güvenliğini hemen tamamla."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Menü yolunu unutmamak için ekrandaki Web Tapu güvenlik kilidi özet kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: Web Tapu portalına giriş yapmak",
+    "Adım 2: Beyan İşlemleri menüsünü bulmak",
+    "Adım 3: koruma altına alacağın taşınmazları seçmek",
+    "Adım 4: SMS doğrulamasıyla kilidi mühürlemek",
+    "Adım 5: bu kilidin nasıl çalıştığını ve nasıl kaldırılacağını bilmek"
+  ],
+  "mutlakIfadeler": [
+    "Üstelik işlem tamamen ücretsiz ve bir dakika sürüyor; ama sadece bir taşınmazı seçip diğer hisseli mülklerini açık bırakan çok kişi var.",
+    "Tapu kütüğüne İşlem Yapılmaz Beyanı anında ve tamamen ücretsiz işlenir."
+  ],
+  "cagriCumleleri": [
+    "Hiçbir menüyü atlamadan tapu güvenlik kilidi koymanın beş net adımını anlatıyorum.",
+    "Bu ayarı ilk kez duyuyorsan aşağıya yaz, ne kadar kişinin bu riskten habersiz olduğunu görelim.",
+    "Menü yolunu unutmamak için ekrandaki Web Tapu güvenlik kilidi özet kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda e-Devlet MERSİS şirket kilidini 1 dakikada nasıl açacağını gösteriyorum, güvenliğini hemen tamamla."
+  ],
+  "cumleler": [
+    "Adına kayıtlı bir ev, arsa veya tarla varsa, sahte kimlik ya da sahte vekaletname kullanılarak haberin olmadan satılmasını Web Tapu üzerinden bir dakikada tamamen engelleyebilirsin.",
+    "Hiçbir menüyü atlamadan tapu güvenlik kilidi koymanın beş net adımını anlatıyorum.",
+    "Üstelik işlem tamamen ücretsiz ve bir dakika sürüyor; ama sadece bir taşınmazı seçip diğer hisseli mülklerini açık bırakan çok kişi var.",
+    "Birinci adım, Web Tapu portalına giriş yapmak.",
+    "Tarayıcından webtapu.tkgm.gov.tr adresine gir.",
+    "Ana ekranda Bireysel Giriş sekmesine tıkla ve e-Devlet ile Giriş butonuna basarak T.C. kimlik numaran ve e-Devlet şifrenle oturum aç.",
+    "İkinci adım, Beyan İşlemleri menüsünü bulmak.",
+    "Açılan panelin sol tarafındaki ana menüde aşağı in ve Beyan İşlemleri başlığına tıkla.",
+    "Altında açılan seçeneklerden İşlem Yapılmaz Beyan Tesisi sekmesine bas.",
+    "Çoğu mülk sahibi tapu senedim kasamda duruyor, benden habersiz kimse satamaz diye düşünüyor; oysa sahte vekaletle yapılan satışlarda tapu senedinin elinde olması seni korumaz.",
+    "Şimdi koruma altına alacağın tüm taşınmazları seçme adımına geçiyoruz.",
+    "Üçüncü adım, koruma altına alacağın taşınmazları seçmek.",
+    "Karşına Türkiye genelinde adına kayıtlı tüm ev, dükkan, arsa ve hisseli tapuların listesi gelecek.",
+    "Kilitlemek istediğin taşınmazın yanındaki kutucuğu işaretle; birden fazla mülkün varsa her biri için ayrı ayrı seçip Beyan Koy butonuna tıkla.",
+    "Senin veya ailende tapu güvenlik kilidini daha önce açan var mı?",
+    "Bu ayarı ilk kez duyuyorsan aşağıya yaz, ne kadar kişinin bu riskten habersiz olduğunu görelim.",
+    "Dördüncü adım, SMS doğrulamasıyla kilidi mühürlemek.",
+    "e-Devlet sisteminde kayıtlı cep telefonuna gelen tek kullanımlık SMS doğrulama kodunu ekrandaki kutuya yazıp Onayla butonuna bas.",
+    "Tapu kütüğüne İşlem Yapılmaz Beyanı anında ve tamamen ücretsiz işlenir.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Menü yolunu unutmamak için ekrandaki Web Tapu güvenlik kilidi özet kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Peki bu kilit aktifken ileride evini veya arsanı kendin satmak istediğinde kilidi nasıl kaldıracaksın?",
+    "Beşinci adım, bu kilidin nasıl çalıştığını ve nasıl kaldırılacağını bilmek.",
+    "Kilit aktifken noterden düzenlenmiş vekaletnameyle bile kimse senin adına satış, devir veya ipotek işlemi başlatamaz.",
+    "İleride mülkünü kendin satacağın zaman tapu müdürlüğüne bizzat kimliğinle giderek veya Web Tapu’daki Beyan Kaldırma adımıyla kilidi dakikalar içinde kaldırabilirsin.",
+    "İşlem takvimi anlıktır: SMS onayını girdiğin saniye tapu kütüğüne resmi şerh işlenir ve sen bizzat kaldırmadığın sürece hiçbir vekaletle satış işlemi başlatılamaz.",
+    "Tapulu mülkünü sahte vekalet ve habersiz satışa karşı tamamen kilitledin; ancak kimlik bilgilerin sızdıysa dolandırıcılar bu kez senin adına şirket kurup ağır vergi borcu çıkarabilir.",
+    "Ekrandaki videoda e-Devlet MERSİS şirket kilidini 1 dakikada nasıl açacağını gösteriyorum, güvenliğini hemen tamamla."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "status": {
+    "id": "VID_165",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 9,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_165:süre:az-5-yıl-",
+      "VID_165:süre:toplam-900-gün-",
+      "VID_165:hizmet-adı:ölüm-yardımı-ve-aylık-talebi-veya-gelir-aylık-ödenek-talep-belgesinin-verilmesi",
+      "VID_165:kurum-hizmet:sgk-ekranını-aç-",
+      "VID_165:süre:de-900-gün-",
+      "VID_165:süre:iki-ay",
+      "VID_165:süre:900-gün-",
+      "VID_165:süre:30-ila-60-gün-içinde",
+      "VID_165:süre:için-900-gün-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_165:süre:az-5-yıl-",
+      "type": "süre",
+      "text": "az 5 yıl",
+      "sentence": "Vefat eden eş 4A yani SSK’lı ise sadece en az 5 yıl sigortalılık süresi ve toplam 900 gün prim yatmış olması dul eşe ve hak sahibi çocuklara maaş bağlanması için yeterlidir; 4B Bağ-Kur ve 4C Emekli Sandığı’nda ise 1800 prim günü gerekir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_165:süre:toplam-900-gün-",
+      "type": "süre",
+      "text": "toplam 900 gün",
+      "sentence": "Vefat eden eş 4A yani SSK’lı ise sadece en az 5 yıl sigortalılık süresi ve toplam 900 gün prim yatmış olması dul eşe ve hak sahibi çocuklara maaş bağlanması için yeterlidir; 4B Bağ-Kur ve 4C Emekli Sandığı’nda ise 1800 prim günü gerekir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_165:hizmet-adı:ölüm-yardımı-ve-aylık-talebi-veya-gelir-aylık-ödenek-talep-belgesinin-verilmesi",
+      "type": "hizmet-adı",
+      "text": "Ölüm Yardımı ve Aylık Talebi veya Gelir Aylık Ödenek Talep Belgesinin Verilmesi",
+      "sentence": "e-Devlet arama çubuğuna Ölüm Yardımı ve Aylık Talebi veya Gelir Aylık Ödenek Talep Belgesinin Verilmesi yaz ve SGK ekranını aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_165:kurum-hizmet:sgk-ekranını-aç-",
+      "type": "kurum-hizmet",
+      "text": "SGK ekranını aç.",
+      "sentence": "e-Devlet arama çubuğuna Ölüm Yardımı ve Aylık Talebi veya Gelir Aylık Ödenek Talep Belgesinin Verilmesi yaz ve SGK ekranını aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_165:süre:de-900-gün-",
+      "type": "süre",
+      "text": "de 900 gün",
+      "sentence": "Çalışan veya kendi emekli maaşı olan eşin de 900 gün SSK primi bulunan vefat etmiş eşinden dul aylığı alabildiğini biliyor muydun?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_165:süre:iki-ay",
+      "type": "süre",
+      "text": "iki ay",
+      "sentence": "Vefat eden eşin hiç primi yoksa ve sosyal güvencen bulunmuyorsa, e-Devlet Sosyal Yardım Başvuru Hizmeti’nden Eşi Vefat Etmiş Kadınlara Yönelik Düzenli Nakit Yardım Programı’na başvur; iki ayda bir düzenli ödeme yapılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_165:süre:900-gün-",
+      "type": "süre",
+      "text": "900 gün",
+      "sentence": "900 gün SSK şartını ve e-Devlet başvuru ekranını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_165:süre:30-ila-60-gün-içinde",
+      "type": "süre",
+      "text": "30 ila 60 gün içinde",
+      "sentence": "Süreç takvimi nettir: e-Devlet’ten 2 dakikada yapılan ölüm aylığı başvurusu genellikle 30 ila 60 gün içinde bağlanır ve başvuru tarihini izleyen ay başından itibaren birikmiş olarak ödenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_165:süre:için-900-gün-",
+      "type": "süre",
+      "text": "için 900 gün",
+      "sentence": "SGK ölüm yani dul ve yetim aylığı için 900 gün SSK şartını ve e-Devlet başvurusunu öğrendin; yakınını kaybettiğinde farklı bankalarda unutulmuş mevduatları, BES birikimleri veya hayat sigortası tazminatlarını da şube gezmeden tek ekrandan taraman şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

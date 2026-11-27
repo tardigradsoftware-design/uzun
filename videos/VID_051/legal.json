@@ -1,0 +1,16 @@
+{
+  "status": {
+    "id": "VID_051",
+    "publishable": true,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 0,
+      "sorunlu": 0
+    },
+    "blocking": [],
+    "problems": []
+  },
+  "claims": []
+}

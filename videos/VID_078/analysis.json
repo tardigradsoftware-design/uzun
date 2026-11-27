@@ -1,0 +1,149 @@
+{
+  "id": "VID_078",
+  "title": "Kayıp ve Hasarlı Uçak Bagajı Tazminatı Nasıl Alınır? PIR Raporu ve Montreal Sözleşmesi",
+  "anaKonu": "Kayıp ve Hasarlı Uçak Bagajı Tazminatı Nasıl Alınır? PIR Raporu ve Montreal Sözleşmesi",
+  "kategori": "Ulaşım ve Seyahat",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Uçak yolculuğu bitip bagaj bandının başına geçtiğinde valizin hiç çıkmadıysa, tekerleği ve gövdesi kırık geldiyse ya da içinden eşyaların eksildiyse, havaalanı çıkış kapısından adım attığın an haklarının büyük bölümünü kaybedersin.",
+  "kurumlar": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti",
+    "Havayolu şirketi"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "bagaj teslim salonundan çıkmadan PIR raporu tutturmak",
+      "cumleler": [
+        "En kritik kural budur: Gümrük veya çıkış kapısından dışarı adım atmadan doğrudan salondaki Kayıp Eşya ofisine git.",
+        "Biniş kartını ve bavula yapıştırılan bagaj barkod etiketini göster, hasarlı valizin fotoğrafını çekip mutlaka PIR yani Bagaj Düzensizlik Raporu tuttur ve referans numarasını al."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "kesin başvuru sürelerini kaçırmamak",
+      "cumleler": [
+        "Hasarlı bagajda teslim aldığın günden itibaren en geç 7 gün içinde, geciken veya kayıp bagajda ise en geç 21 gün içinde havayoluna yazılı tazminat başvurusu yapmak zorundasın; bir gün geçirirsen hakkın düşer.",
+        "Havayolu bagaj bankosu sana valizindeki kırık normal taşıma izi, şimdi evine git internetten form doldur derse vereceğin net cevap şu: Bagaj salonundan çıkmadan resmi PIR hasar raporumu düzenleyip takip numarasını elime verin.",
+        "Şimdi geciken valizde acil alışveriş fişlerini saklama adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "geciken valizde acil alışveriş fişlerini saklamak",
+      "cumleler": [
+        "Bavulun varış noktasına gelmediyse ve mecburi olarak iç çamaşırı, kıyafet, şarj aleti veya kişisel bakım ürünü almak zorunda kaldıysan tüm fişleri sakla; havayolu makul acil giderlerini faturan karşılığında ödemek zorundadır.",
+        "Havayolu zararını eksiksiz karşıladı mı, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "havayolunun internet sitesinden resmi başvuru yapmak",
+      "cumleler": [
+        "Havayolunun Bagaj Tazminat Formu’na PIR numaranı, bagaj etiketini, kırık valizin fotoğraflarını, varsa valiz tamir veya yenileme faturasını, acil harcama fişlerini ve IBAN’ını yükleyip gönder.",
+        "PIR raporu, 7 gün ve 21 gün kurallarını unutmamak için ekrandaki bagaj hakları kartının ekran görüntüsünü alabilirsin.",
+        "Havayolu tazminatı reddederse veya komik bir tutar teklif ederse hangi iki ücretsiz resmi kanala gideceksin?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "ret veya düşük teklif gelirse SHGM ve TÜBİS",
+      "cumleler": [
+        "Havayolu ödeme yapmazsa e-Devlet’ten Sivil Havacılık Genel Müdürlüğü Yolcu Hakları ekranına ve Tüketici Hakem Heyeti’ne PIR raporunla ücretsiz başvurarak tazminatını alırsın.",
+        "Süreç takvimi nettir: Hasarda 7 gün, gecikmede 21 gün içinde yapılan başvuruya havayolu 30 gün içinde dönüş yapar; düşük teklif gelirse SHGM ve TÜBİS üzerinden tam bedel tahsil edilir.",
+        "Uçuş sonrası kırılan veya kaybolan bagajda PIR raporuyla tazminat almayı öğrendin; uçuşun 3 saatten fazla rötar yaptığında veya iptal edildiğinde de mesafeye göre 600 Euro’ya kadar nakit tazminat hakkın vardır.",
+        "Ekrandaki videoda rötar ve iptal tazminatı başvurusunu adım adım anlattım, hemen izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Devlet’ten Sivil Havacılık Genel Müdürlüğü Yolcu Hakları"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Fatura",
+    "Sözleşme",
+    "Rapor"
+  ],
+  "onemliSureler": [
+    "geç 7 gün içinde",
+    "geç 21 gün içinde",
+    "bir gün",
+    "7 gün",
+    "ve 21 gün",
+    "Hasarda 7 gün",
+    "gecikmede 21 gün içinde",
+    "havayolu 30 gün içinde",
+    "uçuşun 3 saat"
+  ],
+  "hesaplamalar": [
+    "Havalimanı çıkış kapısından tek bir adım dışarı attığın an havayolu hasarın dışarıda oluştuğunu iddia eder; ilk adımdaki PIR raporu bu yüzden hayati önem taşır.",
+    "Havayolu tazminatı reddederse veya komik bir tutar teklif ederse hangi iki ücretsiz resmi kanala gideceksin?",
+    "Süreç takvimi nettir: Hasarda 7 gün, gecikmede 21 gün içinde yapılan başvuruya havayolu 30 gün içinde dönüş yapar; düşük teklif gelirse SHGM ve TÜBİS üzerinden tam bedel tahsil edilir."
+  ],
+  "kritikUyarilar": [
+    "Uçak yolculuğu bitip bagaj bandının başına geçtiğinde valizin hiç çıkmadıysa, tekerleği ve gövdesi kırık geldiyse ya da içinden eşyaların eksildiyse, havaalanı çıkış kapısından adım attığın an haklarının büyük bölümünü kaybedersin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Havayolu ödeme yapmazsa e-Devlet’ten Sivil Havacılık Genel Müdürlüğü Yolcu Hakları ekranına ve Tüketici Hakem Heyeti’ne PIR raporunla ücretsiz başvurarak tazminatını alırsın."
+  ],
+  "dogruUygulamalar": [
+    "Hasarlı bagajda teslim aldığın günden itibaren en geç 7 gün içinde, geciken veya kayıp bagajda ise en geç 21 gün içinde havayoluna yazılı tazminat başvurusu yapmak zorundasın; bir gün geçirirsen hakkın düşer.",
+    "Bavulun varış noktasına gelmediyse ve mecburi olarak iç çamaşırı, kıyafet, şarj aleti veya kişisel bakım ürünü almak zorunda kaldıysan tüm fişleri sakla; havayolu makul acil giderlerini faturan karşılığında ödemek zorundadır.",
+    "Havayolu zararını eksiksiz karşıladı mı, aşağıya yaz.",
+    "Havayolunun Bagaj Tazminat Formu’na PIR numaranı, bagaj etiketini, kırık valizin fotoğraflarını, varsa valiz tamir veya yenileme faturasını, acil harcama fişlerini ve IBAN’ını yükleyip gönder."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "PIR raporu, 7 gün ve 21 gün kurallarını unutmamak için ekrandaki bagaj hakları kartının ekran görüntüsünü alabilirsin.",
+    "Havayolu ödeme yapmazsa e-Devlet’ten Sivil Havacılık Genel Müdürlüğü Yolcu Hakları ekranına ve Tüketici Hakem Heyeti’ne PIR raporunla ücretsiz başvurarak tazminatını alırsın."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: bagaj teslim salonundan çıkmadan PIR raporu tutturmak",
+    "Adım 2: kesin başvuru sürelerini kaçırmamak",
+    "Adım 3: geciken valizde acil alışveriş fişlerini saklamak",
+    "Adım 4: havayolunun internet sitesinden resmi başvuru yapmak",
+    "Adım 5: ret veya düşük teklif gelirse SHGM ve TÜBİS"
+  ],
+  "mutlakIfadeler": [
+    "İkinci adım, kesin başvuru sürelerini kaçırmamak."
+  ],
+  "cagriCumleleri": [
+    "Montreal Sözleşmesi ve Sivil Havacılık kurallarıyla eksiksiz tazminat almanın beş net adımını anlatıyorum.",
+    "Havayolu zararını eksiksiz karşıladı mı, aşağıya yaz.",
+    "PIR raporu, 7 gün ve 21 gün kurallarını unutmamak için ekrandaki bagaj hakları kartının ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda rötar ve iptal tazminatı başvurusunu adım adım anlattım, hemen izle."
+  ],
+  "cumleler": [
+    "Uçak yolculuğu bitip bagaj bandının başına geçtiğinde valizin hiç çıkmadıysa, tekerleği ve gövdesi kırık geldiyse ya da içinden eşyaların eksildiyse, havaalanı çıkış kapısından adım attığın an haklarının büyük bölümünü kaybedersin.",
+    "Montreal Sözleşmesi ve Sivil Havacılık kurallarıyla eksiksiz tazminat almanın beş net adımını anlatıyorum.",
+    "Havalimanı çıkış kapısından tek bir adım dışarı attığın an havayolu hasarın dışarıda oluştuğunu iddia eder; ilk adımdaki PIR raporu bu yüzden hayati önem taşır.",
+    "Birinci adım, bagaj teslim salonundan çıkmadan PIR raporu tutturmak.",
+    "En kritik kural budur: Gümrük veya çıkış kapısından dışarı adım atmadan doğrudan salondaki Kayıp Eşya ofisine git.",
+    "Biniş kartını ve bavula yapıştırılan bagaj barkod etiketini göster, hasarlı valizin fotoğrafını çekip mutlaka PIR yani Bagaj Düzensizlik Raporu tuttur ve referans numarasını al.",
+    "İkinci adım, kesin başvuru sürelerini kaçırmamak.",
+    "Hasarlı bagajda teslim aldığın günden itibaren en geç 7 gün içinde, geciken veya kayıp bagajda ise en geç 21 gün içinde havayoluna yazılı tazminat başvurusu yapmak zorundasın; bir gün geçirirsen hakkın düşer.",
+    "Havayolu bagaj bankosu sana valizindeki kırık normal taşıma izi, şimdi evine git internetten form doldur derse vereceğin net cevap şu: Bagaj salonundan çıkmadan resmi PIR hasar raporumu düzenleyip takip numarasını elime verin.",
+    "Şimdi geciken valizde acil alışveriş fişlerini saklama adımına geçiyoruz.",
+    "Üçüncü adım, geciken valizde acil alışveriş fişlerini saklamak.",
+    "Bavulun varış noktasına gelmediyse ve mecburi olarak iç çamaşırı, kıyafet, şarj aleti veya kişisel bakım ürünü almak zorunda kaldıysan tüm fişleri sakla; havayolu makul acil giderlerini faturan karşılığında ödemek zorundadır.",
+    "Senin de uçuş sonrası valizin kırık çıktığı ya da günlerce kaybolduğu oldu mu?",
+    "Havayolu zararını eksiksiz karşıladı mı, aşağıya yaz.",
+    "Dördüncü adım, havayolunun internet sitesinden resmi başvuru yapmak.",
+    "Havayolunun Bagaj Tazminat Formu’na PIR numaranı, bagaj etiketini, kırık valizin fotoğraflarını, varsa valiz tamir veya yenileme faturasını, acil harcama fişlerini ve IBAN’ını yükleyip gönder.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "PIR raporu, 7 gün ve 21 gün kurallarını unutmamak için ekrandaki bagaj hakları kartının ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Havayolu tazminatı reddederse veya komik bir tutar teklif ederse hangi iki ücretsiz resmi kanala gideceksin?",
+    "Beşinci adım, ret veya düşük teklif gelirse SHGM ve TÜBİS.",
+    "Havayolu ödeme yapmazsa e-Devlet’ten Sivil Havacılık Genel Müdürlüğü Yolcu Hakları ekranına ve Tüketici Hakem Heyeti’ne PIR raporunla ücretsiz başvurarak tazminatını alırsın.",
+    "Süreç takvimi nettir: Hasarda 7 gün, gecikmede 21 gün içinde yapılan başvuruya havayolu 30 gün içinde dönüş yapar; düşük teklif gelirse SHGM ve TÜBİS üzerinden tam bedel tahsil edilir.",
+    "Uçuş sonrası kırılan veya kaybolan bagajda PIR raporuyla tazminat almayı öğrendin; uçuşun 3 saatten fazla rötar yaptığında veya iptal edildiğinde de mesafeye göre 600 Euro’ya kadar nakit tazminat hakkın vardır.",
+    "Ekrandaki videoda rötar ve iptal tazminatı başvurusunu adım adım anlattım, hemen izle."
+  ]
+}

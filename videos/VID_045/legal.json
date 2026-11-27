@@ -1,0 +1,28 @@
+{
+  "status": {
+    "id": "VID_045",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 1,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_045:prosedür:çalışma-bakanlığı-nın-alo-170-hattını-arayıp-psikolojik-taciz-bildiriminde-bulun"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_045:prosedür:çalışma-bakanlığı-nın-alo-170-hattını-arayıp-psikolojik-taciz-bildiriminde-bulun",
+      "type": "prosedür",
+      "text": "Çalışma Bakanlığı’nın ALO 170 hattını arayıp psikolojik taciz bildiriminde bulun ve psikolog desteğinden ücretsiz yararlanarak resmi kayıt numarası al.",
+      "sentence": "Çalışma Bakanlığı’nın ALO 170 hattını arayıp psikolojik taciz bildiriminde bulun ve psikolog desteğinden ücretsiz yararlanarak resmi kayıt numarası al.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

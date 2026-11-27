@@ -1,0 +1,148 @@
+{
+  "status": {
+    "id": "VID_105",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 13,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_105:süre:bir-yıl",
+      "VID_105:prosedür:bedelli-askerlikte-ücretsiz-izin-formunu-imzalayan-çalışanlar-farkında-olmadan-t",
+      "VID_105:hizmet-adı:askerlik-sevk-belgesi-başvurusu",
+      "VID_105:mutlak-vaat:güncel-mevzuatta-bedelli-askerlik-yapanlar-da-fiilen-askere-gitmek-üzere-işten-a",
+      "VID_105:prosedür:güncel-mevzuatta-bedelli-askerlik-yapanlar-da-fiilen-askere-gitmek-üzere-işten-a",
+      "VID_105:süre:askerlik-1-ay-",
+      "VID_105:prosedür:insan-kaynakları-sana-bedelli-askerlik-1-ay-sürüyor-tazminat-veremeyiz-ücretsiz-",
+      "VID_105:prosedür:bedelli-askerlikte-ücretsiz-izin-formunu-imzalamadan-kıdem-tazminatını-eksiksiz-",
+      "VID_105:süre:ve-2-ay-",
+      "VID_105:süre:sonrası-2-ay-içinde",
+      "VID_105:süre:itibaren-2-ay-içinde",
+      "VID_105:süre:almazsa-3-ay",
+      "VID_105:mutlak-vaat:süreç-takvimi-nettir-sevk-belgesiyle-yapılan-yazılı-bildirim-sonrası-ihbar-kesin"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_105:süre:bir-yıl",
+      "type": "süre",
+      "text": "bir yıl",
+      "sentence": "Muvazzaf askerlik görevi nedeniyle işten ayrılan her erkek çalışan, aynı işyerinde en az bir yılı doldurduysa kıdem tazminatını eksiksiz alma hakkına sahiptir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:prosedür:bedelli-askerlikte-ücretsiz-izin-formunu-imzalayan-çalışanlar-farkında-olmadan-t",
+      "type": "prosedür",
+      "text": "Bedelli askerlikte ücretsiz izin formunu imzalayan çalışanlar farkında olmadan tazminat haklarını donduruyor; ikinci adımdaki kritik ayrıma dikkat et.",
+      "sentence": "Bedelli askerlikte ücretsiz izin formunu imzalayan çalışanlar farkında olmadan tazminat haklarını donduruyor; ikinci adımdaki kritik ayrıma dikkat et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:hizmet-adı:askerlik-sevk-belgesi-başvurusu",
+      "type": "hizmet-adı",
+      "text": "Askerlik Sevk Belgesi Başvurusu",
+      "sentence": "e-Devlet arama çubuğuna Askerlik Sevk Belgesi Başvurusu yaz ve Milli Savunma Bakanlığı ekranından barkodlu sevk belgeni PDF olarak al; bu belge olmadan yapılan ayrılışlarda işveren tazminatı reddedebilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:mutlak-vaat:güncel-mevzuatta-bedelli-askerlik-yapanlar-da-fiilen-askere-gitmek-üzere-işten-a",
+      "type": "mutlak-vaat",
+      "text": "Güncel mevzuatta bedelli askerlik yapanlar da fiilen askere gitmek üzere işten ayrılırsa ücretsiz izin yerine kesin çıkış yapıp sevk belgesini sunduğunda kıdem tazminatını alma hakkına sahiptir; ücretsiz izin formunu imzalarsan tazminat doğmaz.",
+      "sentence": "Güncel mevzuatta bedelli askerlik yapanlar da fiilen askere gitmek üzere işten ayrılırsa ücretsiz izin yerine kesin çıkış yapıp sevk belgesini sunduğunda kıdem tazminatını alma hakkına sahiptir; ücretsiz izin formunu imzalarsan tazminat doğmaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:prosedür:güncel-mevzuatta-bedelli-askerlik-yapanlar-da-fiilen-askere-gitmek-üzere-işten-a",
+      "type": "prosedür",
+      "text": "Güncel mevzuatta bedelli askerlik yapanlar da fiilen askere gitmek üzere işten ayrılırsa ücretsiz izin yerine kesin çıkış yapıp sevk belgesini sunduğunda kıdem tazminatını alma hakkına sahiptir; ücretsiz izin formunu imzalarsan tazminat doğmaz.",
+      "sentence": "Güncel mevzuatta bedelli askerlik yapanlar da fiilen askere gitmek üzere işten ayrılırsa ücretsiz izin yerine kesin çıkış yapıp sevk belgesini sunduğunda kıdem tazminatını alma hakkına sahiptir; ücretsiz izin formunu imzalarsan tazminat doğmaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:süre:askerlik-1-ay-",
+      "type": "süre",
+      "text": "askerlik 1 ay",
+      "sentence": "İnsan kaynakları sana bedelli askerlik 1 ay sürüyor, tazminat veremeyiz, ücretsiz izin kağıdını imzala git gel derse vereceğin net cevap şu: Ücretsiz izin formunu imzalamıyorum, muvazzaf askerlik sevk belgemle kıdem tazminatlı çıkış hakkımı kullanıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:prosedür:insan-kaynakları-sana-bedelli-askerlik-1-ay-sürüyor-tazminat-veremeyiz-ücretsiz-",
+      "type": "prosedür",
+      "text": "İnsan kaynakları sana bedelli askerlik 1 ay sürüyor, tazminat veremeyiz, ücretsiz izin kağıdını imzala git gel derse vereceğin net cevap şu: Ücretsiz izin formunu imzalamıyorum, muvazzaf askerlik sevk belgemle kıdem tazminatlı çıkış hakkımı kullanıyorum.",
+      "sentence": "İnsan kaynakları sana bedelli askerlik 1 ay sürüyor, tazminat veremeyiz, ücretsiz izin kağıdını imzala git gel derse vereceğin net cevap şu: Ücretsiz izin formunu imzalamıyorum, muvazzaf askerlik sevk belgemle kıdem tazminatlı çıkış hakkımı kullanıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:prosedür:bedelli-askerlikte-ücretsiz-izin-formunu-imzalamadan-kıdem-tazminatını-eksiksiz-",
+      "type": "prosedür",
+      "text": "Bedelli askerlikte ücretsiz izin formunu imzalamadan kıdem tazminatını eksiksiz alan var mı?",
+      "sentence": "Bedelli askerlikte ücretsiz izin formunu imzalamadan kıdem tazminatını eksiksiz alan var mı?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:süre:ve-2-ay-",
+      "type": "süre",
+      "text": "ve 2 ay",
+      "sentence": "Sevk belgesi, bedelli ayrımı ve 2 ay işe dönüş hakkını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:süre:sonrası-2-ay-içinde",
+      "type": "süre",
+      "text": "sonrası 2 ay içinde",
+      "sentence": "Beşinci adım, terhis sonrası 2 ay içinde işe geri dönme hakkı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:süre:itibaren-2-ay-içinde",
+      "type": "süre",
+      "text": "itibaren 2 ay içinde",
+      "sentence": "İş Kanunu madde 31 gereği askerliğin bitiminden itibaren 2 ay içinde eski işyerine yazılı başvurursan işveren boş kadro varsa seni öncelikli işe almak zorundadır; almazsa 3 aylık ücret tutarında ek tazminat öder.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:süre:almazsa-3-ay",
+      "type": "süre",
+      "text": "almazsa 3 ay",
+      "sentence": "İş Kanunu madde 31 gereği askerliğin bitiminden itibaren 2 ay içinde eski işyerine yazılı başvurursan işveren boş kadro varsa seni öncelikli işe almak zorundadır; almazsa 3 aylık ücret tutarında ek tazminat öder.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_105:mutlak-vaat:süreç-takvimi-nettir-sevk-belgesiyle-yapılan-yazılı-bildirim-sonrası-ihbar-kesin",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi nettir: Sevk belgesiyle yapılan yazılı bildirim sonrası ihbar kesintisi olmadan kıdem tazminatın doğar; ayrıca terhis sonrası 2 ay içinde eski işyerine geri dönme başvurusu yapma hakkın saklı kalır.",
+      "sentence": "Süreç takvimi nettir: Sevk belgesiyle yapılan yazılı bildirim sonrası ihbar kesintisi olmadan kıdem tazminatın doğar; ayrıca terhis sonrası 2 ay içinde eski işyerine geri dönme başvurusu yapma hakkın saklı kalır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

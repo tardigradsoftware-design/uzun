@@ -1,0 +1,154 @@
+{
+  "id": "VID_082",
+  "title": "Genç Girişimci Desteği Şartları ve Başvurusu Nasıl Yapılır? Vergi ve Bağ-Kur Muafiyeti",
+  "anaKonu": "Genç Girişimci Desteği Şartları ve Başvurusu Nasıl Yapılır? Vergi ve Bağ-Kur Muafiyeti",
+  "kategori": "Vergi",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "29 yaşın altındaysan ve ilk kez kendi şahıs şirketini açıp freelance çalışmayı, e-ticaret yapmayı ya da dükkan kurmayı planlıyorsan, devletin sunduğu Genç Girişimci Desteği ile 3 yıl gelir vergisi istisnası ve 1 yıl ücretsiz Bağ-Kur kazanabilirsin.",
+  "kurumlar": [
+    "e-Devlet",
+    "SGK",
+    "Dijital Vergi Dairesi"
+  ],
+  "internetSiteleri": [
+    "gib.gov.tr",
+    "turkiye.gov.tr",
+    "dijital.gib.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "üç kesin şartı sağladığını doğrula",
+      "cumleler": [
+        "Vergi mükellefiyetini başlattığın gün 18 yaşını doldurmuş ve 29 yaşından gün almamış olmalısın, hayatında ilk kez kendi adına gelir vergisi mükellefi olmalısın ve şahıs işletmesi kurup işinin başında bizzat çalışmalısın.",
+        "Limited veya anonim şirket ortakları bu destekten yararlanamaz."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "alacağın iki büyük maddi avantajı bil",
+      "cumleler": [
+        "Şirketini kurduğun yıldan itibaren 3 vergilendirme dönemi boyunca her yıl güncellenen kazanç sınırına kadar gelir vergisi ödemezsin; ayrıca 12 ay boyunca aylık Bağ-Kur primlerin Hazine tarafından karşılanır.",
+        "Birçok genç girişimci muhasebeci zaten halleder diyerek istisna belgesini SGK’ya teslim etme adımını takip etmiyor; oysa o tek belge SGK’ya verilmezse 1 yıllık bedava Bağ-Kur desteği sistemde hiç açılmıyor.",
+        "Şimdi şahıs şirketini kurup Dijital Vergi Dairesi başvuru adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "şahıs şirketini kurup Dijital Vergi Dairesi’ne gir",
+      "cumleler": [
+        "Mali müşavirinle veya Dijital Vergi Dairesi’nden işe başlama bildirimini tamamla.",
+        "Vergi levhan çıktıktan sonra dijital.gib.gov.tr adresine e-Devlet şifrenle giriş yap.",
+        "Sen 29 yaş altı Genç Girişimci Desteği’nden yararlandın mı ya da kendi işini kurmayı planlıyor musun?",
+        "Süreçte en çok takıldığın adımı aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "Genç Girişimci Kazanç İstisnası Belgesi’ni oluştur",
+      "cumleler": [
+        "Sol menüden Dilekçelerim, ardından Yeni Dilekçe Oluştur sekmesine tıkla ve Genç Girişimcilerde Kazanç İstisnası Belgesi Talebi’ni seçip gönder; sistem birkaç gün içinde onaylı belgeyi PDF olarak verir.",
+        "29 yaş altı 3+1 yıl destek sırasını unutmamak için ekrandaki girişimci kartının ekran görüntüsünü alabilirsin.",
+        "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+        "İstisna belgeni SGK’ya neden bizzat teslim etmen gerekiyor ve destek tam hangi gün aktif oluyor?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "en çok unutulan kritik hamle: Belgeyi SGK’ya teslim et",
+      "cumleler": [
+        "Vergi dairesinden belge almak Bağ-Kur desteğini otomatik başlatmaz.",
+        "İndirdiğin bu istisna belgesini bağlı olduğun SGK il veya ilçe müdürlüğüne bizzat teslim et; ancak o gün 1 yıllık ücretsiz Bağ-Kur desteğin aktif olur.",
+        "Süreç takvimi nettir: Şahıs şirketini açıp Dijital Vergi Dairesi’nden belgeni aldıktan sonra SGK’ya teslim ettiğin ay hem 1 yıllık Bağ-Kur muafiyeti hem 3 yıllık vergi istisnası aktif olur.",
+        "Genç Girişimci Desteği ile 3 yıl vergi istisnası ve 1 yıl bedava Bağ-Kur almayı öğrendin; kendi şirketini kurduğunda kimlik bilgilerinin başka sahte şirketlerde kullanılmasını engellemek için MERSİS kontrolünü de bilmelisin.",
+        "Ekrandaki videoda e-Devlet şirket güvenlik kilidini nasıl yöneteceğini gösteriyorum, oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Yeni Dilekçe Oluştur"
+  ],
+  "doldurulacakAlanlar": [
+    "kendi şirketini kurduğunda kimlik"
+  ],
+  "gerekliBelgeler": [
+    "Dilekçe"
+  ],
+  "onemliSureler": [
+    "Desteği ile 3 yıl",
+    "ve 1 yıl",
+    "yapmazsan 1 yıl",
+    "ayrıca 12 ay boyunca",
+    "verilmezse 1 yıl",
+    "birkaç gün içinde",
+    "onay",
+    "1 yıl",
+    "hem 1 yıl",
+    "hem 3 yıl"
+  ],
+  "hesaplamalar": [
+    "29 yaşın altındaysan ve ilk kez kendi şahıs şirketini açıp freelance çalışmayı, e-ticaret yapmayı ya da dükkan kurmayı planlıyorsan, devletin sunduğu Genç Girişimci Desteği ile 3 yıl gelir vergisi istisnası ve 1 yıl ücretsiz Bağ-Kur kazanabilirsin.",
+    "Şirketini kurduğun yıldan itibaren 3 vergilendirme dönemi boyunca her yıl güncellenen kazanç sınırına kadar gelir vergisi ödemezsin; ayrıca 12 ay boyunca aylık Bağ-Kur primlerin Hazine tarafından karşılanır.",
+    "İndirdiğin bu istisna belgesini bağlı olduğun SGK il veya ilçe müdürlüğüne bizzat teslim et; ancak o gün 1 yıllık ücretsiz Bağ-Kur desteğin aktif olur."
+  ],
+  "kritikUyarilar": [
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Üçüncü adım, şahıs şirketini kurup Dijital Vergi Dairesi’ne gir.",
+    "Süreçte en çok takıldığın adımı aşağıya yaz.",
+    "Sol menüden Dilekçelerim, ardından Yeni Dilekçe Oluştur sekmesine tıkla ve Genç Girişimcilerde Kazanç İstisnası Belgesi Talebi’ni seçip gönder; sistem birkaç gün içinde onaylı belgeyi PDF olarak verir."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "29 yaş altı 3+1 yıl destek sırasını unutmamak için ekrandaki girişimci kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: üç kesin şartı sağladığını doğrula",
+    "Adım 2: alacağın iki büyük maddi avantajı bil",
+    "Adım 3: şahıs şirketini kurup Dijital Vergi Dairesi’ne gir",
+    "Adım 4: Genç Girişimci Kazanç İstisnası Belgesi’ni oluştur",
+    "Adım 5: en çok unutulan kritik hamle: Belgeyi SGK’ya teslim et"
+  ],
+  "mutlakIfadeler": [
+    "Birinci adım, üç kesin şartı sağladığını doğrula."
+  ],
+  "cagriCumleleri": [
+    "Tek bir adımı atlayıp hakkını yakmadan başvurmanın beş net adımını anlatıyorum.",
+    "Süreçte en çok takıldığın adımı aşağıya yaz.",
+    "29 yaş altı 3+1 yıl destek sırasını unutmamak için ekrandaki girişimci kartının ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Ekrandaki videoda e-Devlet şirket güvenlik kilidini nasıl yöneteceğini gösteriyorum, oradan devam et."
+  ],
+  "cumleler": [
+    "29 yaşın altındaysan ve ilk kez kendi şahıs şirketini açıp freelance çalışmayı, e-ticaret yapmayı ya da dükkan kurmayı planlıyorsan, devletin sunduğu Genç Girişimci Desteği ile 3 yıl gelir vergisi istisnası ve 1 yıl ücretsiz Bağ-Kur kazanabilirsin.",
+    "Tek bir adımı atlayıp hakkını yakmadan başvurmanın beş net adımını anlatıyorum.",
+    "Binlerce genç girişimci dördüncü adımda vergi dairesinden belgeyi alıp işin bittiğini sanıyor; oysa beşinci adımı yapmazsan 1 yıllık bedava Bağ-Kur hiç başlamıyor.",
+    "Birinci adım, üç kesin şartı sağladığını doğrula.",
+    "Vergi mükellefiyetini başlattığın gün 18 yaşını doldurmuş ve 29 yaşından gün almamış olmalısın, hayatında ilk kez kendi adına gelir vergisi mükellefi olmalısın ve şahıs işletmesi kurup işinin başında bizzat çalışmalısın.",
+    "Limited veya anonim şirket ortakları bu destekten yararlanamaz.",
+    "İkinci adım, alacağın iki büyük maddi avantajı bil.",
+    "Şirketini kurduğun yıldan itibaren 3 vergilendirme dönemi boyunca her yıl güncellenen kazanç sınırına kadar gelir vergisi ödemezsin; ayrıca 12 ay boyunca aylık Bağ-Kur primlerin Hazine tarafından karşılanır.",
+    "Birçok genç girişimci muhasebeci zaten halleder diyerek istisna belgesini SGK’ya teslim etme adımını takip etmiyor; oysa o tek belge SGK’ya verilmezse 1 yıllık bedava Bağ-Kur desteği sistemde hiç açılmıyor.",
+    "Şimdi şahıs şirketini kurup Dijital Vergi Dairesi başvuru adımına geçiyoruz.",
+    "Üçüncü adım, şahıs şirketini kurup Dijital Vergi Dairesi’ne gir.",
+    "Mali müşavirinle veya Dijital Vergi Dairesi’nden işe başlama bildirimini tamamla.",
+    "Vergi levhan çıktıktan sonra dijital.gib.gov.tr adresine e-Devlet şifrenle giriş yap.",
+    "Sen 29 yaş altı Genç Girişimci Desteği’nden yararlandın mı ya da kendi işini kurmayı planlıyor musun?",
+    "Süreçte en çok takıldığın adımı aşağıya yaz.",
+    "Dördüncü adım, Genç Girişimci Kazanç İstisnası Belgesi’ni oluştur.",
+    "Sol menüden Dilekçelerim, ardından Yeni Dilekçe Oluştur sekmesine tıkla ve Genç Girişimcilerde Kazanç İstisnası Belgesi Talebi’ni seçip gönder; sistem birkaç gün içinde onaylı belgeyi PDF olarak verir.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "29 yaş altı 3+1 yıl destek sırasını unutmamak için ekrandaki girişimci kartının ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "İstisna belgeni SGK’ya neden bizzat teslim etmen gerekiyor ve destek tam hangi gün aktif oluyor?",
+    "Beşinci adım, en çok unutulan kritik hamle: Belgeyi SGK’ya teslim et.",
+    "Vergi dairesinden belge almak Bağ-Kur desteğini otomatik başlatmaz.",
+    "İndirdiğin bu istisna belgesini bağlı olduğun SGK il veya ilçe müdürlüğüne bizzat teslim et; ancak o gün 1 yıllık ücretsiz Bağ-Kur desteğin aktif olur.",
+    "Süreç takvimi nettir: Şahıs şirketini açıp Dijital Vergi Dairesi’nden belgeni aldıktan sonra SGK’ya teslim ettiğin ay hem 1 yıllık Bağ-Kur muafiyeti hem 3 yıllık vergi istisnası aktif olur.",
+    "Genç Girişimci Desteği ile 3 yıl vergi istisnası ve 1 yıl bedava Bağ-Kur almayı öğrendin; kendi şirketini kurduğunda kimlik bilgilerinin başka sahte şirketlerde kullanılmasını engellemek için MERSİS kontrolünü de bilmelisin.",
+    "Ekrandaki videoda e-Devlet şirket güvenlik kilidini nasıl yöneteceğini gösteriyorum, oradan devam et."
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "status": {
+    "id": "VID_108",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 19,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_108:kanun:6502-sayılı-tüketici-kanunu",
+      "VID_108:süre:ilk-6-ay",
+      "VID_108:süre:ayrıca-2-yıl",
+      "VID_108:süre:azami-20-iş-günü",
+      "VID_108:mutlak-vaat:araç-tesliminden-itibaren-ilk-6-ayda-ortaya-çıkan-kusurlarda-ispat-yükü-bayidedi",
+      "VID_108:kanun:6502-sayılı-kanuna",
+      "VID_108:süre:20-iş-günü-",
+      "VID_108:prosedür:yetkili-bayi-sana-arabanı-tekrar-tamir-edelim-sıfır-araç-değişimi-fabrikadan-ona",
+      "VID_108:süre:şimdi-10-iş-günü",
+      "VID_108:prosedür:şimdi-10-iş-gününde-ücretsiz-ikame-araç-hakkına-geçiyoruz-",
+      "VID_108:süre:10-iş-günü",
+      "VID_108:prosedür:üçüncü-adım-10-iş-gününde-ücretsiz-ikame-araç-hakkını-iste-",
+      "VID_108:süre:tamiri-10-iş-günü",
+      "VID_108:prosedür:aracın-servis-tamiri-10-iş-gününü-geçerse-marka-sana-benzer-özellikte-ücretsiz-i",
+      "VID_108:süre:veya-20-iş-günü-",
+      "VID_108:süre:10-iş-günü-",
+      "VID_108:süre:ve-20-iş-günü-",
+      "VID_108:süre:aracında-20-iş-günü-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_108:kanun:6502-sayılı-tüketici-kanunu",
+      "type": "kanun",
+      "text": "6502 sayılı Tüketici Kanunu",
+      "sentence": "6502 sayılı Tüketici Kanunu ve Satış Sonrası Hizmetler Yönetmeliği kapsamındaki beş net adımı anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:ilk-6-ay",
+      "type": "süre",
+      "text": "ilk 6 ay",
+      "sentence": "Araç tesliminden itibaren ilk 6 ayda ortaya çıkan kusurlarda ispat yükü bayidedir; ayrıca 2 yıllık garanti boyunca aracın aynı veya farklı arızalarla sürekli servise girmesi ya da tamirin azami 20 iş gününü aşması halinde tamir yerine sıfır araçla değişim veya bedel iadesi seçme hakkın doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:ayrıca-2-yıl",
+      "type": "süre",
+      "text": "ayrıca 2 yıl",
+      "sentence": "Araç tesliminden itibaren ilk 6 ayda ortaya çıkan kusurlarda ispat yükü bayidedir; ayrıca 2 yıllık garanti boyunca aracın aynı veya farklı arızalarla sürekli servise girmesi ya da tamirin azami 20 iş gününü aşması halinde tamir yerine sıfır araçla değişim veya bedel iadesi seçme hakkın doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:azami-20-iş-günü",
+      "type": "süre",
+      "text": "azami 20 iş günü",
+      "sentence": "Araç tesliminden itibaren ilk 6 ayda ortaya çıkan kusurlarda ispat yükü bayidedir; ayrıca 2 yıllık garanti boyunca aracın aynı veya farklı arızalarla sürekli servise girmesi ya da tamirin azami 20 iş gününü aşması halinde tamir yerine sıfır araçla değişim veya bedel iadesi seçme hakkın doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:mutlak-vaat:araç-tesliminden-itibaren-ilk-6-ayda-ortaya-çıkan-kusurlarda-ispat-yükü-bayidedi",
+      "type": "mutlak-vaat",
+      "text": "Araç tesliminden itibaren ilk 6 ayda ortaya çıkan kusurlarda ispat yükü bayidedir; ayrıca 2 yıllık garanti boyunca aracın aynı veya farklı arızalarla sürekli servise girmesi ya da tamirin azami 20 iş gününü aşması halinde tamir yerine sıfır araçla değişim veya bedel iadesi seçme hakkın doğar.",
+      "sentence": "Araç tesliminden itibaren ilk 6 ayda ortaya çıkan kusurlarda ispat yükü bayidedir; ayrıca 2 yıllık garanti boyunca aracın aynı veya farklı arızalarla sürekli servise girmesi ya da tamirin azami 20 iş gününü aşması halinde tamir yerine sıfır araçla değişim veya bedel iadesi seçme hakkın doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:kanun:6502-sayılı-kanuna",
+      "type": "kanun",
+      "text": "6502 sayılı kanuna",
+      "sentence": "Yetkili bayi sana arabanı tekrar tamir edelim, sıfır araç değişimi fabrikadan onaylanmıyor derse vereceğin net cevap şu: 6502 sayılı kanuna göre seçimlik hak bana aittir, 20 iş günü aşımında veya tekrarlayan arızada tamiri reddedip sıfır araçla değişim istiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:20-iş-günü-",
+      "type": "süre",
+      "text": "20 iş günü",
+      "sentence": "Yetkili bayi sana arabanı tekrar tamir edelim, sıfır araç değişimi fabrikadan onaylanmıyor derse vereceğin net cevap şu: 6502 sayılı kanuna göre seçimlik hak bana aittir, 20 iş günü aşımında veya tekrarlayan arızada tamiri reddedip sıfır araçla değişim istiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:prosedür:yetkili-bayi-sana-arabanı-tekrar-tamir-edelim-sıfır-araç-değişimi-fabrikadan-ona",
+      "type": "prosedür",
+      "text": "Yetkili bayi sana arabanı tekrar tamir edelim, sıfır araç değişimi fabrikadan onaylanmıyor derse vereceğin net cevap şu: 6502 sayılı kanuna göre seçimlik hak bana aittir, 20 iş günü aşımında veya tekrarlayan arızada tamiri reddedip sıfır araçla değişim istiyorum.",
+      "sentence": "Yetkili bayi sana arabanı tekrar tamir edelim, sıfır araç değişimi fabrikadan onaylanmıyor derse vereceğin net cevap şu: 6502 sayılı kanuna göre seçimlik hak bana aittir, 20 iş günü aşımında veya tekrarlayan arızada tamiri reddedip sıfır araçla değişim istiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:şimdi-10-iş-günü",
+      "type": "süre",
+      "text": "Şimdi 10 iş günü",
+      "sentence": "Şimdi 10 iş gününde ücretsiz ikame araç hakkına geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:prosedür:şimdi-10-iş-gününde-ücretsiz-ikame-araç-hakkına-geçiyoruz-",
+      "type": "prosedür",
+      "text": "Şimdi 10 iş gününde ücretsiz ikame araç hakkına geçiyoruz.",
+      "sentence": "Şimdi 10 iş gününde ücretsiz ikame araç hakkına geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:10-iş-günü",
+      "type": "süre",
+      "text": "10 iş günü",
+      "sentence": "Üçüncü adım, 10 iş gününde ücretsiz ikame araç hakkını iste.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:prosedür:üçüncü-adım-10-iş-gününde-ücretsiz-ikame-araç-hakkını-iste-",
+      "type": "prosedür",
+      "text": "Üçüncü adım, 10 iş gününde ücretsiz ikame araç hakkını iste.",
+      "sentence": "Üçüncü adım, 10 iş gününde ücretsiz ikame araç hakkını iste.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:tamiri-10-iş-günü",
+      "type": "süre",
+      "text": "tamiri 10 iş günü",
+      "sentence": "Aracın servis tamiri 10 iş gününü geçerse marka sana benzer özellikte ücretsiz ikame araç tahsis etmek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:prosedür:aracın-servis-tamiri-10-iş-gününü-geçerse-marka-sana-benzer-özellikte-ücretsiz-i",
+      "type": "prosedür",
+      "text": "Aracın servis tamiri 10 iş gününü geçerse marka sana benzer özellikte ücretsiz ikame araç tahsis etmek zorundadır.",
+      "sentence": "Aracın servis tamiri 10 iş gününü geçerse marka sana benzer özellikte ücretsiz ikame araç tahsis etmek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:mutlak-vaat:senin-veya-bir-yakınının-sıfır-kilometre-aldığı-araçta-garanti-süresinde-kronik-",
+      "type": "mutlak-vaat",
+      "text": "Senin veya bir yakınının sıfır kilometre aldığı araçta garanti süresinde kronik arıza çıktığı oldu mu?",
+      "sentence": "Senin veya bir yakınının sıfır kilometre aldığı araçta garanti süresinde kronik arıza çıktığı oldu mu?",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:veya-20-iş-günü-",
+      "type": "süre",
+      "text": "veya 20 iş günü",
+      "sentence": "Arıza tekrarladığında veya 20 iş günü dolduğunda hem satıcı bayiye hem ithalatçı distribütöre noterden ihtarname gönderip aracın ayıpsız sıfır misli ile değişimini talep et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:10-iş-günü-",
+      "type": "süre",
+      "text": "10 iş günü",
+      "sentence": "10 iş günü ikame araç ve 20 iş günü değişim kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:ve-20-iş-günü-",
+      "type": "süre",
+      "text": "ve 20 iş günü",
+      "sentence": "10 iş günü ikame araç ve 20 iş günü değişim kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_108:süre:aracında-20-iş-günü-",
+      "type": "süre",
+      "text": "aracında 20 iş günü",
+      "sentence": "Ayıplı çıkan sıfır kilometre aracında 20 iş günü ve sıfır araçla değişim hakkını öğrendin; aracını sorunsuz teslim aldıktan sonra trafikte başkasının kusuruyla kaza yaşarsan tamir dışında araç değer kaybı tazminatı da alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

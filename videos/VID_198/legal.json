@@ -1,0 +1,156 @@
+{
+  "status": {
+    "id": "VID_198",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 14,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_198:prosedür:maddi-imkansızlık-yüzünden-haklı-olduğu-halde-boşanma-nafaka-velayet-kira-tüketi",
+      "VID_198:prosedür:barodan-ücretsiz-avukat-almanın-beş-net-adımını-anlatıyorum-",
+      "VID_198:prosedür:birçok-vatandaş-sadece-avukat-ücreti-ve-mahkeme-harcı-yüzünden-haklı-olduğu-boşa",
+      "VID_198:prosedür:birinci-adım-kimlerin-ücretsiz-adli-yardımdan-yararlanabileceğini-bil-",
+      "VID_198:prosedür:ikinci-adım-4-basit-belgeyi-e-devlet-ten-ücretsiz-hazırla-",
+      "VID_198:prosedür:muhtardan-alacağın-fakirlik-belgesi-veya-e-devlet-ten-ücretsiz-indireceğin-sgk-t",
+      "VID_198:prosedür:maddi-zorluk-yaşayan-birçok-vatandaş-avukat-tutacak-ve-mahkeme-harcı-ödeyecek-pa",
+      "VID_198:prosedür:hazırladığın-evraklar-ve-davanla-ilgili-belgelerle-yaşadığın-ildeki-baro-nun-adl",
+      "VID_198:prosedür:maddi-gücü-yetmeyen-vatandaşlara-baro-adli-yardım-bürosu-nun-ücretsiz-avukat-ata",
+      "VID_198:prosedür:baro-başvurunu-onaylayıp-sana-ücretsiz-bir-avukat-atadığında-atanan-avukat-dava-",
+      "VID_198:prosedür:süreç-takvimi-hızlıdır-4-e-devlet-belgesiyle-baro-adli-yardım-bürosu-na-yapılan-",
+      "VID_198:prosedür:maddi-durumun-yetersizse-baro-adli-yardım-üzerinden-tamamen-ücretsiz-avukat-ve-m"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_198:mutlak-vaat:maddi-imkansızlık-yüzünden-haklı-olduğu-halde-boşanma-nafaka-velayet-kira-tüketi",
+      "type": "mutlak-vaat",
+      "text": "Maddi imkansızlık yüzünden haklı olduğu halde boşanma, nafaka, velayet, kira, tüketici veya iş davasını açamayan her vatandaş için Avukatlık Kanunu madde 176 ile tamamen ücretsiz Adli Yardım hakkı tanınmıştır.",
+      "sentence": "Maddi imkansızlık yüzünden haklı olduğu halde boşanma, nafaka, velayet, kira, tüketici veya iş davasını açamayan her vatandaş için Avukatlık Kanunu madde 176 ile tamamen ücretsiz Adli Yardım hakkı tanınmıştır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:maddi-imkansızlık-yüzünden-haklı-olduğu-halde-boşanma-nafaka-velayet-kira-tüketi",
+      "type": "prosedür",
+      "text": "Maddi imkansızlık yüzünden haklı olduğu halde boşanma, nafaka, velayet, kira, tüketici veya iş davasını açamayan her vatandaş için Avukatlık Kanunu madde 176 ile tamamen ücretsiz Adli Yardım hakkı tanınmıştır.",
+      "sentence": "Maddi imkansızlık yüzünden haklı olduğu halde boşanma, nafaka, velayet, kira, tüketici veya iş davasını açamayan her vatandaş için Avukatlık Kanunu madde 176 ile tamamen ücretsiz Adli Yardım hakkı tanınmıştır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:barodan-ücretsiz-avukat-almanın-beş-net-adımını-anlatıyorum-",
+      "type": "prosedür",
+      "text": "Barodan ücretsiz avukat almanın beş net adımını anlatıyorum.",
+      "sentence": "Barodan ücretsiz avukat almanın beş net adımını anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:birçok-vatandaş-sadece-avukat-ücreti-ve-mahkeme-harcı-yüzünden-haklı-olduğu-boşa",
+      "type": "prosedür",
+      "text": "Birçok vatandaş sadece avukat ücreti ve mahkeme harcı yüzünden haklı olduğu boşanma, kira veya işçi davasından vazgeçiyor; oysa dört ücretsiz e-Devlet belgesiyle adalete erişebilirsin.",
+      "sentence": "Birçok vatandaş sadece avukat ücreti ve mahkeme harcı yüzünden haklı olduğu boşanma, kira veya işçi davasından vazgeçiyor; oysa dört ücretsiz e-Devlet belgesiyle adalete erişebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:birinci-adım-kimlerin-ücretsiz-adli-yardımdan-yararlanabileceğini-bil-",
+      "type": "prosedür",
+      "text": "Birinci adım, kimlerin ücretsiz adli yardımdan yararlanabileceğini bil.",
+      "sentence": "Birinci adım, kimlerin ücretsiz adli yardımdan yararlanabileceğini bil.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:ikinci-adım-4-basit-belgeyi-e-devlet-ten-ücretsiz-hazırla-",
+      "type": "prosedür",
+      "text": "İkinci adım, 4 basit belgeyi e-Devlet’ten ücretsiz hazırla.",
+      "sentence": "İkinci adım, 4 basit belgeyi e-Devlet’ten ücretsiz hazırla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:muhtardan-alacağın-fakirlik-belgesi-veya-e-devlet-ten-ücretsiz-indireceğin-sgk-t",
+      "type": "prosedür",
+      "text": "Muhtardan alacağın fakirlik belgesi veya e-Devlet’ten ücretsiz indireceğin SGK Tescil ve Hizmet Dökümü, Tapu Bilgileri Sorgulama çıktısı, Araç Tescil Sorgulama çıktısı ve Yerleşim Yeri belgesi ile nüfus cüzdanı fotokopini dosya yap.",
+      "sentence": "Muhtardan alacağın fakirlik belgesi veya e-Devlet’ten ücretsiz indireceğin SGK Tescil ve Hizmet Dökümü, Tapu Bilgileri Sorgulama çıktısı, Araç Tescil Sorgulama çıktısı ve Yerleşim Yeri belgesi ile nüfus cüzdanı fotokopini dosya yap.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:maddi-zorluk-yaşayan-birçok-vatandaş-avukat-tutacak-ve-mahkeme-harcı-ödeyecek-pa",
+      "type": "prosedür",
+      "text": "Maddi zorluk yaşayan birçok vatandaş avukat tutacak ve mahkeme harcı ödeyecek param yok diyerek haklı olduğu boşanma, kira veya işçi davasından tamamen vazgeçiyor; oysa 4 ücretsiz e-Devlet belgesiyle Baro sana ücretsiz avukat atar.",
+      "sentence": "Maddi zorluk yaşayan birçok vatandaş avukat tutacak ve mahkeme harcı ödeyecek param yok diyerek haklı olduğu boşanma, kira veya işçi davasından tamamen vazgeçiyor; oysa 4 ücretsiz e-Devlet belgesiyle Baro sana ücretsiz avukat atar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:hazırladığın-evraklar-ve-davanla-ilgili-belgelerle-yaşadığın-ildeki-baro-nun-adl",
+      "type": "prosedür",
+      "text": "Hazırladığın evraklar ve davanla ilgili belgelerle yaşadığın ildeki Baro’nun Adli Yardım Merkezi’ne bizzat git ve başvuru formunu doldur; ceza davalarında ise karakol veya mahkemeden doğrudan ücretsiz CMK avukatı istenir.",
+      "sentence": "Hazırladığın evraklar ve davanla ilgili belgelerle yaşadığın ildeki Baro’nun Adli Yardım Merkezi’ne bizzat git ve başvuru formunu doldur; ceza davalarında ise karakol veya mahkemeden doğrudan ücretsiz CMK avukatı istenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:maddi-gücü-yetmeyen-vatandaşlara-baro-adli-yardım-bürosu-nun-ücretsiz-avukat-ata",
+      "type": "prosedür",
+      "text": "Maddi gücü yetmeyen vatandaşlara Baro Adli Yardım Bürosu’nun ücretsiz avukat atadığını ve mahkeme harçlarından muafiyet sağlandığını daha önce biliyor muydun?",
+      "sentence": "Maddi gücü yetmeyen vatandaşlara Baro Adli Yardım Bürosu’nun ücretsiz avukat atadığını ve mahkeme harçlarından muafiyet sağlandığını daha önce biliyor muydun?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:baro-başvurunu-onaylayıp-sana-ücretsiz-bir-avukat-atadığında-atanan-avukat-dava-",
+      "type": "prosedür",
+      "text": "Baro başvurunu onaylayıp sana ücretsiz bir avukat atadığında, atanan avukat dava dilekçesinde mahkemeden de Adli Yardım Kararı ister; böylece mahkeme harçları ve bilirkişi masraflarından da geçici olarak muaf olursun.",
+      "sentence": "Baro başvurunu onaylayıp sana ücretsiz bir avukat atadığında, atanan avukat dava dilekçesinde mahkemeden de Adli Yardım Kararı ister; böylece mahkeme harçları ve bilirkişi masraflarından da geçici olarak muaf olursun.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:süreç-takvimi-hızlıdır-4-e-devlet-belgesiyle-baro-adli-yardım-bürosu-na-yapılan-",
+      "type": "prosedür",
+      "text": "Süreç takvimi hızlıdır: 4 e-Devlet belgesiyle Baro Adli Yardım Bürosu’na yapılan başvuru genellikle 1 ila 3 hafta içinde değerlendirilir ve kabul edildiğinde ücretsiz avukatın atanıp davan harçsız açılır.",
+      "sentence": "Süreç takvimi hızlıdır: 4 e-Devlet belgesiyle Baro Adli Yardım Bürosu’na yapılan başvuru genellikle 1 ila 3 hafta içinde değerlendirilir ve kabul edildiğinde ücretsiz avukatın atanıp davan harçsız açılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:mutlak-vaat:maddi-durumun-yetersizse-baro-adli-yardım-üzerinden-tamamen-ücretsiz-avukat-ve-m",
+      "type": "mutlak-vaat",
+      "text": "Maddi durumun yetersizse Baro Adli Yardım üzerinden tamamen ücretsiz avukat ve mahkeme harç muafiyeti almayı öğrendin; eğer konu hukuk davası değil de karakol veya savcılıkta şüpheli olarak ifadeye çağrılmak ise orada da ücretsiz CMK avukatı hakkın vardır.",
+      "sentence": "Maddi durumun yetersizse Baro Adli Yardım üzerinden tamamen ücretsiz avukat ve mahkeme harç muafiyeti almayı öğrendin; eğer konu hukuk davası değil de karakol veya savcılıkta şüpheli olarak ifadeye çağrılmak ise orada da ücretsiz CMK avukatı hakkın vardır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_198:prosedür:maddi-durumun-yetersizse-baro-adli-yardım-üzerinden-tamamen-ücretsiz-avukat-ve-m",
+      "type": "prosedür",
+      "text": "Maddi durumun yetersizse Baro Adli Yardım üzerinden tamamen ücretsiz avukat ve mahkeme harç muafiyeti almayı öğrendin; eğer konu hukuk davası değil de karakol veya savcılıkta şüpheli olarak ifadeye çağrılmak ise orada da ücretsiz CMK avukatı hakkın vardır.",
+      "sentence": "Maddi durumun yetersizse Baro Adli Yardım üzerinden tamamen ücretsiz avukat ve mahkeme harç muafiyeti almayı öğrendin; eğer konu hukuk davası değil de karakol veya savcılıkta şüpheli olarak ifadeye çağrılmak ise orada da ücretsiz CMK avukatı hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "status": {
+    "id": "VID_151",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 17,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_151:süre:veya-6-ay-",
+      "VID_151:mutlak-vaat:esnek-biletlerde-tren-hareket-saatine-1-saat-kalana-kadar-yüzde-100-kesintisiz-i",
+      "VID_151:prosedür:esnek-biletlerde-tren-hareket-saatine-1-saat-kalana-kadar-yüzde-100-kesintisiz-i",
+      "VID_151:mutlak-vaat:standart-biletlerde-hareket-gününden-önceki-gün-iade-yaparsan-yüzde-10-hareket-g",
+      "VID_151:mutlak-vaat:gişe-görevlisi-sana-sefer-gecikti-ama-bu-bizim-kontrolümüzde-değil-promosyon-bil",
+      "VID_151:mutlak-vaat:üçüncü-adım-sefer-iptali-ve-gecikmede-kesintisiz-tam-iade-",
+      "VID_151:mutlak-vaat:tren-seferi-tcdd-kaynaklı-iptal-edilirse-veya-önemli-gecikme-yaşanırsa-bilet-tür",
+      "VID_151:prosedür:tren-seferi-tcdd-kaynaklı-iptal-edilirse-veya-önemli-gecikme-yaşanırsa-bilet-tür",
+      "VID_151:mutlak-vaat:haksız-kesinti-yapılır-veya-iaden-gecikirse-hangi-iki-resmi-kanaldan-paranı-alac",
+      "VID_151:mutlak-vaat:haksız-kesinti-veya-iade-gecikmesinde-pnr-numaran-ve-dekontunla-444-82-33-hattın",
+      "VID_151:prosedür:haksız-kesinti-veya-iade-gecikmesinde-pnr-numaran-ve-dekontunla-444-82-33-hattın",
+      "VID_151:süre:3-ila-7-iş-günü",
+      "VID_151:mutlak-vaat:süreç-takvimi-hızlıdır-eybis-üzerinden-yapılan-iptallerde-tutar-banka-işlemine-g"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_151:mutlak-vaat:standart-ve-esnek-bilet-arasındaki-kesinti-farkını-ilk-adımda-bilmezsen-ya-da-tr",
+      "type": "mutlak-vaat",
+      "text": "Standart ve esnek bilet arasındaki kesinti farkını ilk adımda bilmezsen ya da tren rötar yaptığında dördüncü adımdaki belgeyi gişeden almazsan haklarını kaçırabilirsin.",
+      "sentence": "Standart ve esnek bilet arasındaki kesinti farkını ilk adımda bilmezsen ya da tren rötar yaptığında dördüncü adımdaki belgeyi gişeden almazsan haklarını kaçırabilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:birinci-adım-bilet-türüne-göre-iptal-ve-kesinti-sürelerini-bilmek-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, bilet türüne göre iptal ve kesinti sürelerini bilmek.",
+      "sentence": "Birinci adım, bilet türüne göre iptal ve kesinti sürelerini bilmek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:süre:veya-6-ay-",
+      "type": "süre",
+      "text": "veya 6 ay",
+      "sentence": "Esnek biletlerde tren hareket saatine 1 saat kalana kadar yüzde 100 kesintisiz iade veya 6 ay geçerli açık bilete çevirme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:esnek-biletlerde-tren-hareket-saatine-1-saat-kalana-kadar-yüzde-100-kesintisiz-i",
+      "type": "mutlak-vaat",
+      "text": "Esnek biletlerde tren hareket saatine 1 saat kalana kadar yüzde 100 kesintisiz iade veya 6 ay geçerli açık bilete çevirme hakkın vardır.",
+      "sentence": "Esnek biletlerde tren hareket saatine 1 saat kalana kadar yüzde 100 kesintisiz iade veya 6 ay geçerli açık bilete çevirme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:prosedür:esnek-biletlerde-tren-hareket-saatine-1-saat-kalana-kadar-yüzde-100-kesintisiz-i",
+      "type": "prosedür",
+      "text": "Esnek biletlerde tren hareket saatine 1 saat kalana kadar yüzde 100 kesintisiz iade veya 6 ay geçerli açık bilete çevirme hakkın vardır.",
+      "sentence": "Esnek biletlerde tren hareket saatine 1 saat kalana kadar yüzde 100 kesintisiz iade veya 6 ay geçerli açık bilete çevirme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:standart-biletlerde-hareket-gününden-önceki-gün-iade-yaparsan-yüzde-10-hareket-g",
+      "type": "mutlak-vaat",
+      "text": "Standart biletlerde hareket gününden önceki gün iade yaparsan yüzde 10, hareket günü trene 1 saat kalana kadar iade yaparsan yüzde 20 kesintiyle paran kartına geri yatar.",
+      "sentence": "Standart biletlerde hareket gününden önceki gün iade yaparsan yüzde 10, hareket günü trene 1 saat kalana kadar iade yaparsan yüzde 20 kesintiyle paran kartına geri yatar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:gişe-görevlisi-sana-sefer-gecikti-ama-bu-bizim-kontrolümüzde-değil-promosyon-bil",
+      "type": "mutlak-vaat",
+      "text": "Gişe görevlisi sana sefer gecikti ama bu bizim kontrolümüzde değil, promosyon bilette iade yapamayız derse vereceğin net cevap şu: TCDD kaynaklı iptal ve gecikmede bilet türüne bakılmaksızın kesintisiz tam iade hakkım vardır, gecikme belgemi düzenleyin.",
+      "sentence": "Gişe görevlisi sana sefer gecikti ama bu bizim kontrolümüzde değil, promosyon bilette iade yapamayız derse vereceğin net cevap şu: TCDD kaynaklı iptal ve gecikmede bilet türüne bakılmaksızın kesintisiz tam iade hakkım vardır, gecikme belgemi düzenleyin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:üçüncü-adım-sefer-iptali-ve-gecikmede-kesintisiz-tam-iade-",
+      "type": "mutlak-vaat",
+      "text": "Üçüncü adım, sefer iptali ve gecikmede kesintisiz tam iade.",
+      "sentence": "Üçüncü adım, sefer iptali ve gecikmede kesintisiz tam iade.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:tren-seferi-tcdd-kaynaklı-iptal-edilirse-veya-önemli-gecikme-yaşanırsa-bilet-tür",
+      "type": "mutlak-vaat",
+      "text": "Tren seferi TCDD kaynaklı iptal edilirse veya önemli gecikme yaşanırsa bilet türün kampanyalı olsa bile hiçbir kesinti yapılmadan yüzde 100 para iadesi veya bir sonraki ilk uygun trende ücretsiz seyahat hakkın doğar.",
+      "sentence": "Tren seferi TCDD kaynaklı iptal edilirse veya önemli gecikme yaşanırsa bilet türün kampanyalı olsa bile hiçbir kesinti yapılmadan yüzde 100 para iadesi veya bir sonraki ilk uygun trende ücretsiz seyahat hakkın doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:prosedür:tren-seferi-tcdd-kaynaklı-iptal-edilirse-veya-önemli-gecikme-yaşanırsa-bilet-tür",
+      "type": "prosedür",
+      "text": "Tren seferi TCDD kaynaklı iptal edilirse veya önemli gecikme yaşanırsa bilet türün kampanyalı olsa bile hiçbir kesinti yapılmadan yüzde 100 para iadesi veya bir sonraki ilk uygun trende ücretsiz seyahat hakkın doğar.",
+      "sentence": "Tren seferi TCDD kaynaklı iptal edilirse veya önemli gecikme yaşanırsa bilet türün kampanyalı olsa bile hiçbir kesinti yapılmadan yüzde 100 para iadesi veya bir sonraki ilk uygun trende ücretsiz seyahat hakkın doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:sen-de-yht-veya-tcdd-tren-biletini-iptal-ederken-kesintiyle-karşılaştın-mı-ya-da",
+      "type": "mutlak-vaat",
+      "text": "Sen de YHT veya TCDD tren biletini iptal ederken kesintiyle karşılaştın mı ya da uzun rötar yaşadın mı?",
+      "sentence": "Sen de YHT veya TCDD tren biletini iptal ederken kesintiyle karşılaştın mı ya da uzun rötar yaşadın mı?",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:yht-esnek-standart-kesinti-oranlarını-unutmamak-için-ekrandaki-özet-kartın-ekran",
+      "type": "mutlak-vaat",
+      "text": "YHT esnek-standart kesinti oranlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "sentence": "YHT esnek-standart kesinti oranlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:haksız-kesinti-yapılır-veya-iaden-gecikirse-hangi-iki-resmi-kanaldan-paranı-alac",
+      "type": "mutlak-vaat",
+      "text": "Haksız kesinti yapılır veya iaden gecikirse hangi iki resmi kanaldan paranı alacaksın?",
+      "sentence": "Haksız kesinti yapılır veya iaden gecikirse hangi iki resmi kanaldan paranı alacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:haksız-kesinti-veya-iade-gecikmesinde-pnr-numaran-ve-dekontunla-444-82-33-hattın",
+      "type": "mutlak-vaat",
+      "text": "Haksız kesinti veya iade gecikmesinde PNR numaran ve dekontunla 444 82 33 hattına ve e-Devlet Tüketici Hakem Heyeti’ne ücretsiz başvur.",
+      "sentence": "Haksız kesinti veya iade gecikmesinde PNR numaran ve dekontunla 444 82 33 hattına ve e-Devlet Tüketici Hakem Heyeti’ne ücretsiz başvur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:prosedür:haksız-kesinti-veya-iade-gecikmesinde-pnr-numaran-ve-dekontunla-444-82-33-hattın",
+      "type": "prosedür",
+      "text": "Haksız kesinti veya iade gecikmesinde PNR numaran ve dekontunla 444 82 33 hattına ve e-Devlet Tüketici Hakem Heyeti’ne ücretsiz başvur.",
+      "sentence": "Haksız kesinti veya iade gecikmesinde PNR numaran ve dekontunla 444 82 33 hattına ve e-Devlet Tüketici Hakem Heyeti’ne ücretsiz başvur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:süre:3-ila-7-iş-günü",
+      "type": "süre",
+      "text": "3 ila 7 iş günü",
+      "sentence": "Süreç takvimi hızlıdır: EYBİS üzerinden yapılan iptallerde tutar banka işlemine göre genellikle 3 ila 7 iş gününde kartına döner; haksız kesintide CİMER ve TÜBİS paranı geri aldırır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_151:mutlak-vaat:süreç-takvimi-hızlıdır-eybis-üzerinden-yapılan-iptallerde-tutar-banka-işlemine-g",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi hızlıdır: EYBİS üzerinden yapılan iptallerde tutar banka işlemine göre genellikle 3 ila 7 iş gününde kartına döner; haksız kesintide CİMER ve TÜBİS paranı geri aldırır.",
+      "sentence": "Süreç takvimi hızlıdır: EYBİS üzerinden yapılan iptallerde tutar banka işlemine göre genellikle 3 ila 7 iş gününde kartına döner; haksız kesintide CİMER ve TÜBİS paranı geri aldırır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

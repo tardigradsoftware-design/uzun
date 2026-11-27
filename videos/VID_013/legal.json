@@ -1,0 +1,158 @@
+{
+  "status": {
+    "id": "VID_013",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 14,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_013:süre:verdiği-14-gün",
+      "VID_013:süre:itibaren-14-gün-içinde",
+      "VID_013:süre:14-gün-",
+      "VID_013:süre:14-gün-içinde",
+      "VID_013:hizmet-adı:tüketici-hakem-heyetlerine-başvuru",
+      "VID_013:kanun:6502-sayılı-kanun",
+      "VID_013:süre:satıcı-15-gün-içinde",
+      "VID_013:mutlak-vaat:başvuru-tamamen-ücretsizdir-karar-lehine-çıktığında-satıcı-15-gün-içinde-paranı-",
+      "VID_013:prosedür:başvuru-tamamen-ücretsizdir-karar-lehine-çıktığında-satıcı-15-gün-içinde-paranı-",
+      "VID_013:süre:2-ila-4-ay",
+      "VID_013:mutlak-vaat:süreç-takvimi-nettir-satıcı-cayma-bildiriminden-itibaren-14-gün-içinde-paranı-ia",
+      "VID_013:süre:ürünü-14-gün",
+      "VID_013:süre:ürün-14-gün",
+      "VID_013:süre:çevirirse-6-ay-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_013:süre:verdiği-14-gün",
+      "type": "süre",
+      "text": "verdiği 14 gün",
+      "sentence": "Mesafeli Satışlar Yönetmeliği’nin sana verdiği 14 günlük koşulsuz cayma hakkını eksiksiz kullanmanın beş net adımını anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:süre:itibaren-14-gün-içinde",
+      "type": "süre",
+      "text": "itibaren 14 gün içinde",
+      "sentence": "Ürünü teslim aldığın günden itibaren 14 gün içinde hiçbir sebep göstermeden iade edebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:süre:14-gün-",
+      "type": "süre",
+      "text": "14 gün",
+      "sentence": "İkinci adım, 14 gün dolmadan platform üzerinden resmi talep açmak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:süre:14-gün-içinde",
+      "type": "süre",
+      "text": "14 gün içinde",
+      "sentence": "Satıcı sana ürünün kutusunu ve jelatinini açmışsınız, hijyen veya yeniden satılamaz gerekçesiyle iade alamayız derse vereceğin net cevap şu: Yasal inceleme hakkımı kullandım, 14 gün içinde koşulsuz cayma hakkım vardır, ret kararınızı yazılı iletin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:hizmet-adı:tüketici-hakem-heyetlerine-başvuru",
+      "type": "hizmet-adı",
+      "text": "Tüketici Hakem Heyetlerine Başvuru",
+      "sentence": "e-Devlet arama çubuğuna Tüketici Hakem Heyetlerine Başvuru yaz, Uygulamaya Git ve Yeni Başvuru’ya tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:kanun:6502-sayılı-kanun",
+      "type": "kanun",
+      "text": "6502 sayılı kanun",
+      "sentence": "Açıklamaya teslim tarihinden itibaren 14 gün içinde 6502 sayılı kanun gereği cayma hakkını kullandığını ve kutu açılımının inceleme amaçlı olduğunu yazıp tüm belgeleri yükle.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:süre:satıcı-15-gün-içinde",
+      "type": "süre",
+      "text": "satıcı 15 gün içinde",
+      "sentence": "Başvuru tamamen ücretsizdir; karar lehine çıktığında satıcı 15 gün içinde paranı iade etmezse kararla doğrudan icra takibi başlatıp faiziyle tahsil edersin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:mutlak-vaat:başvuru-tamamen-ücretsizdir-karar-lehine-çıktığında-satıcı-15-gün-içinde-paranı-",
+      "type": "mutlak-vaat",
+      "text": "Başvuru tamamen ücretsizdir; karar lehine çıktığında satıcı 15 gün içinde paranı iade etmezse kararla doğrudan icra takibi başlatıp faiziyle tahsil edersin.",
+      "sentence": "Başvuru tamamen ücretsizdir; karar lehine çıktığında satıcı 15 gün içinde paranı iade etmezse kararla doğrudan icra takibi başlatıp faiziyle tahsil edersin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:prosedür:başvuru-tamamen-ücretsizdir-karar-lehine-çıktığında-satıcı-15-gün-içinde-paranı-",
+      "type": "prosedür",
+      "text": "Başvuru tamamen ücretsizdir; karar lehine çıktığında satıcı 15 gün içinde paranı iade etmezse kararla doğrudan icra takibi başlatıp faiziyle tahsil edersin.",
+      "sentence": "Başvuru tamamen ücretsizdir; karar lehine çıktığında satıcı 15 gün içinde paranı iade etmezse kararla doğrudan icra takibi başlatıp faiziyle tahsil edersin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi nettir: Satıcı cayma bildiriminden itibaren 14 gün içinde paranı iade etmek zorundadır; direnirse e-Devlet hakem heyeti ortalama 2 ila 4 ayda paranı kesin olarak geri aldırır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:mutlak-vaat:süreç-takvimi-nettir-satıcı-cayma-bildiriminden-itibaren-14-gün-içinde-paranı-ia",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi nettir: Satıcı cayma bildiriminden itibaren 14 gün içinde paranı iade etmek zorundadır; direnirse e-Devlet hakem heyeti ortalama 2 ila 4 ayda paranı kesin olarak geri aldırır.",
+      "sentence": "Süreç takvimi nettir: Satıcı cayma bildiriminden itibaren 14 gün içinde paranı iade etmek zorundadır; direnirse e-Devlet hakem heyeti ortalama 2 ila 4 ayda paranı kesin olarak geri aldırır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:süre:ürünü-14-gün",
+      "type": "süre",
+      "text": "ürünü 14 gün",
+      "sentence": "İnternet alışverişinde kutusu açılan ürünü 14 günde nasıl iade edeceğini öğrendin; eğer ürün 14 günü geçtikten sonra bozulur ve yetkili servis kullanıcı hatası diyerek seni geri çevirirse 6 ay kuralı devreye girer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:süre:ürün-14-gün",
+      "type": "süre",
+      "text": "ürün 14 gün",
+      "sentence": "İnternet alışverişinde kutusu açılan ürünü 14 günde nasıl iade edeceğini öğrendin; eğer ürün 14 günü geçtikten sonra bozulur ve yetkili servis kullanıcı hatası diyerek seni geri çevirirse 6 ay kuralı devreye girer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_013:süre:çevirirse-6-ay-",
+      "type": "süre",
+      "text": "çevirirse 6 ay",
+      "sentence": "İnternet alışverişinde kutusu açılan ürünü 14 günde nasıl iade edeceğini öğrendin; eğer ürün 14 günü geçtikten sonra bozulur ve yetkili servis kullanıcı hatası diyerek seni geri çevirirse 6 ay kuralı devreye girer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "status": {
+    "id": "VID_087",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_087:süre:kovalamadan-3-ay",
+      "VID_087:süre:veya-2-yıl-",
+      "VID_087:süre:hekiminden-3-ay",
+      "VID_087:süre:seferde-3-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_087:süre:kovalamadan-3-ay",
+      "type": "süre",
+      "text": "kovalamadan 3 ay",
+      "sentence": "Sadece katılım payını sıfırlamakla kalmayıp dördüncü adımda göreceğin yolla hastane randevusu kovalamadan 3 aylık ilacını tek seferde alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_087:süre:veya-2-yıl-",
+      "type": "süre",
+      "text": "veya 2 yıl",
+      "sentence": "MHRS üzerinden ilgili branş uzmanına randevu al ve düzenli kullandığın ilaçlar için 1 veya 2 yıl geçerli İlaç Kullanım Raporu düzenlenmesini talep et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_087:süre:hekiminden-3-ay",
+      "type": "süre",
+      "text": "hekiminden 3 ay",
+      "sentence": "Dördüncü adım, hastane sırası beklemeden aile hekiminden 3 aylık yazdırmak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_087:süre:seferde-3-ay",
+      "type": "süre",
+      "text": "seferde 3 ay",
+      "sentence": "Raporun aktif olduğu sürece ilacın bittiğinde tekrar hastaneye gitmene gerek yoktur; kendi aile hekimine gidip raporlu ilaçlarını tek seferde 3 aylık doz olarak yazdırabilir ve eczaneden doğrudan alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

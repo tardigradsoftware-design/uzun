@@ -1,0 +1,163 @@
+{
+  "id": "VID_009",
+  "title": "Yasal Kira Artış Oranı Nasıl Hesaplanır? Ev Sahibi Yüksek Zam İsterse Kiracı Ne Yapmalı?",
+  "anaKonu": "Yasal Kira Artış Oranı Nasıl Hesaplanır? Ev Sahibi Yüksek Zam İsterse Kiracı Ne Yapmalı?",
+  "kategori": "Kira ve Konut",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Kira sözleşmesi yenileme döneminde ev sahibin çevredeki yüksek ilanları gösterip yasal oranın üstünde zam istiyorsa bu baskıya boyun eğmek zorunda değilsin.",
+  "kurumlar": [
+    "e-Devlet",
+    "İcra Dairesi",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [
+    "Türk Borçlar Kanunu madde 344 kapsamında kendini tam güvenceye almanın beş net adımını anlatıyorum",
+    "Türk Borçlar Kanunu kapsamındaki yasal TÜFE tavanını gününde banka hesabına yatırıyorum"
+  ],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "kesin yasal tavanı doğru yerden hesaplamak",
+      "cumleler": [
+        "Sözleşme yenileme ayının başında TÜİK’in açıkladığı 12 aylık TÜFE ortalamasına bak.",
+        "Kira sözleşmende sabit yüksek bir oran yazsa bile konut kiralarında yasal tavan bu 12 aylık TÜFE ortalamasıdır ve tek kuruş üstüne çıkılamaz."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "beş yıl dolmadan tahliye ve tespit davası açılamayacağını bilmek",
+      "cumleler": [
+        "Aynı evde beşinci kira yılını doldurmadığın sürece ev sahibi emsal kira tespit davası açamaz ve yasal TÜFE zammını düzenli ödediğin için seni asla tahliye edemez.",
+        "Ev sahibin sana çevrede kiralar iki katına çıktı, yasal zammı kabul etmiyorum, ya bu rakamı öde ya çık derse vereceğin net cevap şu: Türk Borçlar Kanunu kapsamındaki yasal TÜFE tavanını gününde banka hesabına yatırıyorum.",
+        "Şimdi mahkemede seni tamamen koruyacak EFT açıklamasına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "kirayı zamanında ve açıklamalı yatırmak",
+      "cumleler": [
+        "Ev sahibi telefonda bu rakamı kabul etmiyorum dese bile sen eski kiranı yasal TÜFE oranıyla çarpıp çıkan net tutarı tam gününde ev sahibinin banka hesabına gönder.",
+        "EFT veya FAST açıklama kısmına mutlaka şu ifadeyi yaz: 2026 yılı Kasım ayı yasal 12 aylık TÜFE artışlı kira bedeli.",
+        "Nasıl bir çözüm bulduğunu aşağıya yaz, benzer durumdaki kiracılar da tecrübenden faydalansın."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "ev sahibi hesabı kapatırsa B planı",
+      "cumleler": [
+        "Ev sahibi seni temerrüde düşürüp icra çekebilmek için banka hesabını kapatır veya parayı geri gönderirse asla ödemeden bekleme.",
+        "Hemen PTT şubesine gidip ev sahibinin adresine Konutta Ödemeli olarak gönder ya da Sulh Hukuk Mahkemesi’ne başvurup Tevdi Mahalli yani resmi ödeme yeri tayini isteyerek parayı mahkeme hesabına yatır.",
+        "Yasal kira ödemesi ve PTT B planını unutmamak için ekrandaki kiracı koruma kartının ekran görüntüsünü alabilirsin.",
+        "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+        "Süreci hukuken tamamen zırhlamak için iletişimde hangi kurala uymalısın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "yazılı iletişim kuralı",
+      "cumleler": [
+        "Ev sahibiyle zam konuşmalarını telefon yerine yazılı mesajla yapıp yasal oranda ödeme iradeni belge altında tut.",
+        "Süreç takvimi açıktır: Yasal TÜFE artışlı kira her ay gününde ve doğru açıklamayla yattığı sürece ev sahibi 5 yıl dolmadan hiçbir zam veya tahliye davasından sonuç alamaz.",
+        "Kira artışında yasal tavanı korudun; evdeki sabit giderlerden gereksiz ödeme yapmamak için taahhüt bitmeden internet veya telefon aboneliğini cezasız kapatma hakkını da bilmelisin.",
+        "Ekrandaki videoda e-Devlet’ten cayma bedeli ödemeden iptal yolunu adım adım gösteriyorum, oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [
+    "EFT veya FAST açıklama"
+  ],
+  "gerekliBelgeler": [
+    "Kira sözleşmesi",
+    "Sözleşme"
+  ],
+  "onemliSureler": [
+    "açıkladığı 12 ay",
+    "bu 12 ay",
+    "beş yıl",
+    "2026 yıl",
+    "yasal 12 ay",
+    "sahibi 5 yıl"
+  ],
+  "hesaplamalar": [
+    "Sözleşme yenileme ayının başında TÜİK’in açıkladığı 12 aylık TÜFE ortalamasına bak.",
+    "Kira sözleşmende sabit yüksek bir oran yazsa bile konut kiralarında yasal tavan bu 12 aylık TÜFE ortalamasıdır ve tek kuruş üstüne çıkılamaz.",
+    "Aynı evde beşinci kira yılını doldurmadığın sürece ev sahibi emsal kira tespit davası açamaz ve yasal TÜFE zammını düzenli ödediğin için seni asla tahliye edemez.",
+    "Ev sahibin sana çevrede kiralar iki katına çıktı, yasal zammı kabul etmiyorum, ya bu rakamı öde ya çık derse vereceğin net cevap şu: Türk Borçlar Kanunu kapsamındaki yasal TÜFE tavanını gününde banka hesabına yatırıyorum.",
+    "EFT veya FAST açıklama kısmına mutlaka şu ifadeyi yaz: 2026 yılı Kasım ayı yasal 12 aylık TÜFE artışlı kira bedeli.",
+    "Senin ev sahibin de yasal 12 aylık TÜFE sınırının üstünde kira zammı dayattı mı?",
+    "Ev sahibiyle zam konuşmalarını telefon yerine yazılı mesajla yapıp yasal oranda ödeme iradeni belge altında tut.",
+    "Süreç takvimi açıktır: Yasal TÜFE artışlı kira her ay gününde ve doğru açıklamayla yattığı sürece ev sahibi 5 yıl dolmadan hiçbir zam veya tahliye davasından sonuç alamaz."
+  ],
+  "kritikUyarilar": [
+    "Aynı evde beşinci kira yılını doldurmadığın sürece ev sahibi emsal kira tespit davası açamaz ve yasal TÜFE zammını düzenli ödediğin için seni asla tahliye edemez.",
+    "Ev sahibi seni temerrüde düşürüp icra çekebilmek için banka hesabını kapatır veya parayı geri gönderirse asla ödemeden bekleme.",
+    "Kira artışında yasal tavanı korudun; evdeki sabit giderlerden gereksiz ödeme yapmamak için taahhüt bitmeden internet veya telefon aboneliğini cezasız kapatma hakkını da bilmelisin."
+  ],
+  "dogruUygulamalar": [
+    "Aynı evde beşinci kira yılını doldurmadığın sürece ev sahibi emsal kira tespit davası açamaz ve yasal TÜFE zammını düzenli ödediğin için seni asla tahliye edemez.",
+    "Ev sahibi telefonda bu rakamı kabul etmiyorum dese bile sen eski kiranı yasal TÜFE oranıyla çarpıp çıkan net tutarı tam gününde ev sahibinin banka hesabına gönder.",
+    "EFT veya FAST açıklama kısmına mutlaka şu ifadeyi yaz: 2026 yılı Kasım ayı yasal 12 aylık TÜFE artışlı kira bedeli.",
+    "Nasıl bir çözüm bulduğunu aşağıya yaz, benzer durumdaki kiracılar da tecrübenden faydalansın.",
+    "Hemen PTT şubesine gidip ev sahibinin adresine Konutta Ödemeli olarak gönder ya da Sulh Hukuk Mahkemesi’ne başvurup Tevdi Mahalli yani resmi ödeme yeri tayini isteyerek parayı mahkeme hesabına yatır.",
+    "Beşinci adım, yazılı iletişim kuralı.",
+    "Ev sahibiyle zam konuşmalarını telefon yerine yazılı mesajla yapıp yasal oranda ödeme iradeni belge altında tut."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Yasal kira ödemesi ve PTT B planını unutmamak için ekrandaki kiracı koruma kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: kesin yasal tavanı doğru yerden hesaplamak",
+    "Adım 2: beş yıl dolmadan tahliye ve tespit davası açılamayacağını bilmek",
+    "Adım 3: kirayı zamanında ve açıklamalı yatırmak",
+    "Adım 4: ev sahibi hesabı kapatırsa B planı",
+    "Adım 5: yazılı iletişim kuralı"
+  ],
+  "mutlakIfadeler": [
+    "Birinci adım, kesin yasal tavanı doğru yerden hesaplamak.",
+    "Kira sözleşmende sabit yüksek bir oran yazsa bile konut kiralarında yasal tavan bu 12 aylık TÜFE ortalamasıdır ve tek kuruş üstüne çıkılamaz."
+  ],
+  "cagriCumleleri": [
+    "Türk Borçlar Kanunu madde 344 kapsamında kendini tam güvenceye almanın beş net adımını anlatıyorum.",
+    "Ev sahibin sana çevrede kiralar iki katına çıktı, yasal zammı kabul etmiyorum, ya bu rakamı öde ya çık derse vereceğin net cevap şu: Türk Borçlar Kanunu kapsamındaki yasal TÜFE tavanını gününde banka hesabına yatırıyorum.",
+    "Ev sahibi telefonda bu rakamı kabul etmiyorum dese bile sen eski kiranı yasal TÜFE oranıyla çarpıp çıkan net tutarı tam gününde ev sahibinin banka hesabına gönder.",
+    "Nasıl bir çözüm bulduğunu aşağıya yaz, benzer durumdaki kiracılar da tecrübenden faydalansın.",
+    "Yasal kira ödemesi ve PTT B planını unutmamak için ekrandaki kiracı koruma kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Ekrandaki videoda e-Devlet’ten cayma bedeli ödemeden iptal yolunu adım adım gösteriyorum, oradan devam et."
+  ],
+  "cumleler": [
+    "Kira sözleşmesi yenileme döneminde ev sahibin çevredeki yüksek ilanları gösterip yasal oranın üstünde zam istiyorsa bu baskıya boyun eğmek zorunda değilsin.",
+    "Türk Borçlar Kanunu madde 344 kapsamında kendini tam güvenceye almanın beş net adımını anlatıyorum.",
+    "Fakat ev sahibi yeni kirayı reddedip seni temerrüde düşürmek için hesabını kapatabilir; dördüncü adımda bu tahliye tuzağını nasıl bozacağını göstereceğim.",
+    "Birinci adım, kesin yasal tavanı doğru yerden hesaplamak.",
+    "Sözleşme yenileme ayının başında TÜİK’in açıkladığı 12 aylık TÜFE ortalamasına bak.",
+    "Kira sözleşmende sabit yüksek bir oran yazsa bile konut kiralarında yasal tavan bu 12 aylık TÜFE ortalamasıdır ve tek kuruş üstüne çıkılamaz.",
+    "İkinci adım, beş yıl dolmadan tahliye ve tespit davası açılamayacağını bilmek.",
+    "Aynı evde beşinci kira yılını doldurmadığın sürece ev sahibi emsal kira tespit davası açamaz ve yasal TÜFE zammını düzenli ödediğin için seni asla tahliye edemez.",
+    "Ev sahibin sana çevrede kiralar iki katına çıktı, yasal zammı kabul etmiyorum, ya bu rakamı öde ya çık derse vereceğin net cevap şu: Türk Borçlar Kanunu kapsamındaki yasal TÜFE tavanını gününde banka hesabına yatırıyorum.",
+    "Şimdi mahkemede seni tamamen koruyacak EFT açıklamasına geçiyoruz.",
+    "Üçüncü adım, kirayı zamanında ve açıklamalı yatırmak.",
+    "Ev sahibi telefonda bu rakamı kabul etmiyorum dese bile sen eski kiranı yasal TÜFE oranıyla çarpıp çıkan net tutarı tam gününde ev sahibinin banka hesabına gönder.",
+    "EFT veya FAST açıklama kısmına mutlaka şu ifadeyi yaz: 2026 yılı Kasım ayı yasal 12 aylık TÜFE artışlı kira bedeli.",
+    "Senin ev sahibin de yasal 12 aylık TÜFE sınırının üstünde kira zammı dayattı mı?",
+    "Nasıl bir çözüm bulduğunu aşağıya yaz, benzer durumdaki kiracılar da tecrübenden faydalansın.",
+    "Dördüncü adım, ev sahibi hesabı kapatırsa B planı.",
+    "Ev sahibi seni temerrüde düşürüp icra çekebilmek için banka hesabını kapatır veya parayı geri gönderirse asla ödemeden bekleme.",
+    "Hemen PTT şubesine gidip ev sahibinin adresine Konutta Ödemeli olarak gönder ya da Sulh Hukuk Mahkemesi’ne başvurup Tevdi Mahalli yani resmi ödeme yeri tayini isteyerek parayı mahkeme hesabına yatır.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Yasal kira ödemesi ve PTT B planını unutmamak için ekrandaki kiracı koruma kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Süreci hukuken tamamen zırhlamak için iletişimde hangi kurala uymalısın?",
+    "Beşinci adım, yazılı iletişim kuralı.",
+    "Ev sahibiyle zam konuşmalarını telefon yerine yazılı mesajla yapıp yasal oranda ödeme iradeni belge altında tut.",
+    "Süreç takvimi açıktır: Yasal TÜFE artışlı kira her ay gününde ve doğru açıklamayla yattığı sürece ev sahibi 5 yıl dolmadan hiçbir zam veya tahliye davasından sonuç alamaz.",
+    "Kira artışında yasal tavanı korudun; evdeki sabit giderlerden gereksiz ödeme yapmamak için taahhüt bitmeden internet veya telefon aboneliğini cezasız kapatma hakkını da bilmelisin.",
+    "Ekrandaki videoda e-Devlet’ten cayma bedeli ödemeden iptal yolunu adım adım gösteriyorum, oradan devam et."
+  ]
+}

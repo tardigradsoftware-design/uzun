@@ -1,0 +1,148 @@
+{
+  "id": "VID_085",
+  "title": "Reddi Miras Nasıl Yapılır? 3 Ay Süresi, Borca Batıklık ve Hükmen Red Rehberi",
+  "anaKonu": "Reddi Miras Nasıl Yapılır? 3 Ay Süresi, Borca Batıklık ve Hükmen Red Rehberi",
+  "kategori": "İcra ve Borç",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Vefat eden bir yakınının geride mal varlığı değil, yüklü banka, vergi ve icra borçları bıraktığını öğrendiysen, 3 ay içinde harekete geçmezsen mirasçı olarak tüm o borçlar senin maaşına ve mal varlığına kalır.",
+  "kurumlar": [
+    "e-Devlet",
+    "Noter",
+    "İcra Dairesi",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "3 aylık hak düşürücü süreyi kaçırmadan borç durumunu araştır",
+      "cumleler": [
+        "Ölümü öğrendiğin tarihten itibaren tam 3 ay içinde mirası reddetme hakkın vardır.",
+        "Önce noterden veya Sulh Hukuk Mahkemesi’nden Veraset İlamı yani mirasçılık belgesi çıkar, ardından e-Devlet Veraset İlamı Sorgulama ve banka-tapu-vergi dairesi kayıtlarıyla vefat edenin malı mı yoksa borcu mu fazla hızlıca tespit et."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "3 ay içinde hiçbir malına dokunma",
+      "cumleler": [
+        "Vefat edenin banka hesabından para çekmek, aracını kullanmak veya kiracısından kira toplamak kanunen mirası örtülü kabul sayılır ve reddi miras hakkını anında yakar; karar verene kadar terekeye kesinlikle dokunma.",
+        "Akrabalar veya banka sana vefat edenin aracını şimdilik kullan, borçları sonra düşünürüz derse vereceğin net cevap şu: İlk 3 ayda mirastan tek bir mal bile kullanmak örtülü kabul sayılır ve reddi miras hakkımı yakar, hiçbir şeye dokunmadan mahkemeye başvuruyorum.",
+        "Şimdi Sulh Hukuk başvuru adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "Sulh Hukuk Mahkemesi’ne kayıtsız şartsız ret dilekçesi ver",
+      "cumleler": [
+        "Vefat edenin son yerleşim yerindeki Sulh Hukuk Mahkemesi’ne kimliğin ve veraset ilamınla bizzat git.",
+        "Dilekçede Mirası kayıtsız ve şartsız olarak reddediyorum beyanını yazıp harcını yatır; mahkeme reddi tescil edip karar verir.",
+        "Vefat eden yakınının hesabından küçük bir tutar çekmenin bile borçlu mirası kabul etmiş sayıldığını daha önce duymuş muydun?",
+        "Aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "altsoyun yani çocuklarının durumunu unutma",
+      "cumleler": [
+        "Sen mirası reddettiğinde borç senin payından kendi çocuklarına geçebilir; eğer 18 yaş altı çocuğun varsa veli sıfatıyla onlar adına da mutlaka reddi miras işlemi yapmalısın.",
+        "3 ay süresi ve örtülü kabul yasağını unutmamak için ekrandaki reddi miras kartının ekran görüntüsünü alabilirsin.",
+        "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "Hükmen Red davası",
+      "cumleler": [
+        "Vefat anında borçların mal varlığından fazla olduğu yani borca batıklık açıkça belliyse, 3 ay geçmiş olsa bile hiçbir süreye bağlı olmadan Asliye Hukuk Mahkemesi’nde Mirasın Hükmen Reddi davası açıp borçlardan yine kurtulabilirsin.",
+        "Süreç takvimi hızlıdır: Ölümü öğrendiğin tarihten itibaren 3 ay içinde Sulh Hukuk Mahkemesi’ne verilen reddi miras dilekçesi genellikle 1 ila 3 hafta içinde tescil edilir ve tüm borçlardan tamamen kurtulursun.",
+        "Borçlu mirastan 3 ay içinde reddi mirasla kurtulmayı ve süreyi kaçırdıysan hükmen red yolunu öğrendin; eğer bu süreçte veya başka bir sebeple adına haksız bir icra ödeme emri gelirse 7 gün içinde durdurman şart.",
+        "Ekrandaki videoda icra itiraz dilekçesini adım adım gösteriyorum, oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Dilekçe",
+    "İcra ödeme emri",
+    "Tapu belgesi",
+    "Karar"
+  ],
+  "onemliSureler": [
+    "3 ay içinde",
+    "İlk 3 ay",
+    "3 ay",
+    "tam 3 ay içinde",
+    "Peki 3 ay",
+    "itibaren 3 ay içinde",
+    "1 ila 3 hafta içinde",
+    "mirastan 3 ay içinde",
+    "gelirse 7 gün içinde"
+  ],
+  "hesaplamalar": [
+    "İlk 3 ayda vefat edenin hesabından küçük bir tutar bile çekersen ikinci adımda göreceğin örtülü kabul kuralı yüzünden tüm red hakkın anında yanar."
+  ],
+  "kritikUyarilar": [
+    "Birinci adım, 3 aylık hak düşürücü süreyi kaçırmadan borç durumunu araştır.",
+    "Borçlu mirastan 3 ay içinde reddi mirasla kurtulmayı ve süreyi kaçırdıysan hükmen red yolunu öğrendin; eğer bu süreçte veya başka bir sebeple adına haksız bir icra ödeme emri gelirse 7 gün içinde durdurman şart."
+  ],
+  "dogruUygulamalar": [
+    "Dilekçede Mirası kayıtsız ve şartsız olarak reddediyorum beyanını yazıp harcını yatır; mahkeme reddi tescil edip karar verir.",
+    "Aşağıya yaz."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "3 ay süresi ve örtülü kabul yasağını unutmamak için ekrandaki reddi miras kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: 3 aylık hak düşürücü süreyi kaçırmadan borç durumunu araştır",
+    "Adım 2: 3 ay içinde hiçbir malına dokunma",
+    "Adım 3: Sulh Hukuk Mahkemesi’ne kayıtsız şartsız ret dilekçesi ver",
+    "Adım 4: altsoyun yani çocuklarının durumunu unutma",
+    "Adım 5: Hükmen Red davası"
+  ],
+  "mutlakIfadeler": [
+    "Vefat edenin banka hesabından para çekmek, aracını kullanmak veya kiracısından kira toplamak kanunen mirası örtülü kabul sayılır ve reddi miras hakkını anında yakar; karar verene kadar terekeye kesinlikle dokunma."
+  ],
+  "cagriCumleleri": [
+    "Türk Medeni Kanunu madde 606 kapsamında borçlu mirastan tamamen kurtulmanın beş net adımını anlatıyorum.",
+    "Akrabalar veya banka sana vefat edenin aracını şimdilik kullan, borçları sonra düşünürüz derse vereceğin net cevap şu: İlk 3 ayda mirastan tek bir mal bile kullanmak örtülü kabul sayılır ve reddi miras hakkımı yakar, hiçbir şeye dokunmadan mahkemeye başvuruyorum.",
+    "Dilekçede Mirası kayıtsız ve şartsız olarak reddediyorum beyanını yazıp harcını yatır; mahkeme reddi tescil edip karar verir.",
+    "Aşağıya yaz.",
+    "3 ay süresi ve örtülü kabul yasağını unutmamak için ekrandaki reddi miras kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda icra itiraz dilekçesini adım adım gösteriyorum, oradan devam et."
+  ],
+  "cumleler": [
+    "Vefat eden bir yakınının geride mal varlığı değil, yüklü banka, vergi ve icra borçları bıraktığını öğrendiysen, 3 ay içinde harekete geçmezsen mirasçı olarak tüm o borçlar senin maaşına ve mal varlığına kalır.",
+    "Türk Medeni Kanunu madde 606 kapsamında borçlu mirastan tamamen kurtulmanın beş net adımını anlatıyorum.",
+    "İlk 3 ayda vefat edenin hesabından küçük bir tutar bile çekersen ikinci adımda göreceğin örtülü kabul kuralı yüzünden tüm red hakkın anında yanar.",
+    "Birinci adım, 3 aylık hak düşürücü süreyi kaçırmadan borç durumunu araştır.",
+    "Ölümü öğrendiğin tarihten itibaren tam 3 ay içinde mirası reddetme hakkın vardır.",
+    "Önce noterden veya Sulh Hukuk Mahkemesi’nden Veraset İlamı yani mirasçılık belgesi çıkar, ardından e-Devlet Veraset İlamı Sorgulama ve banka-tapu-vergi dairesi kayıtlarıyla vefat edenin malı mı yoksa borcu mu fazla hızlıca tespit et.",
+    "İkinci adım, en tehlikeli hata: 3 ay içinde hiçbir malına dokunma.",
+    "Vefat edenin banka hesabından para çekmek, aracını kullanmak veya kiracısından kira toplamak kanunen mirası örtülü kabul sayılır ve reddi miras hakkını anında yakar; karar verene kadar terekeye kesinlikle dokunma.",
+    "Akrabalar veya banka sana vefat edenin aracını şimdilik kullan, borçları sonra düşünürüz derse vereceğin net cevap şu: İlk 3 ayda mirastan tek bir mal bile kullanmak örtülü kabul sayılır ve reddi miras hakkımı yakar, hiçbir şeye dokunmadan mahkemeye başvuruyorum.",
+    "Şimdi Sulh Hukuk başvuru adımına geçiyoruz.",
+    "Üçüncü adım, Sulh Hukuk Mahkemesi’ne kayıtsız şartsız ret dilekçesi ver.",
+    "Vefat edenin son yerleşim yerindeki Sulh Hukuk Mahkemesi’ne kimliğin ve veraset ilamınla bizzat git.",
+    "Dilekçede Mirası kayıtsız ve şartsız olarak reddediyorum beyanını yazıp harcını yatır; mahkeme reddi tescil edip karar verir.",
+    "Vefat eden yakınının hesabından küçük bir tutar çekmenin bile borçlu mirası kabul etmiş sayıldığını daha önce duymuş muydun?",
+    "Aşağıya yaz.",
+    "Dördüncü adım, altsoyun yani çocuklarının durumunu unutma.",
+    "Sen mirası reddettiğinde borç senin payından kendi çocuklarına geçebilir; eğer 18 yaş altı çocuğun varsa veli sıfatıyla onlar adına da mutlaka reddi miras işlemi yapmalısın.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "3 ay süresi ve örtülü kabul yasağını unutmamak için ekrandaki reddi miras kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Peki 3 aylık süreyi çoktan kaçırdıysan ama borçların maldan fazla olduğu açıksa hangi davayla kurtulacaksın?",
+    "Beşinci adım, 3 ayı kaçırdıysan B planı: Hükmen Red davası.",
+    "Vefat anında borçların mal varlığından fazla olduğu yani borca batıklık açıkça belliyse, 3 ay geçmiş olsa bile hiçbir süreye bağlı olmadan Asliye Hukuk Mahkemesi’nde Mirasın Hükmen Reddi davası açıp borçlardan yine kurtulabilirsin.",
+    "Süreç takvimi hızlıdır: Ölümü öğrendiğin tarihten itibaren 3 ay içinde Sulh Hukuk Mahkemesi’ne verilen reddi miras dilekçesi genellikle 1 ila 3 hafta içinde tescil edilir ve tüm borçlardan tamamen kurtulursun.",
+    "Borçlu mirastan 3 ay içinde reddi mirasla kurtulmayı ve süreyi kaçırdıysan hükmen red yolunu öğrendin; eğer bu süreçte veya başka bir sebeple adına haksız bir icra ödeme emri gelirse 7 gün içinde durdurman şart.",
+    "Ekrandaki videoda icra itiraz dilekçesini adım adım gösteriyorum, oradan devam et."
+  ]
+}

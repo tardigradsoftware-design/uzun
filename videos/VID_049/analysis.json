@@ -1,0 +1,167 @@
+{
+  "id": "VID_049",
+  "title": "HGS Kaçak Geçiş Cezası Nasıl Sorgulanır ve İptal Edilir? 15 Gün Kuralı Rehberi",
+  "anaKonu": "HGS Kaçak Geçiş Cezası Nasıl Sorgulanır ve İptal Edilir? 15 Gün Kuralı Rehberi",
+  "kategori": "Banka ve Finans",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Köprüden veya otoyoldan HGS bakiyen bittiği için ya da gişe kamerası plakanı hatalı okuduğu için gelen 4 katı kaçak geçiş cezasını hemen ödeme.",
+  "kurumlar": [
+    "e-Devlet",
+    "UYAP Vatandaş Portalı",
+    "İcra Dairesi",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "kgm.gov.tr",
+    "turkiye.gov.tr",
+    "vatandas.uyap.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "ihlalli geçişleri iki ayrı kanaldan eksiksiz sorgulamak",
+      "cumleler": [
+        "Devlet otoyolları ve köprüleri için e-Devlet arama çubuğuna HGS İhlalli Geçiş Bilgileri Sorgulama yazıp plakanı kontrol et.",
+        "Ancak Osmangazi, Yavuz Sultan Selim, Kuzey Marmara, Avrasya Tüneli ve Çanakkale gibi yap-işlet-devret özel otoyolları her zaman e-Devlet’te anlık görünmeyebilir; bu yüzden ilgili özel otoyolun kendi web sitesindeki İhlalli Geçiş Sorgulama ekranını da mutlaka kontrol et."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "15 gün içinde cezasız ödeme kuralını uygulamak",
+      "cumleler": [
+        "Kaçak geçiş yaptığın tarihten itibaren tam 15 gün içinde HGS hesabına bakiye yüklersen veya ilgili sitenin online ödeme ekranından yalnızca normal geçiş ücretini ödersen 4 kat idari para cezası kanunen otomatik olarak sıfırlanır.",
+        "Çoğu sürücü geçişten sonra telefonuma mesaj gelmedi, demek ki bakiyem yetmiş diye düşünüyor; oysa HGS uyarısı gelmese bile 15. gün bittiği saniye geçiş ücreti otomatik 4 kat cezaya döner.",
+        "Şimdi hiç geçmediğin yoldan gelen hatalı plaka cezasını iptal etme adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "hiç geçmediğin yoldan hatalı ceza geldiyse itiraz etmek",
+      "cumleler": [
+        "Gişe kamerası başka bir aracın plakasını senin plakan gibi okumuş olabilir.",
+        "Karayolları Genel Müdürlüğü’nün hgs@kgm.gov.tr adresine veya özel otoyolun online itiraz formuna ruhsat görselini ve ceza tarihini yazıp gişe geçiş fotoğrafını talep et.",
+        "Fotoğrafta araç markası veya plaka farklı çıkarsa ceza anında silinir.",
+        "Sana da hiç geçmediğin bir otoyoldan hatalı plaka okunması yüzünden HGS cezası geldi mi?",
+        "İtiraz sonrası sildirebildin mi, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "15 günü geçtiyse ve tebligat gelmediyse icraya dikkat",
+      "cumleler": [
+        "Özel otoyol cezaları ödenmezse avukatlık masrafıyla icraya verilebilir; aracını satmadan veya uzun yol sonrası her ay mutlaka iki kanaldan plakanı sorgula.",
+        "15 gün kuralını ve iki sorgu kanalını unutmamak için ekrandaki HGS özet kartının ekran görüntüsünü alabilirsin.",
+        "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+        "Bir daha unutkanlık yüzünden 4 kat ceza yememek için bankada hangi ayarı kurmalısın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "bankadan otomatik HGS yükleme talimatı kur",
+      "cumleler": [
+        "Mobil bankacılıkta HGS hesabına otomatik bakiye doldurma talimatı tanımlayarak bir daha ceza riskini tamamen sıfırla.",
+        "Süreç takvimi nettir: 15 gün içinde sadece geçiş ücretini ödediğinde ceza anında sıfırlanır; hatalı plaka itirazları ise Karayolları incelemesiyle genellikle 15 ila 30 gün içinde iptal edilir.",
+        "HGS kaçak geçiş cezasını 15 gün kuralıyla sıfırlamayı ve hatalı plaka itirazını öğrendin; sürücülerin karşılaştığı bir diğer yüksek maliyet ise levhasız radar ve haksız trafik cezalarıdır.",
+        "Ekrandaki videoda 15 gün içinde UYAP’tan ceza iptalini adım adım anlattım, hemen oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "HGS İhlalli Geçiş Bilgileri Sorgulama"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [],
+  "onemliSureler": [
+    "15 gün",
+    "iki ay",
+    "15 gün içinde",
+    "tam 15 gün içinde",
+    "15 ila 30 gün içinde",
+    "cezasını 15 gün",
+    "videoda 15 gün içinde"
+  ],
+  "hesaplamalar": [
+    "Köprüden veya otoyoldan HGS bakiyen bittiği için ya da gişe kamerası plakanı hatalı okuduğu için gelen 4 katı kaçak geçiş cezasını hemen ödeme.",
+    "Ancak Osmangazi, Yavuz Sultan Selim, Kuzey Marmara, Avrasya Tüneli ve Çanakkale gibi yap-işlet-devret özel otoyolları her zaman e-Devlet’te anlık görünmeyebilir; bu yüzden ilgili özel otoyolun kendi web sitesindeki İhlalli Geçiş Sorgulama ekranını da mutlaka kontrol et.",
+    "Kaçak geçiş yaptığın tarihten itibaren tam 15 gün içinde HGS hesabına bakiye yüklersen veya ilgili sitenin online ödeme ekranından yalnızca normal geçiş ücretini ödersen 4 kat idari para cezası kanunen otomatik olarak sıfırlanır.",
+    "Çoğu sürücü geçişten sonra telefonuma mesaj gelmedi, demek ki bakiyem yetmiş diye düşünüyor; oysa HGS uyarısı gelmese bile 15. gün bittiği saniye geçiş ücreti otomatik 4 kat cezaya döner.",
+    "Süreç takvimi nettir: 15 gün içinde sadece geçiş ücretini ödediğinde ceza anında sıfırlanır; hatalı plaka itirazları ise Karayolları incelemesiyle genellikle 15 ila 30 gün içinde iptal edilir."
+  ],
+  "kritikUyarilar": [
+    "Köprüden veya otoyoldan HGS bakiyen bittiği için ya da gişe kamerası plakanı hatalı okuduğu için gelen 4 katı kaçak geçiş cezasını hemen ödeme.",
+    "15 günlük yasal süreyi kullanmanın ve hatalı plaka cezasını online sildirmenin beş net adımını anlatıyorum.",
+    "İkinci adım, 15 gün içinde cezasız ödeme kuralını uygulamak.",
+    "Kaçak geçiş yaptığın tarihten itibaren tam 15 gün içinde HGS hesabına bakiye yüklersen veya ilgili sitenin online ödeme ekranından yalnızca normal geçiş ücretini ödersen 4 kat idari para cezası kanunen otomatik olarak sıfırlanır.",
+    "Çoğu sürücü geçişten sonra telefonuma mesaj gelmedi, demek ki bakiyem yetmiş diye düşünüyor; oysa HGS uyarısı gelmese bile 15. gün bittiği saniye geçiş ücreti otomatik 4 kat cezaya döner.",
+    "Şimdi hiç geçmediğin yoldan gelen hatalı plaka cezasını iptal etme adımına geçiyoruz.",
+    "Üçüncü adım, hiç geçmediğin yoldan hatalı ceza geldiyse itiraz etmek.",
+    "Karayolları Genel Müdürlüğü’nün hgs@kgm.gov.tr adresine veya özel otoyolun online itiraz formuna ruhsat görselini ve ceza tarihini yazıp gişe geçiş fotoğrafını talep et.",
+    "Fotoğrafta araç markası veya plaka farklı çıkarsa ceza anında silinir.",
+    "Sana da hiç geçmediğin bir otoyoldan hatalı plaka okunması yüzünden HGS cezası geldi mi?",
+    "Dördüncü adım, 15 günü geçtiyse ve tebligat gelmediyse icraya dikkat.",
+    "Özel otoyol cezaları ödenmezse avukatlık masrafıyla icraya verilebilir; aracını satmadan veya uzun yol sonrası her ay mutlaka iki kanaldan plakanı sorgula.",
+    "Bir daha unutkanlık yüzünden 4 kat ceza yememek için bankada hangi ayarı kurmalısın?",
+    "Mobil bankacılıkta HGS hesabına otomatik bakiye doldurma talimatı tanımlayarak bir daha ceza riskini tamamen sıfırla.",
+    "Süreç takvimi nettir: 15 gün içinde sadece geçiş ücretini ödediğinde ceza anında sıfırlanır; hatalı plaka itirazları ise Karayolları incelemesiyle genellikle 15 ila 30 gün içinde iptal edilir.",
+    "HGS kaçak geçiş cezasını 15 gün kuralıyla sıfırlamayı ve hatalı plaka itirazını öğrendin; sürücülerin karşılaştığı bir diğer yüksek maliyet ise levhasız radar ve haksız trafik cezalarıdır.",
+    "Ekrandaki videoda 15 gün içinde UYAP’tan ceza iptalini adım adım anlattım, hemen oradan devam et."
+  ],
+  "dogruUygulamalar": [
+    "Devlet otoyolları ve köprüleri için e-Devlet arama çubuğuna HGS İhlalli Geçiş Bilgileri Sorgulama yazıp plakanı kontrol et.",
+    "Ancak Osmangazi, Yavuz Sultan Selim, Kuzey Marmara, Avrasya Tüneli ve Çanakkale gibi yap-işlet-devret özel otoyolları her zaman e-Devlet’te anlık görünmeyebilir; bu yüzden ilgili özel otoyolun kendi web sitesindeki İhlalli Geçiş Sorgulama ekranını da mutlaka kontrol et.",
+    "Karayolları Genel Müdürlüğü’nün hgs@kgm.gov.tr adresine veya özel otoyolun online itiraz formuna ruhsat görselini ve ceza tarihini yazıp gişe geçiş fotoğrafını talep et.",
+    "İtiraz sonrası sildirebildin mi, aşağıya yaz."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "15 gün kuralını ve iki sorgu kanalını unutmamak için ekrandaki HGS özet kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: ihlalli geçişleri iki ayrı kanaldan eksiksiz sorgulamak",
+    "Adım 2: 15 gün içinde cezasız ödeme kuralını uygulamak",
+    "Adım 3: hiç geçmediğin yoldan hatalı ceza geldiyse itiraz etmek",
+    "Adım 4: 15 günü geçtiyse ve tebligat gelmediyse icraya dikkat",
+    "Adım 5: bankadan otomatik HGS yükleme talimatı kur"
+  ],
+  "mutlakIfadeler": [
+    "Ancak Osmangazi, Yavuz Sultan Selim, Kuzey Marmara, Avrasya Tüneli ve Çanakkale gibi yap-işlet-devret özel otoyolları her zaman e-Devlet’te anlık görünmeyebilir; bu yüzden ilgili özel otoyolun kendi web sitesindeki İhlalli Geçiş Sorgulama ekranını da mutlaka kontrol et."
+  ],
+  "cagriCumleleri": [
+    "15 günlük yasal süreyi kullanmanın ve hatalı plaka cezasını online sildirmenin beş net adımını anlatıyorum.",
+    "İtiraz sonrası sildirebildin mi, aşağıya yaz.",
+    "15 gün kuralını ve iki sorgu kanalını unutmamak için ekrandaki HGS özet kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Ekrandaki videoda 15 gün içinde UYAP’tan ceza iptalini adım adım anlattım, hemen oradan devam et."
+  ],
+  "cumleler": [
+    "Köprüden veya otoyoldan HGS bakiyen bittiği için ya da gişe kamerası plakanı hatalı okuduğu için gelen 4 katı kaçak geçiş cezasını hemen ödeme.",
+    "15 günlük yasal süreyi kullanmanın ve hatalı plaka cezasını online sildirmenin beş net adımını anlatıyorum.",
+    "Sadece e-Devlet’e bakıp borcum yok diyen birçok sürücü, birinci adımda göstereceğim ikinci kanalı kontrol etmediği için aylar sonra icra kağıdıyla karşılaşıyor.",
+    "Birinci adım, ihlalli geçişleri iki ayrı kanaldan eksiksiz sorgulamak.",
+    "Devlet otoyolları ve köprüleri için e-Devlet arama çubuğuna HGS İhlalli Geçiş Bilgileri Sorgulama yazıp plakanı kontrol et.",
+    "Ancak Osmangazi, Yavuz Sultan Selim, Kuzey Marmara, Avrasya Tüneli ve Çanakkale gibi yap-işlet-devret özel otoyolları her zaman e-Devlet’te anlık görünmeyebilir; bu yüzden ilgili özel otoyolun kendi web sitesindeki İhlalli Geçiş Sorgulama ekranını da mutlaka kontrol et.",
+    "İkinci adım, 15 gün içinde cezasız ödeme kuralını uygulamak.",
+    "Kaçak geçiş yaptığın tarihten itibaren tam 15 gün içinde HGS hesabına bakiye yüklersen veya ilgili sitenin online ödeme ekranından yalnızca normal geçiş ücretini ödersen 4 kat idari para cezası kanunen otomatik olarak sıfırlanır.",
+    "Çoğu sürücü geçişten sonra telefonuma mesaj gelmedi, demek ki bakiyem yetmiş diye düşünüyor; oysa HGS uyarısı gelmese bile 15. gün bittiği saniye geçiş ücreti otomatik 4 kat cezaya döner.",
+    "Şimdi hiç geçmediğin yoldan gelen hatalı plaka cezasını iptal etme adımına geçiyoruz.",
+    "Üçüncü adım, hiç geçmediğin yoldan hatalı ceza geldiyse itiraz etmek.",
+    "Gişe kamerası başka bir aracın plakasını senin plakan gibi okumuş olabilir.",
+    "Karayolları Genel Müdürlüğü’nün hgs@kgm.gov.tr adresine veya özel otoyolun online itiraz formuna ruhsat görselini ve ceza tarihini yazıp gişe geçiş fotoğrafını talep et.",
+    "Fotoğrafta araç markası veya plaka farklı çıkarsa ceza anında silinir.",
+    "Sana da hiç geçmediğin bir otoyoldan hatalı plaka okunması yüzünden HGS cezası geldi mi?",
+    "İtiraz sonrası sildirebildin mi, aşağıya yaz.",
+    "Dördüncü adım, 15 günü geçtiyse ve tebligat gelmediyse icraya dikkat.",
+    "Özel otoyol cezaları ödenmezse avukatlık masrafıyla icraya verilebilir; aracını satmadan veya uzun yol sonrası her ay mutlaka iki kanaldan plakanı sorgula.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "15 gün kuralını ve iki sorgu kanalını unutmamak için ekrandaki HGS özet kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Bir daha unutkanlık yüzünden 4 kat ceza yememek için bankada hangi ayarı kurmalısın?",
+    "Beşinci adım, bankadan otomatik HGS yükleme talimatı kur.",
+    "Mobil bankacılıkta HGS hesabına otomatik bakiye doldurma talimatı tanımlayarak bir daha ceza riskini tamamen sıfırla.",
+    "Süreç takvimi nettir: 15 gün içinde sadece geçiş ücretini ödediğinde ceza anında sıfırlanır; hatalı plaka itirazları ise Karayolları incelemesiyle genellikle 15 ila 30 gün içinde iptal edilir.",
+    "HGS kaçak geçiş cezasını 15 gün kuralıyla sıfırlamayı ve hatalı plaka itirazını öğrendin; sürücülerin karşılaştığı bir diğer yüksek maliyet ise levhasız radar ve haksız trafik cezalarıdır.",
+    "Ekrandaki videoda 15 gün içinde UYAP’tan ceza iptalini adım adım anlattım, hemen oradan devam et."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "status": {
+    "id": "VID_162",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 9,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_162:süre:eski-5-yıl-",
+      "VID_162:süre:altınday",
+      "VID_162:süre:ocak-ayı",
+      "VID_162:süre:veya-5-yıl-sonra",
+      "VID_162:süre:ve-10-yıl-",
+      "VID_162:süre:10-yıl-",
+      "VID_162:süre:eskiden-5-yıl-",
+      "VID_162:süre:düzenlemeyle-10-yıl",
+      "VID_162:süre:aracı-5-yıl-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_162:süre:eski-5-yıl-",
+      "type": "süre",
+      "text": "Eski 5 yıl",
+      "sentence": "Eski 5 yıl kuralıyla veya ortopedik raporda o tek kritik ibare eksik şekilde bayiye gidenler tüm işlemlerini iptal etmek zorunda kalıyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_162:süre:altınday",
+      "type": "süre",
+      "text": "altınday",
+      "sentence": "Engel oranın yüzde 90’ın altındaysa ortopedik engelinin bulunması ve raporda mutlaka Sadece hareket ettirici aksamda özel tertibatlı taşıt kullanması gerekir ibaresinin birebir yazması şarttır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_162:süre:ocak-ayı",
+      "type": "süre",
+      "text": "Ocak ayı",
+      "sentence": "Her yıl Ocak ayında yeniden değerleme oranıyla güncellenen araç satış bedeli üst sınırının altındaki sıfır otomobiller muafiyet kapsamına girer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_162:süre:veya-5-yıl-sonra",
+      "type": "süre",
+      "text": "veya 5 yıl sonra",
+      "sentence": "Araç bayisi sana elimizde bu ithal model var, ÖTV muafiyetiyle hemen verebiliriz veya 5 yıl sonra rahatça satarsın derse vereceğin net cevap şu: Güncel kanunla en az yüzde 40 yerlilik oranı ve 10 yıl elde tutma şartı geldi, sadece şartları sağlayan aracı alıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_162:süre:ve-10-yıl-",
+      "type": "süre",
+      "text": "ve 10 yıl",
+      "sentence": "Araç bayisi sana elimizde bu ithal model var, ÖTV muafiyetiyle hemen verebiliriz veya 5 yıl sonra rahatça satarsın derse vereceğin net cevap şu: Güncel kanunla en az yüzde 40 yerlilik oranı ve 10 yıl elde tutma şartı geldi, sadece şartları sağlayan aracı alıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_162:süre:10-yıl-",
+      "type": "süre",
+      "text": "10 yıl",
+      "sentence": "Dördüncü adım, 10 yıl elde tutma kuralını bil.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_162:süre:eskiden-5-yıl-",
+      "type": "süre",
+      "text": "Eskiden 5 yıl",
+      "sentence": "Eskiden 5 yıl olan yeniden ÖTV’siz araç alma süresi yeni düzenlemeyle 10 yıla çıkarıldı; ayrıca aracı 5 yıl dolmadan satarsan başta ödemediğin tüm ÖTV’yi vergi dairesine ödemek zorunda kalırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_162:süre:düzenlemeyle-10-yıl",
+      "type": "süre",
+      "text": "düzenlemeyle 10 yıl",
+      "sentence": "Eskiden 5 yıl olan yeniden ÖTV’siz araç alma süresi yeni düzenlemeyle 10 yıla çıkarıldı; ayrıca aracı 5 yıl dolmadan satarsan başta ödemediğin tüm ÖTV’yi vergi dairesine ödemek zorunda kalırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_162:süre:aracı-5-yıl-",
+      "type": "süre",
+      "text": "aracı 5 yıl",
+      "sentence": "Eskiden 5 yıl olan yeniden ÖTV’siz araç alma süresi yeni düzenlemeyle 10 yıla çıkarıldı; ayrıca aracı 5 yıl dolmadan satarsan başta ödemediğin tüm ÖTV’yi vergi dairesine ödemek zorunda kalırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

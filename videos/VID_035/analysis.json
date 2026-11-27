@@ -1,0 +1,143 @@
+{
+  "id": "VID_035",
+  "title": "Varlık Şirketi ve Hukuk Bürosu Tacizi Nasıl Durdurulur? KVKK, BDDK ve Baro Şikayet Rehberi",
+  "anaKonu": "Varlık Şirketi ve Hukuk Bürosu Tacizi Nasıl Durdurulur? KVKK, BDDK ve Baro Şikayet Rehberi",
+  "kategori": "Kişisel Veri ve Güvenlik",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Ödeyemediğin bir kredi veya kart borcu yüzünden varlık yönetim şirketi ya da hukuk bürosu anneni, eşini, kardeşini veya işyerini arayıp borcunu söylüyor, hacze geliyoruz şeklinde tehdit mesajları atıyorsa bu açık bir suçtur.",
+  "kurumlar": [
+    "e-Devlet",
+    "BDDK",
+    "KVKK",
+    "İcra Dairesi",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "kvkk.gov.tr",
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "arayan numaraları ve mesajları eksiksiz belgelemek",
+      "cumleler": [
+        "Yakınlarının telefonuna gelen borç bildirim SMS’lerinin ekran görüntüsünü al; arayan telefon numaralarını, arama saatlerini ve hangi varlık şirketi ya da avukatlık bürosunun aradığını tarihleriyle not et."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "KVKK ihlal şikayeti açmak",
+      "cumleler": [
+        "Borç bilgisi kişisel veridir ve borç şahsidir; senin açık rızan olmadan ailene, komşularına veya patronuna kesinlikle açıklanamaz.",
+        "sikayet.kvkk.gov.tr adresine e-Devlet şifrenle giriş yap, Yeni Başvuru menüsünden kişisel verilerinin üçüncü kişilerle izinsiz paylaşıldığını ekran görüntüleriyle yükleyip şikayet et; KVKK firmaya yüksek idari para cezası uygular.",
+        "Tahsilat elemanı seni arayıp ödeme sözü vermezsen bugün anneni ve işyerini tekrar arayacağız derse vereceğin net cevap şu: Borçla ilgisi olmayan üçüncü kişileri aramak KVKK ve TCK kapsamında suçtur, görüşme saatini kaydedip BDDK ve KVKK’ya bildiriyorum.",
+        "Şimdi BDDK şikayet adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "varlık şirketini BDDK’ya şikayet etmek",
+      "cumleler": [
+        "Seni arayan bir varlık yönetim şirketiyse e-Devlet arama çubuğuna BDDK e-Şikayet yaz, ilgili varlık şirketini seç ve mevzuata aykırı tahsilat baskısını belgelerinle bildir.",
+        "Şikayet sonrası kesildi mi, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "avukatlık bürosunu Baro’ya şikayet etmek",
+      "cumleler": [
+        "Tacizi yapan bir hukuk bürosuysa avukatın bağlı olduğu ilin Baro Başkanlığı’na Avukatlık Kanunu ve meslek kurallarına aykırılık nedeniyle disiplin şikayeti dilekçesi gönder.",
+        "KVKK, BDDK ve Baro şikayet kanallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "savcılığa suç duyurusu yapmak",
+      "cumleler": [
+        "Günde defalarca arayıp huzurunu bozan, tehdit veya hakaret eden çağrı elemanları hakkında Türk Ceza Kanunu madde 123 Huzur ve Sükunu Bozma suçundan Cumhuriyet Başsavcılığı’na suç duyurusunda bulun.",
+        "Süreç takvimi etkilidir: KVKK, BDDK ve Baro’ya açılan eş zamanlı başvurular genellikle 15 ila 30 gün içinde denetim başlatır ve hukuksuz aramalar hızla kesilir.",
+        "Borç için aileni arayan varlık şirketlerini ve hukuk bürolarını nasıl durduracağını öğrendin; icra aşamasına gelindiğinde ise maaş hesabının tamamına veya emekli aylığına konulan blokeler de kanuna aykırıdır.",
+        "Ekrandaki videoda yasa dışı banka blokesini 7 günde nasıl kaldıracağını gösteriyorum, hemen izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "BDDK e-Şikayet",
+    "Yeni Başvuru"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Dilekçe"
+  ],
+  "onemliSureler": [
+    "15 ila 30 gün içinde",
+    "blokesini 7 gün"
+  ],
+  "hesaplamalar": [],
+  "kritikUyarilar": [
+    "sikayet.kvkk.gov.tr adresine e-Devlet şifrenle giriş yap, Yeni Başvuru menüsünden kişisel verilerinin üçüncü kişilerle izinsiz paylaşıldığını ekran görüntüleriyle yükleyip şikayet et; KVKK firmaya yüksek idari para cezası uygular.",
+    "Peki günde defalarca arayıp huzurunu bozan çağrı elemanları hakkında hangi ceza maddesinden suç duyurusu yapacaksın?",
+    "Günde defalarca arayıp huzurunu bozan, tehdit veya hakaret eden çağrı elemanları hakkında Türk Ceza Kanunu madde 123 Huzur ve Sükunu Bozma suçundan Cumhuriyet Başsavcılığı’na suç duyurusunda bulun."
+  ],
+  "dogruUygulamalar": [
+    "Yakınlarının telefonuna gelen borç bildirim SMS’lerinin ekran görüntüsünü al; arayan telefon numaralarını, arama saatlerini ve hangi varlık şirketi ya da avukatlık bürosunun aradığını tarihleriyle not et.",
+    "İkinci adım, KVKK ihlal şikayeti açmak.",
+    "Seni arayan bir varlık yönetim şirketiyse e-Devlet arama çubuğuna BDDK e-Şikayet yaz, ilgili varlık şirketini seç ve mevzuata aykırı tahsilat baskısını belgelerinle bildir.",
+    "Şikayet sonrası kesildi mi, aşağıya yaz.",
+    "Tacizi yapan bir hukuk bürosuysa avukatın bağlı olduğu ilin Baro Başkanlığı’na Avukatlık Kanunu ve meslek kurallarına aykırılık nedeniyle disiplin şikayeti dilekçesi gönder."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "KVKK, BDDK ve Baro şikayet kanallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: arayan numaraları ve mesajları eksiksiz belgelemek",
+    "Adım 2: KVKK ihlal şikayeti açmak",
+    "Adım 3: varlık şirketini BDDK’ya şikayet etmek",
+    "Adım 4: avukatlık bürosunu Baro’ya şikayet etmek",
+    "Adım 5: savcılığa suç duyurusu yapmak"
+  ],
+  "mutlakIfadeler": [
+    "Borç bilgisi kişisel veridir ve borç şahsidir; senin açık rızan olmadan ailene, komşularına veya patronuna kesinlikle açıklanamaz.",
+    "Ekrandaki videoda yasa dışı banka blokesini 7 günde nasıl kaldıracağını gösteriyorum, hemen izle."
+  ],
+  "cagriCumleleri": [
+    "Bu hukuksuz baskıyı kalıcı olarak kesmenin beş net adımını anlatıyorum.",
+    "Yakınlarının telefonuna gelen borç bildirim SMS’lerinin ekran görüntüsünü al; arayan telefon numaralarını, arama saatlerini ve hangi varlık şirketi ya da avukatlık bürosunun aradığını tarihleriyle not et.",
+    "Tahsilat elemanı seni arayıp ödeme sözü vermezsen bugün anneni ve işyerini tekrar arayacağız derse vereceğin net cevap şu: Borçla ilgisi olmayan üçüncü kişileri aramak KVKK ve TCK kapsamında suçtur, görüşme saatini kaydedip BDDK ve KVKK’ya bildiriyorum.",
+    "Şikayet sonrası kesildi mi, aşağıya yaz.",
+    "KVKK, BDDK ve Baro şikayet kanallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda yasa dışı banka blokesini 7 günde nasıl kaldıracağını gösteriyorum, hemen izle."
+  ],
+  "cumleler": [
+    "Ödeyemediğin bir kredi veya kart borcu yüzünden varlık yönetim şirketi ya da hukuk bürosu anneni, eşini, kardeşini veya işyerini arayıp borcunu söylüyor, hacze geliyoruz şeklinde tehdit mesajları atıyorsa bu açık bir suçtur.",
+    "Bu hukuksuz baskıyı kalıcı olarak kesmenin beş net adımını anlatıyorum.",
+    "Tek bir şikayet yetmez; ikinci, üçüncü ve dördüncü adımda arayan kuruma göre doğru üç resmi merciyi hedeflediğinde taciz kalıcı olarak kesilir.",
+    "Birinci adım, arayan numaraları ve mesajları eksiksiz belgelemek.",
+    "Yakınlarının telefonuna gelen borç bildirim SMS’lerinin ekran görüntüsünü al; arayan telefon numaralarını, arama saatlerini ve hangi varlık şirketi ya da avukatlık bürosunun aradığını tarihleriyle not et.",
+    "İkinci adım, KVKK ihlal şikayeti açmak.",
+    "Borç bilgisi kişisel veridir ve borç şahsidir; senin açık rızan olmadan ailene, komşularına veya patronuna kesinlikle açıklanamaz.",
+    "sikayet.kvkk.gov.tr adresine e-Devlet şifrenle giriş yap, Yeni Başvuru menüsünden kişisel verilerinin üçüncü kişilerle izinsiz paylaşıldığını ekran görüntüleriyle yükleyip şikayet et; KVKK firmaya yüksek idari para cezası uygular.",
+    "Tahsilat elemanı seni arayıp ödeme sözü vermezsen bugün anneni ve işyerini tekrar arayacağız derse vereceğin net cevap şu: Borçla ilgisi olmayan üçüncü kişileri aramak KVKK ve TCK kapsamında suçtur, görüşme saatini kaydedip BDDK ve KVKK’ya bildiriyorum.",
+    "Şimdi BDDK şikayet adımına geçiyoruz.",
+    "Üçüncü adım, varlık şirketini BDDK’ya şikayet etmek.",
+    "Seni arayan bir varlık yönetim şirketiyse e-Devlet arama çubuğuna BDDK e-Şikayet yaz, ilgili varlık şirketini seç ve mevzuata aykırı tahsilat baskısını belgelerinle bildir.",
+    "Senin veya bir yakınının da borcu yüzünden anne, baba veya işyeri telefonlarının varlık şirketlerince arandığı oldu mu?",
+    "Şikayet sonrası kesildi mi, aşağıya yaz.",
+    "Dördüncü adım, avukatlık bürosunu Baro’ya şikayet etmek.",
+    "Tacizi yapan bir hukuk bürosuysa avukatın bağlı olduğu ilin Baro Başkanlığı’na Avukatlık Kanunu ve meslek kurallarına aykırılık nedeniyle disiplin şikayeti dilekçesi gönder.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "KVKK, BDDK ve Baro şikayet kanallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Peki günde defalarca arayıp huzurunu bozan çağrı elemanları hakkında hangi ceza maddesinden suç duyurusu yapacaksın?",
+    "Beşinci adım, savcılığa suç duyurusu yapmak.",
+    "Günde defalarca arayıp huzurunu bozan, tehdit veya hakaret eden çağrı elemanları hakkında Türk Ceza Kanunu madde 123 Huzur ve Sükunu Bozma suçundan Cumhuriyet Başsavcılığı’na suç duyurusunda bulun.",
+    "Süreç takvimi etkilidir: KVKK, BDDK ve Baro’ya açılan eş zamanlı başvurular genellikle 15 ila 30 gün içinde denetim başlatır ve hukuksuz aramalar hızla kesilir.",
+    "Borç için aileni arayan varlık şirketlerini ve hukuk bürolarını nasıl durduracağını öğrendin; icra aşamasına gelindiğinde ise maaş hesabının tamamına veya emekli aylığına konulan blokeler de kanuna aykırıdır.",
+    "Ekrandaki videoda yasa dışı banka blokesini 7 günde nasıl kaldıracağını gösteriyorum, hemen izle."
+  ]
+}

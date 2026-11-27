@@ -1,0 +1,144 @@
+{
+  "id": "VID_192",
+  "title": "Eczane Hakları: İTS Mobil Fiyat Sorgulama, Eşdeğer İlaç Farkı ve Nöbetçi Eczane Şikayeti",
+  "anaKonu": "Eczane Hakları: İTS Mobil Fiyat Sorgulama, Eşdeğer İlaç Farkı ve Nöbetçi Eczane Şikayeti",
+  "kategori": "Sağlık",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Eczanelerde satılan tüm reçeteli ve reçetesiz beşeri ilaçların tavan fiyatları Sağlık Bakanlığı Türkiye İlaç ve Tıbbi Cihaz Kurumu yani TİTCK tarafından sabitlenir; hiçbir eczane ilaç fiyatını kafasına göre artıramaz.",
+  "kurumlar": [
+    "e-Devlet",
+    "SGK",
+    "Tüketici Hakem Heyeti"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [
+    "Kurumun mobil uygulaması"
+  ],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "İTS Mobil uygulamasıyla ilacın orijinalliğini ve resmi fiyatını sorgula",
+      "cumleler": [
+        "Telefonuna Sağlık Bakanlığı’nın ücretsiz İTS Mobil uygulamasını indir ve ilaç kutusunun üstündeki karekodu okut; ilacın sahte olup olmadığını, son kullanma tarihini ve Sağlık Bakanlığı’nın belirlediği kesin TL fiyatını anında gör."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "nöbetçi eczanede ek ücret kesinlikle yasaktır",
+      "cumleler": [
+        "Gece veya bayramda nöbetçi eczaneye gittiğinde ilaca gece tarifesi veya nöbet farkı adı altında tek kuruş eklenemez; gündüz neyse gece de aynı sabit fiyat uygulanır.",
+        "Gece nöbetçi eczanede senden reçetesiz veya reçeteli ilacın resmi fiyatının üstünde gece hizmet farkı istenirse vereceğin net cevap şu: İlaç fiyatları devletçe sabittir ve nöbetçi farkı kesinlikle yasaktır, İTS Mobil’den karekodu doğrulayıp resmi yazar kasa fişimi istiyorum.",
+        "Şimdi eşdeğer ilaç farkını nasıl düşüreceğine geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "SGK eşdeğer ilaç farkını mutlaka sor",
+      "cumleler": [
+        "Bazı marka ilaçlarda SGK’nın ödediği referans fiyatın üstünde yüksek fark çıkar; eczacıdan aynı etken maddeye sahip ve SGK’nın tam karşıladığı eşdeğer yani muadil ilacı isteme hakkın vardır.",
+        "Sen de eczanede ilacın karekodunu İTS Mobil uygulamasıyla okutup resmi tavan fiyatını kontrol ettin mi?",
+        "Aşağıya yaz, bu kontrolü herkes öğrensin."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "ilacını bulamıyorsan 184 ve TİTCK’ya bildir",
+      "cumleler": [
+        "Hayati önem taşıyan bir ilacı eczanelerde bulamıyorsan veya stokçuluk şüphesi varsa 184 SABİM hattına ve TİTCK’nın İlaç Bulamıyorum bildirim ekranına reçete numaranla kayıt aç.",
+        "İTS Mobil karekod ve 184 SABİM adımlarını unutmamak için ekrandaki eczane hakları kartının ekran görüntüsünü alabilirsin.",
+        "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+        "Sabit resmi fiyatın üstünde tahsilat yapan eczaneyi fişinle hangi resmi mercilere bildirip farkı geri alacaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "fazla fiyat alan eczaneyi fişle şikayet et",
+      "cumleler": [
+        "Sabit ilaç fiyatının üstünde tahsilat yapan eczanenin detaylı fişini alıp hem İl Sağlık Müdürlüğü’ne hem de Bağlı Eczacı Odası’na ve e-Devlet HFA Mobil üzerinden bildir; fazla ödediğin farkı geri alırsın.",
+        "Süreç takvimi nettir: Resmi fiyatın üstünde tahsilat yapan eczane 184 SABİM ve TİTCK’ya fişle bildirildiğinde denetime girer ve fazla ödediğin fark hakem heyetinden kesin geri alınır.",
+        "Eczanede İTS Mobil ile ilacın resmi fiyatını karekoddan doğrulamayı ve nöbetçi eczane fark yasağını öğrendin; kronik rahatsızlığın yüzünden düzenli ilaç kullanıyorsan eczanedeki yüzde 10-20 katılım payını tamamen sıfırlayıp 3 aylık ilacını tek seferde alabilirsin.",
+        "Ekrandaki videoda SGK ilaç kullanım raporunu anlattım, hemen izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [
+    "uygulamasını indir ve ilaç"
+  ],
+  "gerekliBelgeler": [
+    "Rapor"
+  ],
+  "onemliSureler": [
+    "sıfırlayıp 3 ay"
+  ],
+  "hesaplamalar": [
+    "İkinci adım, nöbetçi eczanede ek ücret kesinlikle yasaktır.",
+    "Eczanede İTS Mobil ile ilacın resmi fiyatını karekoddan doğrulamayı ve nöbetçi eczane fark yasağını öğrendin; kronik rahatsızlığın yüzünden düzenli ilaç kullanıyorsan eczanedeki yüzde 10-20 katılım payını tamamen sıfırlayıp 3 aylık ilacını tek seferde alabilirsin."
+  ],
+  "kritikUyarilar": [
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Telefonuna Sağlık Bakanlığı’nın ücretsiz İTS Mobil uygulamasını indir ve ilaç kutusunun üstündeki karekodu okut; ilacın sahte olup olmadığını, son kullanma tarihini ve Sağlık Bakanlığı’nın belirlediği kesin TL fiyatını anında gör.",
+    "Aşağıya yaz, bu kontrolü herkes öğrensin."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "İTS Mobil karekod ve 184 SABİM adımlarını unutmamak için ekrandaki eczane hakları kartının ekran görüntüsünü alabilirsin.",
+    "Sabit ilaç fiyatının üstünde tahsilat yapan eczanenin detaylı fişini alıp hem İl Sağlık Müdürlüğü’ne hem de Bağlı Eczacı Odası’na ve e-Devlet HFA Mobil üzerinden bildir; fazla ödediğin farkı geri alırsın.",
+    "Eczanede İTS Mobil ile ilacın resmi fiyatını karekoddan doğrulamayı ve nöbetçi eczane fark yasağını öğrendin; kronik rahatsızlığın yüzünden düzenli ilaç kullanıyorsan eczanedeki yüzde 10-20 katılım payını tamamen sıfırlayıp 3 aylık ilacını tek seferde alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: İTS Mobil uygulamasıyla ilacın orijinalliğini ve resmi fiyatını sorgula",
+    "Adım 2: nöbetçi eczanede ek ücret kesinlikle yasaktır",
+    "Adım 3: SGK eşdeğer ilaç farkını mutlaka sor",
+    "Adım 4: ilacını bulamıyorsan 184 ve TİTCK’ya bildir",
+    "Adım 5: fazla fiyat alan eczaneyi fişle şikayet et"
+  ],
+  "mutlakIfadeler": [
+    "İlaç fiyatları devlet tarafından sabitlendiği için gece nöbetçi eczanede tek kuruş fark istenemez; ayrıca ilk adımdaki karekod taraması sahte ilacı saniyesinde yakalar.",
+    "Telefonuna Sağlık Bakanlığı’nın ücretsiz İTS Mobil uygulamasını indir ve ilaç kutusunun üstündeki karekodu okut; ilacın sahte olup olmadığını, son kullanma tarihini ve Sağlık Bakanlığı’nın belirlediği kesin TL fiyatını anında gör.",
+    "İkinci adım, nöbetçi eczanede ek ücret kesinlikle yasaktır.",
+    "Gece veya bayramda nöbetçi eczaneye gittiğinde ilaca gece tarifesi veya nöbet farkı adı altında tek kuruş eklenemez; gündüz neyse gece de aynı sabit fiyat uygulanır.",
+    "Gece nöbetçi eczanede senden reçetesiz veya reçeteli ilacın resmi fiyatının üstünde gece hizmet farkı istenirse vereceğin net cevap şu: İlaç fiyatları devletçe sabittir ve nöbetçi farkı kesinlikle yasaktır, İTS Mobil’den karekodu doğrulayıp resmi yazar kasa fişimi istiyorum.",
+    "Süreç takvimi nettir: Resmi fiyatın üstünde tahsilat yapan eczane 184 SABİM ve TİTCK’ya fişle bildirildiğinde denetime girer ve fazla ödediğin fark hakem heyetinden kesin geri alınır."
+  ],
+  "cagriCumleleri": [
+    "Eczane alışverişinde kendini korumanın beş net adımını anlatıyorum.",
+    "Gece nöbetçi eczanede senden reçetesiz veya reçeteli ilacın resmi fiyatının üstünde gece hizmet farkı istenirse vereceğin net cevap şu: İlaç fiyatları devletçe sabittir ve nöbetçi farkı kesinlikle yasaktır, İTS Mobil’den karekodu doğrulayıp resmi yazar kasa fişimi istiyorum.",
+    "Aşağıya yaz, bu kontrolü herkes öğrensin.",
+    "Hayati önem taşıyan bir ilacı eczanelerde bulamıyorsan veya stokçuluk şüphesi varsa 184 SABİM hattına ve TİTCK’nın İlaç Bulamıyorum bildirim ekranına reçete numaranla kayıt aç.",
+    "İTS Mobil karekod ve 184 SABİM adımlarını unutmamak için ekrandaki eczane hakları kartının ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Ekrandaki videoda SGK ilaç kullanım raporunu anlattım, hemen izle."
+  ],
+  "cumleler": [
+    "Eczanelerde satılan tüm reçeteli ve reçetesiz beşeri ilaçların tavan fiyatları Sağlık Bakanlığı Türkiye İlaç ve Tıbbi Cihaz Kurumu yani TİTCK tarafından sabitlenir; hiçbir eczane ilaç fiyatını kafasına göre artıramaz.",
+    "Eczane alışverişinde kendini korumanın beş net adımını anlatıyorum.",
+    "İlaç fiyatları devlet tarafından sabitlendiği için gece nöbetçi eczanede tek kuruş fark istenemez; ayrıca ilk adımdaki karekod taraması sahte ilacı saniyesinde yakalar.",
+    "Birinci adım, İTS Mobil uygulamasıyla ilacın orijinalliğini ve resmi fiyatını sorgula.",
+    "Telefonuna Sağlık Bakanlığı’nın ücretsiz İTS Mobil uygulamasını indir ve ilaç kutusunun üstündeki karekodu okut; ilacın sahte olup olmadığını, son kullanma tarihini ve Sağlık Bakanlığı’nın belirlediği kesin TL fiyatını anında gör.",
+    "İkinci adım, nöbetçi eczanede ek ücret kesinlikle yasaktır.",
+    "Gece veya bayramda nöbetçi eczaneye gittiğinde ilaca gece tarifesi veya nöbet farkı adı altında tek kuruş eklenemez; gündüz neyse gece de aynı sabit fiyat uygulanır.",
+    "Gece nöbetçi eczanede senden reçetesiz veya reçeteli ilacın resmi fiyatının üstünde gece hizmet farkı istenirse vereceğin net cevap şu: İlaç fiyatları devletçe sabittir ve nöbetçi farkı kesinlikle yasaktır, İTS Mobil’den karekodu doğrulayıp resmi yazar kasa fişimi istiyorum.",
+    "Şimdi eşdeğer ilaç farkını nasıl düşüreceğine geçiyoruz.",
+    "Üçüncü adım, SGK eşdeğer ilaç farkını mutlaka sor.",
+    "Bazı marka ilaçlarda SGK’nın ödediği referans fiyatın üstünde yüksek fark çıkar; eczacıdan aynı etken maddeye sahip ve SGK’nın tam karşıladığı eşdeğer yani muadil ilacı isteme hakkın vardır.",
+    "Sen de eczanede ilacın karekodunu İTS Mobil uygulamasıyla okutup resmi tavan fiyatını kontrol ettin mi?",
+    "Aşağıya yaz, bu kontrolü herkes öğrensin.",
+    "Dördüncü adım, ilacını bulamıyorsan 184 ve TİTCK’ya bildir.",
+    "Hayati önem taşıyan bir ilacı eczanelerde bulamıyorsan veya stokçuluk şüphesi varsa 184 SABİM hattına ve TİTCK’nın İlaç Bulamıyorum bildirim ekranına reçete numaranla kayıt aç.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "İTS Mobil karekod ve 184 SABİM adımlarını unutmamak için ekrandaki eczane hakları kartının ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Sabit resmi fiyatın üstünde tahsilat yapan eczaneyi fişinle hangi resmi mercilere bildirip farkı geri alacaksın?",
+    "Beşinci adım, fazla fiyat alan eczaneyi fişle şikayet et.",
+    "Sabit ilaç fiyatının üstünde tahsilat yapan eczanenin detaylı fişini alıp hem İl Sağlık Müdürlüğü’ne hem de Bağlı Eczacı Odası’na ve e-Devlet HFA Mobil üzerinden bildir; fazla ödediğin farkı geri alırsın.",
+    "Süreç takvimi nettir: Resmi fiyatın üstünde tahsilat yapan eczane 184 SABİM ve TİTCK’ya fişle bildirildiğinde denetime girer ve fazla ödediğin fark hakem heyetinden kesin geri alınır.",
+    "Eczanede İTS Mobil ile ilacın resmi fiyatını karekoddan doğrulamayı ve nöbetçi eczane fark yasağını öğrendin; kronik rahatsızlığın yüzünden düzenli ilaç kullanıyorsan eczanedeki yüzde 10-20 katılım payını tamamen sıfırlayıp 3 aylık ilacını tek seferde alabilirsin.",
+    "Ekrandaki videoda SGK ilaç kullanım raporunu anlattım, hemen izle."
+  ]
+}

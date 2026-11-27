@@ -1,0 +1,68 @@
+{
+  "status": {
+    "id": "VID_101",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 5,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_101:prosedür:banka-iade-talebini-reddederse-hangi-iki-ücretsiz-üst-kuruma-başvurup-paranı-zor",
+      "VID_101:prosedür:gelen-ret-cevabı-ve-ekstreyle-e-devlet-ten-bddk-e-şikayet-ekranına-ve-türkiye-ba",
+      "VID_101:süre:sonra-15-iş-günü",
+      "VID_101:süre:ortalama-60-gün",
+      "VID_101:süre:son-10-yıl"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_101:prosedür:banka-iade-talebini-reddederse-hangi-iki-ücretsiz-üst-kuruma-başvurup-paranı-zor",
+      "type": "prosedür",
+      "text": "Banka iade talebini reddederse hangi iki ücretsiz üst kuruma başvurup paranı zorla alacaksın?",
+      "sentence": "Banka iade talebini reddederse hangi iki ücretsiz üst kuruma başvurup paranı zorla alacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_101:prosedür:gelen-ret-cevabı-ve-ekstreyle-e-devlet-ten-bddk-e-şikayet-ekranına-ve-türkiye-ba",
+      "type": "prosedür",
+      "text": "Gelen ret cevabı ve ekstreyle e-Devlet’ten BDDK e-Şikayet ekranına ve Türkiye Bankalar Birliği Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı geri alırsın.",
+      "sentence": "Gelen ret cevabı ve ekstreyle e-Devlet’ten BDDK e-Şikayet ekranına ve Türkiye Bankalar Birliği Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı geri alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_101:süre:sonra-15-iş-günü",
+      "type": "süre",
+      "text": "sonra 15 iş günü",
+      "sentence": "Süreç takvimi hızlıdır: Otomatik limit izni mobil uygulamadan saniyeler içinde kapanır; haksız KMH faizi iadesi ise yazılı başvurudan sonra 15 iş gününde, ret gelirse TBB Hakem Heyeti’nden ortalama 60 günde alınır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_101:süre:ortalama-60-gün",
+      "type": "süre",
+      "text": "ortalama 60 gün",
+      "sentence": "Süreç takvimi hızlıdır: Otomatik limit izni mobil uygulamadan saniyeler içinde kapanır; haksız KMH faizi iadesi ise yazılı başvurudan sonra 15 iş gününde, ret gelirse TBB Hakem Heyeti’nden ortalama 60 günde alınır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_101:süre:son-10-yıl",
+      "type": "süre",
+      "text": "son 10 yıl",
+      "sentence": "Bankanın onayın olmadan artırdığı kredi kartı limitini ve gizlice açtığı Ek Hesap yani KMH’yı kapatıp haksız faizden kurtuldun; kart ekstreni kontrol etmişken bankanın her yıl kestiği kart aidatlarını da son 10 yıla kadar nakit geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "status": {
+    "id": "VID_023",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 5,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_023:hizmet-adı:sgk-tescil-ve-hizmet-dökümü",
+      "VID_023:süre:dönük-5-yıl",
+      "VID_023:süre:itibaren-5-yıl-içinde",
+      "VID_023:süre:ve-5-yıl-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_023:hizmet-adı:sgk-tescil-ve-hizmet-dökümü",
+      "type": "hizmet-adı",
+      "text": "SGK Tescil ve Hizmet Dökümü",
+      "sentence": "e-Devlet’e gir, arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, Barkodlu Belge Oluştur butonuna bas.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_023:mutlak-vaat:sgk-priminin-gerçek-ücret-üzerinden-yatırılmaması-iş-kanunu-madde-24-2-gereği-ke",
+      "type": "mutlak-vaat",
+      "text": "SGK priminin gerçek ücret üzerinden yatırılmaması İş Kanunu madde 24/2 gereği kesin haklı fesih sebebidir.",
+      "sentence": "SGK priminin gerçek ücret üzerinden yatırılmaması İş Kanunu madde 24/2 gereği kesin haklı fesih sebebidir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_023:süre:dönük-5-yıl",
+      "type": "süre",
+      "text": "dönük 5 yıl",
+      "sentence": "Beşinci adım, geriye dönük 5 yıllık hizmet tespit davası.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_023:süre:itibaren-5-yıl-içinde",
+      "type": "süre",
+      "text": "itibaren 5 yıl içinde",
+      "sentence": "İşten ayrıldıktan itibaren 5 yıl içinde prim düzeltme davası açarak eksik yatan tüm sigorta primlerini işverene faiziyle tamamlatabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_023:süre:ve-5-yıl-",
+      "type": "süre",
+      "text": "ve 5 yıl",
+      "sentence": "Süreç takvimi şöyledir: ALO 170 denetimi işyerinde resmi tutanak oluşturur; haklı fesih sonrası arabuluculuk 3 ila 4 haftada biter ve 5 yıl geriye dönük primlerin işverenden tahsil edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

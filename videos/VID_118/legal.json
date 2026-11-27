@@ -1,0 +1,75 @@
+{
+  "status": {
+    "id": "VID_118",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 6,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_118:prosedür:şantajcıya-tek-bir-ödeme-bile-yaparsan-görüntüler-asla-silinmez-üçüncü-adımda-ve",
+      "VID_118:prosedür:stopncıı-gibi-uluslararası-ücretsiz-dijital-parmak-izi-koruma-aracının-fotoğrafl",
+      "VID_118:prosedür:özel-görüntülerle-şantaja-karşı-para-ödemeden-stopncıı-savcılık-ve-erişim-engeli"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_118:prosedür:şantajcıya-tek-bir-ödeme-bile-yaparsan-görüntüler-asla-silinmez-üçüncü-adımda-ve",
+      "type": "prosedür",
+      "text": "Şantajcıya tek bir ödeme bile yaparsan görüntüler asla silinmez; üçüncü adımda vereceğim uluslararası ücretsiz araç görselini büyük platformlarda otomatik engeller.",
+      "sentence": "Şantajcıya tek bir ödeme bile yaparsan görüntüler asla silinmez; üçüncü adımda vereceğim uluslararası ücretsiz araç görselini büyük platformlarda otomatik engeller.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_118:mutlak-vaat:şantaj-yapan-hesabın-profil-url-sini-telefon-numarasını-istediği-ıban-veya-kript",
+      "type": "mutlak-vaat",
+      "text": "Şantaj yapan hesabın profil URL’sini, telefon numarasını, istediği IBAN veya kripto cüzdan adresini, tehdit mesajlarını kesintisiz ekran kaydıyla kaydet ve asla sohbeti silme.",
+      "sentence": "Şantaj yapan hesabın profil URL’sini, telefon numarasını, istediği IBAN veya kripto cüzdan adresini, tehdit mesajlarını kesintisiz ekran kaydıyla kaydet ve asla sohbeti silme.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_118:mutlak-vaat:şantajcı-sana-10-dakika-içinde-şu-hesaba-para-atmazsan-tüm-rehberine-ve-ailene-f",
+      "type": "mutlak-vaat",
+      "text": "Şantajcı sana 10 dakika içinde şu hesaba para atmazsan tüm rehberine ve ailene fotoğraflarını gönderiyorum derse tek bir kuralı unutma: Tek kuruş bile gönderirsen şantaj asla bitmez, asla ödeme yapma ve hemen kanıtları dondur.",
+      "sentence": "Şantajcı sana 10 dakika içinde şu hesaba para atmazsan tüm rehberine ve ailene fotoğraflarını gönderiyorum derse tek bir kuralı unutma: Tek kuruş bile gönderirsen şantaj asla bitmez, asla ödeme yapma ve hemen kanıtları dondur.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_118:prosedür:stopncıı-gibi-uluslararası-ücretsiz-dijital-parmak-izi-koruma-aracının-fotoğrafl",
+      "type": "prosedür",
+      "text": "StopNCII gibi uluslararası ücretsiz dijital parmak izi koruma aracının fotoğrafları sosyal medyada otomatik engelleyebildiğini daha önce biliyor muydun?",
+      "sentence": "StopNCII gibi uluslararası ücretsiz dijital parmak izi koruma aracının fotoğrafları sosyal medyada otomatik engelleyebildiğini daha önce biliyor muydun?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_118:prosedür:özel-görüntülerle-şantaja-karşı-para-ödemeden-stopncıı-savcılık-ve-erişim-engeli",
+      "type": "prosedür",
+      "text": "Özel görüntülerle şantaja karşı para ödemeden StopNCII, savcılık ve erişim engeli hamlelerini öğrendin; sosyal medyada şantaj dışında ağır hakaret, iftira ve tehdit paylaşımlarına maruz kaldığında da noter e-Tespit ile tazminat hakkın vardır.",
+      "sentence": "Özel görüntülerle şantaja karşı para ödemeden StopNCII, savcılık ve erişim engeli hamlelerini öğrendin; sosyal medyada şantaj dışında ağır hakaret, iftira ve tehdit paylaşımlarına maruz kaldığında da noter e-Tespit ile tazminat hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_118:mutlak-vaat:ekrandaki-videoda-kesin-delil-yöntemini-anlattım-hemen-oradan-devam-et-",
+      "type": "mutlak-vaat",
+      "text": "Ekrandaki videoda kesin delil yöntemini anlattım, hemen oradan devam et.",
+      "sentence": "Ekrandaki videoda kesin delil yöntemini anlattım, hemen oradan devam et.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

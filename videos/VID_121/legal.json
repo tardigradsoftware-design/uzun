@@ -1,0 +1,237 @@
+{
+  "status": {
+    "id": "VID_121",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 22,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_121:kanun:türk-borçlar-kanunu-madde-347-deki-süreyi-yanlış-hesapladığı-için-iki-yıl-erken-",
+      "VID_121:süre:10-yıl",
+      "VID_121:süre:iki-yıl-",
+      "VID_121:süre:yani-12-yıl-",
+      "VID_121:süre:kanun-10-yıl",
+      "VID_121:süre:te-1-yıl",
+      "VID_121:süre:toplamda-12-yıl-",
+      "VID_121:süre:3-ay-önce",
+      "VID_121:süre:az-3-ay-önce",
+      "VID_121:süre:bir-gün-",
+      "VID_121:süre:bir-yıl-",
+      "VID_121:kanun:türk-borçlar-kanunu-madde-347-ye-göre-süre-1-10-1-hesabıyla-12-yıldır-ve-en-az-3",
+      "VID_121:süre:sana-10-yıl",
+      "VID_121:süre:hesabıyla-12-yıldır",
+      "VID_121:süre:imzaladıysan-10-yıl",
+      "VID_121:süre:kuralıyla-12-yıl-",
+      "VID_121:süre:5-yıl-",
+      "VID_121:süre:sahibi-5-yıl-",
+      "VID_121:süre:bunu-10-yıl",
+      "VID_121:süre:veya-3-ay",
+      "VID_121:süre:ve-3-ay-önce"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_121:kanun:türk-borçlar-kanunu-madde-347-deki-süreyi-yanlış-hesapladığı-için-iki-yıl-erken-",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu madde 347’deki süreyi yanlış hesapladığı için iki yıl erken evden çıkıyor",
+      "sentence": "Uzun süredir aynı evde oturan kiracılara ev sahipleri tarafından en sık yapılan baskı '10 yılın doldu, çık' uyarısıdır; ancak çoğu kişi Türk Borçlar Kanunu madde 347’deki süreyi yanlış hesapladığı için iki yıl erken evden çıkıyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:10-yıl",
+      "type": "süre",
+      "text": "10 yıl",
+      "sentence": "Uzun süredir aynı evde oturan kiracılara ev sahipleri tarafından en sık yapılan baskı '10 yılın doldu, çık' uyarısıdır; ancak çoğu kişi Türk Borçlar Kanunu madde 347’deki süreyi yanlış hesapladığı için iki yıl erken evden çıkıyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:iki-yıl-",
+      "type": "süre",
+      "text": "iki yıl",
+      "sentence": "Uzun süredir aynı evde oturan kiracılara ev sahipleri tarafından en sık yapılan baskı '10 yılın doldu, çık' uyarısıdır; ancak çoğu kişi Türk Borçlar Kanunu madde 347’deki süreyi yanlış hesapladığı için iki yıl erken evden çıkıyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:yani-12-yıl-",
+      "type": "süre",
+      "text": "yani 12 yıl",
+      "sentence": "Birinci adım, 1 + 10 + 1 yani 12 yıl formülünü bilmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:kanun-10-yıl",
+      "type": "süre",
+      "text": "Kanun 10 yıl",
+      "sentence": "Kanun 10 yıllık kira süresinden değil, 10 yıllık uzama süresinden bahseder.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:te-1-yıl",
+      "type": "süre",
+      "text": "te 1 yıl",
+      "sentence": "Örneğin 1 Ocak 2015’te 1 yıllık sözleşme yaptıysan ilk yıl 1 Ocak 2016’da biter; 10 yıllık uzama süresi 1 Ocak 2026’da dolar ve ev sahibi bunu izleyen uzama yılının sonu olan 1 Ocak 2027 için tahliye isteyebilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:toplamda-12-yıl-",
+      "type": "süre",
+      "text": "toplamda 12 yıl",
+      "sentence": "Yani toplamda 12 yıl dolmadan sebepsiz çıkarılamazsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:3-ay-önce",
+      "type": "süre",
+      "text": "3 ay önce",
+      "sentence": "İkinci adım, 3 ay önceden yazılı noter ihtarı şartını kontrol et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:az-3-ay-önce",
+      "type": "süre",
+      "text": "az 3 ay önce",
+      "sentence": "Ev sahibi 12. yılın bitiminden en az 3 ay önce eline ulaşacak şekilde noterden yazılı fesih bildirimi göndermek zorundadır; bu bildirimi bir gün bile geç gönderirse hakkı bir yıl daha ertelenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:bir-gün-",
+      "type": "süre",
+      "text": "bir gün",
+      "sentence": "Ev sahibi 12. yılın bitiminden en az 3 ay önce eline ulaşacak şekilde noterden yazılı fesih bildirimi göndermek zorundadır; bu bildirimi bir gün bile geç gönderirse hakkı bir yıl daha ertelenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:bir-yıl-",
+      "type": "süre",
+      "text": "bir yıl",
+      "sentence": "Ev sahibi 12. yılın bitiminden en az 3 ay önce eline ulaşacak şekilde noterden yazılı fesih bildirimi göndermek zorundadır; bu bildirimi bir gün bile geç gönderirse hakkı bir yıl daha ertelenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:kanun:türk-borçlar-kanunu-madde-347-ye-göre-süre-1-10-1-hesabıyla-12-yıldır-ve-en-az-3",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu madde 347’ye göre süre 1+10+1 hesabıyla 12 yıldır ve en az 3 ay önceden noter ihtarı şarttır",
+      "sentence": "Ev sahibin sana 10 yılın doldu, hiçbir sebep göstermeden bu ay evi boşaltmak zorundasın derse vereceğin net cevap şu: Türk Borçlar Kanunu madde 347’ye göre süre 1+10+1 hesabıyla 12 yıldır ve en az 3 ay önceden noter ihtarı şarttır, süre hesabınız hatalı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:sana-10-yıl",
+      "type": "süre",
+      "text": "sana 10 yıl",
+      "sentence": "Ev sahibin sana 10 yılın doldu, hiçbir sebep göstermeden bu ay evi boşaltmak zorundasın derse vereceğin net cevap şu: Türk Borçlar Kanunu madde 347’ye göre süre 1+10+1 hesabıyla 12 yıldır ve en az 3 ay önceden noter ihtarı şarttır, süre hesabınız hatalı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:hesabıyla-12-yıldır",
+      "type": "süre",
+      "text": "hesabıyla 12 yıldır",
+      "sentence": "Ev sahibin sana 10 yılın doldu, hiçbir sebep göstermeden bu ay evi boşaltmak zorundasın derse vereceğin net cevap şu: Türk Borçlar Kanunu madde 347’ye göre süre 1+10+1 hesabıyla 12 yıldır ve en az 3 ay önceden noter ihtarı şarttır, süre hesabınız hatalı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:imzaladıysan-10-yıl",
+      "type": "süre",
+      "text": "imzaladıysan 10 yıl",
+      "sentence": "Oturduğun süre içinde ev sahibiyle tamamen yeni şartlarda yeni bir kira sözleşmesi imzaladıysan 10 yıllık uzama süresi yeni sözleşme tarihinden yeniden başlar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:kuralıyla-12-yıl-",
+      "type": "süre",
+      "text": "kuralıyla 12 yıl",
+      "sentence": "10 yıllık kiracı tahliye hakkının aslında 1+10+1 kuralıyla 12 yıl olduğunu daha önce biliyor muydun?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:5-yıl-",
+      "type": "süre",
+      "text": "5 yıl",
+      "sentence": "Dördüncü adım, 5 yıl dolunca kira tespit hakkını ayır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:sahibi-5-yıl-",
+      "type": "süre",
+      "text": "sahibi 5 yıl",
+      "sentence": "Ev sahibi 5 yıl dolduğunda seni çıkaramaz ama emsal kira davası açabilir; bunu 10 yıllık sebepsiz tahliye ile karıştırma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:bunu-10-yıl",
+      "type": "süre",
+      "text": "bunu 10 yıl",
+      "sentence": "Ev sahibi 5 yıl dolduğunda seni çıkaramaz ama emsal kira davası açabilir; bunu 10 yıllık sebepsiz tahliye ile karıştırma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:veya-3-ay",
+      "type": "süre",
+      "text": "veya 3 ay",
+      "sentence": "Süre hesabında veya 3 aylık bildirimde hata varsa noterden karşı ihtar çekip tahliye davasında usulden red kararı aldırabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:mutlak-vaat:süreç-kuralı-kesindir-12-yılın-bitiminden-en-az-3-ay-önce-usulüne-uygun-noter-ih",
+      "type": "mutlak-vaat",
+      "text": "Süreç kuralı kesindir: 12. yılın bitiminden en az 3 ay önce usulüne uygun noter ihtarnamesi tebliğ edilmemişse kira sözleşmen aynı şartlarla bir yıl daha otomatik uzar.",
+      "sentence": "Süreç kuralı kesindir: 12. yılın bitiminden en az 3 ay önce usulüne uygun noter ihtarnamesi tebliğ edilmemişse kira sözleşmen aynı şartlarla bir yıl daha otomatik uzar.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_121:süre:ve-3-ay-önce",
+      "type": "süre",
+      "text": "ve 3 ay önce",
+      "sentence": "10 yıllık kiracı tahliyesinin aslında 1+10+1 kuralıyla 12 yıl olduğunu ve 3 ay öncesi noter ihtarı şartını öğrendin; ev sahibin bu süreyi beklemeden elindeki boş tarihli tahliye taahhütnamesiyle seni çıkarmaya çalışırsa ayrı bir savunma kalkanın var.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "status": {
+    "id": "VID_129",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 5,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_129:süre:son-gün",
+      "VID_129:süre:madde-27-gün",
+      "VID_129:mutlak-vaat:yazılı-talebin-giriş-çıkış-kayıtların-ve-bordronla-adliyedeki-arabuluculuk-büros",
+      "VID_129:prosedür:yazılı-talebin-giriş-çıkış-kayıtların-ve-bordronla-adliyedeki-arabuluculuk-büros"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_129:mutlak-vaat:ihbar-öneli-boyunca-işveren-mesai-saatleri-içinde-ve-maaşından-hiçbir-kesinti-ya",
+      "type": "mutlak-vaat",
+      "text": "İhbar öneli boyunca işveren, mesai saatleri içinde ve maaşından hiçbir kesinti yapmadan sana günde en az 2 saat yeni iş arama izni vermekle yükümlüdür.",
+      "sentence": "İhbar öneli boyunca işveren, mesai saatleri içinde ve maaşından hiçbir kesinti yapmadan sana günde en az 2 saat yeni iş arama izni vermekle yükümlüdür.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_129:süre:son-gün",
+      "type": "süre",
+      "text": "son gün",
+      "sentence": "Günde 2 saat kullanmak yerine toplam iş arama saatlerini birleştirip işten ayrılacağın son günlerden düşerek işyerinden günler öncesinden tamamen ayrılabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_129:süre:madde-27-gün",
+      "type": "süre",
+      "text": "Madde 27 gün",
+      "sentence": "Madde 27 günde 2 saat ve toplu kullanım kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_129:mutlak-vaat:yazılı-talebin-giriş-çıkış-kayıtların-ve-bordronla-adliyedeki-arabuluculuk-büros",
+      "type": "mutlak-vaat",
+      "text": "Yazılı talebin, giriş-çıkış kayıtların ve bordronla adliyedeki Arabuluculuk Bürosu’na ücretsiz başvurup hakkını kuruşu kuruşuna alırsın.",
+      "sentence": "Yazılı talebin, giriş-çıkış kayıtların ve bordronla adliyedeki Arabuluculuk Bürosu’na ücretsiz başvurup hakkını kuruşu kuruşuna alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_129:prosedür:yazılı-talebin-giriş-çıkış-kayıtların-ve-bordronla-adliyedeki-arabuluculuk-büros",
+      "type": "prosedür",
+      "text": "Yazılı talebin, giriş-çıkış kayıtların ve bordronla adliyedeki Arabuluculuk Bürosu’na ücretsiz başvurup hakkını kuruşu kuruşuna alırsın.",
+      "sentence": "Yazılı talebin, giriş-çıkış kayıtların ve bordronla adliyedeki Arabuluculuk Bürosu’na ücretsiz başvurup hakkını kuruşu kuruşuna alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

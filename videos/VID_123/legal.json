@@ -1,0 +1,58 @@
+{
+  "status": {
+    "id": "VID_123",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_123:kanun:6502-sayılı-tüketici-kanunu",
+      "VID_123:kanun:türk-borçlar-kanunu-madde-177-gereği-verilen-ön-ödeme-bağlanma-parasıdır",
+      "VID_123:kanun:türk-borçlar-kanunu-madde-177-gereği-o-tarihi-başkasına-satamayıp-somut-zarar-et",
+      "VID_123:süre:2-ila-4-ay-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_123:kanun:6502-sayılı-tüketici-kanunu",
+      "type": "kanun",
+      "text": "6502 sayılı Tüketici Kanunu",
+      "sentence": "6502 sayılı Tüketici Kanunu’na göre tüketiciyle pazarlık edilmeden matbu sözleşmeye yazılan 'iptal halinde kapora iade edilmez' maddesi haksız şarttır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_123:kanun:türk-borçlar-kanunu-madde-177-gereği-verilen-ön-ödeme-bağlanma-parasıdır",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu madde 177 gereği verilen ön ödeme bağlanma parasıdır",
+      "sentence": "Türk Borçlar Kanunu madde 177 gereği verilen ön ödeme bağlanma parasıdır; işletme iptal nedeniyle gerçekten zarara uğradığını örneğin o tarihi başkasına satamadığını ispatlayamazsa paranın tamamını iade etmek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_123:kanun:türk-borçlar-kanunu-madde-177-gereği-o-tarihi-başkasına-satamayıp-somut-zarar-et",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu madde 177 gereği o tarihi başkasına satamayıp somut zarar ettiğinizi ispatlamadan kaporamı yakamazsınız",
+      "sentence": "Düğün salonu veya fotoğrafçı sana sözleşmede kapora iade edilmez yazıyor, iptal edersen tüm paran yanar derse vereceğin net cevap şu: Türk Borçlar Kanunu madde 177 gereği o tarihi başkasına satamayıp somut zarar ettiğinizi ispatlamadan kaporamı yakamazsınız, yazılı iade talebimi teslim alın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_123:süre:2-ila-4-ay-içinde",
+      "type": "süre",
+      "text": "2 ila 4 ay içinde",
+      "sentence": "Süreç takvimi nettir: Erken yazılı iptal ve ödeme dekontlarıyla yapılan e-Devlet TÜBİS veya arabuluculuk başvurusu ortalama 2 ila 4 ay içinde haksız tutulan kaporayı faiziyle geri aldırır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

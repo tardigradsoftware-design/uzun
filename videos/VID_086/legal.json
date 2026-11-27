@@ -1,0 +1,55 @@
+{
+  "status": {
+    "id": "VID_086",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_086:süre:kameranın-7-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_086:mutlak-vaat:birçok-kişi-komşum-güvenlik-için-takmış-diyerek-ses-çıkarmıyor-oysa-ilk-adımda-g",
+      "type": "mutlak-vaat",
+      "text": "Birçok kişi komşum güvenlik için takmış diyerek ses çıkarmıyor; oysa ilk adımda göreceğin görüş açısı ve ses kaydı yasağı kesin çizgilerle bellidir.",
+      "sentence": "Birçok kişi komşum güvenlik için takmış diyerek ses çıkarmıyor; oysa ilk adımda göreceğin görüş açısı ve ses kaydı yasağı kesin çizgilerle bellidir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_086:mutlak-vaat:birinci-adım-apartman-ve-bireysel-kamera-sınırını-kesin-bilmek-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, apartman ve bireysel kamera sınırını kesin bilmek.",
+      "sentence": "Birinci adım, apartman ve bireysel kamera sınırını kesin bilmek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_086:mutlak-vaat:bir-daire-sakininin-kendi-kapısına-taktığı-bireysel-kamera-ise-yalnızca-kendi-ka",
+      "type": "mutlak-vaat",
+      "text": "Bir daire sakininin kendi kapısına taktığı bireysel kamera ise yalnızca kendi kapı eşiğini görecek kadar dar açılı olmalıdır; karşı komşunun kapısını, koridorun tamamını veya pencereni çekmesi ve ses kaydı yapması kesinlikle yasaktır.",
+      "sentence": "Bir daire sakininin kendi kapısına taktığı bireysel kamera ise yalnızca kendi kapı eşiğini görecek kadar dar açılı olmalıdır; karşı komşunun kapısını, koridorun tamamını veya pencereni çekmesi ve ses kaydı yapması kesinlikle yasaktır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_086:süre:kameranın-7-gün-içinde",
+      "type": "süre",
+      "text": "kameranın 7 gün içinde",
+      "sentence": "Apartman yöneticisine ve komşuna yazılı bildirim vererek kameranın 7 gün içinde açısının değiştirilmesini veya sökülmesini iste; bu yazılı uyarıyı sakla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

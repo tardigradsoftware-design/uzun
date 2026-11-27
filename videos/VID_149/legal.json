@@ -1,0 +1,37 @@
+{
+  "status": {
+    "id": "VID_149",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 2,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_149:süre:işgalciye-7-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_149:mutlak-vaat:apartman-ve-sitelerde-merdiven-boşluğu-sığınak-bahçe-teras-kömürlük-ve-otopark-g",
+      "type": "mutlak-vaat",
+      "text": "Apartman ve sitelerde merdiven boşluğu, sığınak, bahçe, teras, kömürlük ve otopark gibi ortak alanların tek bir daire sahibi veya giriş kat sakini tarafından işgal edilmesi Kat Mülkiyeti Kanunu’na kesin olarak aykırıdır.",
+      "sentence": "Apartman ve sitelerde merdiven boşluğu, sığınak, bahçe, teras, kömürlük ve otopark gibi ortak alanların tek bir daire sahibi veya giriş kat sakini tarafından işgal edilmesi Kat Mülkiyeti Kanunu’na kesin olarak aykırıdır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_149:süre:işgalciye-7-gün-içinde",
+      "type": "süre",
+      "text": "işgalciye 7 gün içinde",
+      "sentence": "Apartman yönetimine yazılı başvurup işgalciye 7 gün içinde eski hale getirme ihtarı gönderilmesini sağla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

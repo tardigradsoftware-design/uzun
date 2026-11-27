@@ -1,0 +1,86 @@
+{
+  "status": {
+    "id": "VID_088",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 7,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_088:süre:olduktan-2-yıl-sonra",
+      "VID_088:hizmet-adı:öğrenim-katkı-kredisi-geri-ödeme-erteleme-başvurusu",
+      "VID_088:kurum-hizmet:gençlik-ve-spor-bakanlığı-hizmetini-aç-",
+      "VID_088:süre:anında-1-yıl",
+      "VID_088:süre:videoda-2-yıl"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_088:süre:olduktan-2-yıl-sonra",
+      "type": "süre",
+      "text": "olduktan 2 yıl sonra",
+      "sentence": "Üniversiteden mezun olduktan 2 yıl sonra KYK öğrenim kredisi geri ödemelerin başlıyor ama henüz sigortalı bir iş bulamadıysan, yüksek lisansa başladıysan ya da askere gideceksen icraya ve banka blokesine düşmeden borcunu online erteleyebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_088:mutlak-vaat:üniversiteden-mezun-olduktan-2-yıl-sonra-kyk-öğrenim-kredisi-geri-ödemelerin-baş",
+      "type": "mutlak-vaat",
+      "text": "Üniversiteden mezun olduktan 2 yıl sonra KYK öğrenim kredisi geri ödemelerin başlıyor ama henüz sigortalı bir iş bulamadıysan, yüksek lisansa başladıysan ya da askere gideceksen icraya ve banka blokesine düşmeden borcunu online erteleyebilirsin.",
+      "sentence": "Üniversiteden mezun olduktan 2 yıl sonra KYK öğrenim kredisi geri ödemelerin başlıyor ama henüz sigortalı bir iş bulamadıysan, yüksek lisansa başladıysan ya da askere gideceksen icraya ve banka blokesine düşmeden borcunu online erteleyebilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_088:hizmet-adı:öğrenim-katkı-kredisi-geri-ödeme-erteleme-başvurusu",
+      "type": "hizmet-adı",
+      "text": "Öğrenim Katkı Kredisi Geri Ödeme Erteleme Başvurusu",
+      "sentence": "Gecikmeye düşmeden önce e-Devlet’e gir, arama çubuğuna Öğrenim Katkı Kredisi Geri Ödeme Erteleme Başvurusu yaz ve Gençlik ve Spor Bakanlığı hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_088:kurum-hizmet:gençlik-ve-spor-bakanlığı-hizmetini-aç-",
+      "type": "kurum-hizmet",
+      "text": "Gençlik ve Spor Bakanlığı hizmetini aç.",
+      "sentence": "Gecikmeye düşmeden önce e-Devlet’e gir, arama çubuğuna Öğrenim Katkı Kredisi Geri Ödeme Erteleme Başvurusu yaz ve Gençlik ve Spor Bakanlığı hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_088:süre:anında-1-yıl",
+      "type": "süre",
+      "text": "anında 1 yıl",
+      "sentence": "Ekranda çıkan kredi dosyanı seç, işsizlik veya lisansüstü eğitim gerekçeni işaretle ve Başvuruyu Tamamla butonuna bas; sistem anında 1 yıllık ertelemeyi onaylar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_088:mutlak-vaat:takibe-düşen-borç-için-dijital-gib-gov-tr-adresine-e-devlet-şifrenle-gir-tecil-v",
+      "type": "mutlak-vaat",
+      "text": "Takibe düşen borç için dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Tecil ve Taksitlendirme Başvurusu menüsünden ödeme planı oluşturarak e-haciz ve hesap blokesini anında durdur.",
+      "sentence": "Takibe düşen borç için dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Tecil ve Taksitlendirme Başvurusu menüsünden ödeme planı oluşturarak e-haciz ve hesap blokesini anında durdur.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_088:süre:videoda-2-yıl",
+      "type": "süre",
+      "text": "videoda 2 yıl",
+      "sentence": "Ekrandaki videoda 2 yıllık mezun GSS muafiyetini ve borç silmeyi gösteriyorum, hemen bak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

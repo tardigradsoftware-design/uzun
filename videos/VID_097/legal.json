@@ -1,0 +1,88 @@
+{
+  "status": {
+    "id": "VID_097",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 7,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_097:prosedür:banka-hesabına-düzenli-satış-parası-giren-birçok-ev-üreticisi-bu-ücretsiz-belgey",
+      "VID_097:prosedür:ikinci-adım-dijital-vergi-dairesi-nden-ücretsiz-belge-başvurusu-yap-",
+      "VID_097:süre:üzerinden-3-yıl-",
+      "VID_097:prosedür:başvurunun-ardından-vergi-dairesi-memuru-evine-kısa-bir-yoklamaya-gelip-işyeri-v",
+      "VID_097:süre:altındaysan-3-yıl-",
+      "VID_097:süre:ve-1-yıl-",
+      "VID_097:prosedür:evde-kendi-el-emeğinle-üretip-internetten-satarken-esnaf-vergi-muafiyeti-ile-şir"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_097:prosedür:banka-hesabına-düzenli-satış-parası-giren-birçok-ev-üreticisi-bu-ücretsiz-belgey",
+      "type": "prosedür",
+      "text": "Banka hesabına düzenli satış parası giren birçok ev üreticisi bu ücretsiz belgeyi almadığı için yüksek vergi cezasıyla karşılaşıyor.",
+      "sentence": "Banka hesabına düzenli satış parası giren birçok ev üreticisi bu ücretsiz belgeyi almadığı için yüksek vergi cezasıyla karşılaşıyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_097:prosedür:ikinci-adım-dijital-vergi-dairesi-nden-ücretsiz-belge-başvurusu-yap-",
+      "type": "prosedür",
+      "text": "İkinci adım, Dijital Vergi Dairesi’nden ücretsiz belge başvurusu yap.",
+      "sentence": "İkinci adım, Dijital Vergi Dairesi’nden ücretsiz belge başvurusu yap.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_097:süre:üzerinden-3-yıl-",
+      "type": "süre",
+      "text": "üzerinden 3 yıl",
+      "sentence": "Başvurunun ardından vergi dairesi memuru evine kısa bir yoklamaya gelip işyeri ve işçi olmadığını teyit eder ve sistem üzerinden 3 yıl geçerli Esnaf Muaflığı Belgeni ücretsiz onaylar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_097:prosedür:başvurunun-ardından-vergi-dairesi-memuru-evine-kısa-bir-yoklamaya-gelip-işyeri-v",
+      "type": "prosedür",
+      "text": "Başvurunun ardından vergi dairesi memuru evine kısa bir yoklamaya gelip işyeri ve işçi olmadığını teyit eder ve sistem üzerinden 3 yıl geçerli Esnaf Muaflığı Belgeni ücretsiz onaylar.",
+      "sentence": "Başvurunun ardından vergi dairesi memuru evine kısa bir yoklamaya gelip işyeri ve işçi olmadığını teyit eder ve sistem üzerinden 3 yıl geçerli Esnaf Muaflığı Belgeni ücretsiz onaylar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_097:süre:altındaysan-3-yıl-",
+      "type": "süre",
+      "text": "altındaysan 3 yıl",
+      "sentence": "Evde kendi el emeğinle üretip internetten satarken Esnaf Vergi Muafiyeti ile şirketsiz yasal satış yapmayı öğrendin; işin büyüyüp kendi şahıs şirketini kurma aşamasına geçersen ve 29 yaşın altındaysan 3 yıl vergi istisnası ve 1 yıl ücretsiz Bağ-Kur hakkın var.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_097:süre:ve-1-yıl-",
+      "type": "süre",
+      "text": "ve 1 yıl",
+      "sentence": "Evde kendi el emeğinle üretip internetten satarken Esnaf Vergi Muafiyeti ile şirketsiz yasal satış yapmayı öğrendin; işin büyüyüp kendi şahıs şirketini kurma aşamasına geçersen ve 29 yaşın altındaysan 3 yıl vergi istisnası ve 1 yıl ücretsiz Bağ-Kur hakkın var.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_097:prosedür:evde-kendi-el-emeğinle-üretip-internetten-satarken-esnaf-vergi-muafiyeti-ile-şir",
+      "type": "prosedür",
+      "text": "Evde kendi el emeğinle üretip internetten satarken Esnaf Vergi Muafiyeti ile şirketsiz yasal satış yapmayı öğrendin; işin büyüyüp kendi şahıs şirketini kurma aşamasına geçersen ve 29 yaşın altındaysan 3 yıl vergi istisnası ve 1 yıl ücretsiz Bağ-Kur hakkın var.",
+      "sentence": "Evde kendi el emeğinle üretip internetten satarken Esnaf Vergi Muafiyeti ile şirketsiz yasal satış yapmayı öğrendin; işin büyüyüp kendi şahıs şirketini kurma aşamasına geçersen ve 29 yaşın altındaysan 3 yıl vergi istisnası ve 1 yıl ücretsiz Bağ-Kur hakkın var.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "status": {
+    "id": "VID_055",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 12,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_055:prosedür:çoğu-kişi-ücretli-rapor-sitelerine-para-ödüyor-oysa-ilk-adımda-göstereceğim-e-de",
+      "VID_055:prosedür:birinci-adım-e-devlet-ten-ücretsiz-risk-merkezi-raporu-talep-etmek-",
+      "VID_055:hizmet-adı:risk-merkezi-raporu-başvurusu",
+      "VID_055:kurum-hizmet:türkiye-bankalar-birliği-hizmetini-aç-",
+      "VID_055:prosedür:yeni-başvuru-butonuna-bas-kredi-limit-ve-borç-bilgileri-raporu-seçeneğini-işaret",
+      "VID_055:prosedür:sen-en-son-ne-zaman-e-devlet-ten-ücretsiz-risk-merkezi-raporu-çektin-",
+      "VID_055:prosedür:ücretsiz-rapor-ve-itiraz-sırasını-unutmamak-için-ekrandaki-risk-merkezi-kartının",
+      "VID_055:süre:banka-15-iş-günü-içinde",
+      "VID_055:süre:15-iş-günü-içinde",
+      "VID_055:prosedür:e-devlet-risk-merkezi-ücretsiz-raporuyla-kredi-notunu-düşüren-hatalı-banka-kayıt"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_055:mutlak-vaat:çoğu-kişi-ücretli-rapor-sitelerine-para-ödüyor-oysa-ilk-adımda-göstereceğim-e-de",
+      "type": "mutlak-vaat",
+      "text": "Çoğu kişi ücretli rapor sitelerine para ödüyor; oysa ilk adımda göstereceğim e-Devlet ekranından yılda 24 kez tamamen ücretsiz rapor alabilirsin.",
+      "sentence": "Çoğu kişi ücretli rapor sitelerine para ödüyor; oysa ilk adımda göstereceğim e-Devlet ekranından yılda 24 kez tamamen ücretsiz rapor alabilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:prosedür:çoğu-kişi-ücretli-rapor-sitelerine-para-ödüyor-oysa-ilk-adımda-göstereceğim-e-de",
+      "type": "prosedür",
+      "text": "Çoğu kişi ücretli rapor sitelerine para ödüyor; oysa ilk adımda göstereceğim e-Devlet ekranından yılda 24 kez tamamen ücretsiz rapor alabilirsin.",
+      "sentence": "Çoğu kişi ücretli rapor sitelerine para ödüyor; oysa ilk adımda göstereceğim e-Devlet ekranından yılda 24 kez tamamen ücretsiz rapor alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:prosedür:birinci-adım-e-devlet-ten-ücretsiz-risk-merkezi-raporu-talep-etmek-",
+      "type": "prosedür",
+      "text": "Birinci adım, e-Devlet’ten ücretsiz Risk Merkezi raporu talep etmek.",
+      "sentence": "Birinci adım, e-Devlet’ten ücretsiz Risk Merkezi raporu talep etmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:hizmet-adı:risk-merkezi-raporu-başvurusu",
+      "type": "hizmet-adı",
+      "text": "Risk Merkezi Raporu Başvurusu",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Risk Merkezi Raporu Başvurusu yaz ve Türkiye Bankalar Birliği hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:kurum-hizmet:türkiye-bankalar-birliği-hizmetini-aç-",
+      "type": "kurum-hizmet",
+      "text": "Türkiye Bankalar Birliği hizmetini aç.",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Risk Merkezi Raporu Başvurusu yaz ve Türkiye Bankalar Birliği hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:mutlak-vaat:yeni-başvuru-butonuna-bas-kredi-limit-ve-borç-bilgileri-raporu-seçeneğini-işaret",
+      "type": "mutlak-vaat",
+      "text": "Yeni Başvuru butonuna bas, Kredi Limit ve Borç Bilgileri Raporu seçeneğini işaretle ve onayla; yılda tam 24 kez tamamen ücretsiz rapor alma hakkın vardır.",
+      "sentence": "Yeni Başvuru butonuna bas, Kredi Limit ve Borç Bilgileri Raporu seçeneğini işaretle ve onayla; yılda tam 24 kez tamamen ücretsiz rapor alma hakkın vardır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:prosedür:yeni-başvuru-butonuna-bas-kredi-limit-ve-borç-bilgileri-raporu-seçeneğini-işaret",
+      "type": "prosedür",
+      "text": "Yeni Başvuru butonuna bas, Kredi Limit ve Borç Bilgileri Raporu seçeneğini işaretle ve onayla; yılda tam 24 kez tamamen ücretsiz rapor alma hakkın vardır.",
+      "sentence": "Yeni Başvuru butonuna bas, Kredi Limit ve Borç Bilgileri Raporu seçeneğini işaretle ve onayla; yılda tam 24 kez tamamen ücretsiz rapor alma hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:prosedür:sen-en-son-ne-zaman-e-devlet-ten-ücretsiz-risk-merkezi-raporu-çektin-",
+      "type": "prosedür",
+      "text": "Sen en son ne zaman e-Devlet’ten ücretsiz Risk Merkezi raporu çektin?",
+      "sentence": "Sen en son ne zaman e-Devlet’ten ücretsiz Risk Merkezi raporu çektin?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:prosedür:ücretsiz-rapor-ve-itiraz-sırasını-unutmamak-için-ekrandaki-risk-merkezi-kartının",
+      "type": "prosedür",
+      "text": "Ücretsiz rapor ve itiraz sırasını unutmamak için ekrandaki Risk Merkezi kartının ekran görüntüsünü alabilirsin.",
+      "sentence": "Ücretsiz rapor ve itiraz sırasını unutmamak için ekrandaki Risk Merkezi kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:süre:banka-15-iş-günü-içinde",
+      "type": "süre",
+      "text": "Banka 15 iş günü içinde",
+      "sentence": "Banka 15 iş günü içinde hatalı kaydı güncellemezse hangi üst denetim kurumuna başvuracaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:süre:15-iş-günü-içinde",
+      "type": "süre",
+      "text": "15 iş günü içinde",
+      "sentence": "15 iş günü içinde kayıt düzeltilmezse e-Devlet’ten BDDK e-Şikayet ekranına başvur; hatalı kayıt silindiği ay kredi notun hızla normale döner.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_055:prosedür:e-devlet-risk-merkezi-ücretsiz-raporuyla-kredi-notunu-düşüren-hatalı-banka-kayıt",
+      "type": "prosedür",
+      "text": "e-Devlet Risk Merkezi ücretsiz raporuyla kredi notunu düşüren hatalı banka kayıtlarını nasıl temizleyeceğini öğrendin; kredi puanını bir gecede çökertebilecek gizli vergi ve icra dosyalarını da aynı e-Devlet ekranından düzenli taraman şart.",
+      "sentence": "e-Devlet Risk Merkezi ücretsiz raporuyla kredi notunu düşüren hatalı banka kayıtlarını nasıl temizleyeceğini öğrendin; kredi puanını bir gecede çökertebilecek gizli vergi ve icra dosyalarını da aynı e-Devlet ekranından düzenli taraman şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

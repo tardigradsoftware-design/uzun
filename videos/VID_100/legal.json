@@ -1,0 +1,48 @@
+{
+  "status": {
+    "id": "VID_100",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 3,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_100:kanun:sağlık-uygulama-tebliği-kapsamında-bu-ödemeyi-eksiksiz-almanın-beş-net-adımını-a",
+      "VID_100:hizmet-adı:şahıs-ödemeleri-banka-hesabı-tanımlama",
+      "VID_100:süre:15-ila-30-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_100:kanun:sağlık-uygulama-tebliği-kapsamında-bu-ödemeyi-eksiksiz-almanın-beş-net-adımını-a",
+      "type": "kanun",
+      "text": "Sağlık Uygulama Tebliği kapsamında bu ödemeyi eksiksiz almanın beş net adımını anlatıyorum",
+      "sentence": "Sağlık Uygulama Tebliği kapsamında bu ödemeyi eksiksiz almanın beş net adımını anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_100:hizmet-adı:şahıs-ödemeleri-banka-hesabı-tanımlama",
+      "type": "hizmet-adı",
+      "text": "Şahıs Ödemeleri Banka Hesabı Tanımlama",
+      "sentence": "Paranın PTT şubesinde beklememesi için e-Devlet arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas ve kendi adına kayıtlı TL IBAN’ını kaydet.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_100:süre:15-ila-30-gün-içinde",
+      "type": "süre",
+      "text": "15 ila 30 gün içinde",
+      "sentence": "Süreç takvimi nettir: Kaşeli sevk belgen ve biletlerinle SGK ilçe müdürlüğüne teslim ettiğin başvuru genellikle 15 ila 30 gün içinde onaylanır ve tutar tanımladığın IBAN hesabına yatar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

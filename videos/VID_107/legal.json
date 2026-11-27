@@ -1,0 +1,37 @@
+{
+  "status": {
+    "id": "VID_107",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 2,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_107:süre:bir-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_107:mutlak-vaat:servis-ücreti-veya-kuver-alınacaksa-oranının-ve-tutarının-menüde-ve-kapı-listesi",
+      "type": "mutlak-vaat",
+      "text": "Servis ücreti veya kuver alınacaksa oranının ve tutarının menüde ve kapı listesinde önceden net yazması şarttır; yazmıyorsa tek kuruş istenemez.",
+      "sentence": "Servis ücreti veya kuver alınacaksa oranının ve tutarının menüde ve kapı listesinde önceden net yazması şarttır; yazmıyorsa tek kuruş istenemez.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_107:süre:bir-ay",
+      "type": "süre",
+      "text": "bir ay",
+      "sentence": "Telefonundaki HFA Mobil uygulamasından veya e-Devlet Haksız Fiyat Artışı Şikayet Bildirimi ekranından işletme adı, adresi, menü fotoğrafı ve adisyonu yükleyip gönder; ticaret müdürlüğü her bir aykırılık için ayrı idari ceza keser.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

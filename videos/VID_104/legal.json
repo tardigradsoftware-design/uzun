@@ -1,0 +1,147 @@
+{
+  "status": {
+    "id": "VID_104",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 13,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_104:kanun:1475-sayılı-iş-kanunu",
+      "VID_104:süre:tam-1-yıl-",
+      "VID_104:süre:1-yıl",
+      "VID_104:süre:ve-1-yıl-",
+      "VID_104:süre:az-1-yıl-",
+      "VID_104:süre:bir-gün-",
+      "VID_104:kanun:1475-sayılı-kanun",
+      "VID_104:süre:nedeniyle-1-yıl-içinde",
+      "VID_104:süre:1-yıl-",
+      "VID_104:prosedür:tazminat-ödenmezse-adliyedeki-arabuluculuk-bürosu-na-ücretsiz-başvur-ayrıca-yarg",
+      "VID_104:süre:itibaren-1-yıl-içinde",
+      "VID_104:süre:ibranamedeki-1-ay-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_104:kanun:1475-sayılı-iş-kanunu",
+      "type": "kanun",
+      "text": "1475 sayılı İş Kanunu",
+      "sentence": "Evlenen kadın çalışanların 1475 sayılı İş Kanunu madde 14 ile korunan çok güçlü bir kıdem tazminatı hakkı vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:süre:tam-1-yıl-",
+      "type": "süre",
+      "text": "tam 1 yıl",
+      "sentence": "Nikah tarihinden itibaren tam 1 yıl dolmadan ve mutlaka ikinci adımdaki doğru dilekçe formatıyla başvurmazsan hakkını kaybedebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:süre:1-yıl",
+      "type": "süre",
+      "text": "1 yıl",
+      "sentence": "Birinci adım, 1 yıllık kesin süreyi ve 1 yıl kıdem şartını kontrol etmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:süre:ve-1-yıl-",
+      "type": "süre",
+      "text": "ve 1 yıl",
+      "sentence": "Birinci adım, 1 yıllık kesin süreyi ve 1 yıl kıdem şartını kontrol etmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:mutlak-vaat:birinci-adım-1-yıllık-kesin-süreyi-ve-1-yıl-kıdem-şartını-kontrol-etmek-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, 1 yıllık kesin süreyi ve 1 yıl kıdem şartını kontrol etmek.",
+      "sentence": "Birinci adım, 1 yıllık kesin süreyi ve 1 yıl kıdem şartını kontrol etmek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:süre:az-1-yıl-",
+      "type": "süre",
+      "text": "az 1 yıl",
+      "sentence": "Aynı işyerinde en az 1 yıl çalışmış olman ve resmi nikah tarihinden itibaren tam 1 yıl dolmadan işten ayrılma bildirimini yapman gerekir; 1 yılı bir gün geçirirsen bu özel hak düşer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:süre:bir-gün-",
+      "type": "süre",
+      "text": "bir gün",
+      "sentence": "Aynı işyerinde en az 1 yıl çalışmış olman ve resmi nikah tarihinden itibaren tam 1 yıl dolmadan işten ayrılma bildirimini yapman gerekir; 1 yılı bir gün geçirirsen bu özel hak düşer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:kanun:1475-sayılı-kanun",
+      "type": "kanun",
+      "text": "1475 sayılı kanun",
+      "sentence": "Bunun yerine nikah tarihini belirten, ekine evlilik cüzdanı fotokopisi eklenmiş ve 1475 sayılı kanun madde 14 gereği evlilik nedeniyle iş sözleşmeni feshedip kıdem tazminatı ile kullanılmayan yıllık izin ücretlerini talep ettiğini yazan iki nüsha dilekçe ver.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:süre:nedeniyle-1-yıl-içinde",
+      "type": "süre",
+      "text": "nedeniyle 1 yıl içinde",
+      "sentence": "Evlilik nedeniyle 1 yıl içinde işten ayrılıp kıdem tazminatı alan veya bu süreçte işverenden baskı gören oldu mu?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:süre:1-yıl-",
+      "type": "süre",
+      "text": "1 yıl",
+      "sentence": "1 yıl kuralını ve dilekçe örneğini unutmamak için ekrandaki evlilik tazminatı kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:prosedür:tazminat-ödenmezse-adliyedeki-arabuluculuk-bürosu-na-ücretsiz-başvur-ayrıca-yarg",
+      "type": "prosedür",
+      "text": "Tazminat ödenmezse adliyedeki Arabuluculuk Bürosu’na ücretsiz başvur; ayrıca Yargıtay kararlarına göre evlilik tazminatını aldıktan sonra hayat şartları gereği başka bir işyerinde yeniden çalışmaya başlaman hakkın kötüye kullanımı sayılmaz ve tazminatı geri ödemezsin.",
+      "sentence": "Tazminat ödenmezse adliyedeki Arabuluculuk Bürosu’na ücretsiz başvur; ayrıca Yargıtay kararlarına göre evlilik tazminatını aldıktan sonra hayat şartları gereği başka bir işyerinde yeniden çalışmaya başlaman hakkın kötüye kullanımı sayılmaz ve tazminatı geri ödemezsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:süre:itibaren-1-yıl-içinde",
+      "type": "süre",
+      "text": "itibaren 1 yıl içinde",
+      "sentence": "Süreç takvimi nettir: Nikah tarihinden itibaren 1 yıl içinde yazılı bildirim yapıldığında kıdem tazminatı hemen doğar; işveren ödemezse arabuluculuk 3 ila 4 haftada masaya gelir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_104:süre:ibranamedeki-1-ay-",
+      "type": "süre",
+      "text": "ibranamedeki 1 ay",
+      "sentence": "Ekrandaki videoda ibranamedeki 1 ay kuralını ve savunma cümlesini anlattım, hemen izle.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

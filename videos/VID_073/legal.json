@@ -1,0 +1,28 @@
+{
+  "status": {
+    "id": "VID_073",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 1,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_073:hizmet-adı:ortak-yetkili-kısıtlama"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_073:hizmet-adı:ortak-yetkili-kısıtlama",
+      "type": "hizmet-adı",
+      "text": "Ortak Yetkili Kısıtlama",
+      "sentence": "e-Devlet arama çubuğuna Ortak Yetkili Kısıtlama yaz, Yeni Başvuru’dan hem Ortak hem Yetkili kutularını işaretleyip onayla ki kayıp kimliğinle adına şirket açılamasın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

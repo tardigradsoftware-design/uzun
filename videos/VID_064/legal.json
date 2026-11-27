@@ -1,0 +1,58 @@
+{
+  "status": {
+    "id": "VID_064",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_064:hizmet-adı:sosyal-yardım-başvuru-hizmeti",
+      "VID_064:kurum-hizmet:aile-ve-sosyal-hizmetler-bakanlığı-ekranını-aç-",
+      "VID_064:hizmet-adı:sosyal-yardım-bilgileri-sorgulama",
+      "VID_064:süre:15-ila-30-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_064:hizmet-adı:sosyal-yardım-başvuru-hizmeti",
+      "type": "hizmet-adı",
+      "text": "Sosyal Yardım Başvuru Hizmeti",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Sosyal Yardım Başvuru Hizmeti yaz ve Aile ve Sosyal Hizmetler Bakanlığı ekranını aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_064:kurum-hizmet:aile-ve-sosyal-hizmetler-bakanlığı-ekranını-aç-",
+      "type": "kurum-hizmet",
+      "text": "Aile ve Sosyal Hizmetler Bakanlığı ekranını aç.",
+      "sentence": "e-Devlet’e giriş yap, arama çubuğuna Sosyal Yardım Başvuru Hizmeti yaz ve Aile ve Sosyal Hizmetler Bakanlığı ekranını aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_064:hizmet-adı:sosyal-yardım-bilgileri-sorgulama",
+      "type": "hizmet-adı",
+      "text": "Sosyal Yardım Bilgileri Sorgulama",
+      "sentence": "Arama çubuğuna Sosyal Yardım Bilgileri Sorgulama yaz; Vakıf Mütevelli Heyeti incelemesi bitip durum Devam Ediyor veya Ödeme Hazır göründüğünde desteğin tanımlanmış olur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_064:süre:15-ila-30-gün-içinde",
+      "type": "süre",
+      "text": "15 ila 30 gün içinde",
+      "sentence": "Süreç takvimi düzenlidir: Sosyal Yardım başvurusu genellikle 15 ila 30 gün içinde sonuçlanır ve onaylandığı günden itibaren desteğin her ay PTT faturandan otomatik düşer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

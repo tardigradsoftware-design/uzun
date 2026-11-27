@@ -1,0 +1,127 @@
+{
+  "status": {
+    "id": "VID_016",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 11,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_016:prosedür:çünkü-tebligat-eski-adresinde-muhtara-bırakıldığı-gün-sen-görmesen-bile-itiraz-s",
+      "VID_016:hizmet-adı:dava-dosyası-sorgulama",
+      "VID_016:kurum-hizmet:adalet-bakanlığı-hizmetini-aç-",
+      "VID_016:hizmet-adı:icra-dosyası-sorgulama",
+      "VID_016:süre:ki-7-gün",
+      "VID_016:süre:bile-7-gün",
+      "VID_016:hizmet-adı:vergi-borcu-sorgulama",
+      "VID_016:kurum-hizmet:ıp-gelir-idaresi-başkanlığı-ekranını-aç-",
+      "VID_016:prosedür:peki-her-ay-tek-tek-ekran-gezmek-yerine-adına-bir-evrak-açıldığı-saniye-telefonu",
+      "VID_016:prosedür:e-devlet-te-ptt-ulusal-elektronik-tebligat-sistemi-ne-ücretsiz-kayıt-olup-sms-bi"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_016:mutlak-vaat:haberin-olmadan-hakkında-açılmış-bir-dava-kesinleşmiş-bir-icra-dosyası-veya-geci",
+      "type": "mutlak-vaat",
+      "text": "Haberin olmadan hakkında açılmış bir dava, kesinleşmiş bir icra dosyası veya gecikmeye düşmüş bir vergi cezasını ancak maaş hesabına bloke gelince öğrenmek istemiyorsan, e-Devlet’te ayda bir yapman gereken beş kontrolü eksiksiz anlatıyorum.",
+      "sentence": "Haberin olmadan hakkında açılmış bir dava, kesinleşmiş bir icra dosyası veya gecikmeye düşmüş bir vergi cezasını ancak maaş hesabına bloke gelince öğrenmek istemiyorsan, e-Devlet’te ayda bir yapman gereken beş kontrolü eksiksiz anlatıyorum.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:prosedür:çünkü-tebligat-eski-adresinde-muhtara-bırakıldığı-gün-sen-görmesen-bile-itiraz-s",
+      "type": "prosedür",
+      "text": "Çünkü tebligat eski adresinde muhtara bırakıldığı gün sen görmesen bile itiraz süren başlar; beşinci adımda bunu kökten bitiren ücretsiz SMS sistemini göstereceğim.",
+      "sentence": "Çünkü tebligat eski adresinde muhtara bırakıldığı gün sen görmesen bile itiraz süren başlar; beşinci adımda bunu kökten bitiren ücretsiz SMS sistemini göstereceğim.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:hizmet-adı:dava-dosyası-sorgulama",
+      "type": "hizmet-adı",
+      "text": "Dava Dosyası Sorgulama",
+      "sentence": "e-Devlet’e gir, arama çubuğuna Dava Dosyası Sorgulama yaz ve Adalet Bakanlığı hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:kurum-hizmet:adalet-bakanlığı-hizmetini-aç-",
+      "type": "kurum-hizmet",
+      "text": "Adalet Bakanlığı hizmetini aç.",
+      "sentence": "e-Devlet’e gir, arama çubuğuna Dava Dosyası Sorgulama yaz ve Adalet Bakanlığı hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:hizmet-adı:icra-dosyası-sorgulama",
+      "type": "hizmet-adı",
+      "text": "İcra Dosyası Sorgulama",
+      "sentence": "Arama çubuğuna İcra Dosyası Sorgulama yaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:süre:ki-7-gün",
+      "type": "süre",
+      "text": "ki 7 gün",
+      "sentence": "Adına yeni açılmış bir icra takibi görürsen tebligatın eline ulaşmasını beklemeden dosya içeriğine bak ki 7 günlük itiraz süresini kaçırma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:süre:bile-7-gün",
+      "type": "süre",
+      "text": "bile 7 gün",
+      "sentence": "Birçok kişi bana hiçbir icra veya dava kağıdı gelmedi, demek ki tertemizim diye düşünüyor; oysa eski adresinde muhtara bırakılan tek bir zarf sen görmesen bile 7 günlük itiraz süreni yakar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:hizmet-adı:vergi-borcu-sorgulama",
+      "type": "hizmet-adı",
+      "text": "Vergi Borcu Sorgulama",
+      "sentence": "Arama çubuğuna Vergi Borcu Sorgulama yazıp Gelir İdaresi Başkanlığı ekranını aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:kurum-hizmet:ıp-gelir-idaresi-başkanlığı-ekranını-aç-",
+      "type": "kurum-hizmet",
+      "text": "ıp Gelir İdaresi Başkanlığı ekranını aç.",
+      "sentence": "Arama çubuğuna Vergi Borcu Sorgulama yazıp Gelir İdaresi Başkanlığı ekranını aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:prosedür:peki-her-ay-tek-tek-ekran-gezmek-yerine-adına-bir-evrak-açıldığı-saniye-telefonu",
+      "type": "prosedür",
+      "text": "Peki her ay tek tek ekran gezmek yerine adına bir evrak açıldığı saniye telefonuna ücretsiz SMS gelmesini nasıl sağlarsın?",
+      "sentence": "Peki her ay tek tek ekran gezmek yerine adına bir evrak açıldığı saniye telefonuna ücretsiz SMS gelmesini nasıl sağlarsın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_016:prosedür:e-devlet-te-ptt-ulusal-elektronik-tebligat-sistemi-ne-ücretsiz-kayıt-olup-sms-bi",
+      "type": "prosedür",
+      "text": "e-Devlet’te PTT Ulusal Elektronik Tebligat Sistemi’ne ücretsiz kayıt olup SMS bildirimini aç ki bundan sonra adına açılan her resmi tebligat anında cebine mesaj olarak düşsün.",
+      "sentence": "e-Devlet’te PTT Ulusal Elektronik Tebligat Sistemi’ne ücretsiz kayıt olup SMS bildirimini aç ki bundan sonra adına açılan her resmi tebligat anında cebine mesaj olarak düşsün.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "VID_041",
+  "title": "Yıllık İzin Hakları ve Kullanılmayan İzin Parası Nasıl Hesaplanır? (İş Kanunu Rehberi)",
+  "anaKonu": "Yıllık İzin Hakları ve Kullanılmayan İzin Parası Nasıl Hesaplanır? (İş Kanunu Rehberi)",
+  "kategori": "İş Hukuku",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Patronun veya insan kaynakları 'bu yıl yıllık iznini kullanmadın, yılbaşında sıfırlanır ve yanar' diyorsa bu İş Kanunu’na tamamen aykırı bir yalandır.",
+  "kurumlar": [],
+  "internetSiteleri": [],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "kıdemine göre yasal izin gününü bilmek",
+      "cumleler": [
+        "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+        "18 yaşından küçük ve 50 yaşından büyük çalışanlarda kıdem ne olursa olsun alt sınır 20 iş günüdür."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "hafta tatili ve bayram tuzağına düşmemek",
+      "cumleler": [
+        "Yıllık izin süresine denk gelen ulusal bayram, dini bayram ve hafta tatili günleri yıllık izin süresinden kesinlikle düşülemez; izin süren o günler kadar otomatik uzar.",
+        "İşverenin sana geçen yıldan kalan yıllık izinlerini kullanmadın, yeni yıla girince yandı derse vereceğin net cevap şu: İş Kanunu’na göre kullanılmayan yıllık izinler asla yanmaz, bir sonraki yıla devreder ve işten çıkarken son maaş üzerinden nakit ödenir.",
+        "Şimdi izin bölünme kurallarına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "izin bölünme kuralını bilmek",
+      "cumleler": [
+        "İşveren iznini tek tek birer gün halinde kullanmaya zorlayamaz; karşılıklı anlaşmayla bölünse bile bir parçasının mutlaka kesintisiz en az 10 gün olması kanunen zorunludur.",
+        "Aşağıya yaz, bu yanlış algıyı hep birlikte kıralım."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "izinlerin asla yanmaz ve devreder",
+      "cumleler": [
+        "Kullanmadığın yıllık izin günleri yıl sonunda kesinlikle silinmez, sonraki yıllara eklenerek birikir.",
+        "Çalışırken izin hakkından feragat edip yerine para alamazsın ama biriken günlerin de kaybolmaz.",
+        "Kıdeme göre izin günlerini unutmamak için ekrandaki yıllık izin özet kartının ekran görüntüsünü alabilirsin.",
+        "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "işten çıkarken son maaştan nakit ödeme",
+      "cumleler": [
+        "İşten nasıl ayrılırsan ayrıl, hatta kendi isteğinle istifa etsen bile içeride birikmiş tüm yıllık izin günlerin, işten ayrıldığın günkü en son çıplak brüt ücretin üzerinden hesaplanıp nakit ödenmek zorundadır.",
+        "Ödenmezse çıkış tarihinden itibaren 5 yıl içinde arabuluculuk ve iş mahkemesiyle faiziyle alabilirsin.",
+        "Süreç takvimi açıktır: Biriken izin günlerin işten ayrılış gününde son brüt ücretin üzerinden hesaplanıp ödenir; ödenmezse 5 yıl içinde arabuluculukla faiziyle tahsil edilir.",
+        "Kullanılmayan yıllık izinlerinin asla yanmadığını ve çıkışta son maaşından nakit ödendiğini öğrendin; işyerinde en çok biriken ikinci büyük alacak ise ödenmeyen fazla mesailerdir.",
+        "Ekrandaki videoda 5 yıllık fazla mesai alacağını nasıl ispatlayıp alacağını gösteriyorum, oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [],
+  "onemliSureler": [
+    "dahil 1 yıl",
+    "doldurduğunda 14 iş günü",
+    "5 yıl",
+    "dan 15 yıl",
+    "kadar 20 iş günü",
+    "15 yıl",
+    "kıdemde 26 iş günü",
+    "sınır 20 iş günü",
+    "sonraki yıl",
+    "birer gün",
+    "az 10 gün",
+    "biriken gün",
+    "itibaren 5 yıl içinde",
+    "ödenmezse 5 yıl içinde",
+    "videoda 5 yıl"
+  ],
+  "hesaplamalar": [
+    "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+    "Ödenmezse çıkış tarihinden itibaren 5 yıl içinde arabuluculuk ve iş mahkemesiyle faiziyle alabilirsin.",
+    "Süreç takvimi açıktır: Biriken izin günlerin işten ayrılış gününde son brüt ücretin üzerinden hesaplanıp ödenir; ödenmezse 5 yıl içinde arabuluculukla faiziyle tahsil edilir."
+  ],
+  "kritikUyarilar": [
+    "İşverenin sana geçen yıldan kalan yıllık izinlerini kullanmadın, yeni yıla girince yandı derse vereceğin net cevap şu: İş Kanunu’na göre kullanılmayan yıllık izinler asla yanmaz, bir sonraki yıla devreder ve işten çıkarken son maaş üzerinden nakit ödenir.",
+    "Dördüncü adım, izinlerin asla yanmaz ve devreder.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Kullanılmayan yıllık izinlerinin asla yanmadığını ve çıkışta son maaşından nakit ödendiğini öğrendin; işyerinde en çok biriken ikinci büyük alacak ise ödenmeyen fazla mesailerdir."
+  ],
+  "dogruUygulamalar": [
+    "Aşağıya yaz, bu yanlış algıyı hep birlikte kıralım.",
+    "İşten nasıl ayrılırsan ayrıl, hatta kendi isteğinle istifa etsen bile içeride birikmiş tüm yıllık izin günlerin, işten ayrıldığın günkü en son çıplak brüt ücretin üzerinden hesaplanıp nakit ödenmek zorundadır."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+    "İşverenin sana geçen yıldan kalan yıllık izinlerini kullanmadın, yeni yıla girince yandı derse vereceğin net cevap şu: İş Kanunu’na göre kullanılmayan yıllık izinler asla yanmaz, bir sonraki yıla devreder ve işten çıkarken son maaş üzerinden nakit ödenir.",
+    "Kıdeme göre izin günlerini unutmamak için ekrandaki yıllık izin özet kartının ekran görüntüsünü alabilirsin.",
+    "Ödenmezse çıkış tarihinden itibaren 5 yıl içinde arabuluculuk ve iş mahkemesiyle faiziyle alabilirsin.",
+    "Süreç takvimi açıktır: Biriken izin günlerin işten ayrılış gününde son brüt ücretin üzerinden hesaplanıp ödenir; ödenmezse 5 yıl içinde arabuluculukla faiziyle tahsil edilir."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: kıdemine göre yasal izin gününü bilmek",
+    "Adım 2: hafta tatili ve bayram tuzağına düşmemek",
+    "Adım 3: izin bölünme kuralını bilmek",
+    "Adım 4: izinlerin asla yanmaz ve devreder",
+    "Adım 5: işten çıkarken son maaştan nakit ödeme"
+  ],
+  "mutlakIfadeler": [
+    "Yıllık izin süresine denk gelen ulusal bayram, dini bayram ve hafta tatili günleri yıllık izin süresinden kesinlikle düşülemez; izin süren o günler kadar otomatik uzar.",
+    "İşveren iznini tek tek birer gün halinde kullanmaya zorlayamaz; karşılıklı anlaşmayla bölünse bile bir parçasının mutlaka kesintisiz en az 10 gün olması kanunen zorunludur.",
+    "Kullanmadığın yıllık izin günleri yıl sonunda kesinlikle silinmez, sonraki yıllara eklenerek birikir."
+  ],
+  "cagriCumleleri": [
+    "Yıllık izin haklarını eksiksiz kullanmanın ve kullanılmayan günlerin parasını nakit almanın beş net adımını anlatıyorum.",
+    "Aşağıya yaz, bu yanlış algıyı hep birlikte kıralım.",
+    "Kıdeme göre izin günlerini unutmamak için ekrandaki yıllık izin özet kartının ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Ekrandaki videoda 5 yıllık fazla mesai alacağını nasıl ispatlayıp alacağını gösteriyorum, oradan devam et."
+  ],
+  "cumleler": [
+    "Patronun veya insan kaynakları 'bu yıl yıllık iznini kullanmadın, yılbaşında sıfırlanır ve yanar' diyorsa bu İş Kanunu’na tamamen aykırı bir yalandır.",
+    "Yıllık izin haklarını eksiksiz kullanmanın ve kullanılmayan günlerin parasını nakit almanın beş net adımını anlatıyorum.",
+    "Üstelik izin hesabında Pazar günlerini ve bayramları düşerek gün çalan işverenlere karşı ikinci ve üçüncü adımdaki kuralları mutlaka bilmelisin.",
+    "Birinci adım, kıdemine göre yasal izin gününü bilmek.",
+    "Aynı işyerinde deneme süresi dahil 1 yılı doldurduğunda 14 iş günü, 5 yıldan 15 yıla kadar 20 iş günü, 15 yıl ve daha fazla kıdemde 26 iş günü ücretli yıllık izin kazanırsın.",
+    "18 yaşından küçük ve 50 yaşından büyük çalışanlarda kıdem ne olursa olsun alt sınır 20 iş günüdür.",
+    "İkinci adım, hafta tatili ve bayram tuzağına düşmemek.",
+    "Yıllık izin süresine denk gelen ulusal bayram, dini bayram ve hafta tatili günleri yıllık izin süresinden kesinlikle düşülemez; izin süren o günler kadar otomatik uzar.",
+    "İşverenin sana geçen yıldan kalan yıllık izinlerini kullanmadın, yeni yıla girince yandı derse vereceğin net cevap şu: İş Kanunu’na göre kullanılmayan yıllık izinler asla yanmaz, bir sonraki yıla devreder ve işten çıkarken son maaş üzerinden nakit ödenir.",
+    "Şimdi izin bölünme kurallarına geçiyoruz.",
+    "Üçüncü adım, izin bölünme kuralını bilmek.",
+    "İşveren iznini tek tek birer gün halinde kullanmaya zorlayamaz; karşılıklı anlaşmayla bölünse bile bir parçasının mutlaka kesintisiz en az 10 gün olması kanunen zorunludur.",
+    "Senin işyerinde de yıl sonunda kullanılmayan izinler silinir denilerek çalışanlara baskı yapılıyor mu?",
+    "Aşağıya yaz, bu yanlış algıyı hep birlikte kıralım.",
+    "Dördüncü adım, izinlerin asla yanmaz ve devreder.",
+    "Kullanmadığın yıllık izin günleri yıl sonunda kesinlikle silinmez, sonraki yıllara eklenerek birikir.",
+    "Çalışırken izin hakkından feragat edip yerine para alamazsın ama biriken günlerin de kaybolmaz.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Kıdeme göre izin günlerini unutmamak için ekrandaki yıllık izin özet kartının ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Peki işveren çıkışta birikmiş izin paranı yatırmazsa kaç yıl içinde nasıl tahsil edeceksin?",
+    "Beşinci adım, işten çıkarken son maaştan nakit ödeme.",
+    "İşten nasıl ayrılırsan ayrıl, hatta kendi isteğinle istifa etsen bile içeride birikmiş tüm yıllık izin günlerin, işten ayrıldığın günkü en son çıplak brüt ücretin üzerinden hesaplanıp nakit ödenmek zorundadır.",
+    "Ödenmezse çıkış tarihinden itibaren 5 yıl içinde arabuluculuk ve iş mahkemesiyle faiziyle alabilirsin.",
+    "Süreç takvimi açıktır: Biriken izin günlerin işten ayrılış gününde son brüt ücretin üzerinden hesaplanıp ödenir; ödenmezse 5 yıl içinde arabuluculukla faiziyle tahsil edilir.",
+    "Kullanılmayan yıllık izinlerinin asla yanmadığını ve çıkışta son maaşından nakit ödendiğini öğrendin; işyerinde en çok biriken ikinci büyük alacak ise ödenmeyen fazla mesailerdir.",
+    "Ekrandaki videoda 5 yıllık fazla mesai alacağını nasıl ispatlayıp alacağını gösteriyorum, oradan devam et."
+  ]
+}

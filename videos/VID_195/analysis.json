@@ -1,0 +1,150 @@
+{
+  "id": "VID_195",
+  "title": "Uzun Süreli Elektrik Kesintisi Tazminatı Nasıl Sorgulanır ve Alınır? (EPDK 10-12 Saat Kuralı)",
+  "anaKonu": "Uzun Süreli Elektrik Kesintisi Tazminatı Nasıl Sorgulanır ve Alınır? (EPDK 10-12 Saat Kuralı)",
+  "kategori": "Telekom ve Abonelik",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Elektrik dağıtım şirketleri yalnızca voltaj yükselmesinden yanan cihazlardan değil, uzun süren veya yıl içinde belirli sayıyı aşan elektrik kesintilerinden de maddi tazminat ödemekle yükümlüdür.",
+  "kurumlar": [
+    "e-Devlet"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "tazminat doğuran kesin saat sınırlarını bil",
+      "cumleler": [
+        "Kentsel bölgelerde yani il ve ilçe merkezlerinde tek seferde 10 saati, kırsal ve banliyö bölgelerinde ise 12 saati aşan elektrik kesintilerinde her aboneye otomatik olarak kesinti tazminatı hakkı doğar.",
+        "Ayrıca kesinti kısa sürse bile yıl boyunca toplam kesinti süresi veya sayısı EPDK tavanını aşarsa yıllık tazminat hakkı oluşur."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "her kesintide mutlaka 186’dan kayıt açtır",
+      "cumleler": [
+        "Dağıtım şirketi bölgesel kesintiyi sisteme eksik girerse hakkın kaybolabilir; elektrik gittiği an 186 hattını arayıp tesisat numaranla arıza kaydı açtırarak başlangıç saatini resmileştir.",
+        "Dağıtım şirketi sana sistemimizde sizin sokakta 10 saati aşan kesinti kaydı görünmüyor, tazminat hakkınız yok derse seni kurtaran tek kanıt her kesintide 186’dan aldığın saatli arıza kayıt numarandır.",
+        "Şimdi dağıtım şirketinin sitesinden adına biriken tazminatı sorgulama adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "dağıtım şirketinin sitesinden tazminat sorgulaması yap",
+      "cumleler": [
+        "Bölgendeki elektrik dağıtım şirketinin internet sitesindeki Kesinti Tazminatı Sorgulama ekranına T.C. kimlik numaran ve tesisat numaranla gir; adına biriken yıllık veya uzun süreli kesinti tazminatı tutarını anında gör.",
+        "Dağıtım şirketinin sitesinden tazminat sorgulaması yaptın mı, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "otomatik faturadan mahsup veya IBAN’a ödeme",
+      "cumleler": [
+        "Güncel EPDK kurallarıyla hak edilen tazminatlar başvuru şartı aranmadan sonraki faturalardan indirim olarak düşülür ya da şirketin online ekranından IBAN tanımlanarak hesaba aktarılır.",
+        "EPDK 10-12 saat kuralını ve 186 kaydını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+        "Uzun kesinti yaşadığın halde ekranda tazminat görünmüyorsa 186 kayıt numaralarınla hangi e-Devlet kurumuna başvuracaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "kesinti yaşandığı halde tazminat çıkmazsa EPDK şikayeti",
+      "cumleler": [
+        "186 kayıt numaraların ve kesinti saatlerinle e-Devlet üzerinden EPDK’ya şikayet kaydı açarak tazminatının faturandan düşülmesini sağla.",
+        "Süreç takvimi nettir: Hak edilen EPDK kesinti tazminatı sonraki faturalarından otomatik düşülür ya da IBAN’ına ödenir; görünmüyorsa 186 kayıtlarınla e-Devlet EPDK şikayetiyle kesin tahsil edilir.",
+        "10-12 saati aşan uzun süreli veya sık elektrik kesintilerinde EPDK otomatik tazminat sorgulamasını öğrendin; eğer elektrik kesilip geri geldiğinde oluşan ani voltaj dalgalanması kombin, buzdolabın ya da televizyonunu yaktıysa tüm tamir masrafını da dağıtım şirketinden alabilirsin.",
+        "Ekrandaki videoda cihaz hasarı tazminatını adım adım anlattım, oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Kesinti Tazminatı Sorgulama"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Fatura"
+  ],
+  "onemliSureler": [
+    "seferde 10 saat",
+    "ise 12 saat",
+    "sokakta 10 saat",
+    "biriken yıl",
+    "10-12 saat"
+  ],
+  "hesaplamalar": [],
+  "kritikUyarilar": [],
+  "dogruUygulamalar": [
+    "İkinci adım, her kesintide mutlaka 186’dan kayıt açtır.",
+    "Dağıtım şirketi bölgesel kesintiyi sisteme eksik girerse hakkın kaybolabilir; elektrik gittiği an 186 hattını arayıp tesisat numaranla arıza kaydı açtırarak başlangıç saatini resmileştir.",
+    "Bölgendeki elektrik dağıtım şirketinin internet sitesindeki Kesinti Tazminatı Sorgulama ekranına T.C. kimlik numaran ve tesisat numaranla gir; adına biriken yıllık veya uzun süreli kesinti tazminatı tutarını anında gör.",
+    "Dağıtım şirketinin sitesinden tazminat sorgulaması yaptın mı, aşağıya yaz.",
+    "186 kayıt numaraların ve kesinti saatlerinle e-Devlet üzerinden EPDK’ya şikayet kaydı açarak tazminatının faturandan düşülmesini sağla."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "EPDK 10-12 saat kuralını ve 186 kaydını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Süreç takvimi nettir: Hak edilen EPDK kesinti tazminatı sonraki faturalarından otomatik düşülür ya da IBAN’ına ödenir; görünmüyorsa 186 kayıtlarınla e-Devlet EPDK şikayetiyle kesin tahsil edilir.",
+    "10-12 saati aşan uzun süreli veya sık elektrik kesintilerinde EPDK otomatik tazminat sorgulamasını öğrendin; eğer elektrik kesilip geri geldiğinde oluşan ani voltaj dalgalanması kombin, buzdolabın ya da televizyonunu yaktıysa tüm tamir masrafını da dağıtım şirketinden alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: tazminat doğuran kesin saat sınırlarını bil",
+    "Adım 2: her kesintide mutlaka 186’dan kayıt açtır",
+    "Adım 3: dağıtım şirketinin sitesinden tazminat sorgulaması yap",
+    "Adım 4: otomatik faturadan mahsup veya IBAN’a ödeme",
+    "Adım 5: kesinti yaşandığı halde tazminat çıkmazsa EPDK şikayeti"
+  ],
+  "mutlakIfadeler": [
+    "Elektrik dağıtım şirketleri yalnızca voltaj yükselmesinden yanan cihazlardan değil, uzun süren veya yıl içinde belirli sayıyı aşan elektrik kesintilerinden de maddi tazminat ödemekle yükümlüdür.",
+    "Çoğu abone kesinti saatini 186’ya kaydettirmediği için şirket sisteminde kesinti eksik görünüyor ve hak edilen tazminat kayboluyor.",
+    "Birinci adım, tazminat doğuran kesin saat sınırlarını bil.",
+    "Kentsel bölgelerde yani il ve ilçe merkezlerinde tek seferde 10 saati, kırsal ve banliyö bölgelerinde ise 12 saati aşan elektrik kesintilerinde her aboneye otomatik olarak kesinti tazminatı hakkı doğar.",
+    "Ayrıca kesinti kısa sürse bile yıl boyunca toplam kesinti süresi veya sayısı EPDK tavanını aşarsa yıllık tazminat hakkı oluşur.",
+    "İkinci adım, her kesintide mutlaka 186’dan kayıt açtır.",
+    "Dağıtım şirketi bölgesel kesintiyi sisteme eksik girerse hakkın kaybolabilir; elektrik gittiği an 186 hattını arayıp tesisat numaranla arıza kaydı açtırarak başlangıç saatini resmileştir.",
+    "Dağıtım şirketi sana sistemimizde sizin sokakta 10 saati aşan kesinti kaydı görünmüyor, tazminat hakkınız yok derse seni kurtaran tek kanıt her kesintide 186’dan aldığın saatli arıza kayıt numarandır.",
+    "Bölgendeki elektrik dağıtım şirketinin internet sitesindeki Kesinti Tazminatı Sorgulama ekranına T.C. kimlik numaran ve tesisat numaranla gir; adına biriken yıllık veya uzun süreli kesinti tazminatı tutarını anında gör.",
+    "Senin oturduğun bölgede 10-12 saati aşan uzun elektrik kesintisi yaşandı mı?",
+    "Uzun kesinti yaşadığın halde ekranda tazminat görünmüyorsa 186 kayıt numaralarınla hangi e-Devlet kurumuna başvuracaksın?",
+    "Beşinci adım, kesinti yaşandığı halde tazminat çıkmazsa EPDK şikayeti.",
+    "186 kayıt numaraların ve kesinti saatlerinle e-Devlet üzerinden EPDK’ya şikayet kaydı açarak tazminatının faturandan düşülmesini sağla.",
+    "Süreç takvimi nettir: Hak edilen EPDK kesinti tazminatı sonraki faturalarından otomatik düşülür ya da IBAN’ına ödenir; görünmüyorsa 186 kayıtlarınla e-Devlet EPDK şikayetiyle kesin tahsil edilir.",
+    "10-12 saati aşan uzun süreli veya sık elektrik kesintilerinde EPDK otomatik tazminat sorgulamasını öğrendin; eğer elektrik kesilip geri geldiğinde oluşan ani voltaj dalgalanması kombin, buzdolabın ya da televizyonunu yaktıysa tüm tamir masrafını da dağıtım şirketinden alabilirsin."
+  ],
+  "cagriCumleleri": [
+    "EPDK Elektrik Piyasası Dağıtım Kalite Yönetmeliği kapsamındaki tazminat hakkını kontrol etmenin beş net adımını anlatıyorum.",
+    "Dağıtım şirketinin sitesinden tazminat sorgulaması yaptın mı, aşağıya yaz.",
+    "EPDK 10-12 saat kuralını ve 186 kaydını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda cihaz hasarı tazminatını adım adım anlattım, oradan devam et."
+  ],
+  "cumleler": [
+    "Elektrik dağıtım şirketleri yalnızca voltaj yükselmesinden yanan cihazlardan değil, uzun süren veya yıl içinde belirli sayıyı aşan elektrik kesintilerinden de maddi tazminat ödemekle yükümlüdür.",
+    "EPDK Elektrik Piyasası Dağıtım Kalite Yönetmeliği kapsamındaki tazminat hakkını kontrol etmenin beş net adımını anlatıyorum.",
+    "Çoğu abone kesinti saatini 186’ya kaydettirmediği için şirket sisteminde kesinti eksik görünüyor ve hak edilen tazminat kayboluyor.",
+    "Birinci adım, tazminat doğuran kesin saat sınırlarını bil.",
+    "Kentsel bölgelerde yani il ve ilçe merkezlerinde tek seferde 10 saati, kırsal ve banliyö bölgelerinde ise 12 saati aşan elektrik kesintilerinde her aboneye otomatik olarak kesinti tazminatı hakkı doğar.",
+    "Ayrıca kesinti kısa sürse bile yıl boyunca toplam kesinti süresi veya sayısı EPDK tavanını aşarsa yıllık tazminat hakkı oluşur.",
+    "İkinci adım, her kesintide mutlaka 186’dan kayıt açtır.",
+    "Dağıtım şirketi bölgesel kesintiyi sisteme eksik girerse hakkın kaybolabilir; elektrik gittiği an 186 hattını arayıp tesisat numaranla arıza kaydı açtırarak başlangıç saatini resmileştir.",
+    "Dağıtım şirketi sana sistemimizde sizin sokakta 10 saati aşan kesinti kaydı görünmüyor, tazminat hakkınız yok derse seni kurtaran tek kanıt her kesintide 186’dan aldığın saatli arıza kayıt numarandır.",
+    "Şimdi dağıtım şirketinin sitesinden adına biriken tazminatı sorgulama adımına geçiyoruz.",
+    "Üçüncü adım, dağıtım şirketinin sitesinden tazminat sorgulaması yap.",
+    "Bölgendeki elektrik dağıtım şirketinin internet sitesindeki Kesinti Tazminatı Sorgulama ekranına T.C. kimlik numaran ve tesisat numaranla gir; adına biriken yıllık veya uzun süreli kesinti tazminatı tutarını anında gör.",
+    "Senin oturduğun bölgede 10-12 saati aşan uzun elektrik kesintisi yaşandı mı?",
+    "Dağıtım şirketinin sitesinden tazminat sorgulaması yaptın mı, aşağıya yaz.",
+    "Dördüncü adım, otomatik faturadan mahsup veya IBAN’a ödeme.",
+    "Güncel EPDK kurallarıyla hak edilen tazminatlar başvuru şartı aranmadan sonraki faturalardan indirim olarak düşülür ya da şirketin online ekranından IBAN tanımlanarak hesaba aktarılır.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "EPDK 10-12 saat kuralını ve 186 kaydını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Uzun kesinti yaşadığın halde ekranda tazminat görünmüyorsa 186 kayıt numaralarınla hangi e-Devlet kurumuna başvuracaksın?",
+    "Beşinci adım, kesinti yaşandığı halde tazminat çıkmazsa EPDK şikayeti.",
+    "186 kayıt numaraların ve kesinti saatlerinle e-Devlet üzerinden EPDK’ya şikayet kaydı açarak tazminatının faturandan düşülmesini sağla.",
+    "Süreç takvimi nettir: Hak edilen EPDK kesinti tazminatı sonraki faturalarından otomatik düşülür ya da IBAN’ına ödenir; görünmüyorsa 186 kayıtlarınla e-Devlet EPDK şikayetiyle kesin tahsil edilir.",
+    "10-12 saati aşan uzun süreli veya sık elektrik kesintilerinde EPDK otomatik tazminat sorgulamasını öğrendin; eğer elektrik kesilip geri geldiğinde oluşan ani voltaj dalgalanması kombin, buzdolabın ya da televizyonunu yaktıysa tüm tamir masrafını da dağıtım şirketinden alabilirsin.",
+    "Ekrandaki videoda cihaz hasarı tazminatını adım adım anlattım, oradan devam et."
+  ]
+}

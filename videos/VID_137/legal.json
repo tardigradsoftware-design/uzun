@@ -1,0 +1,107 @@
+{
+  "status": {
+    "id": "VID_137",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 9,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_137:süre:1-yıl-içinde",
+      "VID_137:süre:geç-1-yıl-içinde",
+      "VID_137:süre:1-yıl-",
+      "VID_137:süre:idare-30-gün-içinde",
+      "VID_137:süre:30-gün-içinde",
+      "VID_137:süre:reddederse-60-gün-içinde",
+      "VID_137:süre:itibaren-1-yıl-içinde",
+      "VID_137:süre:gelirse-60-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_137:süre:1-yıl-içinde",
+      "type": "süre",
+      "text": "1 yıl içinde",
+      "sentence": "Dördüncü adım, 1 yıl içinde idareye yazılı tazminat başvurusu yap.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_137:süre:geç-1-yıl-içinde",
+      "type": "süre",
+      "text": "geç 1 yıl içinde",
+      "sentence": "İdari Yargılama Usulü Kanunu gereği olaydan itibaren en geç 1 yıl içinde sorumlu belediyenin veya kurumun yazı işlerine tutanak, fotoğraflar, ruhsat, faturalar ve IBAN bilgini ekleyerek tazminat dilekçesi verip evrak kayıt numarası al.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_137:süre:1-yıl-",
+      "type": "süre",
+      "text": "1 yıl",
+      "sentence": "1 yıl başvuru ve polis tutanağı şartını unutmamak için ekrandaki yol kusuru kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_137:süre:idare-30-gün-içinde",
+      "type": "süre",
+      "text": "İdare 30 gün içinde",
+      "sentence": "İdare 30 gün içinde ödeme yapmaz veya talebini reddederse kaç gün içinde hangi mahkemeye başvuracaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_137:süre:30-gün-içinde",
+      "type": "süre",
+      "text": "30 gün içinde",
+      "sentence": "Beşinci adım, 30 gün içinde reddedilirse İdare Mahkemesi.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_137:süre:reddederse-60-gün-içinde",
+      "type": "süre",
+      "text": "reddederse 60 gün içinde",
+      "sentence": "İdare 30 gün içinde ödeme yapmazsa veya reddederse 60 gün içinde İdare Mahkemesi’nde Tam Yargı Davası açarak tüm masrafını ve değer kaybını yasal faiziyle alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_137:süre:itibaren-1-yıl-içinde",
+      "type": "süre",
+      "text": "itibaren 1 yıl içinde",
+      "sentence": "Süreç takvimi kesindir: Hasar tarihinden itibaren 1 yıl içinde idareye yazılı başvurulur; 30 gün içinde ödeme yapılmaz veya ret gelirse 60 gün içinde İdare Mahkemesi’nde tam yargı davası açılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_137:süre:gelirse-60-gün-içinde",
+      "type": "süre",
+      "text": "gelirse 60 gün içinde",
+      "sentence": "Süreç takvimi kesindir: Hasar tarihinden itibaren 1 yıl içinde idareye yazılı başvurulur; 30 gün içinde ödeme yapılmaz veya ret gelirse 60 gün içinde İdare Mahkemesi’nde tam yargı davası açılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_137:mutlak-vaat:süreç-takvimi-kesindir-hasar-tarihinden-itibaren-1-yıl-içinde-idareye-yazılı-baş",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi kesindir: Hasar tarihinden itibaren 1 yıl içinde idareye yazılı başvurulur; 30 gün içinde ödeme yapılmaz veya ret gelirse 60 gün içinde İdare Mahkemesi’nde tam yargı davası açılır.",
+      "sentence": "Süreç takvimi kesindir: Hasar tarihinden itibaren 1 yıl içinde idareye yazılı başvurulur; 30 gün içinde ödeme yapılmaz veya ret gelirse 60 gün içinde İdare Mahkemesi’nde tam yargı davası açılır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

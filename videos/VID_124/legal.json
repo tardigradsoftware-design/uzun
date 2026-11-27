@@ -1,0 +1,47 @@
+{
+  "status": {
+    "id": "VID_124",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 3,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_124:süre:ve-5-yıl",
+      "VID_124:süre:mahkemesi-5-yıl-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_124:mutlak-vaat:sadece-tek-bir-firmanın-uygulamasından-iş-alıyorsan-firmanın-logosunu-taşıyan-kı",
+      "type": "mutlak-vaat",
+      "text": "Sadece tek bir firmanın uygulamasından iş alıyorsan, firmanın logosunu taşıyan kıyafet ve çanta giymek zorundaysan, vardiya saatlerini firma belirliyorsa, siparişi reddettiğinde ceza puanı veya slot kesintisi uygulanıyorsa hukuken bağımsız esnaf değil, fiilen işçisin demektir.",
+      "sentence": "Sadece tek bir firmanın uygulamasından iş alıyorsan, firmanın logosunu taşıyan kıyafet ve çanta giymek zorundaysan, vardiya saatlerini firma belirliyorsa, siparişi reddettiğinde ceza puanı veya slot kesintisi uygulanıyorsa hukuken bağımsız esnaf değil, fiilen işçisin demektir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_124:süre:ve-5-yıl",
+      "type": "süre",
+      "text": "ve 5 yıl",
+      "sentence": "Anlaşma olmazsa İş Mahkemesi’nde alacak ve 5 yıllık SGK hizmet tespit davası açarak tüm işçi tazminatlarını ve sigorta primlerini işverenden tahsil edebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_124:süre:mahkemesi-5-yıl-",
+      "type": "süre",
+      "text": "mahkemesi 5 yıl",
+      "sentence": "Süreç takvimi şöyledir: Dijital vardiya ve yazışma delilleriyle yapılan arabuluculuk 3 ila 4 hafta sürer; anlaşma olmazsa iş mahkemesi 5 yıl geriye dönük prim ve tam işçi tazminatlarına hükmeder.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

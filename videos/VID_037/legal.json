@@ -1,0 +1,37 @@
+{
+  "status": {
+    "id": "VID_037",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 2,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_037:kanun:türk-borçlar-kanunu-ve-ticaret-bakanlığı-yönetmeliği-kapsamında-paranı-kurtarman"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_037:kanun:türk-borçlar-kanunu-ve-ticaret-bakanlığı-yönetmeliği-kapsamında-paranı-kurtarman",
+      "type": "kanun",
+      "text": "Türk Borçlar Kanunu ve Ticaret Bakanlığı yönetmeliği kapsamında paranı kurtarmanın beş net adımını anlatıyorum",
+      "sentence": "Türk Borçlar Kanunu ve Ticaret Bakanlığı yönetmeliği kapsamında paranı kurtarmanın beş net adımını anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_037:mutlak-vaat:birinci-adım-aracı-kesinlikle-hemen-sanayide-söktürmemek-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, aracı kesinlikle hemen sanayide söktürmemek.",
+      "sentence": "Birinci adım, aracı kesinlikle hemen sanayide söktürmemek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

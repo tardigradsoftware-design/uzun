@@ -1,0 +1,160 @@
+{
+  "id": "VID_011",
+  "title": "İzinsiz Reklam SMS ve Aramaları Nasıl Engellenir? e-Devlet İYS ve Şikayet Rehberi",
+  "anaKonu": "İzinsiz Reklam SMS ve Aramaları Nasıl Engellenir? e-Devlet İYS ve Şikayet Rehberi",
+  "kategori": "Şirket ve MERSİS",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Gün içinde tanımadığın numaralardan gelen reklam aramalarını, kampanya SMS’lerini ve istenmeyen pazarlama e-postalarını e-Devlet üzerinden tek seferde kapatabilir, yasağı delen şirketlere ceza kestirebilirsin.",
+  "kurumlar": [
+    "e-Devlet",
+    "BTK",
+    "Ticaret Bakanlığı"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "İYS sistemine e-Devlet’ten girmek",
+      "cumleler": [
+        "turkiye.gov.tr adresine giriş yap, arama çubuğuna Ticari Elektronik İleti Yönetim Sistemi yaz ve Ticaret Bakanlığı’na ait hizmete tıkla.",
+        "Açılan sayfada Uygulamaya Git butonuna basarak İYS vatandaş paneline geç."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "numaranı ve e-postanı seçip tüm izinleri görmek",
+      "cumleler": [
+        "Üst menüden İletişim Adreslerim sekmesine gir, cep telefonu numaranın yanındaki İzinleri Yönet butonuna tıkla.",
+        "Bugüne kadar alışveriş yaptığın veya bilgilerini paylaştığın tüm markalar burada listelenir.",
+        "Çağrı merkezi sana sistemimizden numaranızı sildik, bir daha aranmazsınız dese bile izin İYS ekranında açık kaldığı sürece aramalar kesilmez; sözlü söze değil doğrudan resmi ekrana güven.",
+        "Şimdi tüm onayları tek seferde RED konumuna çekiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "onayları RED konumuna çekmek",
+      "cumleler": [
+        "İstemediğin her markanın üzerine tıkla; Arama, Mesaj ve varsa E-posta kutucuklarının tamamını ONAY durumundan RED durumuna çevirip Kaydet butonuna bas.",
+        "Yasal olarak şirketler bu reddi en geç üç iş günü içinde sistemlerine uygulayıp sana ulaşmayı durdurmak zorundadır.",
+        "Seni en çok hangi sektörden veya firmadan izinsiz reklam mesajları ve aramaları bunaltıyor?",
+        "Aşağıya yaz, bu şikayet yolunun en çok nerede işe yaradığını görelim."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "reddettiğin halde hala mesaj atan firmayı şikayet etmek",
+      "cumleler": [
+        "Üç iş günü geçtikten sonra aynı firmadan tekrar reklam gelirse mesajın tarihini, saatini ve gönderen başlığını gösteren ekran görüntüsü al.",
+        "e-Devlet arama çubuğuna Ticari Elektronik İleti Şikayet Sistemi yaz, yeni şikayet oluştur, firma bilgilerini ve ekran görüntüsünü yükleyip gönder; firmaya yüksek idari para cezası kesilir.",
+        "Şikayet sırasını ve 3 iş günü kuralını unutmamak için ekrandaki İYS kontrol kartının ekran görüntüsünü alabilirsin.",
+        "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+        "İYS ekranında hiç görünmeyen yasa dışı bahis ve yabancı spam mesajları nasıl durduracaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "yasa dışı bahis ve yabancı spam mesajlar için B planı",
+      "cumleler": [
+        "İYS’de çıkmayan yasa dışı bahis SMS’lerini telefonundaki spam bildirimiyle engelleyip ekran görüntüsüyle BTK Tüketici Şikayet ekranından bildirerek ilgili hatların kapatılmasını sağla.",
+        "Süreç takvimi nettir: İYS üzerinden reddettiğin izinler en geç 3 iş günü içinde tüm firmalar için hukuken bağlayıcı hale gelir; ihlal eden firmalara Ticaret Bakanlığı doğrudan idari ceza keser.",
+        "Telefon numaranı izinsiz reklam ve spam aramalarına karşı temizledin; bilgilerinin dışarıya sızdığı bir ortamda adına şirket kurulmasını engellemek çok daha kritik bir kalkan.",
+        "Ekrandaki videoda e-Devlet MERSİS kısıtlamasını 1 dakikada nasıl açacağını gösteriyorum, hemen oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "devam eden şirketlere nasıl ağır ceza kestireceğini göstereceğim. Birinci adım, İYS sistemine e-Devlet’ten girmek. turkiye.gov.tr adresine giriş yap, arama çubuğuna Ticari Elektronik İleti Yönetim Sistemi",
+    "Ticari Elektronik İleti Şikayet Sistemi",
+    "Uygulamaya Git",
+    "İletişim Adreslerim",
+    "İzinleri Yönet",
+    "Kaydet"
+  ],
+  "doldurulacakAlanlar": [
+    "kadar alışveriş yaptığın veya",
+    "firma"
+  ],
+  "gerekliBelgeler": [],
+  "onemliSureler": [
+    "onay",
+    "ONAY",
+    "üç iş günü içinde",
+    "Üç iş günü",
+    "sonra ay",
+    "ve 3 iş günü",
+    "geç 3 iş günü içinde"
+  ],
+  "hesaplamalar": [],
+  "kritikUyarilar": [
+    "Gün içinde tanımadığın numaralardan gelen reklam aramalarını, kampanya SMS’lerini ve istenmeyen pazarlama e-postalarını e-Devlet üzerinden tek seferde kapatabilir, yasağı delen şirketlere ceza kestirebilirsin.",
+    "Ancak izinleri kapatmak bazen yetmiyor; dördüncü adımda reddettiğin halde aramaya devam eden şirketlere nasıl ağır ceza kestireceğini göstereceğim.",
+    "e-Devlet arama çubuğuna Ticari Elektronik İleti Şikayet Sistemi yaz, yeni şikayet oluştur, firma bilgilerini ve ekran görüntüsünü yükleyip gönder; firmaya yüksek idari para cezası kesilir.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Süreç takvimi nettir: İYS üzerinden reddettiğin izinler en geç 3 iş günü içinde tüm firmalar için hukuken bağlayıcı hale gelir; ihlal eden firmalara Ticaret Bakanlığı doğrudan idari ceza keser."
+  ],
+  "dogruUygulamalar": [
+    "turkiye.gov.tr adresine giriş yap, arama çubuğuna Ticari Elektronik İleti Yönetim Sistemi yaz ve Ticaret Bakanlığı’na ait hizmete tıkla.",
+    "İkinci adım, numaranı ve e-postanı seçip tüm izinleri görmek.",
+    "Üst menüden İletişim Adreslerim sekmesine gir, cep telefonu numaranın yanındaki İzinleri Yönet butonuna tıkla.",
+    "İstemediğin her markanın üzerine tıkla; Arama, Mesaj ve varsa E-posta kutucuklarının tamamını ONAY durumundan RED durumuna çevirip Kaydet butonuna bas.",
+    "Aşağıya yaz, bu şikayet yolunun en çok nerede işe yaradığını görelim.",
+    "e-Devlet arama çubuğuna Ticari Elektronik İleti Şikayet Sistemi yaz, yeni şikayet oluştur, firma bilgilerini ve ekran görüntüsünü yükleyip gönder; firmaya yüksek idari para cezası kesilir.",
+    "Ekrandaki videoda e-Devlet MERSİS kısıtlamasını 1 dakikada nasıl açacağını gösteriyorum, hemen oradan devam et."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Şikayet sırasını ve 3 iş günü kuralını unutmamak için ekrandaki İYS kontrol kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: İYS sistemine e-Devlet’ten girmek",
+    "Adım 2: numaranı ve e-postanı seçip tüm izinleri görmek",
+    "Adım 3: onayları RED konumuna çekmek",
+    "Adım 4: reddettiğin halde hala mesaj atan firmayı şikayet etmek",
+    "Adım 5: yasa dışı bahis ve yabancı spam mesajlar için B planı"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Beş net adımda süreci eksiksiz anlatıyorum.",
+    "Aşağıya yaz, bu şikayet yolunun en çok nerede işe yaradığını görelim.",
+    "Üç iş günü geçtikten sonra aynı firmadan tekrar reklam gelirse mesajın tarihini, saatini ve gönderen başlığını gösteren ekran görüntüsü al.",
+    "e-Devlet arama çubuğuna Ticari Elektronik İleti Şikayet Sistemi yaz, yeni şikayet oluştur, firma bilgilerini ve ekran görüntüsünü yükleyip gönder; firmaya yüksek idari para cezası kesilir.",
+    "Şikayet sırasını ve 3 iş günü kuralını unutmamak için ekrandaki İYS kontrol kartının ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "İYS’de çıkmayan yasa dışı bahis SMS’lerini telefonundaki spam bildirimiyle engelleyip ekran görüntüsüyle BTK Tüketici Şikayet ekranından bildirerek ilgili hatların kapatılmasını sağla.",
+    "Ekrandaki videoda e-Devlet MERSİS kısıtlamasını 1 dakikada nasıl açacağını gösteriyorum, hemen oradan devam et."
+  ],
+  "cumleler": [
+    "Gün içinde tanımadığın numaralardan gelen reklam aramalarını, kampanya SMS’lerini ve istenmeyen pazarlama e-postalarını e-Devlet üzerinden tek seferde kapatabilir, yasağı delen şirketlere ceza kestirebilirsin.",
+    "Beş net adımda süreci eksiksiz anlatıyorum.",
+    "Ancak izinleri kapatmak bazen yetmiyor; dördüncü adımda reddettiğin halde aramaya devam eden şirketlere nasıl ağır ceza kestireceğini göstereceğim.",
+    "Birinci adım, İYS sistemine e-Devlet’ten girmek.",
+    "turkiye.gov.tr adresine giriş yap, arama çubuğuna Ticari Elektronik İleti Yönetim Sistemi yaz ve Ticaret Bakanlığı’na ait hizmete tıkla.",
+    "Açılan sayfada Uygulamaya Git butonuna basarak İYS vatandaş paneline geç.",
+    "İkinci adım, numaranı ve e-postanı seçip tüm izinleri görmek.",
+    "Üst menüden İletişim Adreslerim sekmesine gir, cep telefonu numaranın yanındaki İzinleri Yönet butonuna tıkla.",
+    "Bugüne kadar alışveriş yaptığın veya bilgilerini paylaştığın tüm markalar burada listelenir.",
+    "Çağrı merkezi sana sistemimizden numaranızı sildik, bir daha aranmazsınız dese bile izin İYS ekranında açık kaldığı sürece aramalar kesilmez; sözlü söze değil doğrudan resmi ekrana güven.",
+    "Şimdi tüm onayları tek seferde RED konumuna çekiyoruz.",
+    "Üçüncü adım, onayları RED konumuna çekmek.",
+    "İstemediğin her markanın üzerine tıkla; Arama, Mesaj ve varsa E-posta kutucuklarının tamamını ONAY durumundan RED durumuna çevirip Kaydet butonuna bas.",
+    "Yasal olarak şirketler bu reddi en geç üç iş günü içinde sistemlerine uygulayıp sana ulaşmayı durdurmak zorundadır.",
+    "Seni en çok hangi sektörden veya firmadan izinsiz reklam mesajları ve aramaları bunaltıyor?",
+    "Aşağıya yaz, bu şikayet yolunun en çok nerede işe yaradığını görelim.",
+    "Dördüncü adım, reddettiğin halde hala mesaj atan firmayı şikayet etmek.",
+    "Üç iş günü geçtikten sonra aynı firmadan tekrar reklam gelirse mesajın tarihini, saatini ve gönderen başlığını gösteren ekran görüntüsü al.",
+    "e-Devlet arama çubuğuna Ticari Elektronik İleti Şikayet Sistemi yaz, yeni şikayet oluştur, firma bilgilerini ve ekran görüntüsünü yükleyip gönder; firmaya yüksek idari para cezası kesilir.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Şikayet sırasını ve 3 iş günü kuralını unutmamak için ekrandaki İYS kontrol kartının ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "İYS ekranında hiç görünmeyen yasa dışı bahis ve yabancı spam mesajları nasıl durduracaksın?",
+    "Beşinci adım, yasa dışı bahis ve yabancı spam mesajlar için B planı.",
+    "İYS’de çıkmayan yasa dışı bahis SMS’lerini telefonundaki spam bildirimiyle engelleyip ekran görüntüsüyle BTK Tüketici Şikayet ekranından bildirerek ilgili hatların kapatılmasını sağla.",
+    "Süreç takvimi nettir: İYS üzerinden reddettiğin izinler en geç 3 iş günü içinde tüm firmalar için hukuken bağlayıcı hale gelir; ihlal eden firmalara Ticaret Bakanlığı doğrudan idari ceza keser.",
+    "Telefon numaranı izinsiz reklam ve spam aramalarına karşı temizledin; bilgilerinin dışarıya sızdığı bir ortamda adına şirket kurulmasını engellemek çok daha kritik bir kalkan.",
+    "Ekrandaki videoda e-Devlet MERSİS kısıtlamasını 1 dakikada nasıl açacağını gösteriyorum, hemen oradan devam et."
+  ]
+}

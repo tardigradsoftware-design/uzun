@@ -1,0 +1,158 @@
+{
+  "status": {
+    "id": "VID_185",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 14,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_185:süre:çoğu-1-ay",
+      "VID_185:süre:bir-gün-",
+      "VID_185:prosedür:muayeneden-ağır-kusurla-kalanların-çoğu-1-aylık-ücretsiz-tekrar-süresini-bir-gün",
+      "VID_185:süre:1-ay",
+      "VID_185:prosedür:birinci-adım-1-aylık-ücretsiz-muayene-tekrarı-hakkını-bil-",
+      "VID_185:süre:tam-1-ay-içinde",
+      "VID_185:prosedür:aracın-ağır-kusurla-muayeneden-kalırsa-rapor-tarihinden-itibaren-tam-1-ay-içinde",
+      "VID_185:süre:1-ay-",
+      "VID_185:prosedür:1-ay-ücretsiz-tekrar-ve-kusur-itirazı-adımlarını-unutmamak-için-ekrandaki-özet-k",
+      "VID_185:süre:sonra-1-ay-içinde",
+      "VID_185:mutlak-vaat:süreç-takvimi-nettir-ilk-muayeneden-sonra-1-ay-içinde-tekrar-muayene-tamamen-ücr",
+      "VID_185:prosedür:süreç-takvimi-nettir-ilk-muayeneden-sonra-1-ay-içinde-tekrar-muayene-tamamen-ücr",
+      "VID_185:süre:da-15-gün-içinde",
+      "VID_185:prosedür:tüvtürk-araç-muayenesinde-haksız-ağır-kusura-itirazı-1-ay-ücretsiz-tekrarı-ve-is"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_185:süre:çoğu-1-ay",
+      "type": "süre",
+      "text": "çoğu 1 ay",
+      "sentence": "Muayeneden ağır kusurla kalanların çoğu 1 aylık ücretsiz tekrar süresini bir gün kaçırdığı için tam ücreti baştan ödüyor; ayrıca istasyon hasarında kapıdan çıkmadan tutanak şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:süre:bir-gün-",
+      "type": "süre",
+      "text": "bir gün",
+      "sentence": "Muayeneden ağır kusurla kalanların çoğu 1 aylık ücretsiz tekrar süresini bir gün kaçırdığı için tam ücreti baştan ödüyor; ayrıca istasyon hasarında kapıdan çıkmadan tutanak şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:prosedür:muayeneden-ağır-kusurla-kalanların-çoğu-1-aylık-ücretsiz-tekrar-süresini-bir-gün",
+      "type": "prosedür",
+      "text": "Muayeneden ağır kusurla kalanların çoğu 1 aylık ücretsiz tekrar süresini bir gün kaçırdığı için tam ücreti baştan ödüyor; ayrıca istasyon hasarında kapıdan çıkmadan tutanak şart.",
+      "sentence": "Muayeneden ağır kusurla kalanların çoğu 1 aylık ücretsiz tekrar süresini bir gün kaçırdığı için tam ücreti baştan ödüyor; ayrıca istasyon hasarında kapıdan çıkmadan tutanak şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:süre:1-ay",
+      "type": "süre",
+      "text": "1 ay",
+      "sentence": "Birinci adım, 1 aylık ücretsiz muayene tekrarı hakkını bil.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:prosedür:birinci-adım-1-aylık-ücretsiz-muayene-tekrarı-hakkını-bil-",
+      "type": "prosedür",
+      "text": "Birinci adım, 1 aylık ücretsiz muayene tekrarı hakkını bil.",
+      "sentence": "Birinci adım, 1 aylık ücretsiz muayene tekrarı hakkını bil.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:süre:tam-1-ay-içinde",
+      "type": "süre",
+      "text": "tam 1 ay içinde",
+      "sentence": "Aracın ağır kusurla muayeneden kalırsa, rapor tarihinden itibaren tam 1 ay içinde aynı ildeki herhangi bir istasyonda hiçbir ek ücret ödemeden bir kez ücretsiz muayene tekrarı yaptırma hakkın vardır; 1 ayı bir gün bile geçirirsen yeniden tam muayene ücreti ödersin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:prosedür:aracın-ağır-kusurla-muayeneden-kalırsa-rapor-tarihinden-itibaren-tam-1-ay-içinde",
+      "type": "prosedür",
+      "text": "Aracın ağır kusurla muayeneden kalırsa, rapor tarihinden itibaren tam 1 ay içinde aynı ildeki herhangi bir istasyonda hiçbir ek ücret ödemeden bir kez ücretsiz muayene tekrarı yaptırma hakkın vardır; 1 ayı bir gün bile geçirirsen yeniden tam muayene ücreti ödersin.",
+      "sentence": "Aracın ağır kusurla muayeneden kalırsa, rapor tarihinden itibaren tam 1 ay içinde aynı ildeki herhangi bir istasyonda hiçbir ek ücret ödemeden bir kez ücretsiz muayene tekrarı yaptırma hakkın vardır; 1 ayı bir gün bile geçirirsen yeniden tam muayene ücreti ödersin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:süre:1-ay-",
+      "type": "süre",
+      "text": "1 ay",
+      "sentence": "1 ay ücretsiz tekrar ve kusur itirazı adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:prosedür:1-ay-ücretsiz-tekrar-ve-kusur-itirazı-adımlarını-unutmamak-için-ekrandaki-özet-k",
+      "type": "prosedür",
+      "text": "1 ay ücretsiz tekrar ve kusur itirazı adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "sentence": "1 ay ücretsiz tekrar ve kusur itirazı adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:süre:sonra-1-ay-içinde",
+      "type": "süre",
+      "text": "sonra 1 ay içinde",
+      "sentence": "Süreç takvimi nettir: İlk muayeneden sonra 1 ay içinde tekrar muayene tamamen ücretsizdir; haksız kart komisyonu veya istasyon hasarı ise tutanakla e-Devlet TÜBİS’ten kesin geri alınır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:mutlak-vaat:süreç-takvimi-nettir-ilk-muayeneden-sonra-1-ay-içinde-tekrar-muayene-tamamen-ücr",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi nettir: İlk muayeneden sonra 1 ay içinde tekrar muayene tamamen ücretsizdir; haksız kart komisyonu veya istasyon hasarı ise tutanakla e-Devlet TÜBİS’ten kesin geri alınır.",
+      "sentence": "Süreç takvimi nettir: İlk muayeneden sonra 1 ay içinde tekrar muayene tamamen ücretsizdir; haksız kart komisyonu veya istasyon hasarı ise tutanakla e-Devlet TÜBİS’ten kesin geri alınır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:prosedür:süreç-takvimi-nettir-ilk-muayeneden-sonra-1-ay-içinde-tekrar-muayene-tamamen-ücr",
+      "type": "prosedür",
+      "text": "Süreç takvimi nettir: İlk muayeneden sonra 1 ay içinde tekrar muayene tamamen ücretsizdir; haksız kart komisyonu veya istasyon hasarı ise tutanakla e-Devlet TÜBİS’ten kesin geri alınır.",
+      "sentence": "Süreç takvimi nettir: İlk muayeneden sonra 1 ay içinde tekrar muayene tamamen ücretsizdir; haksız kart komisyonu veya istasyon hasarı ise tutanakla e-Devlet TÜBİS’ten kesin geri alınır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:süre:da-15-gün-içinde",
+      "type": "süre",
+      "text": "da 15 gün içinde",
+      "sentence": "TÜVTÜRK araç muayenesinde haksız ağır kusura itirazı, 1 ay ücretsiz tekrarı ve istasyon hasarı haklarını öğrendin; yola çıktığında uyarı levhasız radar veya hatalı plaka okumasından gelen trafik cezalarını da 15 gün içinde UYAP’tan iptal ettirebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_185:prosedür:tüvtürk-araç-muayenesinde-haksız-ağır-kusura-itirazı-1-ay-ücretsiz-tekrarı-ve-is",
+      "type": "prosedür",
+      "text": "TÜVTÜRK araç muayenesinde haksız ağır kusura itirazı, 1 ay ücretsiz tekrarı ve istasyon hasarı haklarını öğrendin; yola çıktığında uyarı levhasız radar veya hatalı plaka okumasından gelen trafik cezalarını da 15 gün içinde UYAP’tan iptal ettirebilirsin.",
+      "sentence": "TÜVTÜRK araç muayenesinde haksız ağır kusura itirazı, 1 ay ücretsiz tekrarı ve istasyon hasarı haklarını öğrendin; yola çıktığında uyarı levhasız radar veya hatalı plaka okumasından gelen trafik cezalarını da 15 gün içinde UYAP’tan iptal ettirebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "VID_098",
+  "title": "Apartmanda Evcil Hayvan Beslemek Yasak mı? Yönetim Planı ve Yargıtay Kararları Rehberi",
+  "anaKonu": "Apartmanda Evcil Hayvan Beslemek Yasak mı? Yönetim Planı ve Yargıtay Kararları Rehberi",
+  "kategori": "Kira ve Konut",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Apartmanda veya sitede evcil kedi ya da köpek beslediğin için yönetici ya da bazı komşular 'apartmanda hayvan yasak, hemen göndereceksin' diye baskı yapıyorsa kurallar onların söylediği gibi değildir.",
+  "kurumlar": [
+    "Web Tapu",
+    "Tapu ve Kadastro (TKGM)"
+  ],
+  "internetSiteleri": [
+    "webtapu.tkgm.gov.tr"
+  ],
+  "mobilUygulamalar": [
+    "Kurumun mobil uygulaması"
+  ],
+  "kanunlar": [
+    "5199 sayılı Hayvanları Koruma Kanunu"
+  ],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "tapudaki Apartman Yönetim Planı’nı kontrol etmek",
+      "cumleler": [
+        "Hukuken belirleyici tek ana belge binanın kuruluşunda tapuya tescil edilen Yönetim Planı’dır.",
+        "Web Tapu’dan veya Tapu Müdürlüğü’nden yönetim planı örneğini isteyip incele.",
+        "Eğer yönetim planında bağımsız bölümlerde evcil hayvan beslenemez şeklinde açık bir yasak maddesi yoksa, apartman genel kurulu sonradan aldığı basit bir çoğunluk kararıyla evcil hayvanı yasaklayamaz; yönetim planını değiştirmek için tüm maliklerin beşte dört oyu gerekir."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "soyut şikayetle tahliye yapılamayacağını bilmek",
+      "cumleler": [
+        "Yönetim planında yasak bulunmuyorsa, bir komşunun sadece hayvan sevmediği veya korktuğu için şikayet etmesi hukuken geçersizdir.",
+        "Hayvanın tahliyesi için sürekli havlama, koku veya hijyen ihlalinin mahkeme bilirkişisiyle somut olarak ispatlanması gerekir.",
+        "Apartman yöneticisi sana dün toplantıda oy çokluğuyla karar aldık, köpeğini veya kedini bir hafta içinde evden çıkaracaksın derse vereceğin net cevap şu: Tapudaki yönetim planında açık yasak yoksa basit toplantı kararı geçersizdir, yasal hakkımı koruyorum.",
+        "Şimdi kiracılar için sözleşme kalkanına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "kiracılar için kira sözleşmesi kalkanı",
+      "cumleler": [
+        "Kiracıysan evi tutarken kira sözleşmesinin özel şartlarına Evde evcil hayvan beslenmesine izin verilmiştir cümlesini ekletmen seni ev sahibinin tahliye baskısından tamamen korur.",
+        "Yönetim planını kontrol ettiniz mi, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "tüm yasal hayvan sahipliği kayıtlarını eksiksiz tut",
+      "cumleler": [
+        "Kedinin veya köpeğinin Tarım Bakanlığı mikroçip kaydını ve güncel aşı karnesini hazır tut; apartman merdiveni ve bahçe gibi ortak alanlarda mutlaka tasma kullan ki karşı tarafa hukuki açık verme.",
+        "Yönetim planı ve beşte dört oy kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "tehdit veya hayvana zarar verme girişiminde acil şikayet",
+      "cumleler": [
+        "Komşun hayvanına zarar vermekle tehdit ediyorsa mesajları kaydedip 5199 sayılı Hayvanları Koruma Kanunu kapsamında HAYDİ mobil uygulamasından ve savcılıktan derhal şikayetçi ol.",
+        "Hukuki kural nettir: Tapudaki yönetim planında yasak yoksa ve hayvanın somut gürültü veya hijyen ihlali mahkemece tespit edilmedikçe hiçbir apartman kararıyla evcil hayvanını evden çıkaramazlar.",
+        "Apartmanda evcil hayvan besleme hakkını ve tapudaki yönetim planı kuralını öğrendin; apartman içinde komşularla yaşanan gürültü veya ortak yaşam ihlallerinde de yasal hak ve sınırların çok nettir.",
+        "Ekrandaki videoda komşuluk hukukunda resmi tutanak ve çözüm yollarını anlattım, hemen izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Kira sözleşmesi",
+    "Tapu belgesi",
+    "Sözleşme",
+    "Karar",
+    "Tutanak"
+  ],
+  "onemliSureler": [
+    "bir hafta içinde"
+  ],
+  "hesaplamalar": [],
+  "kritikUyarilar": [
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Yönetim planını kontrol ettiniz mi, aşağıya yaz."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Yönetim planı ve beşte dört oy kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: tapudaki Apartman Yönetim Planı’nı kontrol etmek",
+    "Adım 2: soyut şikayetle tahliye yapılamayacağını bilmek",
+    "Adım 3: kiracılar için kira sözleşmesi kalkanı",
+    "Adım 4: tüm yasal hayvan sahipliği kayıtlarını eksiksiz tut",
+    "Adım 5: tehdit veya hayvana zarar verme girişiminde acil şikayet"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Kat Mülkiyeti Kanunu ve Yargıtay kararlarına göre evcil hayvanını korumanın beş net adımını anlatıyorum.",
+    "Apartman yöneticisi sana dün toplantıda oy çokluğuyla karar aldık, köpeğini veya kedini bir hafta içinde evden çıkaracaksın derse vereceğin net cevap şu: Tapudaki yönetim planında açık yasak yoksa basit toplantı kararı geçersizdir, yasal hakkımı koruyorum.",
+    "Yönetim planını kontrol ettiniz mi, aşağıya yaz.",
+    "Yönetim planı ve beşte dört oy kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda komşuluk hukukunda resmi tutanak ve çözüm yollarını anlattım, hemen izle."
+  ],
+  "cumleler": [
+    "Apartmanda veya sitede evcil kedi ya da köpek beslediğin için yönetici ya da bazı komşular 'apartmanda hayvan yasak, hemen göndereceksin' diye baskı yapıyorsa kurallar onların söylediği gibi değildir.",
+    "Kat Mülkiyeti Kanunu ve Yargıtay kararlarına göre evcil hayvanını korumanın beş net adımını anlatıyorum.",
+    "Komşuların veya yöneticinin apartman toplantısında aldığı basit çoğunluk kararı, ilk adımda göreceğin tapu belgesinde yasak yoksa hiçbir geçerlilik taşımaz.",
+    "Birinci adım, tapudaki Apartman Yönetim Planı’nı kontrol etmek.",
+    "Hukuken belirleyici tek ana belge binanın kuruluşunda tapuya tescil edilen Yönetim Planı’dır.",
+    "Web Tapu’dan veya Tapu Müdürlüğü’nden yönetim planı örneğini isteyip incele.",
+    "Eğer yönetim planında bağımsız bölümlerde evcil hayvan beslenemez şeklinde açık bir yasak maddesi yoksa, apartman genel kurulu sonradan aldığı basit bir çoğunluk kararıyla evcil hayvanı yasaklayamaz; yönetim planını değiştirmek için tüm maliklerin beşte dört oyu gerekir.",
+    "İkinci adım, soyut şikayetle tahliye yapılamayacağını bilmek.",
+    "Yönetim planında yasak bulunmuyorsa, bir komşunun sadece hayvan sevmediği veya korktuğu için şikayet etmesi hukuken geçersizdir.",
+    "Hayvanın tahliyesi için sürekli havlama, koku veya hijyen ihlalinin mahkeme bilirkişisiyle somut olarak ispatlanması gerekir.",
+    "Apartman yöneticisi sana dün toplantıda oy çokluğuyla karar aldık, köpeğini veya kedini bir hafta içinde evden çıkaracaksın derse vereceğin net cevap şu: Tapudaki yönetim planında açık yasak yoksa basit toplantı kararı geçersizdir, yasal hakkımı koruyorum.",
+    "Şimdi kiracılar için sözleşme kalkanına geçiyoruz.",
+    "Üçüncü adım, kiracılar için kira sözleşmesi kalkanı.",
+    "Kiracıysan evi tutarken kira sözleşmesinin özel şartlarına Evde evcil hayvan beslenmesine izin verilmiştir cümlesini ekletmen seni ev sahibinin tahliye baskısından tamamen korur.",
+    "Senin oturduğun apartmanda veya sitede evcil hayvan besleyenlere karşı haksız tahliye baskısı yaşandı mı?",
+    "Yönetim planını kontrol ettiniz mi, aşağıya yaz.",
+    "Dördüncü adım, tüm yasal hayvan sahipliği kayıtlarını eksiksiz tut.",
+    "Kedinin veya köpeğinin Tarım Bakanlığı mikroçip kaydını ve güncel aşı karnesini hazır tut; apartman merdiveni ve bahçe gibi ortak alanlarda mutlaka tasma kullan ki karşı tarafa hukuki açık verme.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Yönetim planı ve beşte dört oy kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Peki bir komşun hayvanına zarar vermekle tehdit ederse aynı dakika hangi uygulamadan ve merciden şikayet edeceksin?",
+    "Beşinci adım, tehdit veya hayvana zarar verme girişiminde acil şikayet.",
+    "Komşun hayvanına zarar vermekle tehdit ediyorsa mesajları kaydedip 5199 sayılı Hayvanları Koruma Kanunu kapsamında HAYDİ mobil uygulamasından ve savcılıktan derhal şikayetçi ol.",
+    "Hukuki kural nettir: Tapudaki yönetim planında yasak yoksa ve hayvanın somut gürültü veya hijyen ihlali mahkemece tespit edilmedikçe hiçbir apartman kararıyla evcil hayvanını evden çıkaramazlar.",
+    "Apartmanda evcil hayvan besleme hakkını ve tapudaki yönetim planı kuralını öğrendin; apartman içinde komşularla yaşanan gürültü veya ortak yaşam ihlallerinde de yasal hak ve sınırların çok nettir.",
+    "Ekrandaki videoda komşuluk hukukunda resmi tutanak ve çözüm yollarını anlattım, hemen izle."
+  ]
+}

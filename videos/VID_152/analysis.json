@@ -1,0 +1,149 @@
+{
+  "id": "VID_152",
+  "title": "Feribot ve Deniz Otobüsü (İDO/BUDO) Sefer İptali, Bilet İadesi ve Araç Hasarı Hakları",
+  "anaKonu": "Feribot ve Deniz Otobüsü (İDO/BUDO) Sefer İptali, Bilet İadesi ve Araç Hasarı Hakları",
+  "kategori": "Tüketici Hakları",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "İDO, BUDO veya özel deniz taşımacılığı firmalarında sefer iptali, uzun gecikme veya kendi plan değişikliğinde bilet paranı kaybetmemen için Deniz Yolu Yolcu Hakları kapsamındaki beş net adımı anlatıyorum.",
+  "kurumlar": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti",
+    "Havayolu şirketi"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "iptal edilen seferde yüzde 100 kesintisiz iade hakkın vardır",
+      "cumleler": [
+        "Fırtına veya teknik arıza nedeniyle sefer şirket tarafından iptal edilirse biletin promosyon veya indirimli sınıf olsa bile firma kesintisiz tam para iadesi yapmak zorundadır; seni zorla sadece ileri tarihli kupon veya açık bilete yönlendiremez."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "12 saat ve üzeri kendi iptal kurallarını bil",
+      "cumleler": [
+        "Yolcu kaynaklı iptallerde çoğu deniz işletmesinde hareket saatinden 12 saat veya 24 saat önce online işlemlerde kesintisiz ya da çok düşük kesintiyle iade ve açığa alma hakkı bulunur; bilet alırken tarife sınıfını mutlaka kontrol et.",
+        "Feribot gişesi sana fırtına yüzünden sefer iptal oldu, nakit iade yok, biletini sadece 6 ay geçerli açık bilete çeviriyoruz derse vereceğin net cevap şu: Sefer iptalinde promosyon bilet bile olsa yüzde 100 nakit iade hakkım vardır, yazılı ret belgesi verin.",
+        "Şimdi araçlı feribotta araç hasarı sorumluluğuna geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "araçlı feribotta araç hasarı sorumluluğu",
+      "cumleler": [
+        "Feribota araçla binerken görevlinin yanlış yönlendirmesi veya rampa arızası sonucu aracın hasar görürse gemiden inmeden fotoğraf çek, kaptan veya iskele amirine hasar tutanağı tuttur; taşıyıcı firmanın zorunlu mali sorumluluk sigortasından tüm masrafını alırsın."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "online iptal ekranı ve dekont saklama",
+      "cumleler": [
+        "Sefer iptal SMS’i geldiğinde firmanın web sitesindeki Bilet İşlemleri ve İade menüsünden PNR numaranla Kartıma İade seçeneğini işaretle ve onay ekranının görüntüsünü al.",
+        "Deniz yolu tam iade ve feribot hasar tutanağı kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+        "Firma 14 gün içinde paranı kartına geri yatırmazsa hangi iki ücretsiz resmi kuruma başvuracaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "firma iadeyi 14 gün içinde yapmazsa B planı",
+      "cumleler": [
+        "Ödeme dekontun, PNR numaran ve iptal SMS’inle e-Devlet Tüketici Hakem Heyeti’ne ve Ulaştırma Bakanlığı CİMER hattına ücretsiz başvurarak paranı geri alırsın.",
+        "Süreç takvimi nettir: Firma iptal sonrası en geç 14 gün içinde paranı kartına geri yatırmak zorundadır; yatırmazsa Ulaştırma Bakanlığı ve TÜBİS üzerinden kesin iade alınır.",
+        "Feribot ve deniz otobüsü iptallerinde yüzde 100 kesintisiz nakit iade ve araç hasarı haklarını öğrendin; kara ve demiryolu seyahatlerinde de YHT ve TCDD tren biletlerinde iptal, açığa alma ve rötar hakların kanunla güvence altında.",
+        "Ekrandaki videoda tren yolcu haklarını adım adım anlattım, hemen izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Bilet İşlemleri ve İade",
+    "Kartıma İade"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Banka dekontu",
+    "Bilet / rezervasyon"
+  ],
+  "onemliSureler": [
+    "12 saat",
+    "inden 12 saat",
+    "veya 24 saat önce",
+    "sadece 6 ay",
+    "onay",
+    "Firma 14 gün içinde",
+    "iadeyi 14 gün içinde",
+    "geç 14 gün içinde"
+  ],
+  "hesaplamalar": [
+    "Birinci adım, iptal edilen seferde yüzde 100 kesintisiz iade hakkın vardır.",
+    "Feribot gişesi sana fırtına yüzünden sefer iptal oldu, nakit iade yok, biletini sadece 6 ay geçerli açık bilete çeviriyoruz derse vereceğin net cevap şu: Sefer iptalinde promosyon bilet bile olsa yüzde 100 nakit iade hakkım vardır, yazılı ret belgesi verin.",
+    "Firma 14 gün içinde paranı kartına geri yatırmazsa hangi iki ücretsiz resmi kuruma başvuracaksın?",
+    "Feribot ve deniz otobüsü iptallerinde yüzde 100 kesintisiz nakit iade ve araç hasarı haklarını öğrendin; kara ve demiryolu seyahatlerinde de YHT ve TCDD tren biletlerinde iptal, açığa alma ve rötar hakların kanunla güvence altında."
+  ],
+  "kritikUyarilar": [
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Yolcu kaynaklı iptallerde çoğu deniz işletmesinde hareket saatinden 12 saat veya 24 saat önce online işlemlerde kesintisiz ya da çok düşük kesintiyle iade ve açığa alma hakkı bulunur; bilet alırken tarife sınıfını mutlaka kontrol et.",
+    "Feribot gişesi sana fırtına yüzünden sefer iptal oldu, nakit iade yok, biletini sadece 6 ay geçerli açık bilete çeviriyoruz derse vereceğin net cevap şu: Sefer iptalinde promosyon bilet bile olsa yüzde 100 nakit iade hakkım vardır, yazılı ret belgesi verin.",
+    "Hangi firmada yaşadığını aşağıya yaz.",
+    "Sefer iptal SMS’i geldiğinde firmanın web sitesindeki Bilet İşlemleri ve İade menüsünden PNR numaranla Kartıma İade seçeneğini işaretle ve onay ekranının görüntüsünü al."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Feribota araçla binerken görevlinin yanlış yönlendirmesi veya rampa arızası sonucu aracın hasar görürse gemiden inmeden fotoğraf çek, kaptan veya iskele amirine hasar tutanağı tuttur; taşıyıcı firmanın zorunlu mali sorumluluk sigortasından tüm masrafını alırsın.",
+    "Deniz yolu tam iade ve feribot hasar tutanağı kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Ödeme dekontun, PNR numaran ve iptal SMS’inle e-Devlet Tüketici Hakem Heyeti’ne ve Ulaştırma Bakanlığı CİMER hattına ücretsiz başvurarak paranı geri alırsın."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: iptal edilen seferde yüzde 100 kesintisiz iade hakkın vardır",
+    "Adım 2: 12 saat ve üzeri kendi iptal kurallarını bil",
+    "Adım 3: araçlı feribotta araç hasarı sorumluluğu",
+    "Adım 4: online iptal ekranı ve dekont saklama",
+    "Adım 5: firma iadeyi 14 gün içinde yapmazsa B planı"
+  ],
+  "mutlakIfadeler": [
+    "Birinci adım, iptal edilen seferde yüzde 100 kesintisiz iade hakkın vardır.",
+    "Fırtına veya teknik arıza nedeniyle sefer şirket tarafından iptal edilirse biletin promosyon veya indirimli sınıf olsa bile firma kesintisiz tam para iadesi yapmak zorundadır; seni zorla sadece ileri tarihli kupon veya açık bilete yönlendiremez.",
+    "Yolcu kaynaklı iptallerde çoğu deniz işletmesinde hareket saatinden 12 saat veya 24 saat önce online işlemlerde kesintisiz ya da çok düşük kesintiyle iade ve açığa alma hakkı bulunur; bilet alırken tarife sınıfını mutlaka kontrol et.",
+    "Süreç takvimi nettir: Firma iptal sonrası en geç 14 gün içinde paranı kartına geri yatırmak zorundadır; yatırmazsa Ulaştırma Bakanlığı ve TÜBİS üzerinden kesin iade alınır.",
+    "Feribot ve deniz otobüsü iptallerinde yüzde 100 kesintisiz nakit iade ve araç hasarı haklarını öğrendin; kara ve demiryolu seyahatlerinde de YHT ve TCDD tren biletlerinde iptal, açığa alma ve rötar hakların kanunla güvence altında."
+  ],
+  "cagriCumleleri": [
+    "İDO, BUDO veya özel deniz taşımacılığı firmalarında sefer iptali, uzun gecikme veya kendi plan değişikliğinde bilet paranı kaybetmemen için Deniz Yolu Yolcu Hakları kapsamındaki beş net adımı anlatıyorum.",
+    "Hangi firmada yaşadığını aşağıya yaz.",
+    "Deniz yolu tam iade ve feribot hasar tutanağı kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Ekrandaki videoda tren yolcu haklarını adım adım anlattım, hemen izle."
+  ],
+  "cumleler": [
+    "İDO, BUDO veya özel deniz taşımacılığı firmalarında sefer iptali, uzun gecikme veya kendi plan değişikliğinde bilet paranı kaybetmemen için Deniz Yolu Yolcu Hakları kapsamındaki beş net adımı anlatıyorum.",
+    "Firmalar sefer iptal olduğunda yolcuyu sadece açık bilete yönlendirmeye çalışır; oysa ilk adımda göreceğin kural sana promosyon bilette bile tam nakit iade hakkı verir.",
+    "Birinci adım, iptal edilen seferde yüzde 100 kesintisiz iade hakkın vardır.",
+    "Fırtına veya teknik arıza nedeniyle sefer şirket tarafından iptal edilirse biletin promosyon veya indirimli sınıf olsa bile firma kesintisiz tam para iadesi yapmak zorundadır; seni zorla sadece ileri tarihli kupon veya açık bilete yönlendiremez.",
+    "İkinci adım, 12 saat ve üzeri kendi iptal kurallarını bil.",
+    "Yolcu kaynaklı iptallerde çoğu deniz işletmesinde hareket saatinden 12 saat veya 24 saat önce online işlemlerde kesintisiz ya da çok düşük kesintiyle iade ve açığa alma hakkı bulunur; bilet alırken tarife sınıfını mutlaka kontrol et.",
+    "Feribot gişesi sana fırtına yüzünden sefer iptal oldu, nakit iade yok, biletini sadece 6 ay geçerli açık bilete çeviriyoruz derse vereceğin net cevap şu: Sefer iptalinde promosyon bilet bile olsa yüzde 100 nakit iade hakkım vardır, yazılı ret belgesi verin.",
+    "Şimdi araçlı feribotta araç hasarı sorumluluğuna geçiyoruz.",
+    "Üçüncü adım, araçlı feribotta araç hasarı sorumluluğu.",
+    "Feribota araçla binerken görevlinin yanlış yönlendirmesi veya rampa arızası sonucu aracın hasar görürse gemiden inmeden fotoğraf çek, kaptan veya iskele amirine hasar tutanağı tuttur; taşıyıcı firmanın zorunlu mali sorumluluk sigortasından tüm masrafını alırsın.",
+    "Senin de feribot veya deniz otobüsü seferin iptal edilip nakit iade yerine zorla açık bilete yönlendirildiğin oldu mu?",
+    "Hangi firmada yaşadığını aşağıya yaz.",
+    "Dördüncü adım, online iptal ekranı ve dekont saklama.",
+    "Sefer iptal SMS’i geldiğinde firmanın web sitesindeki Bilet İşlemleri ve İade menüsünden PNR numaranla Kartıma İade seçeneğini işaretle ve onay ekranının görüntüsünü al.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Deniz yolu tam iade ve feribot hasar tutanağı kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Firma 14 gün içinde paranı kartına geri yatırmazsa hangi iki ücretsiz resmi kuruma başvuracaksın?",
+    "Beşinci adım, firma iadeyi 14 gün içinde yapmazsa B planı.",
+    "Ödeme dekontun, PNR numaran ve iptal SMS’inle e-Devlet Tüketici Hakem Heyeti’ne ve Ulaştırma Bakanlığı CİMER hattına ücretsiz başvurarak paranı geri alırsın.",
+    "Süreç takvimi nettir: Firma iptal sonrası en geç 14 gün içinde paranı kartına geri yatırmak zorundadır; yatırmazsa Ulaştırma Bakanlığı ve TÜBİS üzerinden kesin iade alınır.",
+    "Feribot ve deniz otobüsü iptallerinde yüzde 100 kesintisiz nakit iade ve araç hasarı haklarını öğrendin; kara ve demiryolu seyahatlerinde de YHT ve TCDD tren biletlerinde iptal, açığa alma ve rötar hakların kanunla güvence altında.",
+    "Ekrandaki videoda tren yolcu haklarını adım adım anlattım, hemen izle."
+  ]
+}

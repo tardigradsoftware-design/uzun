@@ -1,0 +1,26 @@
+{
+  "status": {
+    "id": "VID_076",
+    "publishable": true,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 1,
+      "sorunlu": 0
+    },
+    "blocking": [],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_076:mutlak-vaat:kaza-tespit-tutanağını-sbm-den-kesinleşmiş-kusur-oranı-belgesini-aracının-servis",
+      "type": "mutlak-vaat",
+      "text": "Kaza tespit tutanağını, SBM’den kesinleşmiş kusur oranı belgesini, aracının servise giriş ve teslim çıkış tarihlerini gösteren resmi servis iş emrini, onarım faturasını ve kaza fotoğraflarını tek dosyada topla.",
+      "sentence": "Kaza tespit tutanağını, SBM’den kesinleşmiş kusur oranı belgesini, aracının servise giriş ve teslim çıkış tarihlerini gösteren resmi servis iş emrini, onarım faturasını ve kaza fotoğraflarını tek dosyada topla.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

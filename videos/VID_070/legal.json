@@ -1,0 +1,117 @@
+{
+  "status": {
+    "id": "VID_070",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 10,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_070:süre:30-gün-",
+      "VID_070:süre:az-30-gün-",
+      "VID_070:mutlak-vaat:paket-tur-başlangıç-tarihine-en-az-30-gün-kala-acenteye-yazılı-iptal-bildirimi-y",
+      "VID_070:süre:ayrıca-30-gün",
+      "VID_070:prosedür:ayrıca-30-günden-az-kalsa-bile-doktor-raporuyla-belgelenen-ağır-hastalık-kaza-ve",
+      "VID_070:süre:30-gün-önce",
+      "VID_070:süre:2-ila-4-ay",
+      "VID_070:süre:iptalinde-30-gün-",
+      "VID_070:prosedür:tatil-ve-otel-iptalinde-30-gün-kuralını-ve-ayıplı-otelde-para-iadesi-yolunu-öğre"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_070:süre:30-gün-",
+      "type": "süre",
+      "text": "30 gün",
+      "sentence": "Birinci adım, 30 gün kala kesintisiz iptal kuralını bil.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_070:mutlak-vaat:birinci-adım-30-gün-kala-kesintisiz-iptal-kuralını-bil-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, 30 gün kala kesintisiz iptal kuralını bil.",
+      "sentence": "Birinci adım, 30 gün kala kesintisiz iptal kuralını bil.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_070:süre:az-30-gün-",
+      "type": "süre",
+      "text": "az 30 gün",
+      "sentence": "Paket tur başlangıç tarihine en az 30 gün kala acenteye yazılı iptal bildirimi yaparsan, devlete ödenen zorunlu vergi ve harçlar dışında ödediğin tutarın tamamı hiçbir kesinti olmadan iade edilmek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_070:mutlak-vaat:paket-tur-başlangıç-tarihine-en-az-30-gün-kala-acenteye-yazılı-iptal-bildirimi-y",
+      "type": "mutlak-vaat",
+      "text": "Paket tur başlangıç tarihine en az 30 gün kala acenteye yazılı iptal bildirimi yaparsan, devlete ödenen zorunlu vergi ve harçlar dışında ödediğin tutarın tamamı hiçbir kesinti olmadan iade edilmek zorundadır.",
+      "sentence": "Paket tur başlangıç tarihine en az 30 gün kala acenteye yazılı iptal bildirimi yaparsan, devlete ödenen zorunlu vergi ve harçlar dışında ödediğin tutarın tamamı hiçbir kesinti olmadan iade edilmek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_070:süre:ayrıca-30-gün",
+      "type": "süre",
+      "text": "Ayrıca 30 gün",
+      "sentence": "Ayrıca 30 günden az kalsa bile doktor raporuyla belgelenen ağır hastalık, kaza veya birinci derece yakın vefatı gibi mücbir sebeplerde yine tam iade ya da turu başkasına devretme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_070:prosedür:ayrıca-30-günden-az-kalsa-bile-doktor-raporuyla-belgelenen-ağır-hastalık-kaza-ve",
+      "type": "prosedür",
+      "text": "Ayrıca 30 günden az kalsa bile doktor raporuyla belgelenen ağır hastalık, kaza veya birinci derece yakın vefatı gibi mücbir sebeplerde yine tam iade ya da turu başkasına devretme hakkın vardır.",
+      "sentence": "Ayrıca 30 günden az kalsa bile doktor raporuyla belgelenen ağır hastalık, kaza veya birinci derece yakın vefatı gibi mücbir sebeplerde yine tam iade ya da turu başkasına devretme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_070:süre:30-gün-önce",
+      "type": "süre",
+      "text": "30 gün önce",
+      "sentence": "Otel resepsiyonu veya acente sana rezervasyonun iptal edilemez paket, paran yanar veya tatil bitince merkeze mail atarsın derse vereceğin net cevap şu: 30 gün öncesi iptalde tam iade hakkım vardır, ayıplı hizmet içinse şu an oteldeyken yazılı şikayet kaydımı bırakıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_070:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi nettir: Oteldeyken bırakılan yazılı bildirim ve görsellerle yapılan e-Devlet TÜBİS başvurusu ortalama 2 ila 4 ayda bedel indirimi veya tam para iadesiyle sonuçlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_070:süre:iptalinde-30-gün-",
+      "type": "süre",
+      "text": "iptalinde 30 gün",
+      "sentence": "Tatil ve otel iptalinde 30 gün kuralını ve ayıplı otelde para iadesi yolunu öğrendin; tatile giderken uçağın 3 saatten fazla rötar yaparsa veya iptal edilirse de 600 Euro’ya kadar nakit tazminat hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_070:prosedür:tatil-ve-otel-iptalinde-30-gün-kuralını-ve-ayıplı-otelde-para-iadesi-yolunu-öğre",
+      "type": "prosedür",
+      "text": "Tatil ve otel iptalinde 30 gün kuralını ve ayıplı otelde para iadesi yolunu öğrendin; tatile giderken uçağın 3 saatten fazla rötar yaparsa veya iptal edilirse de 600 Euro’ya kadar nakit tazminat hakkın vardır.",
+      "sentence": "Tatil ve otel iptalinde 30 gün kuralını ve ayıplı otelde para iadesi yolunu öğrendin; tatile giderken uçağın 3 saatten fazla rötar yaparsa veya iptal edilirse de 600 Euro’ya kadar nakit tazminat hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

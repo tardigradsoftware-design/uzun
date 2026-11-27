@@ -1,0 +1,182 @@
+{
+  "status": {
+    "id": "VID_001",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 4,
+      "kısmen": 1,
+      "doğrulanamadı": 5,
+      "sorunlu": 2
+    },
+    "blocking": [
+      "VID_001:hizmet-adı:bireysel-emeklilik-ve-otomatik-katılım-sistemlerinde-devlet-katkısı-ve-birikim-s",
+      "VID_001:kurum-hizmet:takasbank-ekranını-aç-",
+      "VID_001:hizmet-adı:mevduat-ve-katılım-fonu-zamanaşımı-sorgulama",
+      "VID_001:süre:haziran-ayından-önce",
+      "VID_001:süre:5-ila-15-iş-günü-içinde"
+    ],
+    "problems": [
+      "VID_001:hizmet-adı:bireysel-emeklilik-ve-otomatik-katılım-sistemlerinde-devlet-katkısı-ve-birikim-s",
+      "VID_001:kurum-hizmet:takasbank-ekranını-aç-"
+    ]
+  },
+  "claims": [
+    {
+      "key": "VID_001:hizmet-adı:şahıs-ödemeleri-sorgulama",
+      "type": "hizmet-adı",
+      "text": "Şahıs Ödemeleri Sorgulama",
+      "sentence": "Üstteki arama çubuğuna Şahıs Ödemeleri Sorgulama yaz ve Sosyal Güvenlik Kurumu’na ait hizmete tıkla.",
+      "critical": true,
+      "status": "doğrulandı",
+      "source": [
+        "https://www.turkiye.gov.tr/sgk-sahis-odemeleri-sorgulama",
+        "https://www.turkiye.gov.tr/sosyal-guvenlik-kurumu"
+      ],
+      "note": "SGK hizmeti olarak e-Devlet'te listeleniyor.",
+      "checkedAt": "2026-11-27",
+      "onScreen": "Şahıs Ödemeleri Sorgulama · Sosyal Güvenlik Kurumu"
+    },
+    {
+      "key": "VID_001:kurum-hizmet:sosyal-güvenlik-kurumu-na-ait-hizmete-tıkla-",
+      "type": "kurum-hizmet",
+      "text": "Sosyal Güvenlik Kurumu’na ait hizmete tıkla.",
+      "sentence": "Üstteki arama çubuğuna Şahıs Ödemeleri Sorgulama yaz ve Sosyal Güvenlik Kurumu’na ait hizmete tıkla.",
+      "critical": true,
+      "status": "doğrulandı",
+      "source": [
+        "https://www.turkiye.gov.tr/sosyal-guvenlik-kurumu"
+      ],
+      "note": "Hizmet SGK'ya ait.",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "key": "VID_001:mutlak-vaat:açılan-tabloda-rapor-parası-emzirme-ödeneği-yol-gideri-cenaze-yardımı-veya-fazla",
+      "type": "mutlak-vaat",
+      "text": "Açılan tabloda rapor parası, emzirme ödeneği, yol gideri, cenaze yardımı veya fazla prim iadesi gibi adına bekleyen bir ödeme varsa tutarı, tarihi ve durumu kuruşu kuruşuna görünür.",
+      "sentence": "Açılan tabloda rapor parası, emzirme ödeneği, yol gideri, cenaze yardımı veya fazla prim iadesi gibi adına bekleyen bir ödeme varsa tutarı, tarihi ve durumu kuruşu kuruşuna görünür.",
+      "critical": true,
+      "status": "kısmen",
+      "source": [
+        "https://www.turkiye.gov.tr/sgk-sahis-odemeleri-sorgulama"
+      ],
+      "note": "Sorgu bekleyen şahıs ödemelerini gösterir; ödeme türlerinin listesi ikincil kaynaklardan. 'Kuruşu kuruşuna' ifadesi tutarın gösterildiği anlamında; ekranda vaat olarak kullanılmayacak.",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "key": "VID_001:hizmet-adı:bireysel-emeklilik-ve-otomatik-katılım-sistemlerinde-devlet-katkısı-ve-birikim-s",
+      "type": "hizmet-adı",
+      "text": "Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim Sorgulama",
+      "sentence": "Tekrar arama çubuğuna dön, Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim Sorgulama yaz ve Takasbank ekranını aç.",
+      "critical": true,
+      "status": "sorunlu",
+      "source": [
+        "https://www.turkiye.gov.tr/takasbank-istanbul-takas-ve-saklama-bankasi-as",
+        "https://cdn.egm.org.tr/sites/files/DK20Rehberi_07.01.2026-3103.pdf"
+      ],
+      "problem": "Bu adla anılan devlet katkısı sorgusu Emeklilik Gözetim Merkezi (EGM) hizmetidir ve hesaplanan devlet katkısını gösterir; Takasbank'ın ayrı hizmeti 'Bireysel Emeklilik Bilgilendirme İşlemleri'dir. Metin iki hizmeti tek hizmet gibi anlatıyor.",
+      "suggestion": "“Arama çubuğuna Takasbank Bireysel Emeklilik Bilgilendirme İşlemleri yaz ve Takasbank hizmetini aç.” (Devlet katkısı için ayrıca EGM'nin Devlet Katkısı Sorgulama hizmeti.)",
+      "checkedAt": "2026-11-27",
+      "onScreen": "Takasbank · Bireysel Emeklilik Bilgilendirme İşlemleri"
+    },
+    {
+      "key": "VID_001:kurum-hizmet:takasbank-ekranını-aç-",
+      "type": "kurum-hizmet",
+      "text": "Takasbank ekranını aç.",
+      "sentence": "Tekrar arama çubuğuna dön, Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim Sorgulama yaz ve Takasbank ekranını aç.",
+      "critical": true,
+      "status": "sorunlu",
+      "source": [
+        "https://www.turkiye.gov.tr/takasbank-istanbul-takas-ve-saklama-bankasi-as"
+      ],
+      "problem": "Söylenen hizmet adı Takasbank ekranına karşılık gelmiyor (bkz. bir önceki iddia).",
+      "suggestion": "Hizmet adını Takasbank'ın e-Devlet hizmet adıyla değiştir.",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "key": "VID_001:mutlak-vaat:çoğu-kişi-benim-adıma-ne-para-kalmış-olabilir-ki-deyip-bu-iki-ekranı-açmadan-kap",
+      "type": "mutlak-vaat",
+      "text": "Çoğu kişi benim adıma ne para kalmış olabilir ki deyip bu iki ekranı açmadan kapatıyor; oysa yıllar önce değişen işyerlerinden kalan küçük kesintiler birikerek binlerce liraya ulaşabiliyor.",
+      "sentence": "Çoğu kişi benim adıma ne para kalmış olabilir ki deyip bu iki ekranı açmadan kapatıyor; oysa yıllar önce değişen işyerlerinden kalan küçük kesintiler birikerek binlerce liraya ulaşabiliyor.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_001:hizmet-adı:mevduat-ve-katılım-fonu-zamanaşımı-sorgulama",
+      "type": "hizmet-adı",
+      "text": "Mevduat ve Katılım Fonu Zamanaşımı Sorgulama",
+      "sentence": "Arama çubuğuna Mevduat ve Katılım Fonu Zamanaşımı Sorgulama yaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "source": [
+        "https://www.bddk.org.tr/Sss/Liste/126"
+      ],
+      "note": "Bu tam adla bir e-Devlet hizmeti doğrulanamadı. Resmî kaynaklarda BDDK 'Mevduat/Katılım Fonu Hesabı Bulunan Banka Sorgulama' (bakiye göstermez) ve TMSF zamanaşımı sorguları geçiyor.",
+      "suggestion": "Hizmet adını turkiye.gov.tr'deki güncel TMSF/BDDK hizmet adıyla netleştir.",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "key": "VID_001:süre:son-on-yıldır",
+      "type": "süre",
+      "text": "Son on yıldır",
+      "sentence": "Son on yıldır işlem yapmadığın eski bir maaş ya da öğrenci hesabında unutulan para varsa banka şubesiyle birlikte listelenir; haziran ayından önce kimliğinle ilgili şubeye gidip paranı geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulandı",
+      "source": [
+        "https://www.bddk.org.tr/Sss/Liste/126",
+        "https://www.alomaliye.com/2026/02/11/10-yil-islem-gormeyen-mevduat-hesaplari-tmsfye-devredilecek-sorgulama/"
+      ],
+      "note": "5411 sayılı Bankacılık Kanunu md.62: son işlem / talimattan itibaren 10 yıl.",
+      "checkedAt": "2026-11-27",
+      "onScreen": "10 yıl · 5411 sayılı Bankacılık Kanunu md. 62"
+    },
+    {
+      "key": "VID_001:süre:haziran-ayından-önce",
+      "type": "süre",
+      "text": "haziran ayından önce",
+      "sentence": "Son on yıldır işlem yapmadığın eski bir maaş ya da öğrenci hesabında unutulan para varsa banka şubesiyle birlikte listelenir; haziran ayından önce kimliğinle ilgili şubeye gidip paranı geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "source": [
+        "https://www.alomaliye.com/2026/02/11/10-yil-islem-gormeyen-mevduat-hesaplari-tmsfye-devredilecek-sorgulama/"
+      ],
+      "note": "Güncel rehberler TMSF'ye devrin 15 Haziran sonrası, eski duyurular 31 Mayıs son gün diyor; bankaya göre değişebiliyor. Kesin tarih TMSF/banka duyurusundan teyit edilmeli.",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "key": "VID_001:hizmet-adı:şahıs-ödemeleri-banka-hesabı-tanımlama",
+      "type": "hizmet-adı",
+      "text": "Şahıs Ödemeleri Banka Hesabı Tanımlama",
+      "sentence": "Arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas, sadece kendi adına açılmış vadesiz TL IBAN numaranı girip kaydet.",
+      "critical": true,
+      "status": "doğrulandı",
+      "source": [
+        "https://www.turkiye.gov.tr/sgk-sahis-odemeleri-banka-hesabi-tanimlama"
+      ],
+      "note": "Hesap kişinin kendi adına olmalı. 'Yeni Hesap Ekle' butonu giriş gerektiren ekranda — temsilî gösterilecek.",
+      "checkedAt": "2026-11-27",
+      "onScreen": "Şahıs Ödemeleri Banka Hesabı Tanımlama · SGK"
+    },
+    {
+      "key": "VID_001:süre:5-ila-15-iş-günü-içinde",
+      "type": "süre",
+      "text": "5 ila 15 iş günü içinde",
+      "sentence": "Süreç net işler: IBAN tanımladığın gün sistem güncellenir, mevcut şahıs ödemeleri genellikle 5 ila 15 iş günü içinde doğrudan banka hesabına aktarılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Resmî bir süre bulunamadı; ekranda 'genellikle / temsilî' olarak işaretlenmeli veya düzeltilmeli.",
+      "suggestion": "“Tanımlamadan sonra ödemeler SGK işlem süresine göre hesabına aktarılır.”",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "key": "VID_001:mutlak-vaat:haklarını-koruyan-ve-tek-kuruşunu-sistemde-bırakmayan-yeni-rehberler-için-abone-",
+      "type": "mutlak-vaat",
+      "text": "Haklarını koruyan ve tek kuruşunu sistemde bırakmayan yeni rehberler için abone olmayı unutma.",
+      "sentence": "Haklarını koruyan ve tek kuruşunu sistemde bırakmayan yeni rehberler için abone olmayı unutma.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

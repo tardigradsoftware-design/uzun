@@ -1,0 +1,170 @@
+{
+  "id": "VID_193",
+  "title": "Kentsel Dönüşüm Kira ve Taşınma Yardımı Nasıl Alınır? e-Devlet Riskli Yapı Başvuru Rehberi",
+  "anaKonu": "Kentsel Dönüşüm Kira ve Taşınma Yardımı Nasıl Alınır? e-Devlet Riskli Yapı Başvuru Rehberi",
+  "kategori": "Kira ve Konut",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Kanunu kapsamında oturduğun bina riskli yapı tespit edilip tahliye edildiğinde, hem maliklerin hem kiracıların devlet destekli kira ve taşınma yardımı alma hakkı vardır.",
+  "kurumlar": [
+    "e-Devlet",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "ev sahibi ve kiracı destek farkını bil",
+      "cumleler": [
+        "Riskli binada oturan ev sahiplerine il bazlı belirlenen tutarda 18 aya kadar her ay düzenli kira yardımı ödenir.",
+        "Binada ikamet eden kiracılara ise bir defaya mahsus olmak üzere 2 aylık kira yardımı tutarında karşılıksız taşınma desteği nakit verilir."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "1 yıllık kesin başvuru süresini kaçırma",
+      "cumleler": [
+        "Destek hakkından yararlanabilmek için riskli yapının tahliye edildiği tarihten itibaren en geç 1 yıl içinde veya bina yıkılmadan önce başvuru yapman şarttır; riskli yapıda en az tespit tarihinden önce ikamet ettiğini e-Devlet adres kaydı ve adınıza kayıtlı son 3 aylık elektrik-su-doğalgaz faturasıyla belgelemen gerekir.",
+        "Müteahhit veya ev sahibi sana dönüşüm kira yardımı sadece tapu sahiplerine çıkar, kiracı olarak hiçbir hakkın yok derse vereceğin net cevap şu: Riskli yapı tahliyesinde kiracıya da 2 aylık nakit taşınma yardımı vardır, 1 yıllık sürem dolmadan e-Devlet’ten online başvuruyorum.",
+        "Şimdi 2 dakikada e-Devlet başvuru adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "e-Devlet’ten 2 dakikada online başvur",
+      "cumleler": [
+        "e-Devlet arama çubuğuna Riskli Yapı Kira Yardımı Başvurusu yaz ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığı hizmetini aç.",
+        "Yeni Başvuru butonundan riskli yapı kodunu seçip ikamet ve fatura bilgilerini onayla.",
+        "Kentsel dönüşümde ev sahiplerine 18 ay kira, kiracılara ise 2 aylık nakit taşınma yardımı verildiğini biliyor muydun?",
+        "Başvurun kaç günde onaylandı, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "Ziraat Bankası vadesiz hesap şartı",
+      "cumleler": [
+        "Kira ve taşınma yardımları Ziraat Bankası üzerinden yatırılır; kendi adına aktif bir Ziraat Bankası vadesiz TL IBAN’ını başvuru ekranına eksiksiz gir.",
+        "18 ay kira, 2 ay taşınma ve 1 yıl başvuru kuralını unutmamak için ekrandaki dönüşüm kartının ekran görüntüsünü alabilirsin.",
+        "Kira ve taşınma yardımları hangi banka hesabına yatırılır ve ek dönüşüm kredilerini nereden takip edersin?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "ev sahipleri için ayrıca Yarısı Bizden ve faiz destekli kredi hakları",
+      "cumleler": [
+        "İstanbul ve belirlenen dönüşüm alanlarındaki ek hibe ve düşük faizli dönüşüm kredisi çağrılarını aynı bakanlık e-Devlet sekmesinden takip et.",
+        "Süreç takvimi düzenlidir: Tahliye sonrası 1 yıl içinde e-Devlet’ten yapılan başvuru genellikle 1 ila 2 ay içinde onaylanır ve destek ödemeleri doğrudan Ziraat Bankası vadesiz hesabına yatırılır.",
+        "Kentsel dönüşümde ev sahiplerine 18 ay kira, kiracılara ise 2 aylık nakit taşınma yardımını e-Devlet’ten 2 dakikada almayı öğrendin; yeni eve taşındığın hafta eski adresinde tebligat kaçırmamak için e-Devlet’ten ikametgahını 20 iş günü içinde taşımayı da unutma.",
+        "Ekrandaki videoda adres değişikliği ve hayalet kiracı kontrolünü gösteriyorum, oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Riskli Yapı Kira Yardımı Başvurusu",
+    "Şehircilik ve İklim Değişikliği Bakanlığı",
+    "Devlet"
+  ],
+  "doldurulacakAlanlar": [
+    "seçip ikamet ve fatura"
+  ],
+  "gerekliBelgeler": [
+    "Fatura",
+    "Tapu belgesi"
+  ],
+  "onemliSureler": [
+    "adımdaki 1 yıl",
+    "ve 3 ay",
+    "tutarda 18 ay",
+    "üzere 2 ay",
+    "1 yıl",
+    "geç 1 yıl içinde",
+    "son 3 ay",
+    "da 2 ay",
+    "onay",
+    "sahiplerine 18 ay",
+    "ise 2 ay",
+    "18 ay",
+    "2 ay",
+    "ve 1 yıl",
+    "sonrası 1 yıl içinde",
+    "1 ila 2 ay içinde",
+    "ikametgahını 20 iş günü içinde"
+  ],
+  "hesaplamalar": [
+    "Riskli binada oturan ev sahiplerine il bazlı belirlenen tutarda 18 aya kadar her ay düzenli kira yardımı ödenir.",
+    "Binada ikamet eden kiracılara ise bir defaya mahsus olmak üzere 2 aylık kira yardımı tutarında karşılıksız taşınma desteği nakit verilir.",
+    "Beşinci adım, ev sahipleri için ayrıca Yarısı Bizden ve faiz destekli kredi hakları."
+  ],
+  "kritikUyarilar": [
+    "6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Kanunu kapsamında oturduğun bina riskli yapı tespit edilip tahliye edildiğinde, hem maliklerin hem kiracıların devlet destekli kira ve taşınma yardımı alma hakkı vardır.",
+    "Riskli binada oturan ev sahiplerine il bazlı belirlenen tutarda 18 aya kadar her ay düzenli kira yardımı ödenir.",
+    "Destek hakkından yararlanabilmek için riskli yapının tahliye edildiği tarihten itibaren en geç 1 yıl içinde veya bina yıkılmadan önce başvuru yapman şarttır; riskli yapıda en az tespit tarihinden önce ikamet ettiğini e-Devlet adres kaydı ve adınıza kayıtlı son 3 aylık elektrik-su-doğalgaz faturasıyla belgelemen gerekir.",
+    "Müteahhit veya ev sahibi sana dönüşüm kira yardımı sadece tapu sahiplerine çıkar, kiracı olarak hiçbir hakkın yok derse vereceğin net cevap şu: Riskli yapı tahliyesinde kiracıya da 2 aylık nakit taşınma yardımı vardır, 1 yıllık sürem dolmadan e-Devlet’ten online başvuruyorum.",
+    "e-Devlet arama çubuğuna Riskli Yapı Kira Yardımı Başvurusu yaz ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığı hizmetini aç.",
+    "Yeni Başvuru butonundan riskli yapı kodunu seçip ikamet ve fatura bilgilerini onayla.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Üçüncü adım, e-Devlet’ten 2 dakikada online başvur.",
+    "e-Devlet arama çubuğuna Riskli Yapı Kira Yardımı Başvurusu yaz ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığı hizmetini aç.",
+    "Yeni Başvuru butonundan riskli yapı kodunu seçip ikamet ve fatura bilgilerini onayla.",
+    "Başvurun kaç günde onaylandı, aşağıya yaz.",
+    "Kira ve taşınma yardımları Ziraat Bankası üzerinden yatırılır; kendi adına aktif bir Ziraat Bankası vadesiz TL IBAN’ını başvuru ekranına eksiksiz gir."
+  ],
+  "yanlisUygulamalar": [
+    "İkinci adım, 1 yıllık kesin başvuru süresini kaçırma."
+  ],
+  "olasiSonuclar": [
+    "Riskli binada oturan ev sahiplerine il bazlı belirlenen tutarda 18 aya kadar her ay düzenli kira yardımı ödenir.",
+    "18 ay kira, 2 ay taşınma ve 1 yıl başvuru kuralını unutmamak için ekrandaki dönüşüm kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: ev sahibi ve kiracı destek farkını bil",
+    "Adım 2: 1 yıllık kesin başvuru süresini kaçırma",
+    "Adım 3: e-Devlet’ten 2 dakikada online başvur",
+    "Adım 4: Ziraat Bankası vadesiz hesap şartı",
+    "Adım 5: ev sahipleri için ayrıca Yarısı Bizden ve faiz destekli kredi hakları"
+  ],
+  "mutlakIfadeler": [
+    "İkinci adım, 1 yıllık kesin başvuru süresini kaçırma."
+  ],
+  "cagriCumleleri": [
+    "Hiçbir detayı atlamadan başvurmanın beş net adımını anlatıyorum.",
+    "Müteahhit veya ev sahibi sana dönüşüm kira yardımı sadece tapu sahiplerine çıkar, kiracı olarak hiçbir hakkın yok derse vereceğin net cevap şu: Riskli yapı tahliyesinde kiracıya da 2 aylık nakit taşınma yardımı vardır, 1 yıllık sürem dolmadan e-Devlet’ten online başvuruyorum.",
+    "Başvurun kaç günde onaylandı, aşağıya yaz.",
+    "18 ay kira, 2 ay taşınma ve 1 yıl başvuru kuralını unutmamak için ekrandaki dönüşüm kartının ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda adres değişikliği ve hayalet kiracı kontrolünü gösteriyorum, oradan devam et."
+  ],
+  "cumleler": [
+    "6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Kanunu kapsamında oturduğun bina riskli yapı tespit edilip tahliye edildiğinde, hem maliklerin hem kiracıların devlet destekli kira ve taşınma yardımı alma hakkı vardır.",
+    "Hiçbir detayı atlamadan başvurmanın beş net adımını anlatıyorum.",
+    "Birçok kiracı dönüşüm yardımının sadece tapu sahiplerine verildiğini sanıp başvurmuyor; ayrıca ikinci adımdaki 1 yıllık süre ve 3 aylık fatura şartı kritik.",
+    "Birinci adım, ev sahibi ve kiracı destek farkını bil.",
+    "Riskli binada oturan ev sahiplerine il bazlı belirlenen tutarda 18 aya kadar her ay düzenli kira yardımı ödenir.",
+    "Binada ikamet eden kiracılara ise bir defaya mahsus olmak üzere 2 aylık kira yardımı tutarında karşılıksız taşınma desteği nakit verilir.",
+    "İkinci adım, 1 yıllık kesin başvuru süresini kaçırma.",
+    "Destek hakkından yararlanabilmek için riskli yapının tahliye edildiği tarihten itibaren en geç 1 yıl içinde veya bina yıkılmadan önce başvuru yapman şarttır; riskli yapıda en az tespit tarihinden önce ikamet ettiğini e-Devlet adres kaydı ve adınıza kayıtlı son 3 aylık elektrik-su-doğalgaz faturasıyla belgelemen gerekir.",
+    "Müteahhit veya ev sahibi sana dönüşüm kira yardımı sadece tapu sahiplerine çıkar, kiracı olarak hiçbir hakkın yok derse vereceğin net cevap şu: Riskli yapı tahliyesinde kiracıya da 2 aylık nakit taşınma yardımı vardır, 1 yıllık sürem dolmadan e-Devlet’ten online başvuruyorum.",
+    "Şimdi 2 dakikada e-Devlet başvuru adımına geçiyoruz.",
+    "Üçüncü adım, e-Devlet’ten 2 dakikada online başvur.",
+    "e-Devlet arama çubuğuna Riskli Yapı Kira Yardımı Başvurusu yaz ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığı hizmetini aç.",
+    "Yeni Başvuru butonundan riskli yapı kodunu seçip ikamet ve fatura bilgilerini onayla.",
+    "Kentsel dönüşümde ev sahiplerine 18 ay kira, kiracılara ise 2 aylık nakit taşınma yardımı verildiğini biliyor muydun?",
+    "Başvurun kaç günde onaylandı, aşağıya yaz.",
+    "Dördüncü adım, Ziraat Bankası vadesiz hesap şartı.",
+    "Kira ve taşınma yardımları Ziraat Bankası üzerinden yatırılır; kendi adına aktif bir Ziraat Bankası vadesiz TL IBAN’ını başvuru ekranına eksiksiz gir.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "18 ay kira, 2 ay taşınma ve 1 yıl başvuru kuralını unutmamak için ekrandaki dönüşüm kartının ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Kira ve taşınma yardımları hangi banka hesabına yatırılır ve ek dönüşüm kredilerini nereden takip edersin?",
+    "Beşinci adım, ev sahipleri için ayrıca Yarısı Bizden ve faiz destekli kredi hakları.",
+    "İstanbul ve belirlenen dönüşüm alanlarındaki ek hibe ve düşük faizli dönüşüm kredisi çağrılarını aynı bakanlık e-Devlet sekmesinden takip et.",
+    "Süreç takvimi düzenlidir: Tahliye sonrası 1 yıl içinde e-Devlet’ten yapılan başvuru genellikle 1 ila 2 ay içinde onaylanır ve destek ödemeleri doğrudan Ziraat Bankası vadesiz hesabına yatırılır.",
+    "Kentsel dönüşümde ev sahiplerine 18 ay kira, kiracılara ise 2 aylık nakit taşınma yardımını e-Devlet’ten 2 dakikada almayı öğrendin; yeni eve taşındığın hafta eski adresinde tebligat kaçırmamak için e-Devlet’ten ikametgahını 20 iş günü içinde taşımayı da unutma.",
+    "Ekrandaki videoda adres değişikliği ve hayalet kiracı kontrolünü gösteriyorum, oradan devam et."
+  ]
+}

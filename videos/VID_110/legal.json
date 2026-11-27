@@ -1,0 +1,107 @@
+{
+  "status": {
+    "id": "VID_110",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 9,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_110:süre:son-10-yıl",
+      "VID_110:prosedür:ekspertiz-ücretinde-banka-yalnızca-dışarıdaki-ekspertiz-firmasına-ödediği-gerçek",
+      "VID_110:süre:ve-10-yıl-",
+      "VID_110:prosedür:banka-iadeyi-reddederse-dekontlarınla-hangi-iki-ücretsiz-hakem-heyetinden-paranı",
+      "VID_110:prosedür:banka-reddederse-dekontlarınla-e-devlet-tüketici-hakem-heyeti-ne-ya-da-tbb-birey",
+      "VID_110:süre:banka-15-iş-günü-içinde",
+      "VID_110:süre:2-ila-4-ay",
+      "VID_110:mutlak-vaat:kredi-dosya-masrafında-binde-5-tavanını-aşan-kesintileri-ve-haksız-ipotek-kaldır"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_110:süre:son-10-yıl",
+      "type": "süre",
+      "text": "son 10 yıl",
+      "sentence": "Sadece yeni kredilerde değil, üçüncü adımda göreceğin dökümle son 10 yılda çektiğin tüm kredilerdeki fazla masrafları geriye dönük geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_110:mutlak-vaat:bddk-finansal-tüketicilerden-alınacak-ücretler-yönetmeliği-ne-göre-banka-kredi-t",
+      "type": "mutlak-vaat",
+      "text": "BDDK Finansal Tüketicilerden Alınacak Ücretler Yönetmeliği’ne göre banka kredi tahsis ücreti olarak çektiğin anaparanın en fazla binde 5’i yani yüzde 0,5’i kadar kesinti yapabilir; bunun üstündeki tek kuruş yasaktır.",
+      "sentence": "BDDK Finansal Tüketicilerden Alınacak Ücretler Yönetmeliği’ne göre banka kredi tahsis ücreti olarak çektiğin anaparanın en fazla binde 5’i yani yüzde 0,5’i kadar kesinti yapabilir; bunun üstündeki tek kuruş yasaktır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_110:prosedür:ekspertiz-ücretinde-banka-yalnızca-dışarıdaki-ekspertiz-firmasına-ödediği-gerçek",
+      "type": "prosedür",
+      "text": "Ekspertiz ücretinde banka yalnızca dışarıdaki ekspertiz firmasına ödediği gerçek fatura tutarını isteyebilir, üstüne kar koyamaz; fatura örneğini isteme hakkın vardır.",
+      "sentence": "Ekspertiz ücretinde banka yalnızca dışarıdaki ekspertiz firmasına ödediği gerçek fatura tutarını isteyebilir, üstüne kar koyamaz; fatura örneğini isteme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_110:süre:ve-10-yıl-",
+      "type": "süre",
+      "text": "ve 10 yıl",
+      "sentence": "Binde 5 tavanı ve 10 yıl geriye dönük iade sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_110:prosedür:banka-iadeyi-reddederse-dekontlarınla-hangi-iki-ücretsiz-hakem-heyetinden-paranı",
+      "type": "prosedür",
+      "text": "Banka iadeyi reddederse dekontlarınla hangi iki ücretsiz hakem heyetinden paranı geri çekeceksin?",
+      "sentence": "Banka iadeyi reddederse dekontlarınla hangi iki ücretsiz hakem heyetinden paranı geri çekeceksin?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_110:prosedür:banka-reddederse-dekontlarınla-e-devlet-tüketici-hakem-heyeti-ne-ya-da-tbb-birey",
+      "type": "prosedür",
+      "text": "Banka reddederse dekontlarınla e-Devlet Tüketici Hakem Heyeti’ne ya da TBB Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak fazla alınan tüm masrafları geri alırsın.",
+      "sentence": "Banka reddederse dekontlarınla e-Devlet Tüketici Hakem Heyeti’ne ya da TBB Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak fazla alınan tüm masrafları geri alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_110:süre:banka-15-iş-günü-içinde",
+      "type": "süre",
+      "text": "banka 15 iş günü içinde",
+      "sentence": "Süreç takvimi nettir: Yazılı başvuruya banka 15 iş günü içinde yanıt verir; olumsuz dönerse e-Devlet TÜBİS veya TBB Hakem Heyeti ortalama 2 ila 4 ayda son 10 yılın fazla masraflarını hesabına geri yatırır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_110:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi nettir: Yazılı başvuruya banka 15 iş günü içinde yanıt verir; olumsuz dönerse e-Devlet TÜBİS veya TBB Hakem Heyeti ortalama 2 ila 4 ayda son 10 yılın fazla masraflarını hesabına geri yatırır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_110:mutlak-vaat:kredi-dosya-masrafında-binde-5-tavanını-aşan-kesintileri-ve-haksız-ipotek-kaldır",
+      "type": "mutlak-vaat",
+      "text": "Kredi dosya masrafında binde 5 tavanını aşan kesintileri ve haksız ipotek kaldırma ücretlerini geri almayı öğrendin; mevcut kredini vadesinden önce kapatmayı düşünüyorsan işlememiş faizleri sildirme ve sigorta iadesi kurallarını da bilmen şart.",
+      "sentence": "Kredi dosya masrafında binde 5 tavanını aşan kesintileri ve haksız ipotek kaldırma ücretlerini geri almayı öğrendin; mevcut kredini vadesinden önce kapatmayı düşünüyorsan işlememiş faizleri sildirme ve sigorta iadesi kurallarını da bilmen şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

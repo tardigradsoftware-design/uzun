@@ -1,0 +1,150 @@
+{
+  "id": "VID_016",
+  "title": "e-Devlet'ten Gizli Borç, Dava ve İcra Nasıl Sorgulanır? Aylık Güvenlik Rutini",
+  "anaKonu": "e-Devlet'ten Gizli Borç, Dava ve İcra Nasıl Sorgulanır? Aylık Güvenlik Rutini",
+  "kategori": "İcra ve Borç",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Haberin olmadan hakkında açılmış bir dava, kesinleşmiş bir icra dosyası veya gecikmeye düşmüş bir vergi cezasını ancak maaş hesabına bloke gelince öğrenmek istemiyorsan, e-Devlet’te ayda bir yapman gereken beş kontrolü eksiksiz anlatıyorum.",
+  "kurumlar": [
+    "e-Devlet",
+    "UYAP Vatandaş Portalı",
+    "İcra Dairesi"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr",
+    "vatandas.uyap.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "UYAP dava dosyalarını taramak",
+      "cumleler": [
+        "e-Devlet’e gir, arama çubuğuna Dava Dosyası Sorgulama yaz ve Adalet Bakanlığı hizmetini aç.",
+        "Tarafı olduğun açık veya kapalı herhangi bir hukuk ya da ceza dosyası varsa dosya numarasını ve mahkemesini not et; detaya girmek için aynı sayfadan UYAP Vatandaş’a geçip evrakları indir."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "icra dosyalarını kontrol etmek",
+      "cumleler": [
+        "Arama çubuğuna İcra Dosyası Sorgulama yaz.",
+        "Adına yeni açılmış bir icra takibi görürsen tebligatın eline ulaşmasını beklemeden dosya içeriğine bak ki 7 günlük itiraz süresini kaçırma.",
+        "Birçok kişi bana hiçbir icra veya dava kağıdı gelmedi, demek ki tertemizim diye düşünüyor; oysa eski adresinde muhtara bırakılan tek bir zarf sen görmesen bile 7 günlük itiraz süreni yakar.",
+        "Şimdi en çok gözden kaçan gizli vergi, radar ve KYK ekranına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "radar ve KYK borçlarına bakmak",
+      "cumleler": [
+        "Arama çubuğuna Vergi Borcu Sorgulama yazıp Gelir İdaresi Başkanlığı ekranını aç.",
+        "Ödemeyi unuttuğun MTV, trafik cezası, köprü geçişi veya vergi harçları e-haciz gelmeden önce burada görünür.",
+        "Sen e-Devlet’ten bu üç ekranı en son ne zaman kontrol ettin?",
+        "Hiç haberin olmadan biriken vergi, radar veya icra borcuyla karşılaştın mı, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "yerleşim yeri adresini doğrulamak",
+      "cumleler": [
+        "Yerleşim Yeri Bilgileri Sorgulama ekranından ikametgahının güncel olduğundan emin ol; eski adresinde muhtara bırakılan tebligat kanunen eline ulaşmış sayılır ve itiraz hakkın yanar.",
+        "Aylık güvenlik rutinini unutmamak için ekrandaki üç sorgulama kontrol listesinin ekran görüntüsünü alabilirsin.",
+        "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "UETS ile otomatik uyarı kurmak",
+      "cumleler": [
+        "e-Devlet’te PTT Ulusal Elektronik Tebligat Sistemi’ne ücretsiz kayıt olup SMS bildirimini aç ki bundan sonra adına açılan her resmi tebligat anında cebine mesaj olarak düşsün.",
+        "Bu üç kontrol toplam 3 dakika sürer; son adımda UETS’yi açtığın günden itibaren adına kesilen her resmi evrak aynı saniye cebine SMS olarak düşer.",
+        "Adına açılmış gizli dava, icra ve vergi borçlarını nasıl tarayacağını öğrendin; yeni bir borç sürprizinin en ağır kaynağı ise haberin olmadan adına açılan paravan şirketlerdir.",
+        "Ekrandaki videoda e-Devlet MERSİS kilidiyle bunu 1 dakikada nasıl engelleyeceğini gösteriyorum, hemen oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Dava Dosyası Sorgulama",
+    "İcra Dosyası Sorgulama",
+    "Vergi Borcu Sorgulama",
+    "Adalet Bakanlığı",
+    "KYK"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [],
+  "onemliSureler": [
+    "ki 7 gün",
+    "bile 7 gün"
+  ],
+  "hesaplamalar": [
+    "Çünkü tebligat eski adresinde muhtara bırakıldığı gün sen görmesen bile itiraz süren başlar; beşinci adımda bunu kökten bitiren ücretsiz SMS sistemini göstereceğim."
+  ],
+  "kritikUyarilar": [
+    "Haberin olmadan hakkında açılmış bir dava, kesinleşmiş bir icra dosyası veya gecikmeye düşmüş bir vergi cezasını ancak maaş hesabına bloke gelince öğrenmek istemiyorsan, e-Devlet’te ayda bir yapman gereken beş kontrolü eksiksiz anlatıyorum.",
+    "Tarafı olduğun açık veya kapalı herhangi bir hukuk ya da ceza dosyası varsa dosya numarasını ve mahkemesini not et; detaya girmek için aynı sayfadan UYAP Vatandaş’a geçip evrakları indir.",
+    "Ödemeyi unuttuğun MTV, trafik cezası, köprü geçişi veya vergi harçları e-haciz gelmeden önce burada görünür.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Beşinci adım, UETS ile otomatik uyarı kurmak."
+  ],
+  "dogruUygulamalar": [
+    "e-Devlet’e gir, arama çubuğuna Dava Dosyası Sorgulama yaz ve Adalet Bakanlığı hizmetini aç.",
+    "Tarafı olduğun açık veya kapalı herhangi bir hukuk ya da ceza dosyası varsa dosya numarasını ve mahkemesini not et; detaya girmek için aynı sayfadan UYAP Vatandaş’a geçip evrakları indir.",
+    "Arama çubuğuna İcra Dosyası Sorgulama yaz.",
+    "Arama çubuğuna Vergi Borcu Sorgulama yazıp Gelir İdaresi Başkanlığı ekranını aç.",
+    "Hiç haberin olmadan biriken vergi, radar veya icra borcuyla karşılaştın mı, aşağıya yaz.",
+    "Bu üç kontrol toplam 3 dakika sürer; son adımda UETS’yi açtığın günden itibaren adına kesilen her resmi evrak aynı saniye cebine SMS olarak düşer."
+  ],
+  "yanlisUygulamalar": [
+    "Adına yeni açılmış bir icra takibi görürsen tebligatın eline ulaşmasını beklemeden dosya içeriğine bak ki 7 günlük itiraz süresini kaçırma."
+  ],
+  "olasiSonuclar": [
+    "Aylık güvenlik rutinini unutmamak için ekrandaki üç sorgulama kontrol listesinin ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: UYAP dava dosyalarını taramak",
+    "Adım 2: icra dosyalarını kontrol etmek",
+    "Adım 3: radar ve KYK borçlarına bakmak",
+    "Adım 4: yerleşim yeri adresini doğrulamak",
+    "Adım 5: UETS ile otomatik uyarı kurmak"
+  ],
+  "mutlakIfadeler": [
+    "Haberin olmadan hakkında açılmış bir dava, kesinleşmiş bir icra dosyası veya gecikmeye düşmüş bir vergi cezasını ancak maaş hesabına bloke gelince öğrenmek istemiyorsan, e-Devlet’te ayda bir yapman gereken beş kontrolü eksiksiz anlatıyorum."
+  ],
+  "cagriCumleleri": [
+    "Haberin olmadan hakkında açılmış bir dava, kesinleşmiş bir icra dosyası veya gecikmeye düşmüş bir vergi cezasını ancak maaş hesabına bloke gelince öğrenmek istemiyorsan, e-Devlet’te ayda bir yapman gereken beş kontrolü eksiksiz anlatıyorum.",
+    "Hiç haberin olmadan biriken vergi, radar veya icra borcuyla karşılaştın mı, aşağıya yaz.",
+    "Aylık güvenlik rutinini unutmamak için ekrandaki üç sorgulama kontrol listesinin ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Ekrandaki videoda e-Devlet MERSİS kilidiyle bunu 1 dakikada nasıl engelleyeceğini gösteriyorum, hemen oradan devam et."
+  ],
+  "cumleler": [
+    "Haberin olmadan hakkında açılmış bir dava, kesinleşmiş bir icra dosyası veya gecikmeye düşmüş bir vergi cezasını ancak maaş hesabına bloke gelince öğrenmek istemiyorsan, e-Devlet’te ayda bir yapman gereken beş kontrolü eksiksiz anlatıyorum.",
+    "Çünkü tebligat eski adresinde muhtara bırakıldığı gün sen görmesen bile itiraz süren başlar; beşinci adımda bunu kökten bitiren ücretsiz SMS sistemini göstereceğim.",
+    "Birinci adım, UYAP dava dosyalarını taramak.",
+    "e-Devlet’e gir, arama çubuğuna Dava Dosyası Sorgulama yaz ve Adalet Bakanlığı hizmetini aç.",
+    "Tarafı olduğun açık veya kapalı herhangi bir hukuk ya da ceza dosyası varsa dosya numarasını ve mahkemesini not et; detaya girmek için aynı sayfadan UYAP Vatandaş’a geçip evrakları indir.",
+    "İkinci adım, icra dosyalarını kontrol etmek.",
+    "Arama çubuğuna İcra Dosyası Sorgulama yaz.",
+    "Adına yeni açılmış bir icra takibi görürsen tebligatın eline ulaşmasını beklemeden dosya içeriğine bak ki 7 günlük itiraz süresini kaçırma.",
+    "Birçok kişi bana hiçbir icra veya dava kağıdı gelmedi, demek ki tertemizim diye düşünüyor; oysa eski adresinde muhtara bırakılan tek bir zarf sen görmesen bile 7 günlük itiraz süreni yakar.",
+    "Şimdi en çok gözden kaçan gizli vergi, radar ve KYK ekranına geçiyoruz.",
+    "Üçüncü adım, gizli vergi, radar ve KYK borçlarına bakmak.",
+    "Arama çubuğuna Vergi Borcu Sorgulama yazıp Gelir İdaresi Başkanlığı ekranını aç.",
+    "Ödemeyi unuttuğun MTV, trafik cezası, köprü geçişi veya vergi harçları e-haciz gelmeden önce burada görünür.",
+    "Sen e-Devlet’ten bu üç ekranı en son ne zaman kontrol ettin?",
+    "Hiç haberin olmadan biriken vergi, radar veya icra borcuyla karşılaştın mı, aşağıya yaz.",
+    "Dördüncü adım, yerleşim yeri adresini doğrulamak.",
+    "Yerleşim Yeri Bilgileri Sorgulama ekranından ikametgahının güncel olduğundan emin ol; eski adresinde muhtara bırakılan tebligat kanunen eline ulaşmış sayılır ve itiraz hakkın yanar.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Aylık güvenlik rutinini unutmamak için ekrandaki üç sorgulama kontrol listesinin ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Peki her ay tek tek ekran gezmek yerine adına bir evrak açıldığı saniye telefonuna ücretsiz SMS gelmesini nasıl sağlarsın?",
+    "Beşinci adım, UETS ile otomatik uyarı kurmak.",
+    "e-Devlet’te PTT Ulusal Elektronik Tebligat Sistemi’ne ücretsiz kayıt olup SMS bildirimini aç ki bundan sonra adına açılan her resmi tebligat anında cebine mesaj olarak düşsün.",
+    "Bu üç kontrol toplam 3 dakika sürer; son adımda UETS’yi açtığın günden itibaren adına kesilen her resmi evrak aynı saniye cebine SMS olarak düşer.",
+    "Adına açılmış gizli dava, icra ve vergi borçlarını nasıl tarayacağını öğrendin; yeni bir borç sürprizinin en ağır kaynağı ise haberin olmadan adına açılan paravan şirketlerdir.",
+    "Ekrandaki videoda e-Devlet MERSİS kilidiyle bunu 1 dakikada nasıl engelleyeceğini gösteriyorum, hemen oradan devam et."
+  ]
+}

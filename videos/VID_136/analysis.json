@@ -1,0 +1,145 @@
+{
+  "id": "VID_136",
+  "title": "Trafik Sigortası Yan Sanayi Parça Dayatmasına İtiraz ve Orijinal Parça Farkı İadesi Rehberi",
+  "anaKonu": "Trafik Sigortası Yan Sanayi Parça Dayatmasına İtiraz ve Orijinal Parça Farkı İadesi Rehberi",
+  "kategori": "Sigorta",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Kazada haklı taraf olmana rağmen karşı tarafın zorunlu trafik sigortası maliyeti düşürmek için aracına eşdeğer yani yan sanayi veya çıkma parça takılmasını dayatabiliyor.",
+  "kurumlar": [
+    "Sigorta Tahkim Komisyonu",
+    "Sigorta şirketi"
+  ],
+  "internetSiteleri": [
+    "sigortatahkim.org"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "yetkili servis seçme ve parça onay hakkını bilmek",
+      "cumleler": [
+        "Türk Ticaret Kanunu ve sigorta mevzuatına göre kaza sonrası aracını istediğin yetkili serviste tamir ettirebilirsin; sigorta şirketi seni sadece kendi anlaşmalı ucuz özel servisine gitmeye zorlayamaz."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "orijinal parça zorunluluğu olan durumları bil",
+      "cumleler": [
+        "Aracın üretici garantisi devam ediyorsa, kaza öncesi o parçada hiç yan sanayi değişim yoksa veya takılmak istenen parça far, tampon taşıyıcı, hava yastığı, fren ve şasi gibi güvenlik kritik bir parçaysa sigorta şirketi kesinlikle orijinal parça tedarik etmek zorundadır.",
+        "Sigorta eksperi sana trafik sigortası sadece eşdeğer yani yan sanayi parça öder, orijinal parça istiyorsan aradaki farkı cebinden ödeyeceksin derse vereceğin net cevap şu: Aracımın model ve güvenlik şartlarına göre orijinal parça hakkım vardır, eksper raporuna yazılı itiraz ediyorum.",
+        "Şimdi yazılı itiraz adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "eksper raporuna yazılı itiraz et",
+      "cumleler": [
+        "Atanan sigorta eksperi sisteme eşdeğer parça girdiyse, servis aracılığıyla ve sigorta şirketine yazılı e-postayla aracın kaza öncesi tamamen orijinal olduğunu belirterek orijinal parça talebini ilet.",
+        "Kaza sonrası sigorta şirketi senin aracına da yetkili servis yerine yan sanayi parça dayatmaya çalıştı mı?",
+        "Nasıl sonuç aldığını aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "orijinal parça farkını ödeyip faturasını sakla",
+      "cumleler": [
+        "Acilen aracını yaptırman gerekiyorsa yetkili serviste orijinal parçayı taktırıp aradaki parça fiyat farkının detaylı faturasını ve dekontunu kendi adına al.",
+        "Orijinal parça şartlarını ve Tahkim sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+        "15 iş günü içinde sigorta parça farkını yatırmazsa hangi online başvuruyla faiziyle tahsil edeceksin?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "Sigorta Tahkim’den parça farkını faiziyle geri al",
+      "cumleler": [
+        "15 iş günü içinde sigorta farkı ödemezse fatura ve eksper raporuyla sigortatahkim.org üzerinden başvur; yargı ve tahkim kararları orijinal parça bedelinin tamamının sigortadan tahsiline hükmeder.",
+        "Süreç takvimi nettir: Orijinal parça farkını faturalı ödeyip 15 iş gününde sigortadan alamazsan, Sigorta Tahkim Komisyonu ortalama 2 ila 4 ay içinde o parça farkını faiziyle hesabına iade ettirir.",
+        "Trafik sigortasının yan sanayi parça dayatmasını reddedip orijinal parça farkını Tahkim’den geri almayı öğrendin; eğer kaza daha ağırsa ve sigorta şirketinin aracını pert ilan edip piyasa değerinin çok altında bir fiyat teklif etmesiyle karşılaşırsan da aynı Tahkim kalkanı seni korur.",
+        "Ekrandaki videoda pert rayiç itirazını anlattım, oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Banka dekontu",
+    "Fatura",
+    "Karar",
+    "Rapor"
+  ],
+  "onemliSureler": [
+    "onay",
+    "15 iş günü içinde",
+    "ödeyip 15 iş günü",
+    "2 ila 4 ay içinde"
+  ],
+  "hesaplamalar": [
+    "15 iş günü içinde sigorta parça farkını yatırmazsa hangi online başvuruyla faiziyle tahsil edeceksin?",
+    "Beşinci adım, Sigorta Tahkim’den parça farkını faiziyle geri al.",
+    "15 iş günü içinde sigorta farkı ödemezse fatura ve eksper raporuyla sigortatahkim.org üzerinden başvur; yargı ve tahkim kararları orijinal parça bedelinin tamamının sigortadan tahsiline hükmeder.",
+    "Süreç takvimi nettir: Orijinal parça farkını faturalı ödeyip 15 iş gününde sigortadan alamazsan, Sigorta Tahkim Komisyonu ortalama 2 ila 4 ay içinde o parça farkını faiziyle hesabına iade ettirir."
+  ],
+  "kritikUyarilar": [
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Birinci adım, yetkili servis seçme ve parça onay hakkını bilmek.",
+    "Sigorta eksperi sana trafik sigortası sadece eşdeğer yani yan sanayi parça öder, orijinal parça istiyorsan aradaki farkı cebinden ödeyeceksin derse vereceğin net cevap şu: Aracımın model ve güvenlik şartlarına göre orijinal parça hakkım vardır, eksper raporuna yazılı itiraz ediyorum.",
+    "Şimdi yazılı itiraz adımına geçiyoruz.",
+    "Üçüncü adım, eksper raporuna yazılı itiraz et.",
+    "Atanan sigorta eksperi sisteme eşdeğer parça girdiyse, servis aracılığıyla ve sigorta şirketine yazılı e-postayla aracın kaza öncesi tamamen orijinal olduğunu belirterek orijinal parça talebini ilet.",
+    "Nasıl sonuç aldığını aşağıya yaz.",
+    "Dördüncü adım, orijinal parça farkını ödeyip faturasını sakla.",
+    "15 iş günü içinde sigorta farkı ödemezse fatura ve eksper raporuyla sigortatahkim.org üzerinden başvur; yargı ve tahkim kararları orijinal parça bedelinin tamamının sigortadan tahsiline hükmeder."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Orijinal parça şartlarını ve Tahkim sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: yetkili servis seçme ve parça onay hakkını bilmek",
+    "Adım 2: orijinal parça zorunluluğu olan durumları bil",
+    "Adım 3: eksper raporuna yazılı itiraz et",
+    "Adım 4: orijinal parça farkını ödeyip faturasını sakla",
+    "Adım 5: Sigorta Tahkim’den parça farkını faiziyle geri al"
+  ],
+  "mutlakIfadeler": [
+    "Aracın üretici garantisi devam ediyorsa, kaza öncesi o parçada hiç yan sanayi değişim yoksa veya takılmak istenen parça far, tampon taşıyıcı, hava yastığı, fren ve şasi gibi güvenlik kritik bir parçaysa sigorta şirketi kesinlikle orijinal parça tedarik etmek zorundadır."
+  ],
+  "cagriCumleleri": [
+    "Aracının güvenliğini ve ikinci el değerini korumanın beş net adımını anlatıyorum.",
+    "Sigorta eksperi sana trafik sigortası sadece eşdeğer yani yan sanayi parça öder, orijinal parça istiyorsan aradaki farkı cebinden ödeyeceksin derse vereceğin net cevap şu: Aracımın model ve güvenlik şartlarına göre orijinal parça hakkım vardır, eksper raporuna yazılı itiraz ediyorum.",
+    "Nasıl sonuç aldığını aşağıya yaz.",
+    "Orijinal parça şartlarını ve Tahkim sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Ekrandaki videoda pert rayiç itirazını anlattım, oradan devam et."
+  ],
+  "cumleler": [
+    "Kazada haklı taraf olmana rağmen karşı tarafın zorunlu trafik sigortası maliyeti düşürmek için aracına eşdeğer yani yan sanayi veya çıkma parça takılmasını dayatabiliyor.",
+    "Aracının güvenliğini ve ikinci el değerini korumanın beş net adımını anlatıyorum.",
+    "Birçok sürücü sigorta eksperinin söylediği yan sanayi parçaya mecbur olduğunu sanıyor; ilk iki adımdaki yasal şartlar sana yetkili servis ve orijinal parça hakkı tanıyor.",
+    "Birinci adım, yetkili servis seçme ve parça onay hakkını bilmek.",
+    "Türk Ticaret Kanunu ve sigorta mevzuatına göre kaza sonrası aracını istediğin yetkili serviste tamir ettirebilirsin; sigorta şirketi seni sadece kendi anlaşmalı ucuz özel servisine gitmeye zorlayamaz.",
+    "İkinci adım, orijinal parça zorunluluğu olan durumları bil.",
+    "Aracın üretici garantisi devam ediyorsa, kaza öncesi o parçada hiç yan sanayi değişim yoksa veya takılmak istenen parça far, tampon taşıyıcı, hava yastığı, fren ve şasi gibi güvenlik kritik bir parçaysa sigorta şirketi kesinlikle orijinal parça tedarik etmek zorundadır.",
+    "Sigorta eksperi sana trafik sigortası sadece eşdeğer yani yan sanayi parça öder, orijinal parça istiyorsan aradaki farkı cebinden ödeyeceksin derse vereceğin net cevap şu: Aracımın model ve güvenlik şartlarına göre orijinal parça hakkım vardır, eksper raporuna yazılı itiraz ediyorum.",
+    "Şimdi yazılı itiraz adımına geçiyoruz.",
+    "Üçüncü adım, eksper raporuna yazılı itiraz et.",
+    "Atanan sigorta eksperi sisteme eşdeğer parça girdiyse, servis aracılığıyla ve sigorta şirketine yazılı e-postayla aracın kaza öncesi tamamen orijinal olduğunu belirterek orijinal parça talebini ilet.",
+    "Kaza sonrası sigorta şirketi senin aracına da yetkili servis yerine yan sanayi parça dayatmaya çalıştı mı?",
+    "Nasıl sonuç aldığını aşağıya yaz.",
+    "Dördüncü adım, orijinal parça farkını ödeyip faturasını sakla.",
+    "Acilen aracını yaptırman gerekiyorsa yetkili serviste orijinal parçayı taktırıp aradaki parça fiyat farkının detaylı faturasını ve dekontunu kendi adına al.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Orijinal parça şartlarını ve Tahkim sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "15 iş günü içinde sigorta parça farkını yatırmazsa hangi online başvuruyla faiziyle tahsil edeceksin?",
+    "Beşinci adım, Sigorta Tahkim’den parça farkını faiziyle geri al.",
+    "15 iş günü içinde sigorta farkı ödemezse fatura ve eksper raporuyla sigortatahkim.org üzerinden başvur; yargı ve tahkim kararları orijinal parça bedelinin tamamının sigortadan tahsiline hükmeder.",
+    "Süreç takvimi nettir: Orijinal parça farkını faturalı ödeyip 15 iş gününde sigortadan alamazsan, Sigorta Tahkim Komisyonu ortalama 2 ila 4 ay içinde o parça farkını faiziyle hesabına iade ettirir.",
+    "Trafik sigortasının yan sanayi parça dayatmasını reddedip orijinal parça farkını Tahkim’den geri almayı öğrendin; eğer kaza daha ağırsa ve sigorta şirketinin aracını pert ilan edip piyasa değerinin çok altında bir fiyat teklif etmesiyle karşılaşırsan da aynı Tahkim kalkanı seni korur.",
+    "Ekrandaki videoda pert rayiç itirazını anlattım, oradan devam et."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "VID_052",
+  "title": "WhatsApp ve SMS Yazışmaları Mahkemede Nasıl Geçerli Delil Olur? (Adım Adım Kanıt Rehberi)",
+  "anaKonu": "WhatsApp ve SMS Yazışmaları Mahkemede Nasıl Geçerli Delil Olur? (Adım Adım Kanıt Rehberi)",
+  "kategori": "İcra ve Borç",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "WhatsApp’ta yapılan bir borç itirafını, iş sözleşmesini, kira anlaşmasını, tehdidi veya hakareti mahkemede delil olarak kullanmak istiyorsan sadece kırpılmış ekran görüntüsü alman yetmeyebilir.",
+  "kurumlar": [
+    "BTK",
+    "Noter"
+  ],
+  "internetSiteleri": [],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "karşı tarafı rehberinden silmek",
+      "cumleler": [
+        "Ekran görüntüsü almadan önce o kişiyi telefon rehberinden sil.",
+        "Böylece WhatsApp sohbetinin en üst çubuğunda senin verdiğin takma ad değil, doğrudan karşı tarafın +90 ile başlayan gerçek telefon numarası görünür; mahkeme BTK’dan o numaranın kime ait olduğunu anında doğrular."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "orijinal sohbeti telefondan asla silmemek",
+      "cumleler": [
+        "Sadece ekran görüntüsü alıp sohbeti silersen en büyük hatayı yaparsın.",
+        "Karşı taraf inkar ederse mahkeme bilirkişisi senin telefonundaki orijinal WhatsApp veritabanını inceleyerek mesajın gerçekliğini kesinleştirir.",
+        "Karşı taraf mahkemede o WhatsApp ekran görüntüsü sahte, montaj yapılmış, ben öyle bir şey yazmadım derse seni kurtaran tek hamle orijinal sohbetin telefonunda durması ve dışa aktarılmış olmasıdır.",
+        "Şimdi mahkeme bilirkişisinin kabul edeceği yedekleme adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "sohbeti medya dahil dışa aktarıp yedeklemek",
+      "cumleler": [
+        "WhatsApp sohbet ekranında sağ üstteki üç noktaya bas, Diğer, ardından Sohbeti Dışa Aktar ve Medyayı Dahil Et seçeneğiyle tüm konuşmayı ses kayıtları ve fotoğraflarla birlikte kendi e-postana yedekle.",
+        "Ekran görüntüsünün tek başına yetmeyeceğini biliyor muydun, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "kesintisiz ekran kaydı almak",
+      "cumleler": [
+        "Telefonun ekran kaydı özelliğini aç; önce kişinin profil bilgisindeki numarasını göster, sonra tüm sohbeti tarih damgaları görünecek şekilde baştan sona kaydırarak tek video kaydet.",
+        "Dört aşamalı WhatsApp delil protokolünü unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+        "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "kritik davalarda noter tespiti yaptırmak",
+      "cumleler": [
+        "Yüksek tutarlı alacak veya ağır ceza dosyalarında telefonunla bir notere gidip ekrandaki yazışmaları resmi Tespit Tutanağı’na bağlatırsan karşı taraf mesajları hukuken inkar edemez.",
+        "Süreç nettir: Orijinal sohbet, medya yedeği ve ekran videosu birlikte sunulduğunda adli bilişim bilirkişisi mesajı doğrular; yüksek tutarlı alacaklarda noter tespiti inkar yolunu aynı gün kapatır.",
+        "WhatsApp yazışmalarını mahkemede çürütülemez delil haline getirmeyi öğrendin; peki yazılı mesaj yerine ses veya video kaydı alman gereken ani bir tehdit ya da hakaret yaşarsan hangi sınırda kalmalısın?",
+        "Ekrandaki videoda gizli kaydın ne zaman yasal delil sayıldığını anlattım, hemen oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "İş sözleşmesi",
+    "Sözleşme"
+  ],
+  "onemliSureler": [
+    "konuşmay",
+    "onay"
+  ],
+  "hesaplamalar": [],
+  "kritikUyarilar": [
+    "İkinci adım, orijinal sohbeti telefondan asla silmemek.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Yüksek tutarlı alacak veya ağır ceza dosyalarında telefonunla bir notere gidip ekrandaki yazışmaları resmi Tespit Tutanağı’na bağlatırsan karşı taraf mesajları hukuken inkar edemez."
+  ],
+  "dogruUygulamalar": [
+    "WhatsApp sohbet ekranında sağ üstteki üç noktaya bas, Diğer, ardından Sohbeti Dışa Aktar ve Medyayı Dahil Et seçeneğiyle tüm konuşmayı ses kayıtları ve fotoğraflarla birlikte kendi e-postana yedekle.",
+    "Senin de mahkemede veya bir anlaşmazlıkta WhatsApp yazışmasını delil olarak kullanman gerekti mi?",
+    "Ekran görüntüsünün tek başına yetmeyeceğini biliyor muydun, aşağıya yaz.",
+    "Yüksek tutarlı alacak veya ağır ceza dosyalarında telefonunla bir notere gidip ekrandaki yazışmaları resmi Tespit Tutanağı’na bağlatırsan karşı taraf mesajları hukuken inkar edemez.",
+    "WhatsApp yazışmalarını mahkemede çürütülemez delil haline getirmeyi öğrendin; peki yazılı mesaj yerine ses veya video kaydı alman gereken ani bir tehdit ya da hakaret yaşarsan hangi sınırda kalmalısın?"
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Dört aşamalı WhatsApp delil protokolünü unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: karşı tarafı rehberinden silmek",
+    "Adım 2: orijinal sohbeti telefondan asla silmemek",
+    "Adım 3: sohbeti medya dahil dışa aktarıp yedeklemek",
+    "Adım 4: kesintisiz ekran kaydı almak",
+    "Adım 5: kritik davalarda noter tespiti yaptırmak"
+  ],
+  "mutlakIfadeler": [
+    "Karşı taraf inkar ederse mahkeme bilirkişisi senin telefonundaki orijinal WhatsApp veritabanını inceleyerek mesajın gerçekliğini kesinleştirir.",
+    "Dördüncü adım, kesintisiz ekran kaydı almak."
+  ],
+  "cagriCumleleri": [
+    "WhatsApp’ta yapılan bir borç itirafını, iş sözleşmesini, kira anlaşmasını, tehdidi veya hakareti mahkemede delil olarak kullanmak istiyorsan sadece kırpılmış ekran görüntüsü alman yetmeyebilir.",
+    "Karşı taraf 'bu görüntü montaj, bana ait değil' dediğinde delilinin çürümemesi için yapman gereken beş kritik adımı anlatıyorum.",
+    "Sadece normal ekran görüntüsü alıp sohbeti silenler mahkemede karşı tarafın montaj itirazıyla en güçlü delillerini kaybediyor.",
+    "Ekran görüntüsü almadan önce o kişiyi telefon rehberinden sil.",
+    "Sadece ekran görüntüsü alıp sohbeti silersen en büyük hatayı yaparsın.",
+    "Karşı taraf mahkemede o WhatsApp ekran görüntüsü sahte, montaj yapılmış, ben öyle bir şey yazmadım derse seni kurtaran tek hamle orijinal sohbetin telefonunda durması ve dışa aktarılmış olmasıdır.",
+    "Ekran görüntüsünün tek başına yetmeyeceğini biliyor muydun, aşağıya yaz.",
+    "Dört aşamalı WhatsApp delil protokolünü unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Ekrandaki videoda gizli kaydın ne zaman yasal delil sayıldığını anlattım, hemen oradan devam et."
+  ],
+  "cumleler": [
+    "WhatsApp’ta yapılan bir borç itirafını, iş sözleşmesini, kira anlaşmasını, tehdidi veya hakareti mahkemede delil olarak kullanmak istiyorsan sadece kırpılmış ekran görüntüsü alman yetmeyebilir.",
+    "Karşı taraf 'bu görüntü montaj, bana ait değil' dediğinde delilinin çürümemesi için yapman gereken beş kritik adımı anlatıyorum.",
+    "Sadece normal ekran görüntüsü alıp sohbeti silenler mahkemede karşı tarafın montaj itirazıyla en güçlü delillerini kaybediyor.",
+    "Birinci adım, karşı tarafı rehberinden silmek.",
+    "Ekran görüntüsü almadan önce o kişiyi telefon rehberinden sil.",
+    "Böylece WhatsApp sohbetinin en üst çubuğunda senin verdiğin takma ad değil, doğrudan karşı tarafın +90 ile başlayan gerçek telefon numarası görünür; mahkeme BTK’dan o numaranın kime ait olduğunu anında doğrular.",
+    "İkinci adım, orijinal sohbeti telefondan asla silmemek.",
+    "Sadece ekran görüntüsü alıp sohbeti silersen en büyük hatayı yaparsın.",
+    "Karşı taraf inkar ederse mahkeme bilirkişisi senin telefonundaki orijinal WhatsApp veritabanını inceleyerek mesajın gerçekliğini kesinleştirir.",
+    "Karşı taraf mahkemede o WhatsApp ekran görüntüsü sahte, montaj yapılmış, ben öyle bir şey yazmadım derse seni kurtaran tek hamle orijinal sohbetin telefonunda durması ve dışa aktarılmış olmasıdır.",
+    "Şimdi mahkeme bilirkişisinin kabul edeceği yedekleme adımına geçiyoruz.",
+    "Üçüncü adım, sohbeti medya dahil dışa aktarıp yedeklemek.",
+    "WhatsApp sohbet ekranında sağ üstteki üç noktaya bas, Diğer, ardından Sohbeti Dışa Aktar ve Medyayı Dahil Et seçeneğiyle tüm konuşmayı ses kayıtları ve fotoğraflarla birlikte kendi e-postana yedekle.",
+    "Senin de mahkemede veya bir anlaşmazlıkta WhatsApp yazışmasını delil olarak kullanman gerekti mi?",
+    "Ekran görüntüsünün tek başına yetmeyeceğini biliyor muydun, aşağıya yaz.",
+    "Dördüncü adım, kesintisiz ekran kaydı almak.",
+    "Telefonun ekran kaydı özelliğini aç; önce kişinin profil bilgisindeki numarasını göster, sonra tüm sohbeti tarih damgaları görünecek şekilde baştan sona kaydırarak tek video kaydet.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Dört aşamalı WhatsApp delil protokolünü unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+    "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+    "Peki yüksek tutarlı bir borç ikrarında karşı tarafın inkar yolunu tamamen kapatmak için hangi resmi onayı alacaksın?",
+    "Beşinci adım, kritik davalarda noter tespiti yaptırmak.",
+    "Yüksek tutarlı alacak veya ağır ceza dosyalarında telefonunla bir notere gidip ekrandaki yazışmaları resmi Tespit Tutanağı’na bağlatırsan karşı taraf mesajları hukuken inkar edemez.",
+    "Süreç nettir: Orijinal sohbet, medya yedeği ve ekran videosu birlikte sunulduğunda adli bilişim bilirkişisi mesajı doğrular; yüksek tutarlı alacaklarda noter tespiti inkar yolunu aynı gün kapatır.",
+    "WhatsApp yazışmalarını mahkemede çürütülemez delil haline getirmeyi öğrendin; peki yazılı mesaj yerine ses veya video kaydı alman gereken ani bir tehdit ya da hakaret yaşarsan hangi sınırda kalmalısın?",
+    "Ekrandaki videoda gizli kaydın ne zaman yasal delil sayıldığını anlattım, hemen oradan devam et."
+  ]
+}

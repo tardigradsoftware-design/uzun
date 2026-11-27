@@ -1,0 +1,56 @@
+{
+  "status": {
+    "id": "VID_091",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 4,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_091:süre:5-7-gün-içinde",
+      "VID_091:süre:2-ila-4-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_091:mutlak-vaat:dördüncü-adım-yasal-kesinti-sınırını-kontrol-et-",
+      "type": "mutlak-vaat",
+      "text": "Dördüncü adım, yasal kesinti sınırını kontrol et.",
+      "sentence": "Dördüncü adım, yasal kesinti sınırını kontrol et.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_091:mutlak-vaat:yurt-yalnızca-fiilen-kaldığın-günlerin-barınma-bedelini-ve-yönetmelikteki-sınırl",
+      "type": "mutlak-vaat",
+      "text": "Yurt yalnızca fiilen kaldığın günlerin barınma bedelini ve yönetmelikteki sınırlı kayıt-depozito kesintisini alabilir; kullanmadığın ayların peşin ödemesini ve ileri tarihli senetlerini geri vermek zorundadır.",
+      "sentence": "Yurt yalnızca fiilen kaldığın günlerin barınma bedelini ve yönetmelikteki sınırlı kayıt-depozito kesintisini alabilir; kullanmadığın ayların peşin ödemesini ve ileri tarihli senetlerini geri vermek zorundadır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_091:süre:5-7-gün-içinde",
+      "type": "süre",
+      "text": "5-7 gün içinde",
+      "sentence": "Sözleşmen, ödeme makbuzların ve fesih belgenle e-Devlet Tüketici Hakem Heyeti’ne ve CİMER’den Gençlik ve Spor Bakanlığı’na başvur; senetler icraya konulursa 5-7 gün içinde menfi tespit ve itiraz yoluyla durdur.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_091:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi nettir: Yazılı fesih veya noter ihtarı sonrası yurt senetleri vermezse GSB denetimi ve TÜBİS başvurusu ortalama 2 ila 4 ayda senet iptali ve fazla ödeme iadesiyle sonuçlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

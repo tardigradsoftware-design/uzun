@@ -1,0 +1,48 @@
+{
+  "status": {
+    "id": "VID_002",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 3,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_002:kurum-hizmet:ikinci-adım-mersis-kısıtlama-hizmetini-açmak-",
+      "VID_002:hizmet-adı:ortak-yetkili-kısıtlama",
+      "VID_002:süre:iki-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_002:kurum-hizmet:ikinci-adım-mersis-kısıtlama-hizmetini-açmak-",
+      "type": "kurum-hizmet",
+      "text": "İkinci adım, MERSİS kısıtlama hizmetini açmak.",
+      "sentence": "İkinci adım, MERSİS kısıtlama hizmetini açmak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_002:hizmet-adı:ortak-yetkili-kısıtlama",
+      "type": "hizmet-adı",
+      "text": "Ortak Yetkili Kısıtlama",
+      "sentence": "Ana sayfadaki arama çubuğuna Ortak Yetkili Kısıtlama yaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_002:süre:iki-ay",
+      "type": "süre",
+      "text": "iki ay",
+      "sentence": "Karşına Kısıtlama Türü altında Ortak ve Yetkili şeklinde iki ayrı kutucuk çıkacak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "status": {
+    "id": "VID_005",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 7,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_005:kanun:6502-sayılı-tüketici-kanunu",
+      "VID_005:süre:sözleşmen-12-ay",
+      "VID_005:hizmet-adı:abonelik-fesih-başvurusu",
+      "VID_005:kurum-hizmet:btk-hizmetini-aç-",
+      "VID_005:süre:son-faturay",
+      "VID_005:prosedür:fatura-pdf-ini-fesih-kaydını-ve-kanıtlarını-e-devlet-te-tüketici-hakem-heyetleri"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_005:kanun:6502-sayılı-tüketici-kanunu",
+      "type": "kanun",
+      "text": "6502 sayılı Tüketici Kanunu",
+      "sentence": "Çağrı merkeziyle saatlerce ikna görüşmesi yapmadan, 6502 sayılı Tüketici Kanunu’nun verdiği hakla cezasız çıkış sürecini beş net adımda eksiksiz anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_005:süre:sözleşmen-12-ay",
+      "type": "süre",
+      "text": "sözleşmen 12 ay",
+      "sentence": "Taahhüt sözleşmen 12 aydan uzunsa, operatörün altyapısının bulunmadığı bir adrese taşınıyorsan veya sözleşmede vaat edilen internet hızını alamadığın sürekli kopma ve hizmet ayıbı varsa kanunen tek kuruş cayma bedeli ödemeden çıkabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_005:mutlak-vaat:taahhüt-sözleşmen-12-aydan-uzunsa-operatörün-altyapısının-bulunmadığı-bir-adrese",
+      "type": "mutlak-vaat",
+      "text": "Taahhüt sözleşmen 12 aydan uzunsa, operatörün altyapısının bulunmadığı bir adrese taşınıyorsan veya sözleşmede vaat edilen internet hızını alamadığın sürekli kopma ve hizmet ayıbı varsa kanunen tek kuruş cayma bedeli ödemeden çıkabilirsin.",
+      "sentence": "Taahhüt sözleşmen 12 aydan uzunsa, operatörün altyapısının bulunmadığı bir adrese taşınıyorsan veya sözleşmede vaat edilen internet hızını alamadığın sürekli kopma ve hizmet ayıbı varsa kanunen tek kuruş cayma bedeli ödemeden çıkabilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_005:hizmet-adı:abonelik-fesih-başvurusu",
+      "type": "hizmet-adı",
+      "text": "Abonelik Fesih Başvurusu",
+      "sentence": "e-Devlet’e gir, arama çubuğuna Abonelik Fesih Başvurusu yaz ve BTK hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_005:kurum-hizmet:btk-hizmetini-aç-",
+      "type": "kurum-hizmet",
+      "text": "BTK hizmetini aç.",
+      "sentence": "e-Devlet’e gir, arama çubuğuna Abonelik Fesih Başvurusu yaz ve BTK hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_005:süre:son-faturay",
+      "type": "süre",
+      "text": "son faturay",
+      "sentence": "Peki resmi fesih yapmana rağmen son faturaya hala cayma bedeli yansıtılırsa onu nasıl sildireceksin?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_005:prosedür:fatura-pdf-ini-fesih-kaydını-ve-kanıtlarını-e-devlet-te-tüketici-hakem-heyetleri",
+      "type": "prosedür",
+      "text": "Fatura PDF’ini, fesih kaydını ve kanıtlarını e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından yükle, faturadaki vergi numarasıyla operatörü seç ve haksız cayma bedelinin iptalini talep et; ücretsiz bu kararla ceza tamamen silinir.",
+      "sentence": "Fatura PDF’ini, fesih kaydını ve kanıtlarını e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından yükle, faturadaki vergi numarasıyla operatörü seç ve haksız cayma bedelinin iptalini talep et; ücretsiz bu kararla ceza tamamen silinir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "VID_088",
+  "title": "KYK Öğrenim Kredisi Borcu Nasıl Ertelenir ve Taksitlendirilir? e-Devlet Rehberi",
+  "anaKonu": "KYK Öğrenim Kredisi Borcu Nasıl Ertelenir ve Taksitlendirilir? e-Devlet Rehberi",
+  "kategori": "İcra ve Borç",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Üniversiteden mezun olduktan 2 yıl sonra KYK öğrenim kredisi geri ödemelerin başlıyor ama henüz sigortalı bir iş bulamadıysan, yüksek lisansa başladıysan ya da askere gideceksen icraya ve banka blokesine düşmeden borcunu online erteleyebilirsin.",
+  "kurumlar": [
+    "e-Devlet",
+    "Dijital Vergi Dairesi",
+    "İcra Dairesi",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "gib.gov.tr",
+    "turkiye.gov.tr",
+    "dijital.gib.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "erteleme hakkı veren üç yasal gerekçeyi kontrol etmek",
+      "cumleler": [
+        "Sosyal güvenlik kaydı bulunmayan işsiz mezunlar, yurt içi veya yurt dışında yüksek lisans ve doktora eğitimine devam eden öğrenciler ile askerlik görevinde olanlar ödeme başlangıcını erteletebilir."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "ilk taksit tarihi gelmeden e-Devlet’ten başvurmak",
+      "cumleler": [
+        "Gecikmeye düşmeden önce e-Devlet’e gir, arama çubuğuna Öğrenim Katkı Kredisi Geri Ödeme Erteleme Başvurusu yaz ve Gençlik ve Spor Bakanlığı hizmetini aç.",
+        "Ekranda çıkan kredi dosyanı seç, işsizlik veya lisansüstü eğitim gerekçeni işaretle ve Başvuruyu Tamamla butonuna bas; sistem anında 1 yıllık ertelemeyi onaylar.",
+        "Birçok mezun şu an işim yok, zaten ödeyemiyorum diyerek KYK ekranına hiç bakmadan ilk taksit gününü geçiriyor; oysa 1 dakikalık erteleme yapmazsan dosya doğrudan vergi dairesine gidip e-haciz riski doğuruyor.",
+        "Şimdi her yıl yenileme kuralına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "her yıl yenileme kuralını unutma",
+      "cumleler": [
+        "İşsizlik veya eğitim durumun devam ediyorsa erteleme süresinin bitiminden hemen önce aynı ekrana tekrar girip süreyi yeniden uzatabilirsin.",
+        "Sen KYK öğrenim kredisi borcunu e-Devlet’ten erteledin mi, yoksa yapılandırmayla mı ödüyorsun?",
+        "Süreçte yaşadığın bir zorluk olduysa aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "sadece anapara ödeme kuralını bil",
+      "cumleler": [
+        "Güncel kanunla KYK kredi borçlarından enflasyon yani Yİ-ÜFE farkı tamamen kaldırılmıştır; zamanında ödediğin veya ertelettiğin sürece yalnızca aldığın anapara tutarını ödersin, ancak taksiti erteletmeden aksatırsan aylık gecikme zammı işler.",
+        "KYK erteleme ekranını ve GİB taksitlendirme yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "borç gecikip vergi dairesine aktarıldıysa B planı",
+      "cumleler": [
+        "Takibe düşen borç için dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Tecil ve Taksitlendirme Başvurusu menüsünden ödeme planı oluşturarak e-haciz ve hesap blokesini anında durdur.",
+        "İşlem takvimi anlıktır: İlk taksit tarihinden önce e-Devlet’ten yapılan erteleme başvurusu genellikle birkaç gün içinde onaylanır ve her yıl yenilendiği sürece hiçbir gecikme zammı işlemez.",
+        "KYK öğrenim kredisi borcunu icraya düşmeden e-Devlet’ten 1 dakikada ertelemeyi öğrendin; mezuniyet sonrası öğrencilerin fark etmeden biriktirdiği bir diğer gizli devlet borcu ise Genel Sağlık Sigortası primleridir.",
+        "Ekrandaki videoda 2 yıllık mezun GSS muafiyetini ve borç silmeyi gösteriyorum, hemen bak."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Öğrenim Katkı Kredisi Geri Ödeme Erteleme Başvurusu",
+    "Gençlik ve Spor Bakanlığı",
+    "Başvuruyu Tamamla",
+    "KYK",
+    "Tecil ve Taksitlendirme Başvurusu"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [],
+  "onemliSureler": [
+    "olduktan 2 yıl sonra",
+    "anında 1 yıl",
+    "onay",
+    "birkaç gün içinde",
+    "videoda 2 yıl"
+  ],
+  "hesaplamalar": [
+    "KYK öğrenim kredisi borcunu icraya düşmeden e-Devlet’ten 1 dakikada ertelemeyi öğrendin; mezuniyet sonrası öğrencilerin fark etmeden biriktirdiği bir diğer gizli devlet borcu ise Genel Sağlık Sigortası primleridir."
+  ],
+  "kritikUyarilar": [
+    "Birçok mezun şu an işim yok, zaten ödeyemiyorum diyerek KYK ekranına hiç bakmadan ilk taksit gününü geçiriyor; oysa 1 dakikalık erteleme yapmazsan dosya doğrudan vergi dairesine gidip e-haciz riski doğuruyor.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Gecikmeye düşmeden önce e-Devlet’e gir, arama çubuğuna Öğrenim Katkı Kredisi Geri Ödeme Erteleme Başvurusu yaz ve Gençlik ve Spor Bakanlığı hizmetini aç.",
+    "Ekranda çıkan kredi dosyanı seç, işsizlik veya lisansüstü eğitim gerekçeni işaretle ve Başvuruyu Tamamla butonuna bas; sistem anında 1 yıllık ertelemeyi onaylar.",
+    "Süreçte yaşadığın bir zorluk olduysa aşağıya yaz.",
+    "Takibe düşen borç için dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Tecil ve Taksitlendirme Başvurusu menüsünden ödeme planı oluşturarak e-haciz ve hesap blokesini anında durdur."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "KYK erteleme ekranını ve GİB taksitlendirme yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: erteleme hakkı veren üç yasal gerekçeyi kontrol etmek",
+    "Adım 2: ilk taksit tarihi gelmeden e-Devlet’ten başvurmak",
+    "Adım 3: her yıl yenileme kuralını unutma",
+    "Adım 4: sadece anapara ödeme kuralını bil",
+    "Adım 5: borç gecikip vergi dairesine aktarıldıysa B planı"
+  ],
+  "mutlakIfadeler": [
+    "Üniversiteden mezun olduktan 2 yıl sonra KYK öğrenim kredisi geri ödemelerin başlıyor ama henüz sigortalı bir iş bulamadıysan, yüksek lisansa başladıysan ya da askere gideceksen icraya ve banka blokesine düşmeden borcunu online erteleyebilirsin.",
+    "Takibe düşen borç için dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Tecil ve Taksitlendirme Başvurusu menüsünden ödeme planı oluşturarak e-haciz ve hesap blokesini anında durdur."
+  ],
+  "cagriCumleleri": [
+    "Hiçbir detayı atlamadan KYK borç erteleme ve taksitlendirme sürecini beş net adımda anlatıyorum.",
+    "Birçok mezun şu an işim yok, zaten ödeyemiyorum diyerek KYK ekranına hiç bakmadan ilk taksit gününü geçiriyor; oysa 1 dakikalık erteleme yapmazsan dosya doğrudan vergi dairesine gidip e-haciz riski doğuruyor.",
+    "Süreçte yaşadığın bir zorluk olduysa aşağıya yaz.",
+    "KYK erteleme ekranını ve GİB taksitlendirme yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda 2 yıllık mezun GSS muafiyetini ve borç silmeyi gösteriyorum, hemen bak."
+  ],
+  "cumleler": [
+    "Üniversiteden mezun olduktan 2 yıl sonra KYK öğrenim kredisi geri ödemelerin başlıyor ama henüz sigortalı bir iş bulamadıysan, yüksek lisansa başladıysan ya da askere gideceksen icraya ve banka blokesine düşmeden borcunu online erteleyebilirsin.",
+    "Hiçbir detayı atlamadan KYK borç erteleme ve taksitlendirme sürecini beş net adımda anlatıyorum.",
+    "İlk taksit günü geçmeden başvurmazsan gecikme zammı ve e-haciz süreci başlar; ikinci adımda 1 dakikalık e-Devlet ekranını göstereceğim.",
+    "Birinci adım, erteleme hakkı veren üç yasal gerekçeyi kontrol etmek.",
+    "Sosyal güvenlik kaydı bulunmayan işsiz mezunlar, yurt içi veya yurt dışında yüksek lisans ve doktora eğitimine devam eden öğrenciler ile askerlik görevinde olanlar ödeme başlangıcını erteletebilir.",
+    "İkinci adım, ilk taksit tarihi gelmeden e-Devlet’ten başvurmak.",
+    "Gecikmeye düşmeden önce e-Devlet’e gir, arama çubuğuna Öğrenim Katkı Kredisi Geri Ödeme Erteleme Başvurusu yaz ve Gençlik ve Spor Bakanlığı hizmetini aç.",
+    "Ekranda çıkan kredi dosyanı seç, işsizlik veya lisansüstü eğitim gerekçeni işaretle ve Başvuruyu Tamamla butonuna bas; sistem anında 1 yıllık ertelemeyi onaylar.",
+    "Birçok mezun şu an işim yok, zaten ödeyemiyorum diyerek KYK ekranına hiç bakmadan ilk taksit gününü geçiriyor; oysa 1 dakikalık erteleme yapmazsan dosya doğrudan vergi dairesine gidip e-haciz riski doğuruyor.",
+    "Şimdi her yıl yenileme kuralına geçiyoruz.",
+    "Üçüncü adım, her yıl yenileme kuralını unutma.",
+    "İşsizlik veya eğitim durumun devam ediyorsa erteleme süresinin bitiminden hemen önce aynı ekrana tekrar girip süreyi yeniden uzatabilirsin.",
+    "Sen KYK öğrenim kredisi borcunu e-Devlet’ten erteledin mi, yoksa yapılandırmayla mı ödüyorsun?",
+    "Süreçte yaşadığın bir zorluk olduysa aşağıya yaz.",
+    "Dördüncü adım, sadece anapara ödeme kuralını bil.",
+    "Güncel kanunla KYK kredi borçlarından enflasyon yani Yİ-ÜFE farkı tamamen kaldırılmıştır; zamanında ödediğin veya ertelettiğin sürece yalnızca aldığın anapara tutarını ödersin, ancak taksiti erteletmeden aksatırsan aylık gecikme zammı işler.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "KYK erteleme ekranını ve GİB taksitlendirme yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+    "Peki borç çoktan vergi dairesine aktarıldıysa banka hesabına e-haciz gelmesini nasıl durduracaksın?",
+    "Beşinci adım, borç gecikip vergi dairesine aktarıldıysa B planı.",
+    "Takibe düşen borç için dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Tecil ve Taksitlendirme Başvurusu menüsünden ödeme planı oluşturarak e-haciz ve hesap blokesini anında durdur.",
+    "İşlem takvimi anlıktır: İlk taksit tarihinden önce e-Devlet’ten yapılan erteleme başvurusu genellikle birkaç gün içinde onaylanır ve her yıl yenilendiği sürece hiçbir gecikme zammı işlemez.",
+    "KYK öğrenim kredisi borcunu icraya düşmeden e-Devlet’ten 1 dakikada ertelemeyi öğrendin; mezuniyet sonrası öğrencilerin fark etmeden biriktirdiği bir diğer gizli devlet borcu ise Genel Sağlık Sigortası primleridir.",
+    "Ekrandaki videoda 2 yıllık mezun GSS muafiyetini ve borç silmeyi gösteriyorum, hemen bak."
+  ]
+}

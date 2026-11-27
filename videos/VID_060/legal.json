@@ -1,0 +1,128 @@
+{
+  "status": {
+    "id": "VID_060",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 11,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_060:süre:iki-ay",
+      "VID_060:süre:adımda-5-yıl",
+      "VID_060:hizmet-adı:doğum-yardımı-başvurusu",
+      "VID_060:kurum-hizmet:aile-ve-sosyal-hizmetler-bakanlığı-hizmetine-tıkla-",
+      "VID_060:süre:ise-120-gün-",
+      "VID_060:süre:son-bir-yıl-içinde",
+      "VID_060:süre:az-120-gün-",
+      "VID_060:süre:ve-5-yıl-",
+      "VID_060:süre:5-yıl",
+      "VID_060:süre:tam-5-yıl-içinde",
+      "VID_060:süre:15-ila-30-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_060:süre:iki-ay",
+      "type": "süre",
+      "text": "iki ay",
+      "sentence": "Yeni bebek sahibi olan her Türk vatandaşı aileye devletin sunduğu iki ayrı nakit destek vardır ve çoğu aile prosedürü bilmediği için bu paraları çekmeden bırakır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:süre:adımda-5-yıl",
+      "type": "süre",
+      "text": "adımda 5 yıl",
+      "sentence": "Üstelik bebeğin birkaç yıl önce doğduysa bile geç kalmadın; beşinci adımda 5 yıllık geriye dönük alma hakkının detayını göreceksin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:hizmet-adı:doğum-yardımı-başvurusu",
+      "type": "hizmet-adı",
+      "text": "Doğum Yardımı Başvurusu",
+      "sentence": "e-Devlet arama çubuğuna Doğum Yardımı Başvurusu yaz ve Aile ve Sosyal Hizmetler Bakanlığı hizmetine tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:kurum-hizmet:aile-ve-sosyal-hizmetler-bakanlığı-hizmetine-tıkla-",
+      "type": "kurum-hizmet",
+      "text": "Aile ve Sosyal Hizmetler Bakanlığı hizmetine tıkla.",
+      "sentence": "e-Devlet arama çubuğuna Doğum Yardımı Başvurusu yaz ve Aile ve Sosyal Hizmetler Bakanlığı hizmetine tıkla.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:süre:ise-120-gün-",
+      "type": "süre",
+      "text": "ise 120 gün",
+      "sentence": "Birçok yeni anne baba bu destekler sadece geliri düşük ailelere veriliyor sanıp hiç başvurmuyor; oysa Doğum Yardımı gelir şartı olmadan her Türk vatandaşı aileye, süt parası ise 120 gün primi olan her sigortalıya ödenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:süre:son-bir-yıl-içinde",
+      "type": "süre",
+      "text": "son bir yıl içinde",
+      "sentence": "Doğumdan önceki son bir yıl içinde annenin veya sigortalı babanın en az 120 gün 4A ya da 4B sigorta primi yatmışsa, SGK tarafından tek seferlik nakit emzirme ödeneği ayrıca tanımlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:süre:az-120-gün-",
+      "type": "süre",
+      "text": "az 120 gün",
+      "sentence": "Doğumdan önceki son bir yıl içinde annenin veya sigortalı babanın en az 120 gün 4A ya da 4B sigorta primi yatmışsa, SGK tarafından tek seferlik nakit emzirme ödeneği ayrıca tanımlanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:süre:ve-5-yıl-",
+      "type": "süre",
+      "text": "ve 5 yıl",
+      "sentence": "İki ayrı bebek desteğini ve 5 yıl kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:süre:5-yıl",
+      "type": "süre",
+      "text": "5 yıl",
+      "sentence": "Beşinci adım, 5 yıllık geriye dönük hak.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:süre:tam-5-yıl-içinde",
+      "type": "süre",
+      "text": "tam 5 yıl içinde",
+      "sentence": "Çocuğun birkaç yıl önce doğduysa ve bu ödemeleri hiç almadıysan, doğum tarihinden itibaren tam 5 yıl içinde SGK merkezine veya e-Devlet’ten başvurarak geriye dönük alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_060:süre:15-ila-30-gün-içinde",
+      "type": "süre",
+      "text": "15 ila 30 gün içinde",
+      "sentence": "Süreç takvimi nettir: e-Devlet başvurusu ve IBAN tanımlaması sonrası Doğum Yardımı takip eden ay içinde, SGK süt parası ise genellikle 15 ila 30 gün içinde hesabına yatar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "status": {
+    "id": "VID_094",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 17,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_094:süre:itibaren-30-gün-",
+      "VID_094:süre:30-gün",
+      "VID_094:süre:itibaren-30-gün-içinde",
+      "VID_094:prosedür:raporun-e-nabız-a-yüklendiği-ve-sana-tebliğ-edildiği-tarihten-itibaren-30-gün-iç",
+      "VID_094:süre:birebir-ay",
+      "VID_094:süre:30-gün-",
+      "VID_094:süre:için-30-gün-",
+      "VID_094:süre:tanılarıyla-30-gün-",
+      "VID_094:süre:30-gün-içinde",
+      "VID_094:süre:15-ila-30-gün-içinde",
+      "VID_094:süre:raporuna-30-gün"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_094:mutlak-vaat:hastaneden-aldığın-engelli-sağlık-kurulu-raporu-mevcut-kronik-hastalıklarını-tam",
+      "type": "mutlak-vaat",
+      "text": "Hastaneden aldığın Engelli Sağlık Kurulu Raporu mevcut kronik hastalıklarını tam yansıtmıyorsa ya da vergi indirimi, emeklilik ve ÖTV muafiyeti için kritik olan yüzde 40 veya yüzde 90 sınırının hemen altında kaldıysa bu karar kesin değildir.",
+      "sentence": "Hastaneden aldığın Engelli Sağlık Kurulu Raporu mevcut kronik hastalıklarını tam yansıtmıyorsa ya da vergi indirimi, emeklilik ve ÖTV muafiyeti için kritik olan yüzde 40 veya yüzde 90 sınırının hemen altında kaldıysa bu karar kesin değildir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:itibaren-30-gün-",
+      "type": "süre",
+      "text": "itibaren 30 gün",
+      "sentence": "Raporu aldığın an e-Nabız’daki tarihten itibaren 30 gün sayaç başlar; ayrıca dördüncü adımdaki 60 yaş kuralını kontrol etmeyenler yüzde 10 puanı kaybediyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:30-gün",
+      "type": "süre",
+      "text": "30 gün",
+      "sentence": "Birinci adım, 30 günlük itiraz süresini kaçırma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:itibaren-30-gün-içinde",
+      "type": "süre",
+      "text": "itibaren 30 gün içinde",
+      "sentence": "Raporun e-Nabız’a yüklendiği ve sana tebliğ edildiği tarihten itibaren 30 gün içinde itiraz etme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:prosedür:raporun-e-nabız-a-yüklendiği-ve-sana-tebliğ-edildiği-tarihten-itibaren-30-gün-iç",
+      "type": "prosedür",
+      "text": "Raporun e-Nabız’a yüklendiği ve sana tebliğ edildiği tarihten itibaren 30 gün içinde itiraz etme hakkın vardır.",
+      "sentence": "Raporun e-Nabız’a yüklendiği ve sana tebliğ edildiği tarihten itibaren 30 gün içinde itiraz etme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:birebir-ay",
+      "type": "süre",
+      "text": "birebir ay",
+      "sentence": "Sevk edildiğin ikinci hastanenin belirlediği engel oranı ilk raporla birebir aynı çıkarsa rapor kesinleşir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:mutlak-vaat:sevk-edildiğin-ikinci-hastanenin-belirlediği-engel-oranı-ilk-raporla-birebir-ayn",
+      "type": "mutlak-vaat",
+      "text": "Sevk edildiğin ikinci hastanenin belirlediği engel oranı ilk raporla birebir aynı çıkarsa rapor kesinleşir.",
+      "sentence": "Sevk edildiğin ikinci hastanenin belirlediği engel oranı ilk raporla birebir aynı çıkarsa rapor kesinleşir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:mutlak-vaat:ancak-oran-farklı-çıkarsa-sistem-seni-bu-kez-nihai-kararı-verecek-olan-hakem-has",
+      "type": "mutlak-vaat",
+      "text": "Ancak oran farklı çıkarsa sistem seni bu kez nihai kararı verecek olan Hakem Hastane’ye sevk eder ve hakem hastanenin belirlediği oran kesin hüküm taşır.",
+      "sentence": "Ancak oran farklı çıkarsa sistem seni bu kez nihai kararı verecek olan Hakem Hastane’ye sevk eder ve hakem hastanenin belirlediği oran kesin hüküm taşır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:30-gün-",
+      "type": "süre",
+      "text": "30 gün",
+      "sentence": "30 gün süresi ve Hakem Hastane sürecini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:için-30-gün-",
+      "type": "süre",
+      "text": "için 30 gün",
+      "sentence": "Rapor kesinleştikten sonra ileride yeni bir rahatsızlık çıkarsa tekrar başvuru için 30 gün engeli var mı?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:mutlak-vaat:rapor-kesinleştikten-sonra-ileride-yeni-bir-rahatsızlık-çıkarsa-tekrar-başvuru-i",
+      "type": "mutlak-vaat",
+      "text": "Rapor kesinleştikten sonra ileride yeni bir rahatsızlık çıkarsa tekrar başvuru için 30 gün engeli var mı?",
+      "sentence": "Rapor kesinleştikten sonra ileride yeni bir rahatsızlık çıkarsa tekrar başvuru için 30 gün engeli var mı?",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:tanılarıyla-30-gün-",
+      "type": "süre",
+      "text": "tanılarıyla 30 gün",
+      "sentence": "Rapor kesinleştikten sonra ileride yeni bir rahatsızlık veya ilerleme ortaya çıkarsa, yeni doktor tanılarıyla 30 gün kuralına takılmadan her zaman yeniden sağlık kuruluna başvurabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:mutlak-vaat:rapor-kesinleştikten-sonra-ileride-yeni-bir-rahatsızlık-veya-ilerleme-ortaya-çık",
+      "type": "mutlak-vaat",
+      "text": "Rapor kesinleştikten sonra ileride yeni bir rahatsızlık veya ilerleme ortaya çıkarsa, yeni doktor tanılarıyla 30 gün kuralına takılmadan her zaman yeniden sağlık kuruluna başvurabilirsin.",
+      "sentence": "Rapor kesinleştikten sonra ileride yeni bir rahatsızlık veya ilerleme ortaya çıkarsa, yeni doktor tanılarıyla 30 gün kuralına takılmadan her zaman yeniden sağlık kuruluna başvurabilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:30-gün-içinde",
+      "type": "süre",
+      "text": "30 gün içinde",
+      "sentence": "Süreç takvimi şöyledir: 30 gün içinde yapılan İl Sağlık Müdürlüğü başvurusuyla sevk genellikle 15 ila 30 gün içinde açılır ve Hakem Hastane’nin verdiği yeni oran kesinleşir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:15-ila-30-gün-içinde",
+      "type": "süre",
+      "text": "15 ila 30 gün içinde",
+      "sentence": "Süreç takvimi şöyledir: 30 gün içinde yapılan İl Sağlık Müdürlüğü başvurusuyla sevk genellikle 15 ila 30 gün içinde açılır ve Hakem Hastane’nin verdiği yeni oran kesinleşir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:mutlak-vaat:süreç-takvimi-şöyledir-30-gün-içinde-yapılan-il-sağlık-müdürlüğü-başvurusuyla-se",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi şöyledir: 30 gün içinde yapılan İl Sağlık Müdürlüğü başvurusuyla sevk genellikle 15 ila 30 gün içinde açılır ve Hakem Hastane’nin verdiği yeni oran kesinleşir.",
+      "sentence": "Süreç takvimi şöyledir: 30 gün içinde yapılan İl Sağlık Müdürlüğü başvurusuyla sevk genellikle 15 ila 30 gün içinde açılır ve Hakem Hastane’nin verdiği yeni oran kesinleşir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_094:süre:raporuna-30-gün",
+      "type": "süre",
+      "text": "raporuna 30 gün",
+      "sentence": "Düşük çıkan engelli sağlık kurulu raporuna 30 günde itiraz edip hakem hastaneye gitmeyi öğrendin; raporun Tam Bağımlı veya ÖKGV ibaresiyle güncellendiğinde ailenin her ay düzenli Evde Bakım Yardımı alma hakkı doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "VID_024",
+  "title": "Araç Değer Kaybı Tazminatı Nasıl Alınır? Komisyonsuz Sigorta ve Tahkim Başvuru Rehberi",
+  "anaKonu": "Araç Değer Kaybı Tazminatı Nasıl Alınır? Komisyonsuz Sigorta ve Tahkim Başvuru Rehberi",
+  "kategori": "Sigorta",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Kusursuz veya az kusurlu olduğun bir trafik kazasında sigorta arabanı tamir ettirse bile, araç artık hasar kayıtlı olduğu için ikinci el satış değeri ciddi oranda düşer.",
+  "kurumlar": [
+    "e-Devlet",
+    "UYAP Vatandaş Portalı",
+    "Sigorta Bilgi ve Gözetim Merkezi",
+    "Sigorta Tahkim Komisyonu",
+    "Sigorta şirketi"
+  ],
+  "internetSiteleri": [
+    "sigortatahkim.org",
+    "turkiye.gov.tr",
+    "vatandas.uyap.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "iki temel şartı kontrol etmek",
+      "cumleler": [
+        "Kaza tarihinin üzerinden en fazla 2 yıl geçmiş olmalı ve kazada yüzde yüz kusurlu olmamalısın.",
+        "Anayasa Mahkemesi ve güncel yönetmelik gereği araç yaşı veya kilometre sınırı yoktur; değişen ve boyanan kaporta parçaları için değer kaybı talep edilebilir."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "başvuru dosyanı tek klasörde hazırlamak",
+      "cumleler": [
+        "Kaza tespit tutanağını, e-Devlet’ten veya SBM’den alacağın kesinleşmiş kusur oranı çıktısını, kaza anı ve tamir aşaması fotoğraflarını, servis onarım faturasını, araç ruhsat fotokopisini ve kendi adına IBAN bilgini tek PDF’te birleştir.",
+        "Kaza sonrası seni arayan hasar takipçisi sana bu işi biz olmadan alamazsın, yüzde 30 vekalet ver hemen çözelim derse vereceğin net cevap şu: Komisyon vermiyorum, başvurumu doğrudan karşı sigorta şirketine ve Sigorta Tahkim’e kendim yapıyorum.",
+        "Şimdi doğrudan sigortaya başvuru adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "karşı tarafın trafik sigortasına doğrudan başvurmak",
+      "cumleler": [
+        "Kusurlu aracın zorunlu trafik sigortasını yapan şirketin web sitesindeki Hasar ve Değer Kaybı Başvuru ekranından ya da iadeli taahhütlü postayla yazılı başvuru yap.",
+        "Dilekçeye plakanı, kaza tarihini, kusur oranını ve gerçek piyasa değer kaybının 15 iş günü içinde IBAN’ına ödenmesini talep ettiğini yaz.",
+        "Sigortadan kendi başına değer kaybı alabildin mi, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "15 iş günü sonunda eksik ödeme veya ret gelirse Tahkim’e git",
+      "cumleler": [
+        "Sigorta şirketleri genellikle ya cevap vermez ya da çok düşük rakam yatırır.",
+        "15 iş günü dolduğunda sigortatahkim.org adresine gir, Online Başvuru sekmesinden evraklarını ve düşük ödeme dekontunu yükleyip başvuru ücretini yatır.",
+        "Gerekli belgeleri ve 15 iş günü kuralını unutmamak için ekrandaki değer kaybı kartının ekran görüntüsünü alabilirsin.",
+        "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+        "Sigorta şirketi 15 iş günü içinde eksik ödeme yaparsa gerçek piyasa kaybını hangi bağımsız kurumdan alacaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "bağımsız eksper raporu ve tahsilat",
+      "cumleler": [
+        "Tahkim Komisyonu’nun atadığı bağımsız eksper gerçek değer kaybını hesaplar ve sigorta şirketi aradaki tüm farkı yasal faizi ve başvuru masrafıyla birlikte hesabına yatırmak zorunda kalır.",
+        "Süreç takvimi nettir: Karşı sigorta şirketinin yasal ödeme süresi 15 iş günüdür; eksik yatarsa Sigorta Tahkim Komisyonu ortalama 2 ila 4 ayda kalan gerçek değer kaybını hesabına aktarır.",
+        "Kaza sonrası araç değer kaybını aracı komisyonculara pay vermeden almayı öğrendin; trafikte sürücülerin en sık para kaybettiği bir diğer alan ise levhasız radar ve hatalı trafik cezalarıdır.",
+        "Ekrandaki videoda adliyeye gitmeden UYAP’tan 15 günde ceza iptalini gösteriyorum, oradan devam et."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Online Başvuru"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Dilekçe",
+    "Banka dekontu",
+    "Fatura",
+    "Rapor"
+  ],
+  "onemliSureler": [
+    "fazla 2 yıl",
+    "kaybının 15 iş günü içinde",
+    "15 iş günü",
+    "ve 15 iş günü",
+    "şirketi 15 iş günü içinde",
+    "süresi 15 iş günü",
+    "2 ila 4 ay",
+    "tan 15 gün"
+  ],
+  "hesaplamalar": [
+    "Kusursuz veya az kusurlu olduğun bir trafik kazasında sigorta arabanı tamir ettirse bile, araç artık hasar kayıtlı olduğu için ikinci el satış değeri ciddi oranda düşer.",
+    "Aracı komisyonculara yüzde 20-30 pay kaptırmadan araç değer kaybı tazminatını bizzat kendin almanın beş net adımını anlatıyorum.",
+    "Kaza tarihinin üzerinden en fazla 2 yıl geçmiş olmalı ve kazada yüzde yüz kusurlu olmamalısın.",
+    "Kaza sonrası seni arayan hasar takipçisi sana bu işi biz olmadan alamazsın, yüzde 30 vekalet ver hemen çözelim derse vereceğin net cevap şu: Komisyon vermiyorum, başvurumu doğrudan karşı sigorta şirketine ve Sigorta Tahkim’e kendim yapıyorum.",
+    "Dilekçeye plakanı, kaza tarihini, kusur oranını ve gerçek piyasa değer kaybının 15 iş günü içinde IBAN’ına ödenmesini talep ettiğini yaz.",
+    "15 iş günü dolduğunda sigortatahkim.org adresine gir, Online Başvuru sekmesinden evraklarını ve düşük ödeme dekontunu yükleyip başvuru ücretini yatır."
+  ],
+  "kritikUyarilar": [
+    "Kaza sonrası araç değer kaybını aracı komisyonculara pay vermeden almayı öğrendin; trafikte sürücülerin en sık para kaybettiği bir diğer alan ise levhasız radar ve hatalı trafik cezalarıdır.",
+    "Ekrandaki videoda adliyeye gitmeden UYAP’tan 15 günde ceza iptalini gösteriyorum, oradan devam et."
+  ],
+  "dogruUygulamalar": [
+    "Kusurlu aracın zorunlu trafik sigortasını yapan şirketin web sitesindeki Hasar ve Değer Kaybı Başvuru ekranından ya da iadeli taahhütlü postayla yazılı başvuru yap.",
+    "Dilekçeye plakanı, kaza tarihini, kusur oranını ve gerçek piyasa değer kaybının 15 iş günü içinde IBAN’ına ödenmesini talep ettiğini yaz.",
+    "Sigortadan kendi başına değer kaybı alabildin mi, aşağıya yaz.",
+    "15 iş günü dolduğunda sigortatahkim.org adresine gir, Online Başvuru sekmesinden evraklarını ve düşük ödeme dekontunu yükleyip başvuru ücretini yatır."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Gerekli belgeleri ve 15 iş günü kuralını unutmamak için ekrandaki değer kaybı kartının ekran görüntüsünü alabilirsin.",
+    "Süreç takvimi nettir: Karşı sigorta şirketinin yasal ödeme süresi 15 iş günüdür; eksik yatarsa Sigorta Tahkim Komisyonu ortalama 2 ila 4 ayda kalan gerçek değer kaybını hesabına aktarır."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: iki temel şartı kontrol etmek",
+    "Adım 2: başvuru dosyanı tek klasörde hazırlamak",
+    "Adım 3: karşı tarafın trafik sigortasına doğrudan başvurmak",
+    "Adım 4: 15 iş günü sonunda eksik ödeme veya ret gelirse Tahkim’e git",
+    "Adım 5: bağımsız eksper raporu ve tahsilat"
+  ],
+  "mutlakIfadeler": [
+    "Kaza tarihinin üzerinden en fazla 2 yıl geçmiş olmalı ve kazada yüzde yüz kusurlu olmamalısın.",
+    "Kaza tespit tutanağını, e-Devlet’ten veya SBM’den alacağın kesinleşmiş kusur oranı çıktısını, kaza anı ve tamir aşaması fotoğraflarını, servis onarım faturasını, araç ruhsat fotokopisini ve kendi adına IBAN bilgini tek PDF’te birleştir."
+  ],
+  "cagriCumleleri": [
+    "Aracı komisyonculara yüzde 20-30 pay kaptırmadan araç değer kaybı tazminatını bizzat kendin almanın beş net adımını anlatıyorum.",
+    "Kaza sonrası seni arayan hasar takipçisi sana bu işi biz olmadan alamazsın, yüzde 30 vekalet ver hemen çözelim derse vereceğin net cevap şu: Komisyon vermiyorum, başvurumu doğrudan karşı sigorta şirketine ve Sigorta Tahkim’e kendim yapıyorum.",
+    "Sigortadan kendi başına değer kaybı alabildin mi, aşağıya yaz.",
+    "Gerekli belgeleri ve 15 iş günü kuralını unutmamak için ekrandaki değer kaybı kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Ekrandaki videoda adliyeye gitmeden UYAP’tan 15 günde ceza iptalini gösteriyorum, oradan devam et."
+  ],
+  "cumleler": [
+    "Kusursuz veya az kusurlu olduğun bir trafik kazasında sigorta arabanı tamir ettirse bile, araç artık hasar kayıtlı olduğu için ikinci el satış değeri ciddi oranda düşer.",
+    "Aracı komisyonculara yüzde 20-30 pay kaptırmadan araç değer kaybı tazminatını bizzat kendin almanın beş net adımını anlatıyorum.",
+    "Sigorta şirketleri ilk başvuruda genellikle gerçek zararın üçte birini yatırıp kapatmaya çalışır; dördüncü adımda kalan farkı nasıl söke söke alacağını göstereceğim.",
+    "Birinci adım, iki temel şartı kontrol etmek.",
+    "Kaza tarihinin üzerinden en fazla 2 yıl geçmiş olmalı ve kazada yüzde yüz kusurlu olmamalısın.",
+    "Anayasa Mahkemesi ve güncel yönetmelik gereği araç yaşı veya kilometre sınırı yoktur; değişen ve boyanan kaporta parçaları için değer kaybı talep edilebilir.",
+    "İkinci adım, başvuru dosyanı tek klasörde hazırlamak.",
+    "Kaza tespit tutanağını, e-Devlet’ten veya SBM’den alacağın kesinleşmiş kusur oranı çıktısını, kaza anı ve tamir aşaması fotoğraflarını, servis onarım faturasını, araç ruhsat fotokopisini ve kendi adına IBAN bilgini tek PDF’te birleştir.",
+    "Kaza sonrası seni arayan hasar takipçisi sana bu işi biz olmadan alamazsın, yüzde 30 vekalet ver hemen çözelim derse vereceğin net cevap şu: Komisyon vermiyorum, başvurumu doğrudan karşı sigorta şirketine ve Sigorta Tahkim’e kendim yapıyorum.",
+    "Şimdi doğrudan sigortaya başvuru adımına geçiyoruz.",
+    "Üçüncü adım, karşı tarafın trafik sigortasına doğrudan başvurmak.",
+    "Kusurlu aracın zorunlu trafik sigortasını yapan şirketin web sitesindeki Hasar ve Değer Kaybı Başvuru ekranından ya da iadeli taahhütlü postayla yazılı başvuru yap.",
+    "Dilekçeye plakanı, kaza tarihini, kusur oranını ve gerçek piyasa değer kaybının 15 iş günü içinde IBAN’ına ödenmesini talep ettiğini yaz.",
+    "Senin de kazadan hemen sonra telefon numaranı bulup arayan hasar danışmanları oldu mu?",
+    "Sigortadan kendi başına değer kaybı alabildin mi, aşağıya yaz.",
+    "Dördüncü adım, 15 iş günü sonunda eksik ödeme veya ret gelirse Tahkim’e git.",
+    "Sigorta şirketleri genellikle ya cevap vermez ya da çok düşük rakam yatırır.",
+    "15 iş günü dolduğunda sigortatahkim.org adresine gir, Online Başvuru sekmesinden evraklarını ve düşük ödeme dekontunu yükleyip başvuru ücretini yatır.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Gerekli belgeleri ve 15 iş günü kuralını unutmamak için ekrandaki değer kaybı kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Sigorta şirketi 15 iş günü içinde eksik ödeme yaparsa gerçek piyasa kaybını hangi bağımsız kurumdan alacaksın?",
+    "Beşinci adım, bağımsız eksper raporu ve tahsilat.",
+    "Tahkim Komisyonu’nun atadığı bağımsız eksper gerçek değer kaybını hesaplar ve sigorta şirketi aradaki tüm farkı yasal faizi ve başvuru masrafıyla birlikte hesabına yatırmak zorunda kalır.",
+    "Süreç takvimi nettir: Karşı sigorta şirketinin yasal ödeme süresi 15 iş günüdür; eksik yatarsa Sigorta Tahkim Komisyonu ortalama 2 ila 4 ayda kalan gerçek değer kaybını hesabına aktarır.",
+    "Kaza sonrası araç değer kaybını aracı komisyonculara pay vermeden almayı öğrendin; trafikte sürücülerin en sık para kaybettiği bir diğer alan ise levhasız radar ve hatalı trafik cezalarıdır.",
+    "Ekrandaki videoda adliyeye gitmeden UYAP’tan 15 günde ceza iptalini gösteriyorum, oradan devam et."
+  ]
+}

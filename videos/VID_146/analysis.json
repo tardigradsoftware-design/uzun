@@ -1,0 +1,145 @@
+{
+  "id": "VID_146",
+  "title": "Vefat Edenin Banka Hesapları, BES ve Hayat Sigortası Nasıl Sorgulanır? (Mirasçı Rehberi)",
+  "anaKonu": "Vefat Edenin Banka Hesapları, BES ve Hayat Sigortası Nasıl Sorgulanır? (Mirasçı Rehberi)",
+  "kategori": "Banka ve Finans",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Yakınını kaybettikten sonra hangi bankada hesabı olduğunu, bireysel emeklilik birikimini veya kredi-hayat sigortası poliçelerini bilmediğin için milyonlarca lira bankalarda zamanaşımına uğrayıp unutulabiliyor.",
+  "kurumlar": [
+    "e-Devlet",
+    "Dijital Vergi Dairesi",
+    "Takasbank",
+    "Sigorta Bilgi ve Gözetim Merkezi",
+    "Emeklilik Gözetim Merkezi / BES",
+    "Noter",
+    "İcra Dairesi",
+    "Banka",
+    "Sigorta şirketi"
+  ],
+  "internetSiteleri": [
+    "tbb.org.tr",
+    "turkiye.gov.tr",
+    "dijital.gib.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 3,
+      "baslik": "vefat edenin çektiği kredilerden veya poliçelerinden doğan büyük tazminatları bankada unutuyor",
+      "cumleler": []
+    },
+    {
+      "no": 1,
+      "baslik": "Veraset İlamı yani Mirasçılık Belgesi’ni al",
+      "cumleler": [
+        "Noterden dakikalar içinde veya Sulh Hukuk Mahkemesi’nden mirasçılık belgeni çıkar; belgen e-Devlet Veraset İlamı Sorgulama ekranında da otomatik görünür."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "Türkiye Bankalar Birliği Varis Sorgulaması yap",
+      "cumleler": [
+        "Mirasçı olarak veraset ilamın ve kimliğinle herhangi bir banka şubesine veya tbb.org.tr üzerinden TBB Mirasçı Bilgi Sistemi başvurusu yaptığında, vefat edenin Türkiye’deki tüm bankalardaki mevduat, katılım ve kiralık kasa kayıtları tek raporda listelenir.",
+        "Birçok aile vefat eden yakınının sadece cüzdanındaki tek banka kartına bakıp diğer bankalardaki birikimleri, hisse senetlerini ve özellikle kredi hayat sigortası tazminatlarını hiç bilmeden geride bırakıyor.",
+        "Şimdi en çok unutulan hayat sigortası poliçelerini tarama adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "vefat edenin hayat sigortası poliçelerini sorgula",
+      "cumleler": [
+        "e-Devlet arama çubuğuna Vefat Eden Kişiye Ait Hayat Sigortası Poliçe Sorgulama yaz ve SBM ekranından adına düzenlenmiş tazminatlı hayat sigortası olup olmadığına bak; varsa sigorta şirketine başvurup poliçe tazminatını al.",
+        "Vefat eden bir yakınının tüm bankalardaki hesaplarını ve hayat sigortası poliçelerini şube gezmeden tek bir e-Devlet ekranından görebildiğini biliyor muydun?",
+        "Aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "Takasbank BES ve hisse senedi kontrolü",
+      "cumleler": [
+        "e-Devlet’ten veya MKK ve Takasbank’a veraset ilamıyla başvurarak unutulan Borsa İstanbul hisselerini, yatırım fonlarını ve BES birikimlerini tespit ettir.",
+        "Mirasçı varlık tarama sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+        "Bankalardaki paraların mirasçılara ödenmesi için vergi dairesinden hangi son belgeyi alman gerekiyor?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "Veraset ve İntikal Vergisi ilişik kesme belgesi",
+      "cumleler": [
+        "Dijital Vergi Dairesi’nden veraset beyannamesini verip vergi dairesinden ilişik kesme yazısını aldığında, bankalardaki tüm paralar mirasçıların hisseleri oranında hesaplarına aktarılır.",
+        "Süreç takvimi nettir: Veraset ilamı ve e-Devlet taraması sonrası vergi dairesinden ilişik kesme belgesi alındığında tüm bankalardaki bakiyeler ve sigorta tazminatları mirasçılara ödenir.",
+        "Vefat eden bir yakınının tüm bankalardaki paralarını, BES birikimini ve hayat sigortasını tek tek şube dolaşmadan nasıl tespit edeceğini öğrendin; ancak sorgulama sonunda mal varlığından çok daha ağır banka ve icra borçları çıkarsa 3 ay içinde reddi miras yapman hayati önem taşır.",
+        "Ekrandaki videoda reddi miras adımlarını anlattım, mutlaka izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Vefat Eden Kişiye Ait Hayat Sigortası Poliçe Sorgulama"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Sigorta poliçesi",
+    "Rapor"
+  ],
+  "onemliSureler": [
+    "çıkarsa 3 ay içinde"
+  ],
+  "hesaplamalar": [],
+  "kritikUyarilar": [
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "e-Devlet arama çubuğuna Vefat Eden Kişiye Ait Hayat Sigortası Poliçe Sorgulama yaz ve SBM ekranından adına düzenlenmiş tazminatlı hayat sigortası olup olmadığına bak; varsa sigorta şirketine başvurup poliçe tazminatını al.",
+    "Aşağıya yaz.",
+    "Dijital Vergi Dairesi’nden veraset beyannamesini verip vergi dairesinden ilişik kesme yazısını aldığında, bankalardaki tüm paralar mirasçıların hisseleri oranında hesaplarına aktarılır."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Mirasçı varlık tarama sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Süreç takvimi nettir: Veraset ilamı ve e-Devlet taraması sonrası vergi dairesinden ilişik kesme belgesi alındığında tüm bankalardaki bakiyeler ve sigorta tazminatları mirasçılara ödenir."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 3: vefat edenin çektiği kredilerden veya poliçelerinden doğan büyük tazminatları bankada unutuyor",
+    "Adım 1: Veraset İlamı yani Mirasçılık Belgesi’ni al",
+    "Adım 2: Türkiye Bankalar Birliği Varis Sorgulaması yap",
+    "Adım 3: vefat edenin hayat sigortası poliçelerini sorgula",
+    "Adım 4: Takasbank BES ve hisse senedi kontrolü",
+    "Adım 5: Veraset ve İntikal Vergisi ilişik kesme belgesi"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Şube şube gezmeden tüm varlıkları tespit etmenin beş net adımını anlatıyorum.",
+    "Aşağıya yaz.",
+    "Mirasçı varlık tarama sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Ekrandaki videoda reddi miras adımlarını anlattım, mutlaka izle."
+  ],
+  "cumleler": [
+    "Yakınını kaybettikten sonra hangi bankada hesabı olduğunu, bireysel emeklilik birikimini veya kredi-hayat sigortası poliçelerini bilmediğin için milyonlarca lira bankalarda zamanaşımına uğrayıp unutulabiliyor.",
+    "Şube şube gezmeden tüm varlıkları tespit etmenin beş net adımını anlatıyorum.",
+    "Üçüncü adımda göreceğin e-Devlet hayat sigortası ekranını kontrol etmeyen aileler, vefat edenin çektiği kredilerden veya poliçelerinden doğan büyük tazminatları bankada unutuyor.",
+    "Birinci adım, Veraset İlamı yani Mirasçılık Belgesi’ni al.",
+    "Noterden dakikalar içinde veya Sulh Hukuk Mahkemesi’nden mirasçılık belgeni çıkar; belgen e-Devlet Veraset İlamı Sorgulama ekranında da otomatik görünür.",
+    "İkinci adım, Türkiye Bankalar Birliği Varis Sorgulaması yap.",
+    "Mirasçı olarak veraset ilamın ve kimliğinle herhangi bir banka şubesine veya tbb.org.tr üzerinden TBB Mirasçı Bilgi Sistemi başvurusu yaptığında, vefat edenin Türkiye’deki tüm bankalardaki mevduat, katılım ve kiralık kasa kayıtları tek raporda listelenir.",
+    "Birçok aile vefat eden yakınının sadece cüzdanındaki tek banka kartına bakıp diğer bankalardaki birikimleri, hisse senetlerini ve özellikle kredi hayat sigortası tazminatlarını hiç bilmeden geride bırakıyor.",
+    "Şimdi en çok unutulan hayat sigortası poliçelerini tarama adımına geçiyoruz.",
+    "Üçüncü adım, vefat edenin hayat sigortası poliçelerini sorgula.",
+    "e-Devlet arama çubuğuna Vefat Eden Kişiye Ait Hayat Sigortası Poliçe Sorgulama yaz ve SBM ekranından adına düzenlenmiş tazminatlı hayat sigortası olup olmadığına bak; varsa sigorta şirketine başvurup poliçe tazminatını al.",
+    "Vefat eden bir yakınının tüm bankalardaki hesaplarını ve hayat sigortası poliçelerini şube gezmeden tek bir e-Devlet ekranından görebildiğini biliyor muydun?",
+    "Aşağıya yaz.",
+    "Dördüncü adım, Takasbank BES ve hisse senedi kontrolü.",
+    "e-Devlet’ten veya MKK ve Takasbank’a veraset ilamıyla başvurarak unutulan Borsa İstanbul hisselerini, yatırım fonlarını ve BES birikimlerini tespit ettir.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Mirasçı varlık tarama sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Bankalardaki paraların mirasçılara ödenmesi için vergi dairesinden hangi son belgeyi alman gerekiyor?",
+    "Beşinci adım, Veraset ve İntikal Vergisi ilişik kesme belgesi.",
+    "Dijital Vergi Dairesi’nden veraset beyannamesini verip vergi dairesinden ilişik kesme yazısını aldığında, bankalardaki tüm paralar mirasçıların hisseleri oranında hesaplarına aktarılır.",
+    "Süreç takvimi nettir: Veraset ilamı ve e-Devlet taraması sonrası vergi dairesinden ilişik kesme belgesi alındığında tüm bankalardaki bakiyeler ve sigorta tazminatları mirasçılara ödenir.",
+    "Vefat eden bir yakınının tüm bankalardaki paralarını, BES birikimini ve hayat sigortasını tek tek şube dolaşmadan nasıl tespit edeceğini öğrendin; ancak sorgulama sonunda mal varlığından çok daha ağır banka ve icra borçları çıkarsa 3 ay içinde reddi miras yapman hayati önem taşır.",
+    "Ekrandaki videoda reddi miras adımlarını anlattım, mutlaka izle."
+  ]
+}

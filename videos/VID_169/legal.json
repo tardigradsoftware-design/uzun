@@ -1,0 +1,156 @@
+{
+  "status": {
+    "id": "VID_169",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 14,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_169:süre:ilk-10-gün-içinde",
+      "VID_169:prosedür:birinci-adım-ösym-ais-ten-kendi-cevap-kağıdını-ücretsiz-görüntüle-",
+      "VID_169:süre:genellikle-10-gün-",
+      "VID_169:süre:10-gün",
+      "VID_169:süre:sonraki-3-iş-günü-içinde",
+      "VID_169:süre:tam-10-gün-içinde",
+      "VID_169:süre:10-gün-",
+      "VID_169:süre:gelirse-60-gün-içinde",
+      "VID_169:prosedür:itirazın-haklı-bulunursa-puanın-ve-yerleştirme-sıran-yeniden-hesaplanır-haksız-r",
+      "VID_169:süre:itibaren-10-gün-içinde",
+      "VID_169:süre:ve-10-gün-içinde",
+      "VID_169:prosedür:yks-kpss-ales-ve-dgs-de-ais-üzerinden-kendi-optik-kağıdını-ücretsiz-kontrol-etme"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_169:süre:ilk-10-gün-içinde",
+      "type": "süre",
+      "text": "ilk 10 gün içinde",
+      "sentence": "Sonuç açıklandıktan sonraki ilk 10 gün içinde AİS’te açılan optik görüntüleme ekranı kapandığında kendi işaretlemelerini bir daha göremezsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:prosedür:birinci-adım-ösym-ais-ten-kendi-cevap-kağıdını-ücretsiz-görüntüle-",
+      "type": "prosedür",
+      "text": "Birinci adım, ÖSYM AİS’ten kendi cevap kağıdını ücretsiz görüntüle.",
+      "sentence": "Birinci adım, ÖSYM AİS’ten kendi cevap kağıdını ücretsiz görüntüle.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:süre:genellikle-10-gün-",
+      "type": "süre",
+      "text": "genellikle 10 gün",
+      "sentence": "Sonuçlar açıklandıktan sonra genellikle 10 gün süreyle ais.osym.gov.tr adresinde Sınav Cevap Kağıdı Görüntüleme ekranı açılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:süre:10-gün",
+      "type": "süre",
+      "text": "10 gün",
+      "sentence": "İkinci adım, 10 günlük kesin itiraz süresini kaçırma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:mutlak-vaat:ikinci-adım-10-günlük-kesin-itiraz-süresini-kaçırma-",
+      "type": "mutlak-vaat",
+      "text": "İkinci adım, 10 günlük kesin itiraz süresini kaçırma.",
+      "sentence": "İkinci adım, 10 günlük kesin itiraz süresini kaçırma.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:süre:sonraki-3-iş-günü-içinde",
+      "type": "süre",
+      "text": "sonraki 3 iş günü içinde",
+      "sentence": "Sınav sorularına itiraz genellikle sınavdan sonraki 3 iş günü içinde, sınav sonucunun yeniden incelenmesine itiraz ise sonuç açıklandıktan itibaren tam 10 gün içinde yapılmalıdır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:süre:tam-10-gün-içinde",
+      "type": "süre",
+      "text": "tam 10 gün içinde",
+      "sentence": "Sınav sorularına itiraz genellikle sınavdan sonraki 3 iş günü içinde, sınav sonucunun yeniden incelenmesine itiraz ise sonuç açıklandıktan itibaren tam 10 gün içinde yapılmalıdır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:süre:10-gün-",
+      "type": "süre",
+      "text": "10 gün",
+      "sentence": "10 gün süresi ve ÖSYM referans numarası adımını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:süre:gelirse-60-gün-içinde",
+      "type": "süre",
+      "text": "gelirse 60 gün içinde",
+      "sentence": "İtirazın haklı bulunursa puanın ve yerleştirme sıran yeniden hesaplanır; haksız ret gelirse 60 gün içinde Ankara İdare Mahkemesi’nde yürütmeyi durdurma talepli dava açma hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:prosedür:itirazın-haklı-bulunursa-puanın-ve-yerleştirme-sıran-yeniden-hesaplanır-haksız-r",
+      "type": "prosedür",
+      "text": "İtirazın haklı bulunursa puanın ve yerleştirme sıran yeniden hesaplanır; haksız ret gelirse 60 gün içinde Ankara İdare Mahkemesi’nde yürütmeyi durdurma talepli dava açma hakkın vardır.",
+      "sentence": "İtirazın haklı bulunursa puanın ve yerleştirme sıran yeniden hesaplanır; haksız ret gelirse 60 gün içinde Ankara İdare Mahkemesi’nde yürütmeyi durdurma talepli dava açma hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:süre:itibaren-10-gün-içinde",
+      "type": "süre",
+      "text": "itibaren 10 gün içinde",
+      "sentence": "Süreç takvimi kesindir: Sonuçtan itibaren 10 gün içinde yapılan itiraz ÖSYM tarafından incelenir ve hata ya da soru iptali çıkarsa tüm puan ve sıralaman resmi olarak güncellenir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:mutlak-vaat:süreç-takvimi-kesindir-sonuçtan-itibaren-10-gün-içinde-yapılan-itiraz-ösym-taraf",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi kesindir: Sonuçtan itibaren 10 gün içinde yapılan itiraz ÖSYM tarafından incelenir ve hata ya da soru iptali çıkarsa tüm puan ve sıralaman resmi olarak güncellenir.",
+      "sentence": "Süreç takvimi kesindir: Sonuçtan itibaren 10 gün içinde yapılan itiraz ÖSYM tarafından incelenir ve hata ya da soru iptali çıkarsa tüm puan ve sıralaman resmi olarak güncellenir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:süre:ve-10-gün-içinde",
+      "type": "süre",
+      "text": "ve 10 gün içinde",
+      "sentence": "YKS, KPSS, ALES ve DGS’de AİS üzerinden kendi optik kağıdını ücretsiz kontrol etmeyi ve 10 gün içinde ÖSYM’ye itiraz etmeyi öğrendin; üniversiteye yerleştiğinde ise vize veya final sınavında haksız düşük not gelirse bölüm başkanlığına resmi dilekçe ve 3 kişilik komisyon hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_169:prosedür:yks-kpss-ales-ve-dgs-de-ais-üzerinden-kendi-optik-kağıdını-ücretsiz-kontrol-etme",
+      "type": "prosedür",
+      "text": "YKS, KPSS, ALES ve DGS’de AİS üzerinden kendi optik kağıdını ücretsiz kontrol etmeyi ve 10 gün içinde ÖSYM’ye itiraz etmeyi öğrendin; üniversiteye yerleştiğinde ise vize veya final sınavında haksız düşük not gelirse bölüm başkanlığına resmi dilekçe ve 3 kişilik komisyon hakkın vardır.",
+      "sentence": "YKS, KPSS, ALES ve DGS’de AİS üzerinden kendi optik kağıdını ücretsiz kontrol etmeyi ve 10 gün içinde ÖSYM’ye itiraz etmeyi öğrendin; üniversiteye yerleştiğinde ise vize veya final sınavında haksız düşük not gelirse bölüm başkanlığına resmi dilekçe ve 3 kişilik komisyon hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

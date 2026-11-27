@@ -1,0 +1,156 @@
+{
+  "status": {
+    "id": "VID_200",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 14,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_200:süre:kaybolduğunda-30-gün",
+      "VID_200:kanun:3071-sayılı-dilekçe-hakkı-kanunu",
+      "VID_200:kanun:3071-sayılı-kanuna",
+      "VID_200:süre:geç-30-gün-içinde",
+      "VID_200:prosedür:anayasa-madde-74-ve-3071-sayılı-kanuna-göre-kamu-kurumlarına-usulüne-uygun-veril",
+      "VID_200:prosedür:kurum-bankosundaki-memur-sana-şefimiz-izinde-veya-bu-konuya-biz-bakmıyoruz-dilek",
+      "VID_200:kanun:3071-sayılı-kanun",
+      "VID_200:süre:ve-30-gün-",
+      "VID_200:süre:veya-30-gün-",
+      "VID_200:süre:veya-30-gün",
+      "VID_200:süre:30-gün-içinde",
+      "VID_200:süre:kurumda-30-gün-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_200:süre:kaybolduğunda-30-gün",
+      "type": "süre",
+      "text": "kaybolduğunda 30 gün",
+      "sentence": "Dilekçeni kuruma teslim edip dördüncü adımdaki o tek kayıt numarasını almadan kapıdan çıkarsan, evrakın kaybolduğunda 30 günlük yasal süreyi asla ispatlayamazsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:kanun:3071-sayılı-dilekçe-hakkı-kanunu",
+      "type": "kanun",
+      "text": "3071 sayılı Dilekçe Hakkı Kanunu",
+      "sentence": "Birinci adım, 3071 sayılı Dilekçe Hakkı Kanunu’nun gücünü bil.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:kanun:3071-sayılı-kanuna",
+      "type": "kanun",
+      "text": "3071 sayılı kanuna",
+      "sentence": "Anayasa madde 74 ve 3071 sayılı kanuna göre kamu kurumlarına usulüne uygun verilen her dilekçe kayıt altına alınmak ve en geç 30 gün içinde gerekçeli yazılı cevap verilmek zorundadır; memur dilekçeni teslim almaktan asla kaçınamaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:süre:geç-30-gün-içinde",
+      "type": "süre",
+      "text": "geç 30 gün içinde",
+      "sentence": "Anayasa madde 74 ve 3071 sayılı kanuna göre kamu kurumlarına usulüne uygun verilen her dilekçe kayıt altına alınmak ve en geç 30 gün içinde gerekçeli yazılı cevap verilmek zorundadır; memur dilekçeni teslim almaktan asla kaçınamaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:prosedür:anayasa-madde-74-ve-3071-sayılı-kanuna-göre-kamu-kurumlarına-usulüne-uygun-veril",
+      "type": "prosedür",
+      "text": "Anayasa madde 74 ve 3071 sayılı kanuna göre kamu kurumlarına usulüne uygun verilen her dilekçe kayıt altına alınmak ve en geç 30 gün içinde gerekçeli yazılı cevap verilmek zorundadır; memur dilekçeni teslim almaktan asla kaçınamaz.",
+      "sentence": "Anayasa madde 74 ve 3071 sayılı kanuna göre kamu kurumlarına usulüne uygun verilen her dilekçe kayıt altına alınmak ve en geç 30 gün içinde gerekçeli yazılı cevap verilmek zorundadır; memur dilekçeni teslim almaktan asla kaçınamaz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:prosedür:kurum-bankosundaki-memur-sana-şefimiz-izinde-veya-bu-konuya-biz-bakmıyoruz-dilek",
+      "type": "prosedür",
+      "text": "Kurum bankosundaki memur sana şefimiz izinde veya bu konuya biz bakmıyoruz, dilekçeni alamam derse vereceğin net cevap şu: 3071 sayılı kanuna göre usulüne uygun dilekçeyi teslim almaktan kaçınamazsınız, evrak kayıt numarasını işleyin yoksa PTT iadeli taahhütlü ve CİMER’den gönderiyorum.",
+      "sentence": "Kurum bankosundaki memur sana şefimiz izinde veya bu konuya biz bakmıyoruz, dilekçeni alamam derse vereceğin net cevap şu: 3071 sayılı kanuna göre usulüne uygun dilekçeyi teslim almaktan kaçınamazsınız, evrak kayıt numarasını işleyin yoksa PTT iadeli taahhütlü ve CİMER’den gönderiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:kanun:3071-sayılı-kanun",
+      "type": "kanun",
+      "text": "3071 sayılı kanun",
+      "sentence": "3071 sayılı kanun 4 unsurunu ve 30 gün kuralını unutmamak için ekrandaki dilekçe şablonu kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:süre:ve-30-gün-",
+      "type": "süre",
+      "text": "ve 30 gün",
+      "sentence": "3071 sayılı kanun 4 unsurunu ve 30 gün kuralını unutmamak için ekrandaki dilekçe şablonu kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:süre:veya-30-gün-",
+      "type": "süre",
+      "text": "veya 30 gün",
+      "sentence": "Peki memur dilekçeni teslim almaktan kaçınırsa veya 30 gün dolduğu halde cevap gelmezse hangi kesin B planını uygulayacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:mutlak-vaat:peki-memur-dilekçeni-teslim-almaktan-kaçınırsa-veya-30-gün-dolduğu-halde-cevap-g",
+      "type": "mutlak-vaat",
+      "text": "Peki memur dilekçeni teslim almaktan kaçınırsa veya 30 gün dolduğu halde cevap gelmezse hangi kesin B planını uygulayacaksın?",
+      "sentence": "Peki memur dilekçeni teslim almaktan kaçınırsa veya 30 gün dolduğu halde cevap gelmezse hangi kesin B planını uygulayacaksın?",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:süre:veya-30-gün",
+      "type": "süre",
+      "text": "veya 30 gün",
+      "sentence": "Beşinci adım, memur teslim almazsa veya 30 günde cevap gelmezse B planı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:süre:30-gün-içinde",
+      "type": "süre",
+      "text": "30 gün içinde",
+      "sentence": "Dilekçeni almaktan kaçınan görevli olursa aynı dilekçeyi PTT’den iadeli taahhütlü postayla gönder veya e-Devlet CİMER’den yükle; 30 gün içinde cevap verilmezse zımni ret sayılır ve Kamu Denetçiliği Kurumu’na ya da yargıya doğrudan başvurabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:mutlak-vaat:süreç-takvimi-yasayla-kesindir-kayıt-numarası-aldığın-günden-itibaren-kurum-en-g",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi yasayla kesindir: Kayıt numarası aldığın günden itibaren kurum en geç 30 gün içinde gerekçeli yazılı cevap vermek zorundadır; vermezse zımni ret doğar ve Kamu Denetçiliği Kurumu’na veya yargıya doğrudan gidersin.",
+      "sentence": "Süreç takvimi yasayla kesindir: Kayıt numarası aldığın günden itibaren kurum en geç 30 gün içinde gerekçeli yazılı cevap vermek zorundadır; vermezse zımni ret doğar ve Kamu Denetçiliği Kurumu’na veya yargıya doğrudan gidersin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_200:süre:kurumda-30-gün-içinde",
+      "type": "süre",
+      "text": "kurumda 30 gün içinde",
+      "sentence": "Her kurumda 30 gün içinde yazılı cevap zorunluluğu doğuran 3071 sayılı kanuna uygun resmi dilekçe yazmayı öğrendin; elden dilekçe vermek yerine doğrudan dijitalden sonuç almak istediğinde ise CİMER ve Kamu Denetçiliği Kurumu’na profesyonel başvuru kurallarını bilmen şart.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

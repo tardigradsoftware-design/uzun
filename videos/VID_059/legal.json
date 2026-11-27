@@ -1,0 +1,98 @@
+{
+  "status": {
+    "id": "VID_059",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 8,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_059:süre:bir-gün",
+      "VID_059:süre:iki-gün",
+      "VID_059:süre:bir-gün-",
+      "VID_059:süre:5-yıl-",
+      "VID_059:süre:dönük-5-yıl-boyunca",
+      "VID_059:süre:rılışta-5-yıl-",
+      "VID_059:süre:ve-5-yıl",
+      "VID_059:süre:şekilde-5-yıl-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_059:süre:bir-gün",
+      "type": "süre",
+      "text": "bir gün",
+      "sentence": "Eğer o gün sadece bir saat bile çalıştırılırsan, sana o gün için tam bir günlük ek yevmiye daha ödenmek zorundadır; yani toplam iki günlük ücret kazanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_059:süre:iki-gün",
+      "type": "süre",
+      "text": "iki gün",
+      "sentence": "Eğer o gün sadece bir saat bile çalıştırılırsan, sana o gün için tam bir günlük ek yevmiye daha ödenmek zorundadır; yani toplam iki günlük ücret kazanırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_059:süre:bir-gün-",
+      "type": "süre",
+      "text": "bir gün",
+      "sentence": "Fazla mesaide işçi onayıyla serbest zaman verilebilir ama resmi tatil çalışmasında işveren sana başka bir gün izin vererek nakit ödeme borcundan kurtulamaz; ücretin mutlaka nakit yatması şarttır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_059:süre:5-yıl-",
+      "type": "süre",
+      "text": "5 yıl",
+      "sentence": "Beşinci adım, 5 yıl geriye dönük tahsilat.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_059:süre:dönük-5-yıl-boyunca",
+      "type": "süre",
+      "text": "dönük 5 yıl boyunca",
+      "sentence": "Ödenmeyen resmi tatil ücretleri haklı fesih sebebidir ve geriye dönük 5 yıl boyunca arabuluculuk ve iş mahkemesi yoluyla faiziyle tahsil edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_059:süre:rılışta-5-yıl-",
+      "type": "süre",
+      "text": "rılışta 5 yıl",
+      "sentence": "Süreç takvimi nettir: Ödenmeyen resmi tatil ücretleri işten ayrılışta 5 yıl geriye dönük hesaplanır ve zorunlu arabuluculukta ortalama 3 ila 4 haftada masaya taşınır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_059:süre:ve-5-yıl",
+      "type": "süre",
+      "text": "ve 5 yıl",
+      "sentence": "Resmi tatil ve bayram çalışmalarında çift yevmiye hakkını ve 5 yıllık geriye dönük tahsilat yolunu öğrendin; normal çalışma günlerinde haftalık 45 saati aşan fazla mesailerin de aynı şekilde 5 yıl geriye dönük talep edilebilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_059:süre:şekilde-5-yıl-",
+      "type": "süre",
+      "text": "şekilde 5 yıl",
+      "sentence": "Resmi tatil ve bayram çalışmalarında çift yevmiye hakkını ve 5 yıllık geriye dönük tahsilat yolunu öğrendin; normal çalışma günlerinde haftalık 45 saati aşan fazla mesailerin de aynı şekilde 5 yıl geriye dönük talep edilebilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "status": {
+    "id": "VID_062",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 10,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_062:mutlak-vaat:okul-açıldıktan-sonra-ayrılırsan-yalnızca-öğrencinin-fiilen-okuduğu-günlerin-ücr",
+      "VID_062:mutlak-vaat:öğrencinin-yararlanmadığı-gelecek-aylara-ait-yemek-ve-servis-ücretlerinden-yüzde",
+      "VID_062:süre:5-iş-günü-",
+      "VID_062:süre:geç-5-iş-günü-içinde",
+      "VID_062:süre:ve-5-iş-günü-",
+      "VID_062:süre:okul-5-iş-günü-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_062:mutlak-vaat:kurumların-en-sık-yaptığı-oyun-yemek-ve-servis-ücretinden-de-yüzde-10-kesinti-ya",
+      "type": "mutlak-vaat",
+      "text": "Kurumların en sık yaptığı oyun yemek ve servis ücretinden de yüzde 10 kesinti yapmaya çalışmaktır; ikinci adımda bunun neden tamamen yasak olduğunu göreceksin.",
+      "sentence": "Kurumların en sık yaptığı oyun yemek ve servis ücretinden de yüzde 10 kesinti yapmaya çalışmaktır; ikinci adımda bunun neden tamamen yasak olduğunu göreceksin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_062:mutlak-vaat:birinci-adım-yasal-kesinti-tavanını-bilmek-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, yasal kesinti tavanını bilmek.",
+      "sentence": "Birinci adım, yasal kesinti tavanını bilmek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_062:mutlak-vaat:okul-açıldıktan-sonra-ayrılırsan-yalnızca-öğrencinin-fiilen-okuduğu-günlerin-ücr",
+      "type": "mutlak-vaat",
+      "text": "Okul açıldıktan sonra ayrılırsan yalnızca öğrencinin fiilen okuduğu günlerin ücreti ile toplam eğitim ücretinin yüzde 10’u kesilir; geri kalan tüm ayların parası kuruşu kuruşuna iade edilir.",
+      "sentence": "Okul açıldıktan sonra ayrılırsan yalnızca öğrencinin fiilen okuduğu günlerin ücreti ile toplam eğitim ücretinin yüzde 10’u kesilir; geri kalan tüm ayların parası kuruşu kuruşuna iade edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_062:mutlak-vaat:ikinci-adım-yemek-servis-ve-kitap-ücretinde-yüzde-10-kesinti-yapılamaz-",
+      "type": "mutlak-vaat",
+      "text": "İkinci adım, yemek, servis ve kitap ücretinde yüzde 10 kesinti yapılamaz.",
+      "sentence": "İkinci adım, yemek, servis ve kitap ücretinde yüzde 10 kesinti yapılamaz.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_062:mutlak-vaat:öğrencinin-yararlanmadığı-gelecek-aylara-ait-yemek-ve-servis-ücretlerinden-yüzde",
+      "type": "mutlak-vaat",
+      "text": "Öğrencinin yararlanmadığı gelecek aylara ait yemek ve servis ücretlerinden yüzde 10 kesinti dahi uygulanamaz; kullanılmayan dönem tamamen iade edilir.",
+      "sentence": "Öğrencinin yararlanmadığı gelecek aylara ait yemek ve servis ücretlerinden yüzde 10 kesinti dahi uygulanamaz; kullanılmayan dönem tamamen iade edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_062:mutlak-vaat:özel-okul-veya-kreş-muhasebesi-sana-sözleşmeyi-imzaladın-kayıt-silersen-yıllık-ü",
+      "type": "mutlak-vaat",
+      "text": "Özel okul veya kreş muhasebesi sana sözleşmeyi imzaladın, kayıt silersen yıllık ücretin tamamını ve yemek parasını ödemek zorundasın derse vereceğin net cevap şu: MEB Yönetmeliği madde 56 gereği tavan kesinti yüzde 10’dur, yemek ve servisten tek kuruş kesilemez, dilekçemi kayda alın.",
+      "sentence": "Özel okul veya kreş muhasebesi sana sözleşmeyi imzaladın, kayıt silersen yıllık ücretin tamamını ve yemek parasını ödemek zorundasın derse vereceğin net cevap şu: MEB Yönetmeliği madde 56 gereği tavan kesinti yüzde 10’dur, yemek ve servisten tek kuruş kesilemez, dilekçemi kayda alın.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_062:süre:5-iş-günü-",
+      "type": "süre",
+      "text": "5 iş günü",
+      "sentence": "Dördüncü adım, 5 iş günü yasal iade süresi.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_062:süre:geç-5-iş-günü-içinde",
+      "type": "süre",
+      "text": "geç 5 iş günü içinde",
+      "sentence": "Kurum dilekçeyi aldıktan sonra en geç 5 iş günü içinde paranı ve senetlerini iade etmek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_062:süre:ve-5-iş-günü-",
+      "type": "süre",
+      "text": "ve 5 iş günü",
+      "sentence": "MEB madde 56 oranlarını ve 5 iş günü kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_062:süre:okul-5-iş-günü-",
+      "type": "süre",
+      "text": "okul 5 iş günü",
+      "sentence": "Peki okul 5 iş günü dolduğu halde paranı ve senetlerini teslim etmezse hangi iki kurumdan yaptırım başlatacaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

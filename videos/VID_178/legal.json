@@ -1,0 +1,142 @@
+{
+  "status": {
+    "id": "VID_178",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 13,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_178:süre:adımdaki-1-yıl",
+      "VID_178:süre:bir-gün-",
+      "VID_178:süre:şimdi-1-yıl",
+      "VID_178:süre:veya-1-yıl-içinde",
+      "VID_178:süre:geç-1-yıl-içinde",
+      "VID_178:süre:173-1-yıl-",
+      "VID_178:süre:sonra-1-yıl-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_178:mutlak-vaat:boşanma-kararı-kesinleştikten-sonra-kadının-soyadıyla-ilgili-hem-bekarlık-soyadı",
+      "type": "mutlak-vaat",
+      "text": "Boşanma kararı kesinleştikten sonra kadının soyadıyla ilgili hem bekarlık soyadına hızlı dönüş hem de eski eşin soyadını kullanmaya devam etme konusunda Türk Medeni Kanunu madde 173 açık kurallar koyar.",
+      "sentence": "Boşanma kararı kesinleştikten sonra kadının soyadıyla ilgili hem bekarlık soyadına hızlı dönüş hem de eski eşin soyadını kullanmaya devam etme konusunda Türk Medeni Kanunu madde 173 açık kurallar koyar.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:süre:adımdaki-1-yıl",
+      "type": "süre",
+      "text": "adımdaki 1 yıl",
+      "sentence": "Eski eşin soyadını iş veya çocukların için kullanmak istediğinde onun rızası şart değildir; ancak üçüncü adımdaki 1 yıllık süreyi kaçırmaman gerekir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:mutlak-vaat:birinci-adım-boşanma-kesinleşince-bekarlık-soyadına-otomatik-geçişi-kontrol-et-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, boşanma kesinleşince bekarlık soyadına otomatik geçişi kontrol et.",
+      "sentence": "Birinci adım, boşanma kesinleşince bekarlık soyadına otomatik geçişi kontrol et.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:mutlak-vaat:boşanma-kararı-kesinleşip-mahkeme-tarafından-nüfusa-bildirildiğinde-kadın-otomat",
+      "type": "mutlak-vaat",
+      "text": "Boşanma kararı kesinleşip mahkeme tarafından nüfusa bildirildiğinde kadın otomatik olarak bekarlık soyadına döner; e-Devlet’te Nüfus Kayıt Örneği’nin güncellendiğini gördüğün gün Alo 199’dan randevu alıp yeni kimliğini ve ehliyetini yenile.",
+      "sentence": "Boşanma kararı kesinleşip mahkeme tarafından nüfusa bildirildiğinde kadın otomatik olarak bekarlık soyadına döner; e-Devlet’te Nüfus Kayıt Örneği’nin güncellendiğini gördüğün gün Alo 199’dan randevu alıp yeni kimliğini ve ehliyetini yenile.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:süre:bir-gün-",
+      "type": "süre",
+      "text": "bir gün",
+      "sentence": "Eski eşin sana benim rızam yok, boşandık, soyadımı iş hayatında bile bir gün daha kullanamazsın derse vereceğin net cevap şu: TMK madde 173 gereği menfaatim varsa ve sana zarar vermiyorsa mahkeme izniyle senin rızan olmadan da soyadını kullanmaya devam edebilirim.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:süre:şimdi-1-yıl",
+      "type": "süre",
+      "text": "Şimdi 1 yıl",
+      "sentence": "Şimdi 1 yıllık kesin dava süresine geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:mutlak-vaat:şimdi-1-yıllık-kesin-dava-süresine-geçiyoruz-",
+      "type": "mutlak-vaat",
+      "text": "Şimdi 1 yıllık kesin dava süresine geçiyoruz.",
+      "sentence": "Şimdi 1 yıllık kesin dava süresine geçiyoruz.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:süre:veya-1-yıl-içinde",
+      "type": "süre",
+      "text": "veya 1 yıl içinde",
+      "sentence": "Üçüncü adım, boşanma davası sırasında veya 1 yıl içinde talep et.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:süre:geç-1-yıl-içinde",
+      "type": "süre",
+      "text": "geç 1 yıl içinde",
+      "sentence": "Bu talebi doğrudan boşanma dilekçenin içine ekleyebilir ya da boşanma kesinleştikten sonra en geç 1 yıl içinde Aile Mahkemesi’ne Boşanan Kadının Kocasının Soyadını Kullanmasına İzin davası açarak isteyebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:mutlak-vaat:bu-talebi-doğrudan-boşanma-dilekçenin-içine-ekleyebilir-ya-da-boşanma-kesinleşti",
+      "type": "mutlak-vaat",
+      "text": "Bu talebi doğrudan boşanma dilekçenin içine ekleyebilir ya da boşanma kesinleştikten sonra en geç 1 yıl içinde Aile Mahkemesi’ne Boşanan Kadının Kocasının Soyadını Kullanmasına İzin davası açarak isteyebilirsin.",
+      "sentence": "Bu talebi doğrudan boşanma dilekçenin içine ekleyebilir ya da boşanma kesinleştikten sonra en geç 1 yıl içinde Aile Mahkemesi’ne Boşanan Kadının Kocasının Soyadını Kullanmasına İzin davası açarak isteyebilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:süre:173-1-yıl-",
+      "type": "süre",
+      "text": "173 1 yıl",
+      "sentence": "TMK 173 1 yıl kuralını ve kimlik yenileme sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:süre:sonra-1-yıl-içinde",
+      "type": "süre",
+      "text": "sonra 1 yıl içinde",
+      "sentence": "Süreç takvimi nettir: Boşanma kesinleştikten sonra 1 yıl içinde Aile Mahkemesi’nden izin alınır; soyadı değiştiğinde ise kimlik, pasaport ve banka kayıtlarını ilk hafta içinde yenilemen yeterlidir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_178:mutlak-vaat:süreç-takvimi-nettir-boşanma-kesinleştikten-sonra-1-yıl-içinde-aile-mahkemesi-nd",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi nettir: Boşanma kesinleştikten sonra 1 yıl içinde Aile Mahkemesi’nden izin alınır; soyadı değiştiğinde ise kimlik, pasaport ve banka kayıtlarını ilk hafta içinde yenilemen yeterlidir.",
+      "sentence": "Süreç takvimi nettir: Boşanma kesinleştikten sonra 1 yıl içinde Aile Mahkemesi’nden izin alınır; soyadı değiştiğinde ise kimlik, pasaport ve banka kayıtlarını ilk hafta içinde yenilemen yeterlidir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

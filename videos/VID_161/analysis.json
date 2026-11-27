@@ -1,0 +1,160 @@
+{
+  "id": "VID_161",
+  "title": "Engelli Vergi İndirimi Başvurusu Nasıl Yapılır? Dijital Vergi Dairesi ve Erken Emeklilik",
+  "anaKonu": "Engelli Vergi İndirimi Başvurusu Nasıl Yapılır? Dijital Vergi Dairesi ve Erken Emeklilik",
+  "kategori": "Vergi",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Yüzde 40 ve üzerinde çalışma gücü kaybı bulunan özel sektör ve kamu çalışanları, engellilik vergi indirimi hakkıyla hem her ay net maaşlarını artırabilir hem de erken emeklilik avantajından yararlanabilir.",
+  "kurumlar": [
+    "e-Devlet",
+    "SGK",
+    "Dijital Vergi Dairesi",
+    "e-Nabız",
+    "Hastane"
+  ],
+  "internetSiteleri": [
+    "gib.gov.tr",
+    "turkiye.gov.tr",
+    "dijital.gib.gov.tr"
+  ],
+  "mobilUygulamalar": [
+    "e-Nabız"
+  ],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "üç engellilik derecesini bilmek",
+      "cumleler": [
+        "Sağlık kurulu raporundaki oran yüzde 40 ile 59 arası ise 3. derece, yüzde 60 ile 79 arası ise 2. derece, yüzde 80 ve üzeri ise 1. derece engellilik indirimi kapsamına girersin; derece yükseldikçe maaşına yansıyan aylık vergi avantajı artar."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "işyerinden çalışma belgesi al",
+      "cumleler": [
+        "Çalıştığın işyerinin insan kaynaklarından veya muhasebesinden şu tarihten beri işyerimizde sigortalı olarak çalışmaktadır yazılı imzalı ve kaşeli çalışma belgesi al; bakmakla yükümlü olduğun engelli çocuğun veya eşin varsa onun raporuyla da gelir vergisi indiriminden yararlanabilirsin.",
+        "İşyeri muhasebesi sana engelli raporun olsa bile maaşından vergi indirimi otomatik yansımaz, vergi dairesinde aylarca sıra beklemen lazım derse vereceğin net cevap şu: Çalışma belgemle Dijital Vergi Dairesi’nden 5 dakikada online başvuruyorum, sonuç size resmi yazıyla gelecek.",
+        "Şimdi online başvuru adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "Dijital Vergi Dairesi’nden online başvur",
+      "cumleler": [
+        "dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Dilekçelerim menüsünden Engellilik Vergi İndirimi Başvurusu sekmesini aç.",
+        "Çalışma belgeni ve e-Nabız barkodlu Engelli Sağlık Kurulu Raporunu sisteme yükleyip onayla.",
+        "Yüzde 40 ve üzeri engelli raporuyla Dijital Vergi Dairesi’nden online vergi indirimi başvurusu yapıp maaşına yansıtan var mı?",
+        "Süreç kaç gün sürdü, aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "Merkez Sağlık Kurulu değerlendirmesi ve işverene bildirim",
+      "cumleler": [
+        "Raporun elektronik ortamda incelenip onaylandığında vergi dairesi sonucu doğrudan senin işyerine resmi yazıyla gönderir ve o aydan itibaren bordronda vergi indirimi uygulanır.",
+        "3 derece engellilik tablosunu ve GİB başvurusunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+        "Vergi indirimi onaylandığında yaş şartına takılmadan erken emeklilik hesabını nereden doğrulatacaksın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "erken emeklilik şartını e-Devlet’ten kontrol et",
+      "cumleler": [
+        "Rapor oranına ve ilk sigorta giriş tarihine göre yaş şartı aranmadan 15 ila 20 yıl sigortalılık ve 3600 ila 4400 prim günüyle erken emeklilik durumunu SGK il müdürlüğünden teyit ettir.",
+        "Süreç takvimi nettir: Dijital Vergi Dairesi başvurusu sonrası Merkez Sağlık Kurulu değerlendirmesi genellikle 1 ila 3 ay içinde sonuçlanır ve onay yazısı işyerine ulaştığı ay maaşında indirim başlar.",
+        "Yüzde 40 ve üzeri engelli raporuyla Dijital Vergi Dairesi’nden gelir vergisi indirimi ve erken emeklilik hakkını öğrendin; eğer sağlık kurulu raporun gerçek durumuna göre düşük çıktıysa ve yüzde 40 sınırının hemen altında kaldıysa 30 gün içinde itiraz edebilirsin.",
+        "Ekrandaki videoda hakem hastane itiraz yolunu anlattım, hemen bak."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Dilekçelerim"
+  ],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Dilekçe",
+    "Maaş bordrosu",
+    "Rapor"
+  ],
+  "onemliSureler": [
+    "onay",
+    "15 ila 20 yıl",
+    "1 ila 3 ay içinde",
+    "kaldıysa 30 gün içinde"
+  ],
+  "hesaplamalar": [
+    "Yüzde 40 ve üzerinde çalışma gücü kaybı bulunan özel sektör ve kamu çalışanları, engellilik vergi indirimi hakkıyla hem her ay net maaşlarını artırabilir hem de erken emeklilik avantajından yararlanabilir.",
+    "Sağlık kurulu raporundaki oran yüzde 40 ile 59 arası ise 3. derece, yüzde 60 ile 79 arası ise 2. derece, yüzde 80 ve üzeri ise 1. derece engellilik indirimi kapsamına girersin; derece yükseldikçe maaşına yansıyan aylık vergi avantajı artar.",
+    "Yüzde 40 ve üzeri engelli raporuyla Dijital Vergi Dairesi’nden online vergi indirimi başvurusu yapıp maaşına yansıtan var mı?",
+    "Rapor oranına ve ilk sigorta giriş tarihine göre yaş şartı aranmadan 15 ila 20 yıl sigortalılık ve 3600 ila 4400 prim günüyle erken emeklilik durumunu SGK il müdürlüğünden teyit ettir.",
+    "Yüzde 40 ve üzeri engelli raporuyla Dijital Vergi Dairesi’nden gelir vergisi indirimi ve erken emeklilik hakkını öğrendin; eğer sağlık kurulu raporun gerçek durumuna göre düşük çıktıysa ve yüzde 40 sınırının hemen altında kaldıysa 30 gün içinde itiraz edebilirsin."
+  ],
+  "kritikUyarilar": [
+    "Yüzde 40 ve üzerinde çalışma gücü kaybı bulunan özel sektör ve kamu çalışanları, engellilik vergi indirimi hakkıyla hem her ay net maaşlarını artırabilir hem de erken emeklilik avantajından yararlanabilir.",
+    "İkinci adım, işyerinden çalışma belgesi al.",
+    "Çalıştığın işyerinin insan kaynaklarından veya muhasebesinden şu tarihten beri işyerimizde sigortalı olarak çalışmaktadır yazılı imzalı ve kaşeli çalışma belgesi al; bakmakla yükümlü olduğun engelli çocuğun veya eşin varsa onun raporuyla da gelir vergisi indiriminden yararlanabilirsin.",
+    "İşyeri muhasebesi sana engelli raporun olsa bile maaşından vergi indirimi otomatik yansımaz, vergi dairesinde aylarca sıra beklemen lazım derse vereceğin net cevap şu: Çalışma belgemle Dijital Vergi Dairesi’nden 5 dakikada online başvuruyorum, sonuç size resmi yazıyla gelecek.",
+    "Çalışma belgeni ve e-Nabız barkodlu Engelli Sağlık Kurulu Raporunu sisteme yükleyip onayla.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+  ],
+  "dogruUygulamalar": [
+    "Çalıştığın işyerinin insan kaynaklarından veya muhasebesinden şu tarihten beri işyerimizde sigortalı olarak çalışmaktadır yazılı imzalı ve kaşeli çalışma belgesi al; bakmakla yükümlü olduğun engelli çocuğun veya eşin varsa onun raporuyla da gelir vergisi indiriminden yararlanabilirsin.",
+    "İşyeri muhasebesi sana engelli raporun olsa bile maaşından vergi indirimi otomatik yansımaz, vergi dairesinde aylarca sıra beklemen lazım derse vereceğin net cevap şu: Çalışma belgemle Dijital Vergi Dairesi’nden 5 dakikada online başvuruyorum, sonuç size resmi yazıyla gelecek.",
+    "Üçüncü adım, Dijital Vergi Dairesi’nden online başvur.",
+    "dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Dilekçelerim menüsünden Engellilik Vergi İndirimi Başvurusu sekmesini aç.",
+    "Süreç kaç gün sürdü, aşağıya yaz.",
+    "Raporun elektronik ortamda incelenip onaylandığında vergi dairesi sonucu doğrudan senin işyerine resmi yazıyla gönderir ve o aydan itibaren bordronda vergi indirimi uygulanır.",
+    "Beşinci adım, erken emeklilik şartını e-Devlet’ten kontrol et.",
+    "Süreç takvimi nettir: Dijital Vergi Dairesi başvurusu sonrası Merkez Sağlık Kurulu değerlendirmesi genellikle 1 ila 3 ay içinde sonuçlanır ve onay yazısı işyerine ulaştığı ay maaşında indirim başlar."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "3 derece engellilik tablosunu ve GİB başvurusunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Süreç takvimi nettir: Dijital Vergi Dairesi başvurusu sonrası Merkez Sağlık Kurulu değerlendirmesi genellikle 1 ila 3 ay içinde sonuçlanır ve onay yazısı işyerine ulaştığı ay maaşında indirim başlar."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: üç engellilik derecesini bilmek",
+    "Adım 2: işyerinden çalışma belgesi al",
+    "Adım 3: Dijital Vergi Dairesi’nden online başvur",
+    "Adım 4: Merkez Sağlık Kurulu değerlendirmesi ve işverene bildirim",
+    "Adım 5: erken emeklilik şartını e-Devlet’ten kontrol et"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Başvuru sürecini beş net adımda anlatıyorum.",
+    "İşyeri muhasebesi sana engelli raporun olsa bile maaşından vergi indirimi otomatik yansımaz, vergi dairesinde aylarca sıra beklemen lazım derse vereceğin net cevap şu: Çalışma belgemle Dijital Vergi Dairesi’nden 5 dakikada online başvuruyorum, sonuç size resmi yazıyla gelecek.",
+    "Süreç kaç gün sürdü, aşağıya yaz.",
+    "3 derece engellilik tablosunu ve GİB başvurusunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Ekrandaki videoda hakem hastane itiraz yolunu anlattım, hemen bak."
+  ],
+  "cumleler": [
+    "Yüzde 40 ve üzerinde çalışma gücü kaybı bulunan özel sektör ve kamu çalışanları, engellilik vergi indirimi hakkıyla hem her ay net maaşlarını artırabilir hem de erken emeklilik avantajından yararlanabilir.",
+    "Başvuru sürecini beş net adımda anlatıyorum.",
+    "Çoğu çalışan vergi dairesine bizzat gitmesi gerektiğini sanıyor; oysa üçüncü adımda Dijital Vergi Dairesi’nden evraklarını online yükleyip süreci dakikalar içinde başlatabilirsin.",
+    "Birinci adım, üç engellilik derecesini bilmek.",
+    "Sağlık kurulu raporundaki oran yüzde 40 ile 59 arası ise 3. derece, yüzde 60 ile 79 arası ise 2. derece, yüzde 80 ve üzeri ise 1. derece engellilik indirimi kapsamına girersin; derece yükseldikçe maaşına yansıyan aylık vergi avantajı artar.",
+    "İkinci adım, işyerinden çalışma belgesi al.",
+    "Çalıştığın işyerinin insan kaynaklarından veya muhasebesinden şu tarihten beri işyerimizde sigortalı olarak çalışmaktadır yazılı imzalı ve kaşeli çalışma belgesi al; bakmakla yükümlü olduğun engelli çocuğun veya eşin varsa onun raporuyla da gelir vergisi indiriminden yararlanabilirsin.",
+    "İşyeri muhasebesi sana engelli raporun olsa bile maaşından vergi indirimi otomatik yansımaz, vergi dairesinde aylarca sıra beklemen lazım derse vereceğin net cevap şu: Çalışma belgemle Dijital Vergi Dairesi’nden 5 dakikada online başvuruyorum, sonuç size resmi yazıyla gelecek.",
+    "Şimdi online başvuru adımına geçiyoruz.",
+    "Üçüncü adım, Dijital Vergi Dairesi’nden online başvur.",
+    "dijital.gib.gov.tr adresine e-Devlet şifrenle gir, Dilekçelerim menüsünden Engellilik Vergi İndirimi Başvurusu sekmesini aç.",
+    "Çalışma belgeni ve e-Nabız barkodlu Engelli Sağlık Kurulu Raporunu sisteme yükleyip onayla.",
+    "Yüzde 40 ve üzeri engelli raporuyla Dijital Vergi Dairesi’nden online vergi indirimi başvurusu yapıp maaşına yansıtan var mı?",
+    "Süreç kaç gün sürdü, aşağıya yaz.",
+    "Dördüncü adım, Merkez Sağlık Kurulu değerlendirmesi ve işverene bildirim.",
+    "Raporun elektronik ortamda incelenip onaylandığında vergi dairesi sonucu doğrudan senin işyerine resmi yazıyla gönderir ve o aydan itibaren bordronda vergi indirimi uygulanır.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "3 derece engellilik tablosunu ve GİB başvurusunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+    "Vergi indirimi onaylandığında yaş şartına takılmadan erken emeklilik hesabını nereden doğrulatacaksın?",
+    "Beşinci adım, erken emeklilik şartını e-Devlet’ten kontrol et.",
+    "Rapor oranına ve ilk sigorta giriş tarihine göre yaş şartı aranmadan 15 ila 20 yıl sigortalılık ve 3600 ila 4400 prim günüyle erken emeklilik durumunu SGK il müdürlüğünden teyit ettir.",
+    "Süreç takvimi nettir: Dijital Vergi Dairesi başvurusu sonrası Merkez Sağlık Kurulu değerlendirmesi genellikle 1 ila 3 ay içinde sonuçlanır ve onay yazısı işyerine ulaştığı ay maaşında indirim başlar.",
+    "Yüzde 40 ve üzeri engelli raporuyla Dijital Vergi Dairesi’nden gelir vergisi indirimi ve erken emeklilik hakkını öğrendin; eğer sağlık kurulu raporun gerçek durumuna göre düşük çıktıysa ve yüzde 40 sınırının hemen altında kaldıysa 30 gün içinde itiraz edebilirsin.",
+    "Ekrandaki videoda hakem hastane itiraz yolunu anlattım, hemen bak."
+  ]
+}

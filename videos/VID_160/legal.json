@@ -1,0 +1,223 @@
+{
+  "status": {
+    "id": "VID_160",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 21,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_160:süre:ilk-2-ay",
+      "VID_160:süre:tam-2-ay-içinde",
+      "VID_160:süre:geç-10-iş-günü-içinde",
+      "VID_160:süre:2-ay",
+      "VID_160:süre:tamamını-10-iş-günü-içinde",
+      "VID_160:mutlak-vaat:bes-çağrı-merkezi-sana-şimdi-çıkarsan-devlet-katkın-yanar-cayma-süren-doldu-gibi",
+      "VID_160:süre:ancak-3-yıl",
+      "VID_160:süre:3-yıl",
+      "VID_160:süre:6-yıl",
+      "VID_160:süre:10-yıl",
+      "VID_160:süre:10-yıl-",
+      "VID_160:süre:kesintisinden-2-ay-içinde",
+      "VID_160:süre:2-ay-",
+      "VID_160:tutar-oran:-50",
+      "VID_160:prosedür:hangi-şirketlerde-birikimin-olduğunu-e-devlet-te-takasbank-bes-sorgulama-ekranın",
+      "VID_160:süre:kesintisinden-2-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_160:mutlak-vaat:45-yaş-altı-her-sigortalı-çalışan-işe-girdiğinde-otomatik-olarak-bireysel-emekli",
+      "type": "mutlak-vaat",
+      "text": "45 yaş altı her sigortalı çalışan işe girdiğinde otomatik olarak Bireysel Emeklilik Sistemi’ne dahil edilir ve brüt maaşından yüzde 3 kesinti yapılır.",
+      "sentence": "45 yaş altı her sigortalı çalışan işe girdiğinde otomatik olarak Bireysel Emeklilik Sistemi’ne dahil edilir ve brüt maaşından yüzde 3 kesinti yapılır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:ilk-2-ay",
+      "type": "süre",
+      "text": "ilk 2 ay",
+      "sentence": "Birinci adım, ilk 2 ayda sıfır kesintiyle cayma hakkını bil.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:mutlak-vaat:birinci-adım-ilk-2-ayda-sıfır-kesintiyle-cayma-hakkını-bil-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, ilk 2 ayda sıfır kesintiyle cayma hakkını bil.",
+      "sentence": "Birinci adım, ilk 2 ayda sıfır kesintiyle cayma hakkını bil.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:tam-2-ay-içinde",
+      "type": "süre",
+      "text": "tam 2 ay içinde",
+      "sentence": "Sisteme girdiğine dair SMS sana ulaştığı günden itibaren tam 2 ay içinde cayma hakkını kullanırsan, maaşından kesilen paranın tamamı fon getirisiyle birlikte en geç 10 iş günü içinde hiçbir giriş aidatı kesilmeden hesabına iade edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:geç-10-iş-günü-içinde",
+      "type": "süre",
+      "text": "geç 10 iş günü içinde",
+      "sentence": "Sisteme girdiğine dair SMS sana ulaştığı günden itibaren tam 2 ay içinde cayma hakkını kullanırsan, maaşından kesilen paranın tamamı fon getirisiyle birlikte en geç 10 iş günü içinde hiçbir giriş aidatı kesilmeden hesabına iade edilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:2-ay",
+      "type": "süre",
+      "text": "2 ay",
+      "sentence": "BES çağrı merkezi sana şimdi çıkarsan devlet katkın yanar, cayma süren doldu gibi cümlelerle seni oyalarsa vereceğin net cevap şu: 2 aylık yasal cayma sürem içindeyim, tek kuruş kesinti olmadan ana paramın tamamını 10 iş günü içinde IBAN’ıma iade edin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:tamamını-10-iş-günü-içinde",
+      "type": "süre",
+      "text": "tamamını 10 iş günü içinde",
+      "sentence": "BES çağrı merkezi sana şimdi çıkarsan devlet katkın yanar, cayma süren doldu gibi cümlelerle seni oyalarsa vereceğin net cevap şu: 2 aylık yasal cayma sürem içindeyim, tek kuruş kesinti olmadan ana paramın tamamını 10 iş günü içinde IBAN’ıma iade edin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:mutlak-vaat:bes-çağrı-merkezi-sana-şimdi-çıkarsan-devlet-katkın-yanar-cayma-süren-doldu-gibi",
+      "type": "mutlak-vaat",
+      "text": "BES çağrı merkezi sana şimdi çıkarsan devlet katkın yanar, cayma süren doldu gibi cümlelerle seni oyalarsa vereceğin net cevap şu: 2 aylık yasal cayma sürem içindeyim, tek kuruş kesinti olmadan ana paramın tamamını 10 iş günü içinde IBAN’ıma iade edin.",
+      "sentence": "BES çağrı merkezi sana şimdi çıkarsan devlet katkın yanar, cayma süren doldu gibi cümlelerle seni oyalarsa vereceğin net cevap şu: 2 aylık yasal cayma sürem içindeyim, tek kuruş kesinti olmadan ana paramın tamamını 10 iş günü içinde IBAN’ıma iade edin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:ancak-3-yıl",
+      "type": "süre",
+      "text": "ancak 3 yıl",
+      "sentence": "Devlet yatırdığın tutara ek yüksek oranda devlet katkısı verir; ancak 3 yıldan önce çıkarsan devlet katkısından hiç alamazsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:3-yıl",
+      "type": "süre",
+      "text": "3 yıl",
+      "sentence": "3 yılı doldurursan yüzde 15’ini, 6 yılda yüzde 35’ini, 10 yılda yüzde 60’ını, 10 yıl ve 56 yaşta ise yüzde 100’ünü alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:6-yıl",
+      "type": "süre",
+      "text": "6 yıl",
+      "sentence": "3 yılı doldurursan yüzde 15’ini, 6 yılda yüzde 35’ini, 10 yılda yüzde 60’ını, 10 yıl ve 56 yaşta ise yüzde 100’ünü alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:10-yıl",
+      "type": "süre",
+      "text": "10 yıl",
+      "sentence": "3 yılı doldurursan yüzde 15’ini, 6 yılda yüzde 35’ini, 10 yılda yüzde 60’ını, 10 yıl ve 56 yaşta ise yüzde 100’ünü alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:10-yıl-",
+      "type": "süre",
+      "text": "10 yıl",
+      "sentence": "3 yılı doldurursan yüzde 15’ini, 6 yılda yüzde 35’ini, 10 yılda yüzde 60’ını, 10 yıl ve 56 yaşta ise yüzde 100’ünü alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:kesintisinden-2-ay-içinde",
+      "type": "süre",
+      "text": "kesintisinden 2 ay içinde",
+      "sentence": "Sen otomatik BES kesintisinden 2 ay içinde çıkış mı yaptın, yoksa sistemde kalıp yüzde 50 kısmi çekim hakkı gibi avantajları mı takip ediyorsun?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:mutlak-vaat:sen-otomatik-bes-kesintisinden-2-ay-içinde-çıkış-mı-yaptın-yoksa-sistemde-kalıp-",
+      "type": "mutlak-vaat",
+      "text": "Sen otomatik BES kesintisinden 2 ay içinde çıkış mı yaptın, yoksa sistemde kalıp yüzde 50 kısmi çekim hakkı gibi avantajları mı takip ediyorsun?",
+      "sentence": "Sen otomatik BES kesintisinden 2 ay içinde çıkış mı yaptın, yoksa sistemde kalıp yüzde 50 kısmi çekim hakkı gibi avantajları mı takip ediyorsun?",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:2-ay-",
+      "type": "süre",
+      "text": "2 ay",
+      "sentence": "2 ay cayma, devlet katkısı yılları ve %50 çekim kuralını unutmamak için ekrandaki BES kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:tutar-oran:-50",
+      "type": "tutar-oran",
+      "text": "%50",
+      "sentence": "2 ay cayma, devlet katkısı yılları ve %50 çekim kuralını unutmamak için ekrandaki BES kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:prosedür:hangi-şirketlerde-birikimin-olduğunu-e-devlet-te-takasbank-bes-sorgulama-ekranın",
+      "type": "prosedür",
+      "text": "Hangi şirketlerde birikimin olduğunu e-Devlet’te Takasbank BES Sorgulama ekranından kontrol edip fon dağılımını enflasyona yenilmeyecek şekilde yılda 12 kez ücretsiz güncelleyebilirsin.",
+      "sentence": "Hangi şirketlerde birikimin olduğunu e-Devlet’te Takasbank BES Sorgulama ekranından kontrol edip fon dağılımını enflasyona yenilmeyecek şekilde yılda 12 kez ücretsiz güncelleyebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:mutlak-vaat:süreç-takvimi-nettir-2-aylık-cayma-süresinde-çıkış-talimatı-verdiğinde-tüm-kesin",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi nettir: 2 aylık cayma süresinde çıkış talimatı verdiğinde tüm kesintilerin en geç 10 iş günü içinde kesintisiz olarak banka hesabına geri yatar.",
+      "sentence": "Süreç takvimi nettir: 2 aylık cayma süresinde çıkış talimatı verdiğinde tüm kesintilerin en geç 10 iş günü içinde kesintisiz olarak banka hesabına geri yatar.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:süre:kesintisinden-2-ay",
+      "type": "süre",
+      "text": "kesintisinden 2 ay",
+      "sentence": "Otomatik BES kesintisinden 2 ayda sıfır kesintiyle çıkmayı, devlet katkısı hak edişini ve yüzde 50 kısmi çekim hakkını öğrendin; geçmişte çalıştığın şirketlerden adına kesilip unutulmuş eski BES fonların ve SGK ödemelerin de hala bekliyor olabilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_160:mutlak-vaat:otomatik-bes-kesintisinden-2-ayda-sıfır-kesintiyle-çıkmayı-devlet-katkısı-hak-ed",
+      "type": "mutlak-vaat",
+      "text": "Otomatik BES kesintisinden 2 ayda sıfır kesintiyle çıkmayı, devlet katkısı hak edişini ve yüzde 50 kısmi çekim hakkını öğrendin; geçmişte çalıştığın şirketlerden adına kesilip unutulmuş eski BES fonların ve SGK ödemelerin de hala bekliyor olabilir.",
+      "sentence": "Otomatik BES kesintisinden 2 ayda sıfır kesintiyle çıkmayı, devlet katkısı hak edişini ve yüzde 50 kısmi çekim hakkını öğrendin; geçmişte çalıştığın şirketlerden adına kesilip unutulmuş eski BES fonların ve SGK ödemelerin de hala bekliyor olabilir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

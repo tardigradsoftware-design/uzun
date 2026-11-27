@@ -1,0 +1,146 @@
+{
+  "id": "VID_165",
+  "title": "SGK Dul ve Yetim (Ölüm) Aylığı Şartları ve Eşi Vefat Edenlere Düzenli Yardım Başvuru Rehberi",
+  "anaKonu": "SGK Dul ve Yetim (Ölüm) Aylığı Şartları ve Eşi Vefat Edenlere Düzenli Yardım Başvuru Rehberi",
+  "kategori": "SGK ve Emeklilik",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Eşini kaybeden vatandaşların hem SGK ölüm aylığı hem de Aile Bakanlığı sosyal yardım haklarında en çok gözden kaçırılan şartları ve e-Devlet başvuru adımlarını beş net basamakta anlatıyorum.",
+  "kurumlar": [
+    "e-Devlet",
+    "SGK",
+    "Emeklilik Gözetim Merkezi / BES",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "SGK ölüm yani dul-yetim aylığı prim şartını bil",
+      "cumleler": [
+        "Vefat eden eş 4A yani SSK’lı ise sadece en az 5 yıl sigortalılık süresi ve toplam 900 gün prim yatmış olması dul eşe ve hak sahibi çocuklara maaş bağlanması için yeterlidir; 4B Bağ-Kur ve 4C Emekli Sandığı’nda ise 1800 prim günü gerekir."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "e-Devlet’ten 2 dakikada SGK ölüm aylığı başvurusu yap",
+      "cumleler": [
+        "e-Devlet arama çubuğuna Ölüm Yardımı ve Aylık Talebi veya Gelir Aylık Ödenek Talep Belgesinin Verilmesi yaz ve SGK ekranını aç.",
+        "Yeni Başvuru butonundan Ölüm Aylığı seçeneğini işaretle, vefat eden eşin bilgilerini ve maaşın yatacağı bankayı seçip onayla.",
+        "Çoğu kişi kendi maaşım veya emekliliğim var, vefat eden eşimden dul aylığı bağlanmaz diyerek başvurmuyor; oysa çalışan veya emekli eş de yüzde 50 oranıyla ömür boyu dul aylığı alabilir.",
+        "Şimdi tam bu çalışan eş hakkının detayına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "çalışan eş de dul aylığı alabilir",
+      "cumleler": [
+        "Kendi sigortalı işinde çalışıyor ya da kendi emekli maaşını alıyor olman vefat eden eşinden dul aylığı almana engel değildir; yalnızca pay oranı yüzde 75 yerine yüzde 50 olarak bağlanır.",
+        "Çalışan veya kendi emekli maaşı olan eşin de 900 gün SSK primi bulunan vefat etmiş eşinden dul aylığı alabildiğini biliyor muydun?",
+        "Aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "sigortasız ve gelirsiz eş için Aile Bakanlığı düzenli nakit yardımı",
+      "cumleler": [
+        "Vefat eden eşin hiç primi yoksa ve sosyal güvencen bulunmuyorsa, e-Devlet Sosyal Yardım Başvuru Hizmeti’nden Eşi Vefat Etmiş Kadınlara Yönelik Düzenli Nakit Yardım Programı’na başvur; iki ayda bir düzenli ödeme yapılır.",
+        "900 gün SSK şartını ve e-Devlet başvuru ekranını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+        "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+        "Çocuklar eğitimlerine devam ediyorsa kaç yaşına kadar yetim aylığı almaya devam edebilirler?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "çocukların eğitimde yetim aylığı yaşı",
+      "cumleler": [
+        "Kız çocukları evlenmedikçe ve çalışmadıkça, erkek çocukları ise lisede 20, üniversitede 25 yaşına kadar yetim aylığı almaya devam eder.",
+        "Süreç takvimi nettir: e-Devlet’ten 2 dakikada yapılan ölüm aylığı başvurusu genellikle 30 ila 60 gün içinde bağlanır ve başvuru tarihini izleyen ay başından itibaren birikmiş olarak ödenir.",
+        "SGK ölüm yani dul ve yetim aylığı için 900 gün SSK şartını ve e-Devlet başvurusunu öğrendin; yakınını kaybettiğinde farklı bankalarda unutulmuş mevduatları, BES birikimleri veya hayat sigortası tazminatlarını da şube gezmeden tek ekrandan taraman şart.",
+        "Ekrandaki videoda mirasçı varlık sorgulama yolunu anlattım, hemen izle."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Ölüm Yardımı ve Aylık Talebi veya Gelir Aylık Ödenek Talep Belgesinin Verilmesi",
+    "Ölüm Aylığı"
+  ],
+  "doldurulacakAlanlar": [
+    "vefat eden eşin"
+  ],
+  "gerekliBelgeler": [],
+  "onemliSureler": [
+    "az 5 yıl",
+    "toplam 900 gün",
+    "onay",
+    "de 900 gün",
+    "iki ay",
+    "900 gün",
+    "30 ila 60 gün içinde",
+    "için 900 gün"
+  ],
+  "hesaplamalar": [
+    "Çoğu kişi kendi maaşı olduğu için dul aylığı alamayacağını sanıyor; oysa üçüncü adımda göreceğin üzere çalışan veya emekli eş de yüzde 50 oranıyla dul aylığı alabilir.",
+    "Vefat eden eş 4A yani SSK’lı ise sadece en az 5 yıl sigortalılık süresi ve toplam 900 gün prim yatmış olması dul eşe ve hak sahibi çocuklara maaş bağlanması için yeterlidir; 4B Bağ-Kur ve 4C Emekli Sandığı’nda ise 1800 prim günü gerekir.",
+    "Çoğu kişi kendi maaşım veya emekliliğim var, vefat eden eşimden dul aylığı bağlanmaz diyerek başvurmuyor; oysa çalışan veya emekli eş de yüzde 50 oranıyla ömür boyu dul aylığı alabilir.",
+    "Kendi sigortalı işinde çalışıyor ya da kendi emekli maaşını alıyor olman vefat eden eşinden dul aylığı almana engel değildir; yalnızca pay oranı yüzde 75 yerine yüzde 50 olarak bağlanır.",
+    "Çalışan veya kendi emekli maaşı olan eşin de 900 gün SSK primi bulunan vefat etmiş eşinden dul aylığı alabildiğini biliyor muydun?",
+    "Vefat eden eşin hiç primi yoksa ve sosyal güvencen bulunmuyorsa, e-Devlet Sosyal Yardım Başvuru Hizmeti’nden Eşi Vefat Etmiş Kadınlara Yönelik Düzenli Nakit Yardım Programı’na başvur; iki ayda bir düzenli ödeme yapılır."
+  ],
+  "kritikUyarilar": [],
+  "dogruUygulamalar": [
+    "e-Devlet arama çubuğuna Ölüm Yardımı ve Aylık Talebi veya Gelir Aylık Ödenek Talep Belgesinin Verilmesi yaz ve SGK ekranını aç.",
+    "Yeni Başvuru butonundan Ölüm Aylığı seçeneğini işaretle, vefat eden eşin bilgilerini ve maaşın yatacağı bankayı seçip onayla.",
+    "Aşağıya yaz.",
+    "Vefat eden eşin hiç primi yoksa ve sosyal güvencen bulunmuyorsa, e-Devlet Sosyal Yardım Başvuru Hizmeti’nden Eşi Vefat Etmiş Kadınlara Yönelik Düzenli Nakit Yardım Programı’na başvur; iki ayda bir düzenli ödeme yapılır."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "900 gün SSK şartını ve e-Devlet başvuru ekranını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Süreç takvimi nettir: e-Devlet’ten 2 dakikada yapılan ölüm aylığı başvurusu genellikle 30 ila 60 gün içinde bağlanır ve başvuru tarihini izleyen ay başından itibaren birikmiş olarak ödenir."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: SGK ölüm yani dul-yetim aylığı prim şartını bil",
+    "Adım 2: e-Devlet’ten 2 dakikada SGK ölüm aylığı başvurusu yap",
+    "Adım 3: çalışan eş de dul aylığı alabilir",
+    "Adım 4: sigortasız ve gelirsiz eş için Aile Bakanlığı düzenli nakit yardımı",
+    "Adım 5: çocukların eğitimde yetim aylığı yaşı"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Eşini kaybeden vatandaşların hem SGK ölüm aylığı hem de Aile Bakanlığı sosyal yardım haklarında en çok gözden kaçırılan şartları ve e-Devlet başvuru adımlarını beş net basamakta anlatıyorum.",
+    "Aşağıya yaz.",
+    "900 gün SSK şartını ve e-Devlet başvuru ekranını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda mirasçı varlık sorgulama yolunu anlattım, hemen izle."
+  ],
+  "cumleler": [
+    "Eşini kaybeden vatandaşların hem SGK ölüm aylığı hem de Aile Bakanlığı sosyal yardım haklarında en çok gözden kaçırılan şartları ve e-Devlet başvuru adımlarını beş net basamakta anlatıyorum.",
+    "Çoğu kişi kendi maaşı olduğu için dul aylığı alamayacağını sanıyor; oysa üçüncü adımda göreceğin üzere çalışan veya emekli eş de yüzde 50 oranıyla dul aylığı alabilir.",
+    "Birinci adım, SGK ölüm yani dul-yetim aylığı prim şartını bil.",
+    "Vefat eden eş 4A yani SSK’lı ise sadece en az 5 yıl sigortalılık süresi ve toplam 900 gün prim yatmış olması dul eşe ve hak sahibi çocuklara maaş bağlanması için yeterlidir; 4B Bağ-Kur ve 4C Emekli Sandığı’nda ise 1800 prim günü gerekir.",
+    "İkinci adım, e-Devlet’ten 2 dakikada SGK ölüm aylığı başvurusu yap.",
+    "e-Devlet arama çubuğuna Ölüm Yardımı ve Aylık Talebi veya Gelir Aylık Ödenek Talep Belgesinin Verilmesi yaz ve SGK ekranını aç.",
+    "Yeni Başvuru butonundan Ölüm Aylığı seçeneğini işaretle, vefat eden eşin bilgilerini ve maaşın yatacağı bankayı seçip onayla.",
+    "Çoğu kişi kendi maaşım veya emekliliğim var, vefat eden eşimden dul aylığı bağlanmaz diyerek başvurmuyor; oysa çalışan veya emekli eş de yüzde 50 oranıyla ömür boyu dul aylığı alabilir.",
+    "Şimdi tam bu çalışan eş hakkının detayına geçiyoruz.",
+    "Üçüncü adım, çalışan eş de dul aylığı alabilir.",
+    "Kendi sigortalı işinde çalışıyor ya da kendi emekli maaşını alıyor olman vefat eden eşinden dul aylığı almana engel değildir; yalnızca pay oranı yüzde 75 yerine yüzde 50 olarak bağlanır.",
+    "Çalışan veya kendi emekli maaşı olan eşin de 900 gün SSK primi bulunan vefat etmiş eşinden dul aylığı alabildiğini biliyor muydun?",
+    "Aşağıya yaz.",
+    "Dördüncü adım, sigortasız ve gelirsiz eş için Aile Bakanlığı düzenli nakit yardımı.",
+    "Vefat eden eşin hiç primi yoksa ve sosyal güvencen bulunmuyorsa, e-Devlet Sosyal Yardım Başvuru Hizmeti’nden Eşi Vefat Etmiş Kadınlara Yönelik Düzenli Nakit Yardım Programı’na başvur; iki ayda bir düzenli ödeme yapılır.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "900 gün SSK şartını ve e-Devlet başvuru ekranını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Çocuklar eğitimlerine devam ediyorsa kaç yaşına kadar yetim aylığı almaya devam edebilirler?",
+    "Beşinci adım, çocukların eğitimde yetim aylığı yaşı.",
+    "Kız çocukları evlenmedikçe ve çalışmadıkça, erkek çocukları ise lisede 20, üniversitede 25 yaşına kadar yetim aylığı almaya devam eder.",
+    "Süreç takvimi nettir: e-Devlet’ten 2 dakikada yapılan ölüm aylığı başvurusu genellikle 30 ila 60 gün içinde bağlanır ve başvuru tarihini izleyen ay başından itibaren birikmiş olarak ödenir.",
+    "SGK ölüm yani dul ve yetim aylığı için 900 gün SSK şartını ve e-Devlet başvurusunu öğrendin; yakınını kaybettiğinde farklı bankalarda unutulmuş mevduatları, BES birikimleri veya hayat sigortası tazminatlarını da şube gezmeden tek ekrandan taraman şart.",
+    "Ekrandaki videoda mirasçı varlık sorgulama yolunu anlattım, hemen izle."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "VID_060",
+  "title": "Doğum Yardımı ve SGK Emzirme Ödeneği (Süt Parası) Nasıl Alınır? e-Devlet Rehberi",
+  "anaKonu": "Doğum Yardımı ve SGK Emzirme Ödeneği (Süt Parası) Nasıl Alınır? e-Devlet Rehberi",
+  "kategori": "SGK ve Emeklilik",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Yeni bebek sahibi olan her Türk vatandaşı aileye devletin sunduğu iki ayrı nakit destek vardır ve çoğu aile prosedürü bilmediği için bu paraları çekmeden bırakır.",
+  "kurumlar": [
+    "e-Devlet",
+    "SGK",
+    "Emeklilik Gözetim Merkezi / BES",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "bebeğin nüfus kaydını tamamlamak",
+      "cumleler": [
+        "Doğum raporuyla nüfus müdürlüğünde bebeğin kimlik tescilini yaptırdığın gün her iki desteğe de hak kazanırsın."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "Aile Bakanlığı Doğum Yardımı’na e-Devlet’ten başvurmak",
+      "cumleler": [
+        "e-Devlet arama çubuğuna Doğum Yardımı Başvurusu yaz ve Aile ve Sosyal Hizmetler Bakanlığı hizmetine tıkla.",
+        "Yeni Başvuru butonuna bas, çocuk bilgilerini seç ve onayla; bu destekte hiçbir gelir sınırı veya sigorta şartı aranmaz ve güncel çocuk sayısına göre belirlenen nakit destek annenin hesabına tanımlanır.",
+        "Birçok yeni anne baba bu destekler sadece geliri düşük ailelere veriliyor sanıp hiç başvurmuyor; oysa Doğum Yardımı gelir şartı olmadan her Türk vatandaşı aileye, süt parası ise 120 gün primi olan her sigortalıya ödenir.",
+        "Şimdi SGK Emzirme Ödeneği şartlarına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "SGK Emzirme Ödeneği yani süt parası şartını kontrol etmek",
+      "cumleler": [
+        "Doğumdan önceki son bir yıl içinde annenin veya sigortalı babanın en az 120 gün 4A ya da 4B sigorta primi yatmışsa, SGK tarafından tek seferlik nakit emzirme ödeneği ayrıca tanımlanır.",
+        "Sen bu iki nakit bebek desteğinin ikisini birden aldın mı, yoksa birini kaçırdığını şimdi mi fark ettin?",
+        "Aşağıya yaz, yeni ebeveynler de kaçırmasın."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "e-Devlet’ten IBAN’ını bağlayıp parayı çekmek",
+      "cumleler": [
+        "Ödemenin PTT’de beklememesi için e-Devlet’te Şahıs Ödemeleri Banka Hesabı Tanımlama ekranına girip kendi IBAN’ını kaydet; ardından Şahıs Ödemeleri Sorgulama ekranından yatan tutarı kontrol et.",
+        "İki ayrı bebek desteğini ve 5 yıl kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+        "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+        "Bebeğin doğalı yıllar olduysa ve bu paraları hiç almadıysan geriye dönük nasıl talep edeceksin?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "5 yıllık geriye dönük hak",
+      "cumleler": [
+        "Çocuğun birkaç yıl önce doğduysa ve bu ödemeleri hiç almadıysan, doğum tarihinden itibaren tam 5 yıl içinde SGK merkezine veya e-Devlet’ten başvurarak geriye dönük alabilirsin.",
+        "Süreç takvimi nettir: e-Devlet başvurusu ve IBAN tanımlaması sonrası Doğum Yardımı takip eden ay içinde, SGK süt parası ise genellikle 15 ila 30 gün içinde hesabına yatar.",
+        "Yeni bebek için Doğum Yardımı ve SGK emzirme ödeneğini e-Devlet’ten nasıl alacağını öğrendin; aynı SGK şahıs ödemeleri ekranında başka sağlık iadelerin veya eski işyerlerinden kalan unutulmuş BES birikimlerin de bekliyor olabilir.",
+        "Ekrandaki videoda tüm unutulmuş paralarını tek ekrandan nasıl çekeceğini gösteriyorum, hemen bak."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [
+    "Doğum Yardımı Başvurusu",
+    "Yeni Başvuru",
+    "Devlet’te Şahıs Ödemeleri Banka Hesabı Tanımlama"
+  ],
+  "doldurulacakAlanlar": [
+    "çocuk"
+  ],
+  "gerekliBelgeler": [
+    "Rapor"
+  ],
+  "onemliSureler": [
+    "iki ay",
+    "birkaç yıl önce",
+    "adımda 5 yıl",
+    "onay",
+    "ise 120 gün",
+    "bir yıl içinde",
+    "az 120 gün",
+    "ve 5 yıl",
+    "5 yıl",
+    "tam 5 yıl içinde",
+    "15 ila 30 gün içinde"
+  ],
+  "hesaplamalar": [
+    "Birçok yeni anne baba bu destekler sadece geliri düşük ailelere veriliyor sanıp hiç başvurmuyor; oysa Doğum Yardımı gelir şartı olmadan her Türk vatandaşı aileye, süt parası ise 120 gün primi olan her sigortalıya ödenir.",
+    "Doğumdan önceki son bir yıl içinde annenin veya sigortalı babanın en az 120 gün 4A ya da 4B sigorta primi yatmışsa, SGK tarafından tek seferlik nakit emzirme ödeneği ayrıca tanımlanır."
+  ],
+  "kritikUyarilar": [],
+  "dogruUygulamalar": [
+    "e-Devlet arama çubuğuna Doğum Yardımı Başvurusu yaz ve Aile ve Sosyal Hizmetler Bakanlığı hizmetine tıkla.",
+    "Aşağıya yaz, yeni ebeveynler de kaçırmasın.",
+    "Ödemenin PTT’de beklememesi için e-Devlet’te Şahıs Ödemeleri Banka Hesabı Tanımlama ekranına girip kendi IBAN’ını kaydet; ardından Şahıs Ödemeleri Sorgulama ekranından yatan tutarı kontrol et."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Doğum raporuyla nüfus müdürlüğünde bebeğin kimlik tescilini yaptırdığın gün her iki desteğe de hak kazanırsın.",
+    "Birçok yeni anne baba bu destekler sadece geliri düşük ailelere veriliyor sanıp hiç başvurmuyor; oysa Doğum Yardımı gelir şartı olmadan her Türk vatandaşı aileye, süt parası ise 120 gün primi olan her sigortalıya ödenir.",
+    "İki ayrı bebek desteğini ve 5 yıl kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+    "Çocuğun birkaç yıl önce doğduysa ve bu ödemeleri hiç almadıysan, doğum tarihinden itibaren tam 5 yıl içinde SGK merkezine veya e-Devlet’ten başvurarak geriye dönük alabilirsin.",
+    "Süreç takvimi nettir: e-Devlet başvurusu ve IBAN tanımlaması sonrası Doğum Yardımı takip eden ay içinde, SGK süt parası ise genellikle 15 ila 30 gün içinde hesabına yatar."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: bebeğin nüfus kaydını tamamlamak",
+    "Adım 2: Aile Bakanlığı Doğum Yardımı’na e-Devlet’ten başvurmak",
+    "Adım 3: SGK Emzirme Ödeneği yani süt parası şartını kontrol etmek",
+    "Adım 4: e-Devlet’ten IBAN’ını bağlayıp parayı çekmek",
+    "Adım 5: 5 yıllık geriye dönük hak"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Hem Doğum Yardımı’nı hem de SGK Emzirme Ödeneği’ni yani süt parasını evinden çıkmadan almanın beş net adımını anlatıyorum.",
+    "Aşağıya yaz, yeni ebeveynler de kaçırmasın.",
+    "İki ayrı bebek desteğini ve 5 yıl kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Ekrandaki videoda tüm unutulmuş paralarını tek ekrandan nasıl çekeceğini gösteriyorum, hemen bak."
+  ],
+  "cumleler": [
+    "Yeni bebek sahibi olan her Türk vatandaşı aileye devletin sunduğu iki ayrı nakit destek vardır ve çoğu aile prosedürü bilmediği için bu paraları çekmeden bırakır.",
+    "Hem Doğum Yardımı’nı hem de SGK Emzirme Ödeneği’ni yani süt parasını evinden çıkmadan almanın beş net adımını anlatıyorum.",
+    "Üstelik bebeğin birkaç yıl önce doğduysa bile geç kalmadın; beşinci adımda 5 yıllık geriye dönük alma hakkının detayını göreceksin.",
+    "Birinci adım, bebeğin nüfus kaydını tamamlamak.",
+    "Doğum raporuyla nüfus müdürlüğünde bebeğin kimlik tescilini yaptırdığın gün her iki desteğe de hak kazanırsın.",
+    "İkinci adım, Aile Bakanlığı Doğum Yardımı’na e-Devlet’ten başvurmak.",
+    "e-Devlet arama çubuğuna Doğum Yardımı Başvurusu yaz ve Aile ve Sosyal Hizmetler Bakanlığı hizmetine tıkla.",
+    "Yeni Başvuru butonuna bas, çocuk bilgilerini seç ve onayla; bu destekte hiçbir gelir sınırı veya sigorta şartı aranmaz ve güncel çocuk sayısına göre belirlenen nakit destek annenin hesabına tanımlanır.",
+    "Birçok yeni anne baba bu destekler sadece geliri düşük ailelere veriliyor sanıp hiç başvurmuyor; oysa Doğum Yardımı gelir şartı olmadan her Türk vatandaşı aileye, süt parası ise 120 gün primi olan her sigortalıya ödenir.",
+    "Şimdi SGK Emzirme Ödeneği şartlarına geçiyoruz.",
+    "Üçüncü adım, SGK Emzirme Ödeneği yani süt parası şartını kontrol etmek.",
+    "Doğumdan önceki son bir yıl içinde annenin veya sigortalı babanın en az 120 gün 4A ya da 4B sigorta primi yatmışsa, SGK tarafından tek seferlik nakit emzirme ödeneği ayrıca tanımlanır.",
+    "Sen bu iki nakit bebek desteğinin ikisini birden aldın mı, yoksa birini kaçırdığını şimdi mi fark ettin?",
+    "Aşağıya yaz, yeni ebeveynler de kaçırmasın.",
+    "Dördüncü adım, e-Devlet’ten IBAN’ını bağlayıp parayı çekmek.",
+    "Ödemenin PTT’de beklememesi için e-Devlet’te Şahıs Ödemeleri Banka Hesabı Tanımlama ekranına girip kendi IBAN’ını kaydet; ardından Şahıs Ödemeleri Sorgulama ekranından yatan tutarı kontrol et.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "İki ayrı bebek desteğini ve 5 yıl kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+    "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+    "Bebeğin doğalı yıllar olduysa ve bu paraları hiç almadıysan geriye dönük nasıl talep edeceksin?",
+    "Beşinci adım, 5 yıllık geriye dönük hak.",
+    "Çocuğun birkaç yıl önce doğduysa ve bu ödemeleri hiç almadıysan, doğum tarihinden itibaren tam 5 yıl içinde SGK merkezine veya e-Devlet’ten başvurarak geriye dönük alabilirsin.",
+    "Süreç takvimi nettir: e-Devlet başvurusu ve IBAN tanımlaması sonrası Doğum Yardımı takip eden ay içinde, SGK süt parası ise genellikle 15 ila 30 gün içinde hesabına yatar.",
+    "Yeni bebek için Doğum Yardımı ve SGK emzirme ödeneğini e-Devlet’ten nasıl alacağını öğrendin; aynı SGK şahıs ödemeleri ekranında başka sağlık iadelerin veya eski işyerlerinden kalan unutulmuş BES birikimlerin de bekliyor olabilir.",
+    "Ekrandaki videoda tüm unutulmuş paralarını tek ekrandan nasıl çekeceğini gösteriyorum, hemen bak."
+  ]
+}

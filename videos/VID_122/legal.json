@@ -1,0 +1,155 @@
+{
+  "status": {
+    "id": "VID_122",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 14,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_122:süre:7-gün-",
+      "VID_122:kanun:5464-sayılı-banka-kartları-ve-kredi-kartları-kanunu",
+      "VID_122:süre:geç-7-gün-içinde",
+      "VID_122:kanun:5464-sayılı-kanun",
+      "VID_122:süre:kartında-6-ay-",
+      "VID_122:süre:kartımı-7-gün-içinde",
+      "VID_122:süre:ve-7-gün-",
+      "VID_122:süre:banka-7-gün-",
+      "VID_122:süre:7-gün",
+      "VID_122:süre:kartını-7-gün-",
+      "VID_122:süre:son-10-yıl"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_122:mutlak-vaat:kredi-kartını-kesin-ve-hızlı-kapatmanın-beş-net-adımını-anlatıyorum-",
+      "type": "mutlak-vaat",
+      "text": "Kredi kartını kesin ve hızlı kapatmanın beş net adımını anlatıyorum.",
+      "sentence": "Kredi kartını kesin ve hızlı kapatmanın beş net adımını anlatıyorum.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:süre:7-gün-",
+      "type": "süre",
+      "text": "7 gün",
+      "sentence": "Birinci adım, 7 gün yasal kapatma zorunluluğunu bilmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:kanun:5464-sayılı-banka-kartları-ve-kredi-kartları-kanunu",
+      "type": "kanun",
+      "text": "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu",
+      "sentence": "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu madde 24’e göre kart hamili iptal talebinde bulunduğunda banka kartı anında kullanıma kapatmak ve en geç 7 gün içinde tamamen iptal etmek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:süre:geç-7-gün-içinde",
+      "type": "süre",
+      "text": "geç 7 gün içinde",
+      "sentence": "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu madde 24’e göre kart hamili iptal talebinde bulunduğunda banka kartı anında kullanıma kapatmak ve en geç 7 gün içinde tamamen iptal etmek zorundadır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:kanun:5464-sayılı-kanun",
+      "type": "kanun",
+      "text": "5464 sayılı kanun",
+      "sentence": "Banka temsilcisi sana kartında 6 ay daha devam eden taksitler var, taksitlerin tamamını kapatmadan kartını iptal edemeyiz derse vereceğin net cevap şu: 5464 sayılı kanun madde 24 gereği taksitli borç kart kapatmaya engel değildir, kartımı 7 gün içinde kapatın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:süre:kartında-6-ay-",
+      "type": "süre",
+      "text": "kartında 6 ay",
+      "sentence": "Banka temsilcisi sana kartında 6 ay daha devam eden taksitler var, taksitlerin tamamını kapatmadan kartını iptal edemeyiz derse vereceğin net cevap şu: 5464 sayılı kanun madde 24 gereği taksitli borç kart kapatmaya engel değildir, kartımı 7 gün içinde kapatın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:süre:kartımı-7-gün-içinde",
+      "type": "süre",
+      "text": "kartımı 7 gün içinde",
+      "sentence": "Banka temsilcisi sana kartında 6 ay daha devam eden taksitler var, taksitlerin tamamını kapatmadan kartını iptal edemeyiz derse vereceğin net cevap şu: 5464 sayılı kanun madde 24 gereği taksitli borç kart kapatmaya engel değildir, kartımı 7 gün içinde kapatın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:süre:ve-7-gün-",
+      "type": "süre",
+      "text": "ve 7 gün",
+      "sentence": "5464 madde 24 ve 7 gün kapatma kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:süre:banka-7-gün-",
+      "type": "süre",
+      "text": "Banka 7 gün",
+      "sentence": "Banka 7 gün dolmasına rağmen kartını hala aktif tutuyorsa hangi e-Devlet şikayetiyle anında kapattıracaksın?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:süre:7-gün",
+      "type": "süre",
+      "text": "7 gün",
+      "sentence": "Beşinci adım, 7 günde kapatmazlarsa BDDK şikayeti.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:mutlak-vaat:süreç-takvimi-kesindir-yazılı-kapatma-talebinden-itibaren-banka-en-geç-7-gün-içi",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi kesindir: Yazılı kapatma talebinden itibaren banka en geç 7 gün içinde kartı iptal etmek zorundadır; kapatmazsa e-Devlet BDDK şikayetiyle birkaç gün içinde kesin kapatılır.",
+      "sentence": "Süreç takvimi kesindir: Yazılı kapatma talebinden itibaren banka en geç 7 gün içinde kartı iptal etmek zorundadır; kapatmazsa e-Devlet BDDK şikayetiyle birkaç gün içinde kesin kapatılır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:süre:kartını-7-gün-",
+      "type": "süre",
+      "text": "kartını 7 gün",
+      "sentence": "Kredi kartını 7 gün kuralıyla taksitlerin bitmeden bile kesin olarak nasıl kapatacağını öğrendin; kartı kapatmadan önce bankanın bugüne kadar her yıl kestiği yıllık üyelik aidatlarını da son 10 yıla kadar nakit geri isteyebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:süre:son-10-yıl",
+      "type": "süre",
+      "text": "son 10 yıl",
+      "sentence": "Kredi kartını 7 gün kuralıyla taksitlerin bitmeden bile kesin olarak nasıl kapatacağını öğrendin; kartı kapatmadan önce bankanın bugüne kadar her yıl kestiği yıllık üyelik aidatlarını da son 10 yıla kadar nakit geri isteyebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_122:mutlak-vaat:kredi-kartını-7-gün-kuralıyla-taksitlerin-bitmeden-bile-kesin-olarak-nasıl-kapat",
+      "type": "mutlak-vaat",
+      "text": "Kredi kartını 7 gün kuralıyla taksitlerin bitmeden bile kesin olarak nasıl kapatacağını öğrendin; kartı kapatmadan önce bankanın bugüne kadar her yıl kestiği yıllık üyelik aidatlarını da son 10 yıla kadar nakit geri isteyebilirsin.",
+      "sentence": "Kredi kartını 7 gün kuralıyla taksitlerin bitmeden bile kesin olarak nasıl kapatacağını öğrendin; kartı kapatmadan önce bankanın bugüne kadar her yıl kestiği yıllık üyelik aidatlarını da son 10 yıla kadar nakit geri isteyebilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "status": {
+    "id": "VID_115",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 7,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_115:tutar-oran:500-lira",
+      "VID_115:süre:sonradan-6-aydır",
+      "VID_115:süre:ödediysen-5-iş-günü-",
+      "VID_115:süre:sonraki-5-iş-günü-içinde",
+      "VID_115:süre:ve-5-iş-günü-",
+      "VID_115:süre:bırakıldıysan-5-iş-günü-içinde"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_115:mutlak-vaat:ev-sahibi-seni-elden-ödemeye-zorluyorsa-dördüncü-adımda-anlatacağım-5-iş-günlük-",
+      "type": "mutlak-vaat",
+      "text": "Ev sahibi seni elden ödemeye zorluyorsa, dördüncü adımda anlatacağım 5 iş günlük bildirim kalkanı sayesinde kiracı olarak tek kuruş ceza yemeden kurtulabilirsin.",
+      "sentence": "Ev sahibi seni elden ödemeye zorluyorsa, dördüncü adımda anlatacağım 5 iş günlük bildirim kalkanı sayesinde kiracı olarak tek kuruş ceza yemeden kurtulabilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_115:tutar-oran:500-lira",
+      "type": "tutar-oran",
+      "text": "500 lira",
+      "sentence": "Gelir İdaresi Başkanlığı düzenlemesiyle artık 500 liralık alt sınır tamamen kaldırıldı; tutarı ne olursa olsun elden kira alan ev sahibine olduğu gibi, elden kira ödeyen kiracıya da her bir tespit için kira bedelinin yüzde 10’u oranında ve belirli alt sınırın altında olmamak üzere özel usulsüzlük cezası kesilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_115:süre:sonradan-6-aydır",
+      "type": "süre",
+      "text": "sonradan 6 aydır",
+      "sentence": "Elden makbuzsuz ödeme yaptığında ev sahibi sonradan 6 aydır kira ödemedi deyip sana icra çekerse ödeme yaptığını tanıkla ispatlayamaz ve aynı kirayı ikinci kez ödemek zorunda kalırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_115:süre:ödediysen-5-iş-günü-",
+      "type": "süre",
+      "text": "ödediysen 5 iş günü",
+      "sentence": "Dördüncü adım, geçmişte elden ödediysen 5 iş günü ihbar kalkanı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_115:süre:sonraki-5-iş-günü-içinde",
+      "type": "süre",
+      "text": "sonraki 5 iş günü içinde",
+      "sentence": "Güncel yasaya göre elden ödeme yaptıktan sonraki 5 iş günü içinde durumu kendiliğinden vergi dairesine bildiren kiracıya hiçbir ceza kesilmez, ceza sadece ev sahibine uygulanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_115:süre:ve-5-iş-günü-",
+      "type": "süre",
+      "text": "ve 5 iş günü",
+      "sentence": "Yüzde 10 ceza kuralını ve 5 iş günü kalkanını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_115:süre:bırakıldıysan-5-iş-günü-içinde",
+      "type": "süre",
+      "text": "bırakıldıysan 5 iş günü içinde",
+      "sentence": "Süreç kuralı nettir: Elden ödeme zorunda bırakıldıysan 5 iş günü içinde Maliye’ye bildirim yaptığında kiracı olarak sıfır ceza ile tamamen korunursun.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "status": {
+    "id": "VID_175",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 5,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_175:süre:keyfi-14-gün",
+      "VID_175:mutlak-vaat:mesafeli-sözleşmeler-yönetmeliği-madde-15-e-göre-sorunsuz-çalışan-bir-dijital-iç",
+      "VID_175:süre:bile-14-gün",
+      "VID_175:süre:2-ila-4-ay",
+      "VID_175:süre:30-ila-45-gün"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_175:süre:keyfi-14-gün",
+      "type": "süre",
+      "text": "keyfi 14 gün",
+      "sentence": "Mesafeli Sözleşmeler Yönetmeliği madde 15’e göre sorunsuz çalışan bir dijital içerik indirildiğinde keyfi 14 günlük cayma hakkı kullanılmaz; ancak yazılım çökmeleri, vaat edilen derslerin eksik çıkması, sunucu hatası veya reklamda gösterilen özelliklerin bulunmaması durumunda ürün Ayıplı Mal ve Hizmet sayılır ve kesin para iadesi hakkın doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_175:mutlak-vaat:mesafeli-sözleşmeler-yönetmeliği-madde-15-e-göre-sorunsuz-çalışan-bir-dijital-iç",
+      "type": "mutlak-vaat",
+      "text": "Mesafeli Sözleşmeler Yönetmeliği madde 15’e göre sorunsuz çalışan bir dijital içerik indirildiğinde keyfi 14 günlük cayma hakkı kullanılmaz; ancak yazılım çökmeleri, vaat edilen derslerin eksik çıkması, sunucu hatası veya reklamda gösterilen özelliklerin bulunmaması durumunda ürün Ayıplı Mal ve Hizmet sayılır ve kesin para iadesi hakkın doğar.",
+      "sentence": "Mesafeli Sözleşmeler Yönetmeliği madde 15’e göre sorunsuz çalışan bir dijital içerik indirildiğinde keyfi 14 günlük cayma hakkı kullanılmaz; ancak yazılım çökmeleri, vaat edilen derslerin eksik çıkması, sunucu hatası veya reklamda gösterilen özelliklerin bulunmaması durumunda ürün Ayıplı Mal ve Hizmet sayılır ve kesin para iadesi hakkın doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_175:süre:bile-14-gün",
+      "type": "süre",
+      "text": "bile 14 gün",
+      "sentence": "Satıcı satın alma ekranında senden 'anında ifaya başlıyorum ve cayma hakkımdan feragat ediyorum' şeklinde açık bir onay kutucuğu almadıysa, dijital içerikte bile 14 günlük cayma hakkın aynen devam eder.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_175:süre:2-ila-4-ay",
+      "type": "süre",
+      "text": "2 ila 4 ay",
+      "sentence": "Süreç takvimi nettir: Yurt içi firmalarda e-Devlet TÜBİS ortalama 2 ila 4 ayda iade kararı verir; yurt dışı platformlarda ise banka harcama itirazı 30 ila 45 günde paranı kartına geri döndürür.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_175:süre:30-ila-45-gün",
+      "type": "süre",
+      "text": "30 ila 45 gün",
+      "sentence": "Süreç takvimi nettir: Yurt içi firmalarda e-Devlet TÜBİS ortalama 2 ila 4 ayda iade kararı verir; yurt dışı platformlarda ise banka harcama itirazı 30 ila 45 günde paranı kartına geri döndürür.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

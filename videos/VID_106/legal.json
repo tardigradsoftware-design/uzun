@@ -1,0 +1,235 @@
+{
+  "status": {
+    "id": "VID_106",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 22,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_106:süre:sözleşmeye-60-gün-",
+      "VID_106:süre:hükmü-30-gün",
+      "VID_106:süre:30-gün",
+      "VID_106:süre:geç-30-gün-içinde",
+      "VID_106:süre:ürünlerde-30-gün-",
+      "VID_106:süre:birlikte-30-gün",
+      "VID_106:kanun:6502-sayılı-kanuna",
+      "VID_106:süre:15-gün-",
+      "VID_106:süre:göre-30-gün",
+      "VID_106:süre:ve-14-gün-içinde",
+      "VID_106:prosedür:satıcı-müşteri-hizmetleri-sana-kargo-yoğunluğu-var-ürün-ön-siparişte-15-gün-daha",
+      "VID_106:süre:30-gün-",
+      "VID_106:kanun:6502-sayılı-kanun",
+      "VID_106:süre:birlikte-14-gün-içinde",
+      "VID_106:süre:sipariş-30-gün",
+      "VID_106:süre:ve-14-gün-",
+      "VID_106:prosedür:fesih-yazışman-sipariş-onayın-ve-dekontunla-e-devlet-tüketici-hakem-heyetlerine-",
+      "VID_106:süre:satıcı-14-gün-içinde",
+      "VID_106:mutlak-vaat:süreç-takvimi-nettir-30-gün-dolduktan-sonra-gönderilen-fesih-bildiriminden-itiba"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_106:mutlak-vaat:e-ticaret-sitelerinden-veya-mobilya-ve-beyaz-eşya-mağazalarından-aldığın-ürün-ha",
+      "type": "mutlak-vaat",
+      "text": "E-ticaret sitelerinden veya mobilya ve beyaz eşya mağazalarından aldığın ürün haftalar geçmesine rağmen teslim edilmiyor ve satıcı sürekli sonraki haftaya erteliyorsa kanun sana kesin bir bitiş çizgisi verir.",
+      "sentence": "E-ticaret sitelerinden veya mobilya ve beyaz eşya mağazalarından aldığın ürün haftalar geçmesine rağmen teslim edilmiyor ve satıcı sürekli sonraki haftaya erteliyorsa kanun sana kesin bir bitiş çizgisi verir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:sözleşmeye-60-gün-",
+      "type": "süre",
+      "text": "sözleşmeye 60 gün",
+      "sentence": "Satıcılar sözleşmeye 60 gün teslimat yazsa bile ilk adımda göreceğin yönetmelik hükmü 30 günü kesin yasal üst sınır olarak belirler.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:hükmü-30-gün",
+      "type": "süre",
+      "text": "hükmü 30 gün",
+      "sentence": "Satıcılar sözleşmeye 60 gün teslimat yazsa bile ilk adımda göreceğin yönetmelik hükmü 30 günü kesin yasal üst sınır olarak belirler.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:mutlak-vaat:satıcılar-sözleşmeye-60-gün-teslimat-yazsa-bile-ilk-adımda-göreceğin-yönetmelik-",
+      "type": "mutlak-vaat",
+      "text": "Satıcılar sözleşmeye 60 gün teslimat yazsa bile ilk adımda göreceğin yönetmelik hükmü 30 günü kesin yasal üst sınır olarak belirler.",
+      "sentence": "Satıcılar sözleşmeye 60 gün teslimat yazsa bile ilk adımda göreceğin yönetmelik hükmü 30 günü kesin yasal üst sınır olarak belirler.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:30-gün",
+      "type": "süre",
+      "text": "30 gün",
+      "sentence": "Birinci adım, 30 günlük yasal üst sınırı bilmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:geç-30-gün-içinde",
+      "type": "süre",
+      "text": "geç 30 gün içinde",
+      "sentence": "Mesafeli Sözleşmeler Yönetmeliği madde 16’ya göre satıcı, sipariş tarihinden itibaren en geç 30 gün içinde ürünü sana eksiksiz teslim etmek zorundadır; sözleşmede daha uzun bir süre yazsa bile kişiye özel üretim dışındaki ürünlerde 30 gün kesin yasal üst sınırdır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:ürünlerde-30-gün-",
+      "type": "süre",
+      "text": "ürünlerde 30 gün",
+      "sentence": "Mesafeli Sözleşmeler Yönetmeliği madde 16’ya göre satıcı, sipariş tarihinden itibaren en geç 30 gün içinde ürünü sana eksiksiz teslim etmek zorundadır; sözleşmede daha uzun bir süre yazsa bile kişiye özel üretim dışındaki ürünlerde 30 gün kesin yasal üst sınırdır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:mutlak-vaat:mesafeli-sözleşmeler-yönetmeliği-madde-16-ya-göre-satıcı-sipariş-tarihinden-itib",
+      "type": "mutlak-vaat",
+      "text": "Mesafeli Sözleşmeler Yönetmeliği madde 16’ya göre satıcı, sipariş tarihinden itibaren en geç 30 gün içinde ürünü sana eksiksiz teslim etmek zorundadır; sözleşmede daha uzun bir süre yazsa bile kişiye özel üretim dışındaki ürünlerde 30 gün kesin yasal üst sınırdır.",
+      "sentence": "Mesafeli Sözleşmeler Yönetmeliği madde 16’ya göre satıcı, sipariş tarihinden itibaren en geç 30 gün içinde ürünü sana eksiksiz teslim etmek zorundadır; sözleşmede daha uzun bir süre yazsa bile kişiye özel üretim dışındaki ürünlerde 30 gün kesin yasal üst sınırdır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:birlikte-30-gün",
+      "type": "süre",
+      "text": "birlikte 30 gün",
+      "sentence": "Platform destek sohbetinden veya satıcının e-posta adresinden sipariş numaranla birlikte 30 günlük yasal sürenin dolmak üzere olduğunu hatırlatıp yazışmaların ekran görüntüsünü al.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:kanun:6502-sayılı-kanuna",
+      "type": "kanun",
+      "text": "6502 sayılı kanuna",
+      "sentence": "Satıcı müşteri hizmetleri sana kargo yoğunluğu var, ürün ön siparişte, 15 gün daha beklemek zorundasınız derse vereceğin net cevap şu: 6502 sayılı kanuna göre 30 günlük yasal teslimat süresi dolmuştur, tek taraflı fesih hakkımı kullanıyorum ve 14 gün içinde iademi istiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:15-gün-",
+      "type": "süre",
+      "text": "15 gün",
+      "sentence": "Satıcı müşteri hizmetleri sana kargo yoğunluğu var, ürün ön siparişte, 15 gün daha beklemek zorundasınız derse vereceğin net cevap şu: 6502 sayılı kanuna göre 30 günlük yasal teslimat süresi dolmuştur, tek taraflı fesih hakkımı kullanıyorum ve 14 gün içinde iademi istiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:göre-30-gün",
+      "type": "süre",
+      "text": "göre 30 gün",
+      "sentence": "Satıcı müşteri hizmetleri sana kargo yoğunluğu var, ürün ön siparişte, 15 gün daha beklemek zorundasınız derse vereceğin net cevap şu: 6502 sayılı kanuna göre 30 günlük yasal teslimat süresi dolmuştur, tek taraflı fesih hakkımı kullanıyorum ve 14 gün içinde iademi istiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:ve-14-gün-içinde",
+      "type": "süre",
+      "text": "ve 14 gün içinde",
+      "sentence": "Satıcı müşteri hizmetleri sana kargo yoğunluğu var, ürün ön siparişte, 15 gün daha beklemek zorundasınız derse vereceğin net cevap şu: 6502 sayılı kanuna göre 30 günlük yasal teslimat süresi dolmuştur, tek taraflı fesih hakkımı kullanıyorum ve 14 gün içinde iademi istiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:prosedür:satıcı-müşteri-hizmetleri-sana-kargo-yoğunluğu-var-ürün-ön-siparişte-15-gün-daha",
+      "type": "prosedür",
+      "text": "Satıcı müşteri hizmetleri sana kargo yoğunluğu var, ürün ön siparişte, 15 gün daha beklemek zorundasınız derse vereceğin net cevap şu: 6502 sayılı kanuna göre 30 günlük yasal teslimat süresi dolmuştur, tek taraflı fesih hakkımı kullanıyorum ve 14 gün içinde iademi istiyorum.",
+      "sentence": "Satıcı müşteri hizmetleri sana kargo yoğunluğu var, ürün ön siparişte, 15 gün daha beklemek zorundasınız derse vereceğin net cevap şu: 6502 sayılı kanuna göre 30 günlük yasal teslimat süresi dolmuştur, tek taraflı fesih hakkımı kullanıyorum ve 14 gün içinde iademi istiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:30-gün-",
+      "type": "süre",
+      "text": "30 gün",
+      "sentence": "Üçüncü adım, 30 gün bittiği an tek taraflı fesih bildirimi yap.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:kanun:6502-sayılı-kanun",
+      "type": "kanun",
+      "text": "6502 sayılı kanun",
+      "sentence": "Süre dolduğunda satıcıya yazılı olarak 6502 sayılı kanun kapsamında sözleşmeyi tek taraflı feshettiğini ve ödediğin tutarın teslimat masraflarıyla birlikte 14 gün içinde yasal faiziyle iadesini istediğini bildir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:birlikte-14-gün-içinde",
+      "type": "süre",
+      "text": "birlikte 14 gün içinde",
+      "sentence": "Süre dolduğunda satıcıya yazılı olarak 6502 sayılı kanun kapsamında sözleşmeyi tek taraflı feshettiğini ve ödediğin tutarın teslimat masraflarıyla birlikte 14 gün içinde yasal faiziyle iadesini istediğini bildir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:sipariş-30-gün",
+      "type": "süre",
+      "text": "sipariş 30 gün",
+      "sentence": "Senin de internetten aldığın bir sipariş 30 günü geçtiği halde gönderilmediği ve iptal etmekte zorlandığın oldu mu?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:ve-14-gün-",
+      "type": "süre",
+      "text": "ve 14 gün",
+      "sentence": "30 gün kuralını ve 14 gün iade zorunluluğunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:prosedür:fesih-yazışman-sipariş-onayın-ve-dekontunla-e-devlet-tüketici-hakem-heyetlerine-",
+      "type": "prosedür",
+      "text": "Fesih yazışman, sipariş onayın ve dekontunla e-Devlet Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz iade ve zarar tazmini kararı aldır.",
+      "sentence": "Fesih yazışman, sipariş onayın ve dekontunla e-Devlet Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz iade ve zarar tazmini kararı aldır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:süre:satıcı-14-gün-içinde",
+      "type": "süre",
+      "text": "satıcı 14 gün içinde",
+      "sentence": "Süreç takvimi nettir: 30. gün dolduktan sonra gönderilen fesih bildiriminden itibaren satıcı 14 gün içinde paranı iade etmek zorundadır; ödemezse banka ters ibrazı ve TÜBİS süreci paranı kesin olarak geri çeker.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_106:mutlak-vaat:süreç-takvimi-nettir-30-gün-dolduktan-sonra-gönderilen-fesih-bildiriminden-itiba",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi nettir: 30. gün dolduktan sonra gönderilen fesih bildiriminden itibaren satıcı 14 gün içinde paranı iade etmek zorundadır; ödemezse banka ters ibrazı ve TÜBİS süreci paranı kesin olarak geri çeker.",
+      "sentence": "Süreç takvimi nettir: 30. gün dolduktan sonra gönderilen fesih bildiriminden itibaren satıcı 14 gün içinde paranı iade etmek zorundadır; ödemezse banka ters ibrazı ve TÜBİS süreci paranı kesin olarak geri çeker.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

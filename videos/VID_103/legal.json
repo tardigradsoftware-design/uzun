@@ -1,0 +1,78 @@
+{
+  "status": {
+    "id": "VID_103",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 6,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_103:mutlak-vaat:emeklilik-için-yaş-şartı-dışındaki-sigortalılık-süresi-ve-prim-gün-sayısını-dold",
+      "VID_103:süre:ise-15-yıl-",
+      "VID_103:süre:ise-25-yıl-",
+      "VID_103:süre:ve-4500-gün-",
+      "VID_103:süre:4600-ila-5400-gün-",
+      "VID_103:kanun:1475-sayılı-kanun"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_103:mutlak-vaat:emeklilik-için-yaş-şartı-dışındaki-sigortalılık-süresi-ve-prim-gün-sayısını-dold",
+      "type": "mutlak-vaat",
+      "text": "Emeklilik için yaş şartı dışındaki sigortalılık süresi ve prim gün sayısını doldurduysan, işten kendi isteğinle ayrılıp birikmiş tüm kıdem tazminatını kuruşu kuruşuna alabilirsin.",
+      "sentence": "Emeklilik için yaş şartı dışındaki sigortalılık süresi ve prim gün sayısını doldurduysan, işten kendi isteğinle ayrılıp birikmiş tüm kıdem tazminatını kuruşu kuruşuna alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_103:süre:ise-15-yıl-",
+      "type": "süre",
+      "text": "ise 15 yıl",
+      "sentence": "e-Devlet SGK Tescil ve Hizmet Dökümü’ne bak: İlk sigorta girişin 8 Eylül 1999 öncesi ise 15 yıl sigortalılık süresi ve 3600 prim günü; 9 Eylül 1999 ile 30 Nisan 2008 arası ise 25 yıl ve 4500 gün veya yıl şartı olmadan 7000 prim günü; 1 Mayıs 2008 sonrası ise giriş yılına göre 4600 ila 5400 gün şartını tamamlaman gerekir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_103:süre:ise-25-yıl-",
+      "type": "süre",
+      "text": "ise 25 yıl",
+      "sentence": "e-Devlet SGK Tescil ve Hizmet Dökümü’ne bak: İlk sigorta girişin 8 Eylül 1999 öncesi ise 15 yıl sigortalılık süresi ve 3600 prim günü; 9 Eylül 1999 ile 30 Nisan 2008 arası ise 25 yıl ve 4500 gün veya yıl şartı olmadan 7000 prim günü; 1 Mayıs 2008 sonrası ise giriş yılına göre 4600 ila 5400 gün şartını tamamlaman gerekir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_103:süre:ve-4500-gün-",
+      "type": "süre",
+      "text": "ve 4500 gün",
+      "sentence": "e-Devlet SGK Tescil ve Hizmet Dökümü’ne bak: İlk sigorta girişin 8 Eylül 1999 öncesi ise 15 yıl sigortalılık süresi ve 3600 prim günü; 9 Eylül 1999 ile 30 Nisan 2008 arası ise 25 yıl ve 4500 gün veya yıl şartı olmadan 7000 prim günü; 1 Mayıs 2008 sonrası ise giriş yılına göre 4600 ila 5400 gün şartını tamamlaman gerekir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_103:süre:4600-ila-5400-gün-",
+      "type": "süre",
+      "text": "4600 ila 5400 gün",
+      "sentence": "e-Devlet SGK Tescil ve Hizmet Dökümü’ne bak: İlk sigorta girişin 8 Eylül 1999 öncesi ise 15 yıl sigortalılık süresi ve 3600 prim günü; 9 Eylül 1999 ile 30 Nisan 2008 arası ise 25 yıl ve 4500 gün veya yıl şartı olmadan 7000 prim günü; 1 Mayıs 2008 sonrası ise giriş yılına göre 4600 ila 5400 gün şartını tamamlaman gerekir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_103:kanun:1475-sayılı-kanun",
+      "type": "kanun",
+      "text": "1475 sayılı kanun",
+      "sentence": "İnsan kaynakları sana emeklilik yaşın henüz gelmedi, kendi isteğinle çıkarsan kıdem tazminatı ödeyemeyiz derse vereceğin net cevap şu: 1475 sayılı kanun madde 14 gereği prim ve sigortalılık şartını doldurdum, resmi SGK Kıdem Tazminatı Alabilir yazım elimde.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

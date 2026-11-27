@@ -1,0 +1,205 @@
+{
+  "status": {
+    "id": "VID_008",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 19,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_008:kanun:6502-sayılı-tüketici-kanunu",
+      "VID_008:süre:altı-ay-",
+      "VID_008:prosedür:6502-sayılı-tüketici-kanunu-nun-ilk-altı-ay-kuralıyla-cihazını-ücretsiz-sıfırıyl",
+      "VID_008:süre:göreceğin-6-ay-",
+      "VID_008:süre:altı-ay-içinde",
+      "VID_008:süre:altı-ay",
+      "VID_008:prosedür:kanuna-göre-sadece-ücretsiz-onarımı-beklemek-zorunda-değilsin-ürünün-ayıpsız-sıf",
+      "VID_008:kanun:6502-sayılı-kanun",
+      "VID_008:süre:ve-6-ay-",
+      "VID_008:prosedür:beşinci-adım-ücretsiz-bilirkişi-incelemesi-ve-icra-",
+      "VID_008:prosedür:heyet-cihazı-tarafsız-bilirkişiye-ücretsiz-inceletir-lehine-karar-çıktığında-sat",
+      "VID_008:süre:2-ila-4-ay-içinde",
+      "VID_008:mutlak-vaat:süreç-takvimi-nettir-e-devlet-tübis-başvurusu-sonrası-ücretsiz-bilirkişi-incelem",
+      "VID_008:prosedür:süreç-takvimi-nettir-e-devlet-tübis-başvurusu-sonrası-ücretsiz-bilirkişi-incelem",
+      "VID_008:süre:dönük-10-yıl",
+      "VID_008:prosedür:yetkili-servisin-kullanıcı-hatası-bahanesini-e-devlet-tüketici-hakem-heyeti-ile-"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_008:kanun:6502-sayılı-tüketici-kanunu",
+      "type": "kanun",
+      "text": "6502 sayılı Tüketici Kanunu",
+      "sentence": "6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralıyla cihazını ücretsiz sıfırıyla değiştirmek veya paranı geri almak için beş net adımı eksiksiz anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:süre:altı-ay-",
+      "type": "süre",
+      "text": "altı ay",
+      "sentence": "6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralıyla cihazını ücretsiz sıfırıyla değiştirmek veya paranı geri almak için beş net adımı eksiksiz anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:prosedür:6502-sayılı-tüketici-kanunu-nun-ilk-altı-ay-kuralıyla-cihazını-ücretsiz-sıfırıyl",
+      "type": "prosedür",
+      "text": "6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralıyla cihazını ücretsiz sıfırıyla değiştirmek veya paranı geri almak için beş net adımı eksiksiz anlatıyorum.",
+      "sentence": "6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralıyla cihazını ücretsiz sıfırıyla değiştirmek veya paranı geri almak için beş net adımı eksiksiz anlatıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:süre:göreceğin-6-ay-",
+      "type": "süre",
+      "text": "göreceğin 6 ay",
+      "sentence": "Çoğu tüketici servis ücretini ödeyip geçiyor; oysa ilk adımda göreceğin 6 ay kuralı ispat yükünü tamamen satıcının sırtına yüklüyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:süre:altı-ay-içinde",
+      "type": "süre",
+      "text": "altı ay içinde",
+      "sentence": "Ürünü teslim aldığın tarihten itibaren ilk altı ay içinde ortaya çıkan arızalarda kanun, kusurun satış anında var olduğunu kabul eder.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:mutlak-vaat:servis-senden-ücretli-tamir-onayı-istediğinde-kesinlikle-onay-verme-",
+      "type": "mutlak-vaat",
+      "text": "Servis senden ücretli tamir onayı istediğinde kesinlikle onay verme.",
+      "sentence": "Servis senden ücretli tamir onayı istediğinde kesinlikle onay verme.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:süre:altı-ay",
+      "type": "süre",
+      "text": "altı ay",
+      "sentence": "Yetkili servis sana bu arıza kullanıcı hatası, tamir ücretini ödemeden cihazı yapmayız derse vereceğin net cevap şu: İlk altı ayda ispat yükü sizdedir, ücret onayı vermiyorum, kaşeli servis raporunuzu teslim edin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:prosedür:kanuna-göre-sadece-ücretsiz-onarımı-beklemek-zorunda-değilsin-ürünün-ayıpsız-sıf",
+      "type": "prosedür",
+      "text": "Kanuna göre sadece ücretsiz onarımı beklemek zorunda değilsin; ürünün ayıpsız sıfır misli ile değişimini ya da ödediğin fatura bedelinin iadesini doğrudan seçme hakkın vardır.",
+      "sentence": "Kanuna göre sadece ücretsiz onarımı beklemek zorunda değilsin; ürünün ayıpsız sıfır misli ile değişimini ya da ödediğin fatura bedelinin iadesini doğrudan seçme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:mutlak-vaat:sana-da-garantili-telefon-bilgisayar-veya-beyaz-eşya-için-kullanıcı-hatası-denil",
+      "type": "mutlak-vaat",
+      "text": "Sana da garantili telefon, bilgisayar veya beyaz eşya için kullanıcı hatası denilip yüksek tamir faturası çıkarıldı mı?",
+      "sentence": "Sana da garantili telefon, bilgisayar veya beyaz eşya için kullanıcı hatası denilip yüksek tamir faturası çıkarıldı mı?",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:kanun:6502-sayılı-kanun",
+      "type": "kanun",
+      "text": "6502 sayılı kanun",
+      "sentence": "Açıklama kutusuna ürünün ilk altı ayda arızalandığını, 6502 sayılı kanun madde 10 gereği ispat yükünün satıcıda olduğunu yazıp fatura ve servis formunu PDF olarak yükle.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:süre:ve-6-ay-",
+      "type": "süre",
+      "text": "ve 6 ay",
+      "sentence": "Başvuru belgelerini ve 6 ay kuralını unutmamak için ekrandaki garanti hakları özet kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:mutlak-vaat:başvuru-belgelerini-ve-6-ay-kuralını-unutmamak-için-ekrandaki-garanti-hakları-öz",
+      "type": "mutlak-vaat",
+      "text": "Başvuru belgelerini ve 6 ay kuralını unutmamak için ekrandaki garanti hakları özet kartının ekran görüntüsünü alabilirsin.",
+      "sentence": "Başvuru belgelerini ve 6 ay kuralını unutmamak için ekrandaki garanti hakları özet kartının ekran görüntüsünü alabilirsin.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:prosedür:beşinci-adım-ücretsiz-bilirkişi-incelemesi-ve-icra-",
+      "type": "prosedür",
+      "text": "Beşinci adım, ücretsiz bilirkişi incelemesi ve icra.",
+      "sentence": "Beşinci adım, ücretsiz bilirkişi incelemesi ve icra.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:prosedür:heyet-cihazı-tarafsız-bilirkişiye-ücretsiz-inceletir-lehine-karar-çıktığında-sat",
+      "type": "prosedür",
+      "text": "Heyet cihazı tarafsız bilirkişiye ücretsiz inceletir; lehine karar çıktığında satıcı uymazsa kararla birlikte doğrudan icra takibi başlatıp hakkını alırsın.",
+      "sentence": "Heyet cihazı tarafsız bilirkişiye ücretsiz inceletir; lehine karar çıktığında satıcı uymazsa kararla birlikte doğrudan icra takibi başlatıp hakkını alırsın.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:süre:2-ila-4-ay-içinde",
+      "type": "süre",
+      "text": "2 ila 4 ay içinde",
+      "sentence": "Süreç takvimi nettir: e-Devlet TÜBİS başvurusu sonrası ücretsiz bilirkişi incelemesi yapılır ve ortalama 2 ila 4 ay içinde sıfır ürün değişimi veya tam para iadesi kararı kesinleşir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:mutlak-vaat:süreç-takvimi-nettir-e-devlet-tübis-başvurusu-sonrası-ücretsiz-bilirkişi-incelem",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi nettir: e-Devlet TÜBİS başvurusu sonrası ücretsiz bilirkişi incelemesi yapılır ve ortalama 2 ila 4 ay içinde sıfır ürün değişimi veya tam para iadesi kararı kesinleşir.",
+      "sentence": "Süreç takvimi nettir: e-Devlet TÜBİS başvurusu sonrası ücretsiz bilirkişi incelemesi yapılır ve ortalama 2 ila 4 ay içinde sıfır ürün değişimi veya tam para iadesi kararı kesinleşir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:prosedür:süreç-takvimi-nettir-e-devlet-tübis-başvurusu-sonrası-ücretsiz-bilirkişi-incelem",
+      "type": "prosedür",
+      "text": "Süreç takvimi nettir: e-Devlet TÜBİS başvurusu sonrası ücretsiz bilirkişi incelemesi yapılır ve ortalama 2 ila 4 ay içinde sıfır ürün değişimi veya tam para iadesi kararı kesinleşir.",
+      "sentence": "Süreç takvimi nettir: e-Devlet TÜBİS başvurusu sonrası ücretsiz bilirkişi incelemesi yapılır ve ortalama 2 ila 4 ay içinde sıfır ürün değişimi veya tam para iadesi kararı kesinleşir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:süre:dönük-10-yıl",
+      "type": "süre",
+      "text": "dönük 10 yıl",
+      "sentence": "Yetkili servisin kullanıcı hatası bahanesini e-Devlet Tüketici Hakem Heyeti ile nasıl bozacağını gördün; aynı ücretsiz ekranı kullanarak bankanın her yıl kestiği kredi kartı aidatlarını da geriye dönük 10 yıla kadar nakit geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_008:prosedür:yetkili-servisin-kullanıcı-hatası-bahanesini-e-devlet-tüketici-hakem-heyeti-ile-",
+      "type": "prosedür",
+      "text": "Yetkili servisin kullanıcı hatası bahanesini e-Devlet Tüketici Hakem Heyeti ile nasıl bozacağını gördün; aynı ücretsiz ekranı kullanarak bankanın her yıl kestiği kredi kartı aidatlarını da geriye dönük 10 yıla kadar nakit geri alabilirsin.",
+      "sentence": "Yetkili servisin kullanıcı hatası bahanesini e-Devlet Tüketici Hakem Heyeti ile nasıl bozacağını gördün; aynı ücretsiz ekranı kullanarak bankanın her yıl kestiği kredi kartı aidatlarını da geriye dönük 10 yıla kadar nakit geri alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

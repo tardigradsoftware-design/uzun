@@ -1,0 +1,213 @@
+{
+  "status": {
+    "id": "VID_157",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 20,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_157:süre:yapmadan-2-yıl-boyunca",
+      "VID_157:süre:hakkının-2-yıl",
+      "VID_157:süre:tam-2-yıl-boyunca",
+      "VID_157:süre:yapmazsam-2-yıl-boyunca",
+      "VID_157:süre:şimdi-2-yıl",
+      "VID_157:süre:ı-3-ay",
+      "VID_157:süre:2-yıl-boyunca",
+      "VID_157:süre:tam-3-ay-içinde",
+      "VID_157:prosedür:kanuna-göre-noter-tebligatını-alan-hissedar-tam-3-ay-içinde-dava-açmazsa-şufa-ha",
+      "VID_157:süre:yapılmazsa-2-yıl-içinde",
+      "VID_157:süre:3-ay-",
+      "VID_157:süre:ve-2-yıl-",
+      "VID_157:süre:itibaren-3-ay-içinde",
+      "VID_157:süre:hissedarların-2-yıl",
+      "VID_157:süre:bildirimiyle-3-ay"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_157:süre:yapmadan-2-yıl-boyunca",
+      "type": "süre",
+      "text": "yapmadan 2 yıl boyunca",
+      "sentence": "Hisseli mülk alanların en sık yaptığı hata, satışı tapuda bitirip diğer hissedarlara bildirim yapmadan 2 yıl boyunca diken üstünde beklemektir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:hakkının-2-yıl",
+      "type": "süre",
+      "text": "hakkının 2 yıl",
+      "sentence": "Birinci adım, Şufa hakkının 2 yıllık tehlikesini bilmek.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:mutlak-vaat:birinci-adım-şufa-hakkının-2-yıllık-tehlikesini-bilmek-",
+      "type": "mutlak-vaat",
+      "text": "Birinci adım, Şufa hakkının 2 yıllık tehlikesini bilmek.",
+      "sentence": "Birinci adım, Şufa hakkının 2 yıllık tehlikesini bilmek.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:tam-2-yıl-boyunca",
+      "type": "süre",
+      "text": "tam 2 yıl boyunca",
+      "sentence": "Satış noterden bildirilmezse diğer hissedarlar tam 2 yıl boyunca her an dava açıp tapunu elinden alabilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:mutlak-vaat:hisseli-mülkte-harç-az-çıksın-diye-bedeli-düşük-gösterirsen-diğer-hissedar-şufa-",
+      "type": "mutlak-vaat",
+      "text": "Hisseli mülkte harç az çıksın diye bedeli düşük gösterirsen, diğer hissedar Şufa davasında mahkeme veznesine tapuda yazan o düşük bedeli yatırıp evini veya tarlanı yarı fiyatına elinden alır; gerçek satış tutarını kuruşu kuruşuna yazdır.",
+      "sentence": "Hisseli mülkte harç az çıksın diye bedeli düşük gösterirsen, diğer hissedar Şufa davasında mahkeme veznesine tapuda yazan o düşük bedeli yatırıp evini veya tarlanı yarı fiyatına elinden alır; gerçek satış tutarını kuruşu kuruşuna yazdır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:yapmazsam-2-yıl-boyunca",
+      "type": "süre",
+      "text": "yapmazsam 2 yıl boyunca",
+      "sentence": "Satıcı sana hisseli tapu ama diğer hissedarlarla kimse görüşmüyor, sorun çıkmaz, notere gerek yok derse vereceğin net cevap şu: Noter bildirimi yapmazsam 2 yıl boyunca herhangi bir hissedar Şufa davasıyla mülkümü elimden alabilir, satış günü noter ihtarını çekiyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:şimdi-2-yıl",
+      "type": "süre",
+      "text": "Şimdi 2 yıl",
+      "sentence": "Şimdi 2 yılı 3 aya indiren noter adımına geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:ı-3-ay",
+      "type": "süre",
+      "text": "ı 3 ay",
+      "sentence": "Şimdi 2 yılı 3 aya indiren noter adımına geçiyoruz.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:2-yıl-boyunca",
+      "type": "süre",
+      "text": "2 yıl boyunca",
+      "sentence": "2 yıl boyunca diken üstünde beklememek için tapuyu aldığın hafta diğer hissedarların tamamına noter aracılığıyla satış bedelini içeren resmi bildirim gönder.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:tam-3-ay-içinde",
+      "type": "süre",
+      "text": "tam 3 ay içinde",
+      "sentence": "Kanuna göre noter tebligatını alan hissedar tam 3 ay içinde dava açmazsa Şufa hakkı kesin ve kalıcı olarak düşer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:mutlak-vaat:kanuna-göre-noter-tebligatını-alan-hissedar-tam-3-ay-içinde-dava-açmazsa-şufa-ha",
+      "type": "mutlak-vaat",
+      "text": "Kanuna göre noter tebligatını alan hissedar tam 3 ay içinde dava açmazsa Şufa hakkı kesin ve kalıcı olarak düşer.",
+      "sentence": "Kanuna göre noter tebligatını alan hissedar tam 3 ay içinde dava açmazsa Şufa hakkı kesin ve kalıcı olarak düşer.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:prosedür:kanuna-göre-noter-tebligatını-alan-hissedar-tam-3-ay-içinde-dava-açmazsa-şufa-ha",
+      "type": "prosedür",
+      "text": "Kanuna göre noter tebligatını alan hissedar tam 3 ay içinde dava açmazsa Şufa hakkı kesin ve kalıcı olarak düşer.",
+      "sentence": "Kanuna göre noter tebligatını alan hissedar tam 3 ay içinde dava açmazsa Şufa hakkı kesin ve kalıcı olarak düşer.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:yapılmazsa-2-yıl-içinde",
+      "type": "süre",
+      "text": "yapılmazsa 2 yıl içinde",
+      "sentence": "Hisseli tapuda diğer hissedarlara noter bildirimi yapılmazsa 2 yıl içinde önalım davası açılabileceğini daha önce biliyor muydun?",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:mutlak-vaat:mümkünse-satış-öncesi-diğer-hissedarlardan-noter-onaylı-şufa-hakkından-feragatna",
+      "type": "mutlak-vaat",
+      "text": "Mümkünse satış öncesi diğer hissedarlardan noter onaylı Şufa Hakkından Feragatname al; ya da taşınmaz fiilen bölünüp herkesin kendi yerini kullandığı fiili taksim varsa bunu belgele, çünkü fiili taksimde Şufa davası reddedilir.",
+      "sentence": "Mümkünse satış öncesi diğer hissedarlardan noter onaylı Şufa Hakkından Feragatname al; ya da taşınmaz fiilen bölünüp herkesin kendi yerini kullandığı fiili taksim varsa bunu belgele, çünkü fiili taksimde Şufa davası reddedilir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:3-ay-",
+      "type": "süre",
+      "text": "3 ay",
+      "sentence": "3 ay noter bildirimi ve 2 yıl Şufa kuralını unutmamak için ekrandaki hisseli tapu kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:ve-2-yıl-",
+      "type": "süre",
+      "text": "ve 2 yıl",
+      "sentence": "3 ay noter bildirimi ve 2 yıl Şufa kuralını unutmamak için ekrandaki hisseli tapu kartının ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:itibaren-3-ay-içinde",
+      "type": "süre",
+      "text": "itibaren 3 ay içinde",
+      "sentence": "Süreç takvimi kesindir: Satış sonrası tüm hissedarlara noter bildirimi ulaştığı günden itibaren 3 ay içinde dava açılmazsa Şufa hakkı tamamen düşer ve tapun kalıcı olarak güvenceye alınır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:mutlak-vaat:süreç-takvimi-kesindir-satış-sonrası-tüm-hissedarlara-noter-bildirimi-ulaştığı-g",
+      "type": "mutlak-vaat",
+      "text": "Süreç takvimi kesindir: Satış sonrası tüm hissedarlara noter bildirimi ulaştığı günden itibaren 3 ay içinde dava açılmazsa Şufa hakkı tamamen düşer ve tapun kalıcı olarak güvenceye alınır.",
+      "sentence": "Süreç takvimi kesindir: Satış sonrası tüm hissedarlara noter bildirimi ulaştığı günden itibaren 3 ay içinde dava açılmazsa Şufa hakkı tamamen düşer ve tapun kalıcı olarak güvenceye alınır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:hissedarların-2-yıl",
+      "type": "süre",
+      "text": "hissedarların 2 yıl",
+      "sentence": "Hisseli tapuda diğer hissedarların 2 yıllık Şufa hakkını noter bildirimiyle 3 aya indirip tapunu kilitlemeyi öğrendin; hisseli satışlarda bedeli tapuda düşük gösterirsen diğer hissedar mülkünü o düşük fiyattan elinden alır, üstelik Maliye cezası da yersin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_157:süre:bildirimiyle-3-ay",
+      "type": "süre",
+      "text": "bildirimiyle 3 ay",
+      "sentence": "Hisseli tapuda diğer hissedarların 2 yıllık Şufa hakkını noter bildirimiyle 3 aya indirip tapunu kilitlemeyi öğrendin; hisseli satışlarda bedeli tapuda düşük gösterirsen diğer hissedar mülkünü o düşük fiyattan elinden alır, üstelik Maliye cezası da yersin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

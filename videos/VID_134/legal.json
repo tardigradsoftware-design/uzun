@@ -1,0 +1,176 @@
+{
+  "status": {
+    "id": "VID_134",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 16,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_134:süre:tam-5-iş-günü-",
+      "VID_134:hizmet-adı:kaza-tespit-tutanağı-sorgulama-ve-itiraz",
+      "VID_134:kurum-hizmet:sigorta-bilgi-ve-gözetim-merkezi-yani-sbm-hizmetini-aç-",
+      "VID_134:süre:5-iş-günü-",
+      "VID_134:süre:tam-5-iş-günü-içinde",
+      "VID_134:prosedür:kusur-oranı-sbm-sisteminde-kesinleşip-sana-sms-ile-bildirildiği-günden-itibaren-",
+      "VID_134:süre:itibaren-5-iş-günü-içinde",
+      "VID_134:süre:ve-3-iş-günü-içinde",
+      "VID_134:süre:sbm-5-iş-günü-",
+      "VID_134:süre:veya-5-iş-günü-",
+      "VID_134:süre:5-iş-günü",
+      "VID_134:süre:5-iş-günü-içinde",
+      "VID_134:süre:5-ila-10-iş-günü-içinde",
+      "VID_134:süre:üzerinden-5-iş-günü"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_134:süre:tam-5-iş-günü-",
+      "type": "süre",
+      "text": "tam 5 iş günü",
+      "sentence": "SBM karar SMS’i geldikten sonra tam 5 iş günü süren var; ancak üçüncü adımda yeni delil yüklemeden sadece 'ben haklıyım' yazanların itirazı reddediliyor.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:hizmet-adı:kaza-tespit-tutanağı-sorgulama-ve-itiraz",
+      "type": "hizmet-adı",
+      "text": "Kaza Tespit Tutanağı Sorgulama ve İtiraz",
+      "sentence": "Kazadan sonra e-Devlet arama çubuğuna Kaza Tespit Tutanağı Sorgulama ve İtiraz yaz ve Sigorta Bilgi ve Gözetim Merkezi yani SBM hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:kurum-hizmet:sigorta-bilgi-ve-gözetim-merkezi-yani-sbm-hizmetini-aç-",
+      "type": "kurum-hizmet",
+      "text": "Sigorta Bilgi ve Gözetim Merkezi yani SBM hizmetini aç.",
+      "sentence": "Kazadan sonra e-Devlet arama çubuğuna Kaza Tespit Tutanağı Sorgulama ve İtiraz yaz ve Sigorta Bilgi ve Gözetim Merkezi yani SBM hizmetini aç.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:5-iş-günü-",
+      "type": "süre",
+      "text": "5 iş günü",
+      "sentence": "İkinci adım, 5 iş günü itiraz süresini kaçırma.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:tam-5-iş-günü-içinde",
+      "type": "süre",
+      "text": "tam 5 iş günü içinde",
+      "sentence": "Kusur oranı SBM sisteminde kesinleşip sana SMS ile bildirildiği günden itibaren tam 5 iş günü içinde itiraz etme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:mutlak-vaat:kusur-oranı-sbm-sisteminde-kesinleşip-sana-sms-ile-bildirildiği-günden-itibaren-",
+      "type": "mutlak-vaat",
+      "text": "Kusur oranı SBM sisteminde kesinleşip sana SMS ile bildirildiği günden itibaren tam 5 iş günü içinde itiraz etme hakkın vardır.",
+      "sentence": "Kusur oranı SBM sisteminde kesinleşip sana SMS ile bildirildiği günden itibaren tam 5 iş günü içinde itiraz etme hakkın vardır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:prosedür:kusur-oranı-sbm-sisteminde-kesinleşip-sana-sms-ile-bildirildiği-günden-itibaren-",
+      "type": "prosedür",
+      "text": "Kusur oranı SBM sisteminde kesinleşip sana SMS ile bildirildiği günden itibaren tam 5 iş günü içinde itiraz etme hakkın vardır.",
+      "sentence": "Kusur oranı SBM sisteminde kesinleşip sana SMS ile bildirildiği günden itibaren tam 5 iş günü içinde itiraz etme hakkın vardır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:itibaren-5-iş-günü-içinde",
+      "type": "süre",
+      "text": "itibaren 5 iş günü içinde",
+      "sentence": "Karşı tarafın sigortası sana SBM komisyonu yüzde 100 kusuru sana verdi, karar kesinleşti, itiraz etsen de değişmez derse vereceğin net cevap şu: Karar SMS’inden itibaren 5 iş günü içinde yeni kamera ve yol delillerimle e-Devlet SBM üzerinden resmi itiraz hakkımı kullanıyorum.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:mutlak-vaat:karşı-tarafın-sigortası-sana-sbm-komisyonu-yüzde-100-kusuru-sana-verdi-karar-kes",
+      "type": "mutlak-vaat",
+      "text": "Karşı tarafın sigortası sana SBM komisyonu yüzde 100 kusuru sana verdi, karar kesinleşti, itiraz etsen de değişmez derse vereceğin net cevap şu: Karar SMS’inden itibaren 5 iş günü içinde yeni kamera ve yol delillerimle e-Devlet SBM üzerinden resmi itiraz hakkımı kullanıyorum.",
+      "sentence": "Karşı tarafın sigortası sana SBM komisyonu yüzde 100 kusuru sana verdi, karar kesinleşti, itiraz etsen de değişmez derse vereceğin net cevap şu: Karar SMS’inden itibaren 5 iş günü içinde yeni kamera ve yol delillerimle e-Devlet SBM üzerinden resmi itiraz hakkımı kullanıyorum.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:ve-3-iş-günü-içinde",
+      "type": "süre",
+      "text": "ve 3 iş günü içinde",
+      "sentence": "İtiraz ettiğinde dosya sigorta şirketlerinden alınıp bağımsız Tutanak Değerlendirme Komisyonu’na gider ve 3 iş günü içinde yeniden kusur değerlendirmesi yapılır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:sbm-5-iş-günü-",
+      "type": "süre",
+      "text": "SBM 5 iş günü",
+      "sentence": "e-Devlet SBM 5 iş günü kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:veya-5-iş-günü-",
+      "type": "süre",
+      "text": "veya 5 iş günü",
+      "sentence": "Beşinci adım, komisyon reddederse veya 5 iş günü geçtiyse B planı.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:5-iş-günü",
+      "type": "süre",
+      "text": "5 iş günü",
+      "sentence": "5 iş gününü kaçırdıysan ya da komisyon kusuru değiştirmediyse, kamera kayıtları ve tanıklarınla Sigorta Tahkim Komisyonu’na veya Sulh Hukuk Mahkemesi’ne başvurarak bağımsız trafik bilirkişisi raporuyla gerçek kusur oranını tespit ettirebilirsin.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:5-iş-günü-içinde",
+      "type": "süre",
+      "text": "5 iş günü içinde",
+      "sentence": "Süreç takvimi hızlıdır: 5 iş günü içinde yapılan SBM itirazı genellikle 5 ila 10 iş günü içinde yeniden karara bağlanır; ret gelirse bağımsız trafik bilirkişisiyle Sigorta Tahkim’den düzeltilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:5-ila-10-iş-günü-içinde",
+      "type": "süre",
+      "text": "5 ila 10 iş günü içinde",
+      "sentence": "Süreç takvimi hızlıdır: 5 iş günü içinde yapılan SBM itirazı genellikle 5 ila 10 iş günü içinde yeniden karara bağlanır; ret gelirse bağımsız trafik bilirkişisiyle Sigorta Tahkim’den düzeltilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_134:süre:üzerinden-5-iş-günü",
+      "type": "süre",
+      "text": "üzerinden 5 iş günü",
+      "sentence": "Kaza tespit tutanağındaki haksız kusur oranına e-Devlet SBM üzerinden 5 iş gününde itiraz etmeyi öğrendin; kusur oranı lehine döndüğü an tamir masrafının yanında aracının düşen ikinci el değeri için nakit değer kaybı tazminatı hakkın da doğar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

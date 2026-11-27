@@ -1,0 +1,46 @@
+{
+  "status": {
+    "id": "VID_150",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 3,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_150:prosedür:kanuna-göre-arızanın-giderilmesi-için-üst-komşu-kendi-dairesine-girilmesine-ve-t"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_150:mutlak-vaat:komşun-kapımı-açmam-benden-değil-diyerek-sorumluluktan-kaçamaz-ikinci-ve-üçüncü-",
+      "type": "mutlak-vaat",
+      "text": "Komşun 'kapımı açmam, benden değil' diyerek sorumluluktan kaçamaz; ikinci ve üçüncü adımdaki delil tespitiyle hem arızanın kaynağı kesinleşir hem mahkeme kararıyla zorla tamir yapılır.",
+      "sentence": "Komşun 'kapımı açmam, benden değil' diyerek sorumluluktan kaçamaz; ikinci ve üçüncü adımdaki delil tespitiyle hem arızanın kaynağı kesinleşir hem mahkeme kararıyla zorla tamir yapılır.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_150:prosedür:kanuna-göre-arızanın-giderilmesi-için-üst-komşu-kendi-dairesine-girilmesine-ve-t",
+      "type": "prosedür",
+      "text": "Kanuna göre arızanın giderilmesi için üst komşu kendi dairesine girilmesine ve tamirat yapılmasına izin vermekle hukuken yükümlüdür; izni reddederse mahkeme kararı ve çilingir eşliğinde girilir.",
+      "sentence": "Kanuna göre arızanın giderilmesi için üst komşu kendi dairesine girilmesine ve tamirat yapılmasına izin vermekle hukuken yükümlüdür; izni reddederse mahkeme kararı ve çilingir eşliğinde girilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_150:mutlak-vaat:dördüncü-adım-kimin-ödeyeceği-rapora-göre-kesinleşir-",
+      "type": "mutlak-vaat",
+      "text": "Dördüncü adım, kimin ödeyeceği rapora göre kesinleşir.",
+      "sentence": "Dördüncü adım, kimin ödeyeceği rapora göre kesinleşir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "status": {
+    "id": "VID_141",
+    "publishable": false,
+    "verifiedAt": "2026-11-27",
+    "counts": {
+      "doğrulandı": 0,
+      "kısmen": 0,
+      "doğrulanamadı": 11,
+      "sorunlu": 0
+    },
+    "blocking": [
+      "VID_141:prosedür:kanun-madde-8-e-göre-koruma-ve-uzaklaştırma-kararı-verilmesi-için-darp-raporu-ka",
+      "VID_141:kanun:6284-sayılı-kanun",
+      "VID_141:süre:hakim-6-ay",
+      "VID_141:süre:3-ila-10-gün",
+      "VID_141:süre:15-ila-30-gün-",
+      "VID_141:süre:3-ila-10-gün-",
+      "VID_141:kanun:6284-sayılı-kanunla"
+    ],
+    "problems": []
+  },
+  "claims": [
+    {
+      "key": "VID_141:mutlak-vaat:kanun-madde-8-e-göre-koruma-ve-uzaklaştırma-kararı-verilmesi-için-darp-raporu-ka",
+      "type": "mutlak-vaat",
+      "text": "Kanun madde 8’e göre koruma ve uzaklaştırma kararı verilmesi için darp raporu, kamera kaydı veya şahit getirme şartı yoktur; şiddet tehlikesi altındaki kişinin beyanı karar için yeterlidir ve işlem tamamen ücretsizdir.",
+      "sentence": "Kanun madde 8’e göre koruma ve uzaklaştırma kararı verilmesi için darp raporu, kamera kaydı veya şahit getirme şartı yoktur; şiddet tehlikesi altındaki kişinin beyanı karar için yeterlidir ve işlem tamamen ücretsizdir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:prosedür:kanun-madde-8-e-göre-koruma-ve-uzaklaştırma-kararı-verilmesi-için-darp-raporu-ka",
+      "type": "prosedür",
+      "text": "Kanun madde 8’e göre koruma ve uzaklaştırma kararı verilmesi için darp raporu, kamera kaydı veya şahit getirme şartı yoktur; şiddet tehlikesi altındaki kişinin beyanı karar için yeterlidir ve işlem tamamen ücretsizdir.",
+      "sentence": "Kanun madde 8’e göre koruma ve uzaklaştırma kararı verilmesi için darp raporu, kamera kaydı veya şahit getirme şartı yoktur; şiddet tehlikesi altındaki kişinin beyanı karar için yeterlidir ve işlem tamamen ücretsizdir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:kanun:6284-sayılı-kanun",
+      "type": "kanun",
+      "text": "6284 sayılı kanun",
+      "sentence": "Tehdit veya şiddet anında sana darp raporun veya şahidin yoksa mahkeme koruma kararı vermez diyenlere asla kulak asma; 6284 sayılı kanun madde 8 uyarınca hiçbir ön delil ve harç aranmadan aynı gün uzaklaştırma kararı çıkar.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:mutlak-vaat:6284-uzaklaştırma-kararı-için-darp-raporu-şahit-veya-tek-kuruş-mahkeme-harcı-ger",
+      "type": "mutlak-vaat",
+      "text": "6284 uzaklaştırma kararı için darp raporu, şahit veya tek kuruş mahkeme harcı gerekmediğini daha önce biliyor muydun?",
+      "sentence": "6284 uzaklaştırma kararı için darp raporu, şahit veya tek kuruş mahkeme harcı gerekmediğini daha önce biliyor muydun?",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:süre:hakim-6-ay",
+      "type": "süre",
+      "text": "Hakim 6 ay",
+      "sentence": "Hakim 6 aya kadar failin evine, işyerine ve okuluna yaklaşmasını, seni telefonla ya da sosyal medyadan arayıp mesaj atmasını kesin olarak yasaklar; ortak konut failin üzerine tapulu olsa bile evi sana tahsis edebilir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:mutlak-vaat:hakim-6-aya-kadar-failin-evine-işyerine-ve-okuluna-yaklaşmasını-seni-telefonla-y",
+      "type": "mutlak-vaat",
+      "text": "Hakim 6 aya kadar failin evine, işyerine ve okuluna yaklaşmasını, seni telefonla ya da sosyal medyadan arayıp mesaj atmasını kesin olarak yasaklar; ortak konut failin üzerine tapulu olsa bile evi sana tahsis edebilir.",
+      "sentence": "Hakim 6 aya kadar failin evine, işyerine ve okuluna yaklaşmasını, seni telefonla ya da sosyal medyadan arayıp mesaj atmasını kesin olarak yasaklar; ortak konut failin üzerine tapulu olsa bile evi sana tahsis edebilir.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:süre:3-ila-10-gün",
+      "type": "süre",
+      "text": "3 ila 10 gün",
+      "sentence": "Karara rağmen seni arar veya kapına gelirse hemen 112’yi arayıp tutanak tuttur; ilk ihlalde 3 ila 10 gün, tekrarında 15 ila 30 gün derhal zorlama hapsi uygulanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:süre:15-ila-30-gün-",
+      "type": "süre",
+      "text": "15 ila 30 gün",
+      "sentence": "Karara rağmen seni arar veya kapına gelirse hemen 112’yi arayıp tutanak tuttur; ilk ihlalde 3 ila 10 gün, tekrarında 15 ila 30 gün derhal zorlama hapsi uygulanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:süre:3-ila-10-gün-",
+      "type": "süre",
+      "text": "3 ila 10 gün",
+      "sentence": "Süreç takvimi aynı gündür: KADES veya Aile Mahkemesi başvurusu saatler içinde karara bağlanır; fail kararı tek bir mesajla bile ihlal ederse 3 ila 10 gün zorlama hapsi derhal uygulanır.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:kanun:6284-sayılı-kanunla",
+      "type": "kanun",
+      "text": "6284 sayılı kanunla",
+      "sentence": "6284 sayılı kanunla delil ve harç aranmadan aynı gün uzaklaştırma kararı almayı öğrendin; ani bir tehdit veya şiddet anında elinde somut kayıt tutmak istersen ses veya video kaydının ne zaman yasal delil sayıldığını da bilmen gerekir.",
+      "critical": true,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    },
+    {
+      "key": "VID_141:mutlak-vaat:ekrandaki-videoda-yargıtay-ın-kesin-sınırlarını-anlattım-mutlaka-izle-",
+      "type": "mutlak-vaat",
+      "text": "Ekrandaki videoda Yargıtay’ın kesin sınırlarını anlattım, mutlaka izle.",
+      "sentence": "Ekrandaki videoda Yargıtay’ın kesin sınırlarını anlattım, mutlaka izle.",
+      "critical": false,
+      "status": "doğrulanamadı",
+      "note": "Henüz resmî kaynakla doğrulanmadı."
+    }
+  ]
+}

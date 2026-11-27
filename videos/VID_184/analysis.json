@@ -1,0 +1,135 @@
+{
+  "id": "VID_184",
+  "title": "Banka Kiralık Kasa Güvenliği: Kayıp ve Hasarda Bankanın Sorumluluğu ve İçerik İspat Rehberi",
+  "anaKonu": "Banka Kiralık Kasa Güvenliği: Kayıp ve Hasarda Bankanın Sorumluluğu ve İçerik İspat Rehberi",
+  "kategori": "Banka ve Finans",
+  "hedefKitle": "Hakkını arayan vatandaş ve tüketiciler; dijital başvuru yapmak isteyen genel izleyici",
+  "problem": "Altın, döviz ve değerli evraklarını korumak için bankadan kiralık kasa tuttuğunda hırsızlık, sel, yangın veya sahte vekaletle açılma durumunda bankanın sorumluluğunu ve kendi ispat yükünü bilmezsen ciddi zarar görebilirsin.",
+  "kurumlar": [
+    "e-Devlet",
+    "Noter",
+    "Banka"
+  ],
+  "internetSiteleri": [
+    "turkiye.gov.tr"
+  ],
+  "mobilUygulamalar": [],
+  "kanunlar": [],
+  "basvuruAdimlari": [
+    {
+      "no": 1,
+      "baslik": "bankanın ağır özen sorumluluğunu bil",
+      "cumleler": [
+        "Yargıtay kararlarına göre kiralık kasa sözleşmesi karma bir kira ve saklama sözleşmesidir; banka kasayı hırsızlık, yangın, su baskını ve yetkisiz erişime karşı yüksek güvenlik standartlarıyla korumakla yükümlüdür.",
+        "Sözleşmedeki 'banka içerikten sorumlu değildir' sorumsuzluk kayıtları ağır kusurda tamamen geçersizdir."
+      ]
+    },
+    {
+      "no": 2,
+      "baslik": "en kritik eksik olan içerik ispatını baştan kur",
+      "cumleler": [
+        "Banka görevlisi kasaya ne koyduğunu görmediği için bir felaket anında ne kadar altın veya döviz koyduğunu ispat yükü sende kalır.",
+        "Banka şubesi sana sözleşmede kasa içeriğini bilmediğimiz için sorumluluk kabul etmiyoruz yazıyor, bizden talep edemezsiniz derse vereceğin net cevap şu: Yargıtay kararlarına göre bu sorumsuzluk kaydı geçersizdir, banka ağır özen yükümlülüğü taşır ve elimde belge zincirim mevcut.",
+        "Şimdi belge ve dekont zinciri adımına geçiyoruz."
+      ]
+    },
+    {
+      "no": 3,
+      "baslik": "belge ve dekont zinciri oluştur",
+      "cumleler": [
+        "Kuyumcudan aldığın altın faturalarını, bankadan çektiğin döviz makbuzlarını ve kasa odasına girdiğin tarihlerdeki kasa ziyaret imza kayıtlarını mutlaka ayrı bir yerde sakla; kasaya yüksek tutarlı ziynet koyarken tarihli fotoğraf ve mümkünse noter tespitini ya da şahitli tutanağı değerlendir.",
+        "Banka kiralık kasasında saklanan eşyalar için önceden fotoğraf, fatura ve dekont zinciri tutmanın bu kadar hayati olduğunu biliyor muydun?",
+        "Aşağıya yaz."
+      ]
+    },
+    {
+      "no": 4,
+      "baslik": "kasa sigortasını kontrol et",
+      "cumleler": [
+        "Kiralık kasa sözleşmende hırsızlık ve doğal afet sigorta tavanının ne kadar olduğunu öğren; yüksek varlıkların için ek sigorta teminatı sor.",
+        "Kiralık kasa ispat zincirini unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin.",
+        "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+        "Kasada bozulma veya eksiklik gördüğün saniye şubeden dışarı adım atmadan ne yapmalısın?"
+      ]
+    },
+    {
+      "no": 5,
+      "baslik": "kayıp veya zarar anında anında tespit",
+      "cumleler": [
+        "Kasada bozulma, ıslanma veya eksiklik fark ettiğin an şubeden çıkmadan polis çağırıp tutanak tuttur ve banka güvenlik kamerası kayıtlarının savcılıkça dondurulmasını iste.",
+        "Kural nettir: Eksiklik fark edildiği an şubeden çıkmadan polis tutanağı ve kasa mühürlemesi yaptırıldığında bankanın hukuki sorumluluğu ve sigorta tazminat süreci eksiksiz işler.",
+        "Banka kiralık kasasından eşya kaybolduğunda bankanın ağır özen sorumluluğunu ve kendi içerik ispat zincirini nasıl kuracağını öğrendin; tüm bankalardaki açık mevduat hesaplarını ve unutulmuş eski hesaplarını tek bir e-Devlet ekranından kontrol etmek de finansal güvenliğinin parçasıdır.",
+        "Ekrandaki videoda TBB banka sorgulamayı gösteriyorum, hemen bak."
+      ]
+    }
+  ],
+  "tiklanacakMenuler": [],
+  "doldurulacakAlanlar": [],
+  "gerekliBelgeler": [
+    "Banka dekontu",
+    "Fatura",
+    "Sözleşme",
+    "Makbuz",
+    "Karar",
+    "Tutanak"
+  ],
+  "onemliSureler": [],
+  "hesaplamalar": [
+    "Yargıtay bankayı ağır kusurda sorumlu tutar ama ikinci ve üçüncü adımdaki içerik ispatını önceden kurmayan müşteriler kasada tam olarak ne olduğunu kanıtlamakta zorlanır.",
+    "Kuyumcudan aldığın altın faturalarını, bankadan çektiğin döviz makbuzlarını ve kasa odasına girdiğin tarihlerdeki kasa ziyaret imza kayıtlarını mutlaka ayrı bir yerde sakla; kasaya yüksek tutarlı ziynet koyarken tarihli fotoğraf ve mümkünse noter tespitini ya da şahitli tutanağı değerlendir."
+  ],
+  "kritikUyarilar": [],
+  "dogruUygulamalar": [
+    "Banka şubesi sana sözleşmede kasa içeriğini bilmediğimiz için sorumluluk kabul etmiyoruz yazıyor, bizden talep edemezsiniz derse vereceğin net cevap şu: Yargıtay kararlarına göre bu sorumsuzluk kaydı geçersizdir, banka ağır özen yükümlülüğü taşır ve elimde belge zincirim mevcut.",
+    "Kuyumcudan aldığın altın faturalarını, bankadan çektiğin döviz makbuzlarını ve kasa odasına girdiğin tarihlerdeki kasa ziyaret imza kayıtlarını mutlaka ayrı bir yerde sakla; kasaya yüksek tutarlı ziynet koyarken tarihli fotoğraf ve mümkünse noter tespitini ya da şahitli tutanağı değerlendir.",
+    "Aşağıya yaz.",
+    "Dördüncü adım, kasa sigortasını kontrol et.",
+    "Kasada bozulma, ıslanma veya eksiklik fark ettiğin an şubeden çıkmadan polis çağırıp tutanak tuttur ve banka güvenlik kamerası kayıtlarının savcılıkça dondurulmasını iste."
+  ],
+  "yanlisUygulamalar": [],
+  "olasiSonuclar": [
+    "Kiralık kasa ispat zincirini unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin."
+  ],
+  "izleyiciYapacaklar": [
+    "Adım 1: bankanın ağır özen sorumluluğunu bil",
+    "Adım 2: en kritik eksik olan içerik ispatını baştan kur",
+    "Adım 3: belge ve dekont zinciri oluştur",
+    "Adım 4: kasa sigortasını kontrol et",
+    "Adım 5: kayıp veya zarar anında anında tespit"
+  ],
+  "mutlakIfadeler": [],
+  "cagriCumleleri": [
+    "Kiralık kasa haklarını beş net adımda anlatıyorum.",
+    "Aşağıya yaz.",
+    "Kiralık kasa ispat zincirini unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Ekrandaki videoda TBB banka sorgulamayı gösteriyorum, hemen bak."
+  ],
+  "cumleler": [
+    "Altın, döviz ve değerli evraklarını korumak için bankadan kiralık kasa tuttuğunda hırsızlık, sel, yangın veya sahte vekaletle açılma durumunda bankanın sorumluluğunu ve kendi ispat yükünü bilmezsen ciddi zarar görebilirsin.",
+    "Kiralık kasa haklarını beş net adımda anlatıyorum.",
+    "Yargıtay bankayı ağır kusurda sorumlu tutar ama ikinci ve üçüncü adımdaki içerik ispatını önceden kurmayan müşteriler kasada tam olarak ne olduğunu kanıtlamakta zorlanır.",
+    "Birinci adım, bankanın ağır özen sorumluluğunu bil.",
+    "Yargıtay kararlarına göre kiralık kasa sözleşmesi karma bir kira ve saklama sözleşmesidir; banka kasayı hırsızlık, yangın, su baskını ve yetkisiz erişime karşı yüksek güvenlik standartlarıyla korumakla yükümlüdür.",
+    "Sözleşmedeki 'banka içerikten sorumlu değildir' sorumsuzluk kayıtları ağır kusurda tamamen geçersizdir.",
+    "İkinci adım, en kritik eksik olan içerik ispatını baştan kur.",
+    "Banka görevlisi kasaya ne koyduğunu görmediği için bir felaket anında ne kadar altın veya döviz koyduğunu ispat yükü sende kalır.",
+    "Banka şubesi sana sözleşmede kasa içeriğini bilmediğimiz için sorumluluk kabul etmiyoruz yazıyor, bizden talep edemezsiniz derse vereceğin net cevap şu: Yargıtay kararlarına göre bu sorumsuzluk kaydı geçersizdir, banka ağır özen yükümlülüğü taşır ve elimde belge zincirim mevcut.",
+    "Şimdi belge ve dekont zinciri adımına geçiyoruz.",
+    "Üçüncü adım, belge ve dekont zinciri oluştur.",
+    "Kuyumcudan aldığın altın faturalarını, bankadan çektiğin döviz makbuzlarını ve kasa odasına girdiğin tarihlerdeki kasa ziyaret imza kayıtlarını mutlaka ayrı bir yerde sakla; kasaya yüksek tutarlı ziynet koyarken tarihli fotoğraf ve mümkünse noter tespitini ya da şahitli tutanağı değerlendir.",
+    "Banka kiralık kasasında saklanan eşyalar için önceden fotoğraf, fatura ve dekont zinciri tutmanın bu kadar hayati olduğunu biliyor muydun?",
+    "Aşağıya yaz.",
+    "Dördüncü adım, kasa sigortasını kontrol et.",
+    "Kiralık kasa sözleşmende hırsızlık ve doğal afet sigorta tavanının ne kadar olduğunu öğren; yüksek varlıkların için ek sigorta teminatı sor.",
+    "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+    "Kiralık kasa ispat zincirini unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin.",
+    "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+    "Kasada bozulma veya eksiklik gördüğün saniye şubeden dışarı adım atmadan ne yapmalısın?",
+    "Beşinci adım, kayıp veya zarar anında anında tespit.",
+    "Kasada bozulma, ıslanma veya eksiklik fark ettiğin an şubeden çıkmadan polis çağırıp tutanak tuttur ve banka güvenlik kamerası kayıtlarının savcılıkça dondurulmasını iste.",
+    "Kural nettir: Eksiklik fark edildiği an şubeden çıkmadan polis tutanağı ve kasa mühürlemesi yaptırıldığında bankanın hukuki sorumluluğu ve sigorta tazminat süreci eksiksiz işler.",
+    "Banka kiralık kasasından eşya kaybolduğunda bankanın ağır özen sorumluluğunu ve kendi içerik ispat zincirini nasıl kuracağını öğrendin; tüm bankalardaki açık mevduat hesaplarını ve unutulmuş eski hesaplarını tek bir e-Devlet ekranından kontrol etmek de finansal güvenliğinin parçasıdır.",
+    "Ekrandaki videoda TBB banka sorgulamayı gösteriyorum, hemen bak."
+  ]
+}
