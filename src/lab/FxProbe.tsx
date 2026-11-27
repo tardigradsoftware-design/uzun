@@ -9,7 +9,7 @@ export const FxProbe: React.FC = () => {
   try { supported = isHtmlInCanvasSupported(); } catch { supported = false; }
   return (
     <AbsoluteFill style={{ background: '#0B0D14', alignItems: 'center', justifyContent: 'center', color: '#fff', fontSize: 80, fontFamily: 'sans-serif' }}>
-      <ShaderFX effects={[glow({ radius: 30, intensity: 1.5, color: '#E8B84B' })]}>
+      <ShaderFX force effects={[glow({ radius: 30, intensity: 1.5, color: '#E8B84B' })]}>
         <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}><div>SHADER FX</div></AbsoluteFill>
       </ShaderFX>
       <div style={{ position: 'absolute', bottom: 80, fontSize: 40, color: supported ? '#34D399' : '#F87171' }} id="fx-status">{supported ? 'HTML-in-Canvas: supported' : 'HTML-in-Canvas: NOT supported (fallback active)'}</div>

@@ -65,6 +65,35 @@ export const Timeline: React.FC<{ events: TimelineEvent[]; width: number; height
   for (let i = 0; i < events.length; i++) if (frame >= firsts[i]) head = xs[i];
   const prevIdx = events.findIndex((e, i) => frame < e.at && (i === 0 || frame >= events[i - 1].at));
   if (prevIdx > 0) { const a = events[prevIdx - 1].at, b = events[prevIdx].at; head = xs[prevIdx - 1] + (xs[prevIdx] - xs[prevIdx - 1]) * progress(frame, b - t.f(14), t.f(14), 'cubicInOut') * (frame >= a ? 1 : 0); }
+  if (t.vertical) {
+    // vertical axis on the left, events stacked top→bottom
+    const x0 = t.u(40);
+    const ys = events.map((_, i) => margin + (i / Math.max(1, events.length - 1)) * (height - margin * 2));
+    let headY = margin;
+    events.forEach((e, i) => { if (frame >= e.at) headY = ys[i]; });
+    return (
+      <div style={{ position: 'relative', width, height, fontFamily: `'${t.type.body}'` }}>
+        <svg width={width} height={height} style={{ position: 'absolute', inset: 0 }}>
+          <line x1={x0} y1={margin} x2={x0} y2={margin + (height - margin * 2) * axisP} stroke={alpha(t.palette.ink, 0.25)} strokeWidth={3} />
+          <line x1={x0} y1={margin} x2={x0} y2={headY} stroke={t.palette.accent} strokeWidth={5} />
+        </svg>
+        {events.map((e, i) => {
+          const pre = progress(frame, start + t.f(6) + i * t.f(3), t.f(12), 'cubicOut');
+          const p = springStep((frame - e.at) / fps, t.motion.spring);
+          const lit = frame >= e.at;
+          return (
+            <div key={i} style={{ position: 'absolute', left: x0, top: ys[i], transform: 'translate(-50%, -50%)', display: 'flex', alignItems: 'center' }}>
+              <div style={{ width: t.u(30), height: t.u(30), borderRadius: '50%', background: lit ? t.palette.accent : t.palette.bg, border: `3px solid ${lit ? t.palette.accent : alpha(t.palette.ink, 0.35)}`, opacity: lit ? 1 : pre, flex: 'none' }} />
+              <div style={{ position: 'absolute', left: t.u(60), top: '50%', transform: `translateY(-50%) translateX(${(1 - (lit ? p : 0)) * 20}px)`, width: width - t.u(120), opacity: lit ? 0.55 + 0.45 * clamp(p * 2) : 0.6 * pre }}>
+                <div style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(34), color: lit ? t.palette.accent : t.palette.muted, fontWeight: 600 }}>{e.label}</div>
+                <div style={{ fontFamily: `'${t.type.headline}'`, fontSize: t.u(50), color: t.palette.ink, fontWeight: 650, lineHeight: 1.12, opacity: lit ? 1 : 0 }}>{e.title}</div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    );
+  }
   return (
     <div style={{ position: 'relative', width, height, fontFamily: `'${t.type.body}'` }}>
       <svg width={width} height={height} style={{ position: 'absolute', inset: 0 }}>
@@ -79,7 +108,7 @@ export const Timeline: React.FC<{ events: TimelineEvent[]; width: number; height
         return (
           <div key={i} style={{ position: 'absolute', left: xs[i], top: y, transform: 'translate(-50%, -50%)' }}>
             <div style={{ width: t.u(26), height: t.u(26), borderRadius: '50%', background: lit ? t.palette.accent : t.palette.bg, border: `3px solid ${lit ? t.palette.accent : alpha(t.palette.ink, 0.35)}`, opacity: lit ? 1 : pre, transform: `scale(${1 + 0.4 * Math.max(0, 1 - Math.abs(frame - e.at) / 10)})` }} />
-            <div style={{ position: 'absolute', left: '50%', [above ? 'bottom' : 'top']: t.u(44), transform: `translateX(-50%) translateY(${(1 - (lit ? p : 0)) * (above ? 14 : -14)}px)`, opacity: lit ? 0.4 + 0.6 * clamp(p * 2) : 0.4 * pre, width: t.u(420), textAlign: 'center' } as React.CSSProperties}>
+            <div style={{ position: 'absolute', left: '50%', [above ? 'bottom' : 'top']: t.u(44), transform: `translateX(-50%) translateY(${(1 - (lit ? p : 0)) * (above ? 14 : -14)}px)`, opacity: lit ? 0.55 + 0.45 * clamp(p * 2) : 0.6 * pre, width: t.u(420), textAlign: 'center' } as React.CSSProperties}>
               <div style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(30), color: lit ? t.palette.accent : t.palette.muted, fontWeight: 600 }}>{e.label}</div>
               <div style={{ fontFamily: `'${t.type.headline}'`, fontSize: t.u(42), color: t.palette.ink, fontWeight: 650, lineHeight: 1.15, marginTop: 6, opacity: lit ? 1 : 0 }}>{e.title}</div>
               {e.detail && <div style={{ fontSize: t.u(22), color: t.palette.muted, marginTop: 6, lineHeight: 1.3 }}>{e.detail}</div>}

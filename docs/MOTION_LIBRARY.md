@@ -36,7 +36,7 @@ Custom presentations: `blurDissolve`, `zoomThrough`, `whipPan` (directional moti
 Every scene reads narration timing via `useSceneTiming()`: `at('word or phrase')` returns the local frame where it is spoken.
 
 ## G · Effects (`src/motion/effects`)
-`FilmGrain` (24 fps seeded), `Vignette`, `LightRays`, `Glow`, `ChromaticSplit`, `Scanlines`, `Bokeh`, `Flash`, `MotionBlur` (`CameraMotionBlur`), `LightLeakFX` (WebGL), `ShaderFX` (80+ Remotion GPU effects, opt-in).
+`FilmGrain` (24 fps seeded), `Vignette`, `LightRays`, `Glow`, `ChromaticSplit`, `Scanlines`, `Bokeh`, `Flash`, `MotionBlur` (`CameraMotionBlur`), `LightLeakFX` (WebGL), `ShaderFX` (80+ Remotion GPU effects; pass-through by default because they render blank on this CPU renderer, see LIMITATIONS).
 
 ## SVG and 3D
 `DrawIcon` (any Lucide icon, stroke-by-stroke), `IconBadge`, illustrations `Person · Crowd · IsoBlock · DocStack · Gear`. 3D: `ThreeStage`, `ParticleSphere`, `FloatingSolids`, `ExtrudedText` + `textToShapes` (opentype).
@@ -47,4 +47,5 @@ Every scene reads narration timing via `useSceneTiming()`: `at('word or phrase')
 
 ## Preview
 `npm run studio` opens Remotion Studio with compositions `Storyboard` (demo), `MotionLab` and `MotionLabVertical` (15 cells covering every family).
-`npx tsx scripts/lab-stills.ts` writes stills and a contact sheet to `out/lab/`.
+`npx tsx scripts/lab-stills.ts [MotionLab|MotionLabVertical|FxProbe] [frames]` writes stills and a contact sheet to `out/lab/`.
+`npx tsx scripts/format-stills.ts <slug> 1080 1920` previews a project's storyboard in another aspect ratio.

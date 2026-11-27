@@ -11,11 +11,12 @@ export const MapScene: React.FC<SceneProps<{ title?: string; kicker?: string; pr
   const { width, height } = useVideoConfig();
   const { sceneIn, at } = useSceneTiming();
   const title = useEnter(sceneIn, { y: 20 });
-  const W = width * (props.projection === 'globe' ? 0.6 : 0.92), H = height * (props.projection === 'globe' ? 0.86 : 0.78);
+  const projection = props.projection ?? (t.vertical ? 'globe' : 'flat');
+  const W = t.vertical ? width * 0.94 : width * (projection === 'globe' ? 0.6 : 0.92), H = t.vertical ? width * 0.94 : height * (projection === 'globe' ? 0.86 : 0.78);
   return (
     <SceneShell>
-      <AbsoluteFill style={{ display: 'flex', alignItems: 'center', justifyContent: props.projection === 'globe' ? 'flex-end' : 'center', paddingRight: props.projection === 'globe' ? t.u(80) : 0, paddingTop: t.u(60) }}>
-        <WorldMap width={W} height={H} projection={props.projection} start={sceneIn} spin={props.projection === 'globe' ? 4 : 0}
+      <AbsoluteFill style={{ display: 'flex', alignItems: 'center', justifyContent: projection === 'globe' && !t.vertical ? 'flex-end' : 'center', paddingRight: projection === 'globe' && !t.vertical ? t.u(80) : 0, paddingTop: t.u(60) }}>
+        <WorldMap width={W} height={H} projection={projection} start={sceneIn} spin={projection === 'globe' ? 4 : 0}
           highlight={props.highlight?.map((h) => ({ ...h, at: at(h.cue ?? h.name, sceneIn + t.f(20)) }))}
           pins={props.pins?.map((p) => ({ ...p, at: at(p.cue ?? p.label, sceneIn + t.f(24)) }))}
           arcs={props.arcs?.map((a) => ({ ...a, at: at(a.cue, sceneIn + t.f(30)) }))}

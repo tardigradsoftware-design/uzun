@@ -167,7 +167,7 @@ function buildProps(type: Scene['type'], beat: Beat, a: { nums: ReturnType<typeo
     case 'list': return { items: a.clauses.slice(0, 6).map((c) => ({ text: cap(c.replace(/[.]$/, '')), icon: iconFor(c), cue: c.split(/\s+/)[0] })) };
     case 'quote': { const m = t.match(/[“"«](.+?)[”"»]/); return { quote: m ? m[1] : t, author: '' }; }
     case 'definition': { const term = t.split(/[,\s]/)[0]; return { term: cap(cleanWord(term)), definition: t, category: '' }; }
-    case 'map': return { title: cap(shorten(t, 7)), highlight: a.geos.map((g) => ({ name: g, cue: LEX.geo[g][0] })), projection: a.geos.length === 1 ? 'globe' : 'flat' };
+    case 'map': return { title: cap(shorten(t, 7)), highlight: a.geos.map((g) => ({ name: g, cue: LEX.geo[g][0] })), ...(a.geos.length === 1 ? { projection: 'globe' } : {}) };
     case 'metaphor': return { kind: a.metaphors[0][0], title: cap(shorten(t, 6)), caption: t.split(/\s+/).length > 6 ? t : undefined, labels: a.emphWords.map(cap) };
     case 'question': return { question: t, emphasis: a.emphWords.slice(0, 1) };
     case 'reveal': { const w = a.emphWords[0] ?? cleanWord(t.split(/\s+/).sort((x, y) => y.length - x.length)[0]); return { word: w, subline: t, cue: w }; }

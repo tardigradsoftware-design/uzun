@@ -35,7 +35,7 @@ export const MetaphorScene: React.FC<SceneProps<{ kind: MetaphorKind; title?: st
         <Visual kind={props.kind} w={visW} h={height} cue={cue} labels={props.labels ?? []} />
       </AbsoluteFill>
       {side !== 'none' && (props.title || props.caption) && (
-        <div style={{ position: 'absolute', left: t.u(t.layout.margin), ...(side === 'left' ? { top: '50%', transform: 'translateY(-50%)', width: width * 0.36 } : { bottom: t.u(t.layout.margin * 1.4), right: t.u(t.layout.margin) }) }}>
+        <div style={{ position: 'absolute', left: t.u(t.layout.margin), ...(side === 'left' ? { top: '50%', transform: 'translateY(-50%)', width: width * 0.36 } : t.vertical ? { top: t.u(t.layout.margin * 1.6), right: t.u(t.layout.margin) } : { bottom: t.u(t.layout.margin * 1.4), right: t.u(t.layout.margin) }) }}>
           {props.kicker && <Kicker text={props.kicker} at={sceneIn} style={{ marginBottom: t.u(20) }} />}
           {props.title && <div style={{ ...displayStyle(t, 84), ...title }}>{props.title}</div>}
           {props.caption && <div style={{ ...bodyStyle(t, 32), marginTop: t.u(24), ...cap }}>{props.caption}</div>}

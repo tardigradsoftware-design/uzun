@@ -3,7 +3,7 @@
 | Tool | Version | License | Decision | Why |
 |---|---|---|---|---|
 | Remotion (+ cli, renderer, bundler, transitions, shapes, paths, noise, three, captions, media, media-utils, motion-blur, layout-utils, fonts, lottie, rive, light-leaks, player, zod-types, install-whisper-cpp) | 4.0.547 | Remotion License: free for individuals and companies with ≤3 employees, otherwise a paid company license | **Core** | Deterministic React video, parallel SSR, audio muxing |
-| @remotion/effects (GPU shader effects) | 4.0.547 | Remotion License | Integrated, opt-in (`ShaderFX`) | Needs HTML-in-Canvas (Chrome flag); falls back to plain rendering |
+| @remotion/effects (GPU shader effects) | 4.0.547 | Remotion License | Installed; `ShaderFX` wrapper is pass-through by default | Renders blank frames on the CPU headless shell (FxProbe test); usable with `force` on GPU machines |
 | React | 19.3 | MIT | Core | |
 | TypeScript | 5.x | Apache-2.0 | Core | |
 | three.js / @react-three/fiber / drei | 0.187 / 9 / 10 | MIT | Integrated | 3D scenes; WebGL via ANGLE/SwiftShader on CPU works |

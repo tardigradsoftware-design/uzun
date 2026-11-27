@@ -786,7 +786,7 @@
       "props": {
         "title": "İnternet",
         "subtitle": "İnsanlık tarihinin en hızlı yayılan teknolojisi.",
-        "kicker": "Bağlantılar",
+        "kicker": "İnternetin kısa tarihi",
         "variant": "chars"
       },
       "intent": "opening line; metaphor:network"
@@ -904,7 +904,7 @@
         ]
       },
       "transitionIn": {
-        "kind": "wipe"
+        "kind": "zoomThrough"
       },
       "intent": "sequence markers önce/sonra/sonunda/en sonunda; metaphor:convergence"
     },
@@ -933,11 +933,10 @@
             "name": "Brazil",
             "cue": "brezilya"
           }
-        ],
-        "projection": "flat"
+        ]
       },
       "transitionIn": {
-        "kind": "pixelDissolve"
+        "kind": "wipe"
       },
       "intent": "geography Turkey, Japan, Brazil; metaphor:network"
     },
@@ -961,7 +960,7 @@
         ]
       },
       "transitionIn": {
-        "kind": "wipe"
+        "kind": "pixelDissolve"
       },
       "intent": "metaphor:network"
     },
@@ -981,7 +980,7 @@
         "variant": "center"
       },
       "transitionIn": {
-        "kind": "pixelDissolve"
+        "kind": "zoomThrough"
       },
       "intent": "metaphor:growth (variety: metaphor→statement)"
     },
@@ -1029,9 +1028,9 @@
       "props": {
         "line": "Gelecek, bağlantıda olanların olacak.",
         "keywords": [
-          "Yılında",
           "Bağlantılar",
-          "Paketlere"
+          "Paketlere",
+          "İnsanlık"
         ]
       },
       "transitionIn": {

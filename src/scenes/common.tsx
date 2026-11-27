@@ -19,7 +19,7 @@ export const SceneShell: React.FC<{ children: React.ReactNode; background?: Reac
     <AbsoluteFill style={{ background: t.palette.bg, color: t.palette.ink, overflow: 'hidden' }}>
       {background === false ? null : background ?? <StyleBackground kind={bgKind} />}
       <Camera drift={{ from: 1, to: 1 + d }}>
-        <AbsoluteFill style={{ padding: t.u(t.layout.margin), display: 'flex', flexDirection: 'column', justifyContent: align === 'center' ? 'center' : 'flex-start' }}>{children}</AbsoluteFill>
+        <AbsoluteFill style={{ padding: t.u(t.layout.margin), paddingBottom: t.vertical ? t.height * 0.26 : t.u(t.layout.margin), display: 'flex', flexDirection: 'column', justifyContent: align === 'center' ? 'center' : 'flex-start' }}>{children}</AbsoluteFill>
       </Camera>
     </AbsoluteFill>
   );

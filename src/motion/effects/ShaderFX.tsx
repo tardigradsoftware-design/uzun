@@ -1,16 +1,15 @@
 /**
  * GPU shader effects via Remotion Effects (@remotion/effects) applied through <HtmlInCanvas>.
- * Requires a Chromium that supports Canvas Draw Element (Chrome ≥149 + flag). The renderer enables
- * `--enable-features=CanvasDrawElement` (see pipeline/render/browser.ts). If unsupported, children
- * are rendered without the effect (never a blank frame).
+ * STATUS IN THIS CLOUD RENDERER: the feature probe reports support, but frames render blank (white) on the
+ * CPU/SwiftShader headless shell — so this wrapper is a PASS-THROUGH unless `force` is set. Use the CSS/SVG/
+ * canvas effects in Effects.tsx (grain, glow, light rays, chromatic split, motion blur) instead.
+ * Re-test with the FxProbe composition (npx tsx scripts/lab-stills.ts FxProbe 10) on a GPU machine.
  */
 import React from 'react';
-import { HtmlInCanvas, isHtmlInCanvasSupported, useVideoConfig } from 'remotion';
+import { HtmlInCanvas, useVideoConfig } from 'remotion';
 
-export const ShaderFX: React.FC<{ effects: any[]; children: React.ReactNode; width?: number; height?: number }> = ({ effects, children, width, height }) => {
+export const ShaderFX: React.FC<{ effects: any[]; children: React.ReactNode; width?: number; height?: number; force?: boolean }> = ({ effects, children, width, height, force = false }) => {
   const cfg = useVideoConfig();
-  let supported = false;
-  try { supported = isHtmlInCanvasSupported(); } catch { supported = false; }
-  if (!supported) return <>{children}</>;
+  if (!force) return <>{children}</>;
   return <HtmlInCanvas width={width ?? cfg.width} height={height ?? cfg.height} effects={effects}>{children}</HtmlInCanvas>;
 };

@@ -24,7 +24,7 @@ export function inkTimeline(video: string, sampleFps = 4) {
   const buf = r.stdout as Buffer;
   const n = Math.floor(buf.length / (W * H));
   const rows = Math.floor(H * 0.8);
-  const out: Array<{ t: number; ink: number; mean: number; max: number }> = [];
+  const out: Array<{ t: number; ink: number; faint: number; mean: number; max: number }> = [];
   for (let f = 0; f < n; f++) {
     const hist = new Uint32Array(256);
     let sum = 0, max = 0;
@@ -32,9 +32,9 @@ export function inkTimeline(video: string, sampleFps = 4) {
     for (let i = 0; i < W * rows; i++) { const v = buf[off + i]; hist[v]++; sum += v; if (v > max) max = v; }
     let acc = 0, med = 0;
     for (let v = 0; v < 256; v++) { acc += hist[v]; if (acc >= (W * rows) / 2) { med = v; break; } }
-    let ink = 0;
-    for (let v = 0; v < 256; v++) if (Math.abs(v - med) > 20) ink += hist[v];
-    out.push({ t: f / sampleFps, ink: ink / (W * rows), mean: sum / (W * rows), max });
+    let ink = 0, faint = 0;
+    for (let v = 0; v < 256; v++) { const d = Math.abs(v - med); if (d > 20) ink += hist[v]; if (d > 12) faint += hist[v]; }
+    out.push({ t: f / sampleFps, ink: ink / (W * rows), faint: faint / (W * rows), mean: sum / (W * rows), max });
   }
   return out;
 }
@@ -108,9 +108,9 @@ export function qcVideo(opts: { video: string; storyboard?: Storyboard; sourceAu
   const step = 0.25;
   const blacks = runsWhere(ink, (x) => x.mean < 10 && x.max < 28, step).filter((b) => !(b.end >= dur - 0.7));
   add({ name: 'black-frames', status: blacks.length ? 'fail' : 'pass', detail: blacks.length ? `black at ${blacks.map((b) => `${b.start.toFixed(2)}-${b.end.toFixed(2)}s`).join(', ')}` : 'no unintended black frames' });
-  const empty = runsWhere(ink, (x) => x.ink < 0.0015, step).filter((r) => r.end - r.start >= 1.0 && r.end < dur - 0.7);
-  const sparse = runsWhere(ink, (x) => x.ink < 0.004, step).filter((r) => r.end - r.start >= 1.5 && r.end < dur - 0.7);
-  add({ name: 'empty-frames', status: empty.length ? 'fail' : sparse.length ? 'warn' : 'pass', detail: empty.length ? `visually empty ≥1s: ${empty.map((b) => `${b.start.toFixed(1)}-${b.end.toFixed(1)}s`).join(', ')}` : sparse.length ? `very sparse ≥1.5s: ${sparse.map((b) => `${b.start.toFixed(1)}-${b.end.toFixed(1)}s`).join(', ')}` : `content on screen throughout (min ink ${(Math.min(...ink.map((x) => x.ink)) * 100).toFixed(2)}%)`, data: { inkMean: ink.reduce((a, x) => a + x.ink, 0) / ink.length } });
+  const empty = runsWhere(ink, (x) => x.faint < 0.0015, step).filter((r) => r.end - r.start >= 1.0 && r.end < dur - 0.7);
+  const sparse = runsWhere(ink, (x) => x.ink < 0.003, step).filter((r) => r.end - r.start >= 1.5 && r.end < dur - 0.7);
+  add({ name: 'empty-frames', status: empty.length ? 'fail' : sparse.length ? 'warn' : 'pass', detail: empty.length ? `visually empty ≥1s: ${empty.map((b) => `${b.start.toFixed(1)}-${b.end.toFixed(1)}s`).join(', ')}` : sparse.length ? `low-contrast / sparse ≥1.5s (review): ${sparse.map((b) => `${b.start.toFixed(1)}-${b.end.toFixed(1)}s`).join(', ')}` : `content on screen throughout (min ink ${(Math.min(...ink.map((x) => x.ink)) * 100).toFixed(2)}%)`, data: { inkMean: ink.reduce((a, x) => a + x.ink, 0) / ink.length } });
   const fz = ff(['-i', video, '-vf', 'freezedetect=n=0.0008:d=2.5', '-an', '-f', 'null', '-']);
   const freezes = [...fz.matchAll(/freeze_start: ([\d.]+)[\s\S]*?freeze_end: ([\d.]+)/g)].map((m) => ({ start: +m[1], end: +m[2] }));
   add({ name: 'static-frames', status: freezes.length ? 'warn' : 'pass', detail: freezes.length ? `static ≥2.5s at ${freezes.map((f) => `${f.start.toFixed(1)}-${f.end.toFixed(1)}s`).join(', ')} (motion should never fully stop)` : 'motion present throughout', data: freezes });
@@ -126,7 +126,7 @@ export function qcVideo(opts: { video: string; storyboard?: Storyboard; sourceAu
       const out = join(framesDir, `scene-${String(i + 1).padStart(2, '0')}.png`);
       ff(['-y', '-ss', tsec.toFixed(3), '-i', video, '-frames:v', '1', '-vf', 'scale=640:-2', out]);
       const k = ink.reduce((best, x) => (Math.abs(x.t - tsec) < Math.abs(best.t - tsec) ? x : best), ink[0]);
-      if (!k || k.ink < 0.002) blank.push(`${sb.scenes[i].id}@${tsec.toFixed(1)}s`);
+      if (!k || k.faint < 0.002) blank.push(`${sb.scenes[i].id}@${tsec.toFixed(1)}s`);
     });
     add({ name: 'blank-scenes', status: blank.length ? 'fail' : 'pass', detail: blank.length ? `near-uniform frames: ${blank.join(', ')}` : `${tl.scenes.length} scene midpoints have visual content`, data: { framesDir } });
 

@@ -49,4 +49,4 @@ docs/       this documentation
 - 1080p30 render: **≈6 frames/s** (≈5× slower than realtime): a 5-minute video takes ≈25 min.
 - Whisper large-v3-turbo: ≈1× realtime on 4 threads (a 5-minute narration takes ≈5 min). `--model base` takes ≈1/6 of that.
 - 3D scenes (WebGL on SwiftShader) and `MotionBlur` are the most expensive. The planner caps 3D at two scenes.
-- 4K renders the 1080 layout at `scale: 2` (crisp vectors) and costs ≈4× more per frame.
+- 4K (3840×2160) renders the 1080 layout at `scale: 2` (crisp vectors): measured **≈1.75 frames/s** (≈17× realtime). A 5-minute video takes ≈85 min.

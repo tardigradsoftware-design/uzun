@@ -93,7 +93,7 @@ export const TimelineScene: React.FC<SceneProps<{ title?: string; kicker?: strin
     <SceneShell>
       {bigOn && (
         <AbsoluteFill style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', pointerEvents: 'none' }}>
-          <div style={{ fontFamily: `'${t.type.display}'`, fontWeight: 800, fontSize: Math.min(width * 0.36, height * 0.62), lineHeight: 1, letterSpacing: '-0.04em', color: 'transparent', WebkitTextStroke: `${t.u(3)}px ${alpha(t.palette.accent, 0.42)}`, transform: `translateY(${-t.u(60) + (1 - swap) * t.u(120)}px)`, opacity: bigIn * (0.35 + 0.65 * swap) }}>
+          <div style={{ fontFamily: `'${t.type.display}'`, fontWeight: 800, fontSize: Math.min(width * 0.36, height * 0.62), lineHeight: 1, letterSpacing: '-0.04em', color: 'transparent', WebkitTextStroke: `${t.u(3)}px ${alpha(t.palette.accent, 0.6)}`, transform: `translateY(${-t.u(60) + (1 - swap) * t.u(120)}px)`, opacity: bigIn * (0.35 + 0.65 * swap) }}>
             {events[cur]?.label}
           </div>
         </AbsoluteFill>
@@ -101,7 +101,7 @@ export const TimelineScene: React.FC<SceneProps<{ title?: string; kicker?: strin
       {props.kicker && <Kicker text={props.kicker} at={sceneIn} style={{ marginBottom: t.u(16) }} />}
       {props.title && <div style={{ ...headlineStyle(t, 56), ...title }}>{props.title}</div>}
       <div style={{ flex: 1, display: 'flex', alignItems: 'flex-end', paddingBottom: t.u(40) }}>
-        <Timeline events={events} width={width - t.u(t.layout.margin) * 2} height={t.u(520)} start={sceneIn} axisFrames={t.f(24)} />
+        <Timeline events={events} width={width - t.u(t.layout.margin) * 2} height={t.vertical ? height * 0.5 : t.u(520)} start={sceneIn} axisFrames={t.f(24)} />
       </div>
     </SceneShell>
   );
