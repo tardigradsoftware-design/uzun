@@ -90,7 +90,7 @@ export function emphasisCss(kind: TypoDirection['emphasis'], accent: string, ink
     case 'outline': return { style: { color: 'transparent', WebkitTextStroke: `0.035em ${accent}` } as React.CSSProperties };
     case 'serifItalic': return { style: { fontFamily: `'${serif}'`, fontStyle: 'italic', fontWeight: 500, color: accent, letterSpacing: '-0.01em' } };
     case 'weight': return { style: { fontWeight: 900, color: ink } };
-    case 'scale': return { style: { color: accent, display: 'inline-block', transform: `scale(${1 + 0.18 * p})`, transformOrigin: '50% 80%' } };
+    case 'scale': return { style: { color: accent, fontSize: `${1 + 0.16 * p}em`, lineHeight: 1 } };
     default: return { style: { color: accent } };
   }
 }

@@ -11,6 +11,7 @@ import { useTheme } from '../../design/theme';
 import { caseText, emphasisCss, enterCss, exitCss, needsMask, TypoDirection } from '../../design/typography';
 import { normalizeToken } from '../../engine/wordContext';
 import { graphemes } from './split';
+import { InCompose } from './Compose';
 
 export type TypeSetProps = {
   text: string;
@@ -36,7 +37,9 @@ export const TypeSet: React.FC<TypeSetProps> = ({ text, start = 0, starts, empha
   const td = t.typo;
   const fam = entrance ?? td.entrance;
   const u = unit ?? (fam === 'typewriter' ? 'char' : td.unit);
-  const al = align ?? td.align;
+  const inCompose = React.useContext(InCompose);
+  const al0 = align ?? td.align;
+  const al = inCompose && al0 === 'asymmetric' ? 'left' : al0;
   const words = text.split(/\s+/).filter(Boolean);
   const st = t.f(Math.max(2, t.motion.wordStagger));
   const ws = words.map((_, i) => starts?.[i] ?? start + i * st);

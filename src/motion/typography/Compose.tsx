@@ -16,6 +16,9 @@ import { progress, clamp } from '../../core/timing';
 import { springStep } from '../../core/springs';
 import { caseText } from '../../design/typography';
 
+/** inside Compose the composition owns placement: TypeSet must not add its own asymmetric offsets */
+export const InCompose = React.createContext(false);
+
 export type ComposeProps = {
   /** main text block (already a TypeSet etc.) — rendered at a size picked by the composition */
   main: (size: number) => React.ReactNode;
@@ -29,7 +32,9 @@ export type ComposeProps = {
   folio?: string;
 };
 
-export const Compose: React.FC<ComposeProps> = ({ main, kicker, aside, keyword, density = 0.5, at = 0, folio }) => {
+export const Compose: React.FC<ComposeProps> = (props) => <InCompose.Provider value={true}><ComposeInner {...props} /></InCompose.Provider>;
+
+const ComposeInner: React.FC<ComposeProps> = ({ main, kicker, aside, keyword, density = 0.5, at = 0, folio }) => {
   const t = useTheme();
   const frame = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
@@ -64,14 +69,14 @@ export const Compose: React.FC<ComposeProps> = ({ main, kicker, aside, keyword, 
 
   switch (c) {
     case 'poster': {
-      const size = base * 1.55;
+      const size = Math.min(base * 1.55, 150);
       return (
         <AbsoluteFill>
           {decor}{folioEl}
           {keyword && <div style={{ position: 'absolute', right: -width * 0.04, top: height * 0.04, fontFamily: `'${t.type.display}'`, fontWeight: 900, fontSize: height * 0.42, lineHeight: 0.8, letterSpacing: '-0.06em', color: alpha(t.palette.accent, 0.08), whiteSpace: 'nowrap', transform: `translateX(${(1 - enter) * 120 - drift * 60}px)` }}>{caseText(t.typo, keyword)}</div>}
-          <div style={{ position: 'absolute', left: M, right: -width * 0.08, bottom: capPad, display: 'flex', flexDirection: 'column', gap: t.u(26) }}>
+          <div style={{ position: 'absolute', left: M, right: M, bottom: capPad, display: 'flex', flexDirection: 'column', gap: t.u(26) }}>
             {kicker}
-            <div style={{ width: width * 1.02 }}>{main(size)}</div>
+            <div style={{ width: width - M * 2 }}>{main(size)}</div>
             <div style={{ width: t.u(220) * enter, height: t.u(12), background: t.palette.accent }} />
             {aside && <div style={{ maxWidth: width * 0.5 }}>{aside}</div>}
           </div>
@@ -83,7 +88,7 @@ export const Compose: React.FC<ComposeProps> = ({ main, kicker, aside, keyword, 
       return (
         <AbsoluteFill>
           {decor}{folioEl}
-          <div style={{ position: 'absolute', left: M * 1.2, bottom: capPad + t.u(10), maxWidth: width * 0.46, display: 'flex', flexDirection: 'column', gap: t.u(20) }}>
+          <div style={{ position: 'absolute', left: M * 1.2, bottom: capPad + t.u(10), width: width * 0.5, display: 'flex', flexDirection: 'column', gap: t.u(20) }}>
             {kicker}
             <div style={{ width: t.u(80) * enter, height: 2, background: t.palette.ink }} />
             {main(size)}
@@ -93,7 +98,7 @@ export const Compose: React.FC<ComposeProps> = ({ main, kicker, aside, keyword, 
       );
     }
     case 'layered': {
-      const size = base * 1.05;
+      const size = base * 1.2;
       return (
         <AbsoluteFill>
           {decor}{folioEl}
