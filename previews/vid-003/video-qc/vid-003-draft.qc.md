@@ -13,11 +13,11 @@
 | ✅ | audio-sync | rendered audio offset vs source: 0 ms (±10 ms resolution) |
 | ✅ | audio-fidelity | source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -16.5 LUFS (Δ 0.01 LU), true peak -1 dBFS |
 | ✅ | black-frames | no unintended black frames |
-| ✅ | empty-frames | content on screen throughout (min ink 0.00%) |
-| ⚠️ | static-frames | static ≥2.5s at 81.9-85.2s, 153.5-157.0s (motion should never fully stop) |
+| ✅ | empty-frames | content on screen throughout (min ink 0.20%) |
+| ⚠️ | static-frames | static ≥2.5s at 153.5-157.0s (motion should never fully stop) |
 | ✅ | blank-scenes | 25 scene midpoints have visual content |
 | ✅ | scene-timing | 25 contiguous scenes covering the narration |
 | ✅ | subtitle-sync | 491 timed words, 0 invalid; captions mode phrase |
 | ✅ | assets-present | 1 referenced files present |
 | ✅ | asset-licenses | 0 registered assets, all licenses cleared |
-| ⚠️ | file-size | 7.2 MB, 0.3 Mbit/s average |
+| ⚠️ | file-size | 7.3 MB, 0.3 Mbit/s average |
