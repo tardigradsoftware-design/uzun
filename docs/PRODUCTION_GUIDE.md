@@ -7,6 +7,17 @@
 
 That's all. Scene design, animation, transitions, assets and timing are handled by the engine and the creative director.
 
+## Dataset-driven (legal channel)
+```bash
+npx tsx pipeline/dataset/import.ts          # data/source/*.xlsx → data/scripts.json (200 scripts, verbatim)
+npx tsx pipeline/analysis/runAll.ts         # per-script content analysis → data/analysis/<ID>.json + INDEX.md
+npm run vid -- from-dataset VID_005 --audio "VID_005_uzun.mp3"   # project with verbatim narration
+npm run vid -- analyze vid-005 && npm run vid -- align vid-005
+# director: write projects/vid-005/director.ts (phrase-anchored scenes) → npx tsx projects/vid-005/director.ts
+git push   # CI: plan QC → previews/vid-005/ (stills) + videos/uzun/VID_005 - <Başlık>.mp4
+```
+Rendering happens ONLY on GitHub Actions.
+
 ## What happens
 ```bash
 npm run vid -- new <slug> --audio <file> --script <file> --topic "…" [--format 1080p30|vertical30|4k30|1080p60|1080p24|1080p25] [--style auto|…] [--captions phrase|karaoke|bold|minimal|none]

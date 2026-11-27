@@ -49,3 +49,18 @@ Every scene reads narration timing via `useSceneTiming()`: `at('word or phrase')
 `npm run studio` opens Remotion Studio with compositions `Storyboard` (demo), `MotionLab` and `MotionLabVertical` (15 cells covering every family).
 `npx tsx scripts/lab-stills.ts [MotionLab|MotionLabVertical|FxProbe] [frames]` writes stills and a contact sheet to `out/lab/`.
 `npx tsx scripts/format-stills.ts <slug> 1080 1920` previews a project's storyboard in another aspect ratio.
+
+## H · Legal-education & UI simulation (`src/motion/ui`, `src/scenes/LegalScenes.tsx`)
+| Scene / component | Purpose |
+|---|---|
+| `walkthrough` (`Walkthrough`) | Simulated portal/app driven by cue-timed steps: `home · type · results · open · page · tap · focus(note) · form · submit · done · toast`. Browser or phone, skins `edevlet · bank · insurer · bddk · tahkim · operator · health · generic`. Cursor/touch path and camera zoom derive from the steps; optional side panel of numbered instructions. Always badged **“Temsilî arayüz”**. |
+| `document` | Petition/contract page: lines type in on cues, labels, highlight marker, signature, “Gönderildi” stamp. |
+| `decision` | Decision tree (any depth), edges draw on cues, optional highlighted path. |
+| `table` | Animated table, rows preview dimmed then light on cue, tone/highlight rows. |
+| `warning` | Caution/danger sequence with a quoted claim that gets struck through on cue. |
+| `calculation` | Symbolic formula chips (never invents amounts). |
+| `notification` | Phone lock-screen notifications arriving on cues. |
+| `list` + `check: true` | Animated checklist (boxes tick on cues). |
+| Captions | `emphasis: true` colours numbers/deadlines, legal terms/institutions, warnings; per-scene `captionPosition: top|bottom|none` keeps UI uncovered. |
+
+Verified interface facts live in `data/interfaces/verified.json` (service names + source URL). Unverified screens are illustrative only.

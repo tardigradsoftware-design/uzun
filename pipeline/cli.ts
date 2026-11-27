@@ -13,6 +13,7 @@
  *   search-assets <query> [--source openverse|wikimedia]
  *   fetch-asset <slug> --url … --id … --license … [--author …] [--attribution …] [--scene sXX]
  *   credits <slug>
+ *   from-dataset <VID_ID> --audio <mp3> [--short]   create a project from data/scripts.json (verbatim narration)
  *   doctor                         environment self-check
  *   selftest [--preset draft]      full end-to-end test on the synthetic fixture
  */
@@ -36,6 +37,7 @@ import { creditsMarkdown, fetchAsset } from './assets/registry';
 import { searchOpenverse, searchWikimedia } from './assets/search';
 import { availableModels, whisperAvailable, WHISPER_BIN } from './align/whisper';
 import { browserExecutable } from './render/browser';
+import { analyzeContent } from './analysis/contentAnalysis';
 
 const [, , cmd, ...rest] = process.argv;
 const flags: Record<string, string> = {};
@@ -199,6 +201,23 @@ async function cmdDoctor() {
       break;
     }
     case 'credits': console.log(creditsMarkdown(projectPaths(slug).assets)); break;
+    case 'from-dataset': {
+      // npm run vid -- from-dataset VID_005 --audio <mp3> [--format 1080p30|vertical30] [--short]
+      const id = pos[0];
+      const recs = JSON.parse(readFileSync(join(ROOT, 'data', 'scripts.json'), 'utf8')) as any[];
+      const r = recs.find((x) => x.id === id);
+      if (!r) throw new Error(`${id} not in data/scripts.json (run: npx tsx pipeline/dataset/import.ts)`);
+      const short = flags.short === 'true';
+      const s2 = `${id.toLowerCase().replace('_', '-')}${short ? '-short' : ''}`;
+      const tmp = join(ROOT, 'projects', `.${s2}.script.txt`);
+      writeFileSync(tmp, (short ? r.shortTts : r.longTts) + '\n');
+      flags.script = tmp; flags.title = short ? r.shortTitle : r.longTitle; flags.topic = r.longTitle; flags.format = flags.format ?? (short ? 'vertical30' : '1080p30');
+      await cmdNew(s2);
+      const p = projectPaths(s2);
+      writeJSON(join(p.work, 'content-analysis.json'), analyzeContent(id, short ? r.shortTts : r.longTts, flags.title));
+      log(`${id} → projects/${s2} (script verbatim from dataset, content analysis in work/content-analysis.json)`);
+      break;
+    }
     case 'doctor': await cmdDoctor(); break;
     case 'selftest': {
       // end-to-end test with the synthetic (espeak) fixture — exercises every stage incl. render + QC

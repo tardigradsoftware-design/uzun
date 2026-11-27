@@ -30,3 +30,12 @@
 - Accepted licences: CC0, public domain, CC-BY (with attribution), CC-BY-SA (with attribution and share-alike note), Unsplash, Pexels, Pixabay, Mixkit, OFL, MIT, ISC, Apache-2.0.
 - Rejected licences: NC, ND, editorial-only, unknown.
 - Default policy: **original procedural graphics first**. External assets are used only when a real photograph or document adds meaning.
+
+## Additional evaluations (legal education upgrade)
+| Tool | License | Decision | Why |
+|---|---|---|---|
+| Theatre.js | Apache-2.0 (core) | Not integrated | Studio-style keyframe authoring; our cue-anchored director + closed-form springs already give deterministic timing without a second runtime |
+| Anime.js 4 | MIT | Not integrated | Runtime-timed; deterministic use would need manual seeking per frame — duplicates `core/` |
+| Framer Motion / Motion | MIT | Not for rendered frames | Time-driven at runtime, non-deterministic under parallel SSR |
+| ExcelJS | MIT | Integrated | Reads `uzun_tts.xlsx` / scenario sheets (dataset import) |
+| Official sources (turkiye.gov.tr service pages) | public info | Used for verification | Service names in walkthroughs come from official pages, recorded in `data/interfaces/verified.json` |
