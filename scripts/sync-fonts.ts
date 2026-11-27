@@ -26,6 +26,21 @@ const SPECS: Spec[] = [
   { pkg: '@fontsource/bebas-neue', css: ['400.css'], role: 'condensed caps display', license: 'OFL-1.1' },
   { pkg: '@fontsource/instrument-serif', css: ['400.css', '400-italic.css'], role: 'elegant display serif', license: 'OFL-1.1' },
   { pkg: '@fontsource/dm-serif-display', css: ['400.css', '400-italic.css'], role: 'display serif', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/newsreader', css: ['wght.css', 'wght-italic.css'], role: 'news serif', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/bricolage-grotesque', css: ['wght.css'], role: 'expressive grotesque', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/schibsted-grotesk', css: ['wght.css'], role: 'editorial grotesk', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/literata', css: ['wght.css', 'wght-italic.css'], role: 'book serif', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/source-serif-4', css: ['wght.css', 'wght-italic.css'], role: 'text serif', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/dm-sans', css: ['wght.css'], role: 'geometric sans', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/plus-jakarta-sans', css: ['wght.css'], role: 'modern sans', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/figtree', css: ['wght.css'], role: 'friendly sans', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/onest', css: ['wght.css'], role: 'civic sans', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/ibm-plex-sans', css: ['wght.css', 'wght-italic.css'], role: 'institutional sans', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/work-sans', css: ['wght.css'], role: 'workhorse sans', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/epilogue', css: ['wght.css'], role: 'display grotesk', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/instrument-sans', css: ['wght.css'], role: 'refined sans', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/hanken-grotesk', css: ['wght.css'], role: 'neutral grotesk', license: 'OFL-1.1' },
+  { pkg: '@fontsource/young-serif', css: ['400.css'], role: 'soft display serif', license: 'OFL-1.1' },
 ];
 
 const ROOT = process.cwd();

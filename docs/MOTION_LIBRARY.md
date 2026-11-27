@@ -64,3 +64,11 @@ Every scene reads narration timing via `useSceneTiming()`: `at('word or phrase')
 | Captions | `emphasis: true` colours numbers/deadlines, legal terms/institutions, warnings; per-scene `captionPosition: top|bottom|none` keeps UI uncovered. |
 
 Verified interface facts live in `data/interfaces/verified.json` (service names + source URL). Unverified screens are illustrative only.
+
+## I · Typographic Art Direction (per video)
+`src/design/typography.ts` defines the TAD; `ThemeProvider` merges it into every scene (`useTheme().typo`). It is produced per video by `pipeline/director/artDirection.ts`:
+- content profile from the script analysis (finance, digital government, legal, health, telecom, urgency, procedure density, …)
+- every axis scored by fit; options used by recent videos penalised (`data/art-directions.json`); deterministic tie-break by video ID
+- axes: font pairing (14 curated pairings over 32 OFL families), weights/tracking/leading, scale & contrast, case, alignment (left/center/asymmetric), entrance (10 families), exit, unit (word/line/char), emphasis (8), subtitles (band · shadow · rail · chips · editorial · ticker · stack), numbers (countUp · odometer · slam · outline · tabular), kicker (5), chapter numerals (4), accent
+- `sceneTypo()` adds coherent scene-level deviations (warnings, quotes, walkthroughs, questions)
+`TypeSet` is the single typesetter used by title, statement, question, chapter, editorial, conclusion and end-screen scenes; legacy `WordReveal/CharReveal/MaskLines` remain as low-level tools only.

@@ -12,6 +12,7 @@ import { springStep, SPRINGS } from '../core/springs';
 import { progress } from '../core/timing';
 import { alpha } from '../design/palettes';
 import { upper } from '../motion/typography/split';
+import { TypeSet } from '../motion/typography/TypeSet';
 
 export const QuestionScene: React.FC<SceneProps<{ question: string; emphasis?: string[] }>> = ({ props }) => {
   const t = useTheme();
@@ -25,9 +26,9 @@ export const QuestionScene: React.FC<SceneProps<{ question: string; emphasis?: s
   return (
     <SceneShell>
       <AbsoluteFill style={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-        <div style={{ position: 'absolute', fontFamily: `'${t.type.serif}'`, fontSize: height * 1.1, lineHeight: 1, color: alpha(t.palette.accent, 0.13), transform: `scale(${0.75 + 0.25 * qp + 0.04 * progress(frame, sceneIn, t.f(90), 'sineInOut')}) rotate(${(1 - qp) * 8}deg)`, opacity: progress(frame, sceneIn, t.f(12)) * (0.35 + 0.65 * Math.min(1, qp)) }}>?</div>
-        <div style={{ ...displayStyle(t, props.question.length > 60 ? 88 : 116), maxWidth: t.u(1500), textAlign: 'center' }}>
-          <WordReveal text={props.question} wordStarts={props.question.split(/\s+/).map((_, i) => words[i]?.f0 ?? sceneIn + i * t.f(5))} mode="rise" align="center" emphasis={emphIdx} />
+        <div style={{ position: 'absolute', right: t.typo.align === 'center' ? undefined : t.u(60), fontFamily: `'${t.type.serif}'`, fontSize: height * 1.1, lineHeight: 1, color: alpha(t.palette.accent, 0.13), transform: `scale(${0.75 + 0.25 * qp + 0.04 * progress(frame, sceneIn, t.f(90), 'sineInOut')}) rotate(${(1 - qp) * 8}deg)`, opacity: progress(frame, sceneIn, t.f(12)) * (0.35 + 0.65 * Math.min(1, qp)) }}>?</div>
+        <div style={{ ...displayStyle(t, props.question.length > 60 ? 88 : 116), maxWidth: t.u(1500), textAlign: t.typo.align === 'center' ? 'center' : 'left', alignSelf: t.typo.align === 'center' ? undefined : 'stretch' }}>
+          <TypeSet text={props.question} starts={props.question.split(/\s+/).map((_, i) => words[i]?.f0 ?? sceneIn + i * t.f(5))} emphasis={props.emphasis} />
         </div>
       </AbsoluteFill>
     </SceneShell>

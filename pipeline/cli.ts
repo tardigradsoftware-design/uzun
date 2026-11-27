@@ -38,6 +38,7 @@ import { searchOpenverse, searchWikimedia } from './assets/search';
 import { availableModels, whisperAvailable, WHISPER_BIN } from './align/whisper';
 import { browserExecutable } from './render/browser';
 import { analyzeContent } from './analysis/contentAnalysis';
+import { artDirection, sceneTypo } from './director/artDirection';
 
 const [, , cmd, ...rest] = process.argv;
 const flags: Record<string, string> = {};
@@ -90,6 +91,12 @@ async function cmdPlan(slug: string) {
   const brief = readJSON<Brief>(p.brief);
   const al = existsSync(p.alignment) ? readJSON<any>(p.alignment) : await cmdAlign(slug);
   const { storyboard, analysis } = planStoryboard(al, brief, { slug, audioSrc: narrationFile(slug).rel, scriptText: readFileSync(p.script, 'utf8') });
+  // fresh typographic art direction for THIS video (content-driven, anti-repetition)
+  const vidId = slug.replace(/^vid-?/i, 'VID_').replace(/-short$/i, '').toUpperCase();
+  const tad = artDirection(vidId, analyzeContent(vidId, readFileSync(p.script, 'utf8'), brief.title));
+  storyboard.style.typo = tad;
+  storyboard.scenes.forEach((sc) => { const d = sceneTypo(sc.type, tad); if (d) sc.typo = d; });
+  log(`typographic art direction: ${tad.name}`);
   if (existsSync(p.storyboard) && flags.force !== 'true') { const draft = p.storyboard.replace(/\.json$/, '.draft.json'); writeJSON(draft, storyboard); warn(`storyboard.json exists (creative pass preserved) → new draft at ${draft}. Use --force to overwrite.`); }
   else writeJSON(p.storyboard, storyboard);
   writeJSON(p.scriptAnalysis, analysis.map((a) => ({ type: a.type, start: a.beat.start, end: a.beat.end, text: a.beat.text, reason: a.reason, tone: a.tone, score: a.score })));

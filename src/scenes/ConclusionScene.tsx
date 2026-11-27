@@ -8,6 +8,7 @@ import { springStep } from '../core/springs';
 import { progress, clamp } from '../core/timing';
 import { ParticleField } from '../motion/graphics/ParticleField';
 import { alpha } from '../design/palettes';
+import { TypeSet } from '../motion/typography/TypeSet';
 
 export const ConclusionScene: React.FC<SceneProps<{ keywords?: string[]; line: string; signoff?: string; cue?: string }>> = ({ props }) => {
   const t = useTheme();
@@ -33,7 +34,7 @@ export const ConclusionScene: React.FC<SceneProps<{ keywords?: string[]; line: s
             })}
           </div>
         )}
-        <div style={{ ...displayStyle(t, props.line.length > 40 ? 84 : 112), textAlign: 'center', maxWidth: t.u(1500), ...line }}>{props.line}</div>
+        <TypeSet text={props.line} start={lineAt} style={{ ...displayStyle(t, props.line.length > 40 ? 84 : 112), maxWidth: t.u(1500) }} />
         {props.signoff && <div style={{ ...bodyStyle(t, 30), letterSpacing: '0.08em', ...sign }}>{props.signoff}</div>}
       </AbsoluteFill>
     </SceneShell>

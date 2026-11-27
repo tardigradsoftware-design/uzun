@@ -13,6 +13,7 @@ You are the creative director + engineer for this repo. The user supplies only: 
 5. `render` → `qc`. Never deliver with a QC ❌. Inspect the QC contact sheet yourself.
 
 ## Rules
+- **Typography is re-art-directed per video.** Never reuse a previous video's type decisions by default. `pipeline/director/artDirection.ts` builds a Typographic Art Direction (fonts, hierarchy, case, alignment, entrance/exit, emphasis, subtitles, numbers, kickers, chapter numerals, accent) from the script's content profile and penalises options used by recent videos (`data/art-directions.json`). Put it in `storyboard.style.typo`; per-scene deviations go in `scene.typo`. Components read `useTheme().typo` / `TypeSet`; do not hard-code type choices in scenes.
 - **NEVER render locally (no `vid render`, no `vid stills`, no lab/format stills).** All rendering runs on GitHub Actions (`.github/workflows/render.yml`): commit/push the storyboard → CI renders → saves to `videos/uzun|kisa/<ID> - <Başlık>.mp4`.
 - Never alter the supplied audio. Never generate narration unless asked.
 - Frame-pure code only: no Math.random, timers or CSS transitions in compositions.

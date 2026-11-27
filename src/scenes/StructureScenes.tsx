@@ -17,6 +17,7 @@ import { Flash } from '../motion/effects/Effects';
 import { upper } from '../motion/typography/split';
 import { MaskLines } from '../motion/typography/MaskLines';
 import { splitHeadline } from './EditorialScenes';
+import { TypeSet } from '../motion/typography/TypeSet';
 
 export const ChapterScene: React.FC<SceneProps<{ step: number; total: number; title: string; label?: string; icon?: string; cue?: string }>> = ({ props }) => {
   const t = useTheme();
@@ -32,15 +33,23 @@ export const ChapterScene: React.FC<SceneProps<{ step: number; total: number; ti
   return (
     <SceneShell>
       <div style={{ display: 'flex', flexDirection: t.vertical ? 'column' : 'row', alignItems: t.vertical ? 'flex-start' : 'center', gap: t.u(80) }}>
-        <div style={{ position: 'relative', fontFamily: `'${t.type.display}'`, fontWeight: 700, fontSize: Math.min(t.u(520), height * 0.5), lineHeight: 0.82, letterSpacing: '-0.06em', transform: `translateY(${(1 - numP) * t.u(80)}px)`, opacity: clamp(numP * 2) }}>
-          <span style={{ color: 'transparent', WebkitTextStroke: `${t.u(3)}px ${alpha(t.palette.accent, 0.7)}` }}>{num}</span>
-          <span style={{ position: 'absolute', inset: 0, color: t.palette.accent, clipPath: `inset(${(1 - fill) * 100}% 0 0 0)` }}>{num}</span>
-        </div>
+        {(() => {
+          const ch = t.typo.chapter;
+          const fsz = ch === 'smallIndex' ? t.u(120) : ch === 'croppedEdge' ? height * 0.9 : Math.min(t.u(520), height * 0.5);
+          const base: React.CSSProperties = { position: ch === 'croppedEdge' ? 'absolute' : 'relative', left: ch === 'croppedEdge' ? -fsz * 0.12 : undefined, bottom: ch === 'croppedEdge' ? -fsz * 0.2 : undefined, fontFamily: `'${t.type.display}'`, fontWeight: 800, fontSize: fsz, lineHeight: 0.82, letterSpacing: '-0.06em', transform: `translateY(${(1 - numP) * t.u(80)}px)`, opacity: clamp(numP * 2) * (ch === 'croppedEdge' ? 0.14 : 1), zIndex: 0 };
+          if (ch === 'solidGiant' || ch === 'croppedEdge' || ch === 'smallIndex') return <div style={{ ...base, color: t.palette.accent }}>{num}</div>;
+          return (
+            <div style={base}>
+              <span style={{ color: 'transparent', WebkitTextStroke: `${t.u(3)}px ${alpha(t.palette.accent, 0.7)}` }}>{num}</span>
+              <span style={{ position: 'absolute', inset: 0, color: t.palette.accent, clipPath: `inset(${(1 - fill) * 100}% 0 0 0)` }}>{num}</span>
+            </div>
+          );
+        })()}
         <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: t.u(26) }}>
           <div style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(30), letterSpacing: '0.24em', color: t.palette.muted, ...kick }}>
             {upper(props.label ?? 'Adım')} <span style={{ color: t.palette.accent }}>{num}</span> / {String(props.total).padStart(2, '0')}
           </div>
-          <MaskLines start={hit + t.f(2)} lines={lines} lineStyle={displayStyle(t, lines.length > 2 ? 78 : 96)} />
+          <TypeSet text={props.title} start={hit + t.f(2)} unit="line" lineChars={t.vertical ? 14 : 24} align="left" style={displayStyle(t, lines.length > 2 ? 78 : 96)} />
           <div style={{ display: 'flex', gap: t.u(14), marginTop: t.u(30) }}>
             {Array.from({ length: props.total }, (_, i) => {
               const s = springStep((frame - sceneIn - t.f(6) - i * t.f(3)) / fps, t.motion.spring);
@@ -141,7 +150,7 @@ export const EndScreenScene: React.FC<SceneProps<{ kicker?: string; line: string
       <AbsoluteFill style={{ display: 'flex', flexDirection: t.vertical ? 'column' : 'row', alignItems: 'center', padding: t.u(t.layout.margin), gap: t.u(80), opacity: fadeOut }}>
         <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: t.u(30) }}>
           {props.kicker && <Kicker text={props.kicker} at={sceneIn} />}
-          <div style={{ ...displayStyle(t, props.line.length > 50 ? 70 : 86), ...line }}>{props.line}</div>
+          <TypeSet text={props.line} start={sceneIn + t.f(4)} unit="line" lineChars={22} align="left" style={displayStyle(t, props.line.length > 50 ? 70 : 86)} />
           <div style={{ display: 'flex', flexDirection: 'column', gap: t.u(18), marginTop: t.u(10) }}>
             {(props.chips ?? []).map((c, i) => {
               const p = springStep((frame - at(c.cue, sceneIn + t.f(20) + i * t.f(10))) / fps, t.motion.spring);

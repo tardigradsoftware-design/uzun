@@ -7,6 +7,9 @@
 import { join } from 'node:path';
 import { directStoryboard, loadAlignment, writeDirected, SceneSpec } from '../../pipeline/director/anchors';
 import { projectPaths } from '../../pipeline/lib/paths';
+import { artDirection } from '../../pipeline/director/artDirection';
+import { analyzeContent } from '../../pipeline/analysis/contentAnalysis';
+import { readFileSync } from 'node:fs';
 
 const P = projectPaths('vid-003');
 const al = loadAlignment(P.alignment);
@@ -138,7 +141,7 @@ const scenes: SceneSpec[] = [
 const sb = directStoryboard({
   alignment: al, slug: 'vid-003', audioSrc: 'projects/vid-003/narration.mp3', format: '1080p30',
   title: 'Kredi Hayat Sigortası İptali ve Para İadesi Nasıl Alınır? (Şubeye Gitmeden Adım Adım)',
-  style: { name: 'legal' },
+  style: { name: 'legal', typo: artDirection('VID_003', analyzeContent('VID_003', readFileSync(P.script, 'utf8'))) },
   captions: { mode: 'phrase', emphasis: true },
   globalFx: {},
   scenes,

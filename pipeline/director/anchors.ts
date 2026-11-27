@@ -9,6 +9,7 @@ import type { Alignment } from '../align';
 import { storyboardSchema, type Storyboard, type Scene } from '../../src/engine/schema';
 import { normalizeToken } from '../../src/engine/wordContext';
 import { PRESETS } from '../render/presets';
+import { sceneTypo } from './artDirection';
 
 export type SceneSpec = Omit<Scene, 'start' | 'end' | 'id' | 'wordRange' | 'text' | 'props'> & { from: string; id?: string; props?: Record<string, any> };
 export type ChapterSpec = { from: string; to?: string; label: string };
@@ -36,7 +37,8 @@ export function directStoryboard(opts: {
   const scenes: Scene[] = opts.scenes.map((s, k) => {
     const w0 = idx[k], w1 = (idx[k + 1] ?? W.length) - 1;
     const { from, id, props, ...rest } = s;
-    return { ...rest, id: id ?? `s${String(k + 1).padStart(2, '0')}-${s.type}`, start: cutAt(w0), end: k + 1 < idx.length ? cutAt(idx[k + 1]) : al.durationSec, text: W.slice(w0, w1 + 1).map((w) => w.text).join(' '), wordRange: [w0, w1], props: props ?? {} } as Scene;
+    const typo = rest.typo ?? (opts.style.typo ? sceneTypo(s.type, opts.style.typo) : undefined);
+    return { ...rest, ...(typo ? { typo } : {}), id: id ?? `s${String(k + 1).padStart(2, '0')}-${s.type}`, start: cutAt(w0), end: k + 1 < idx.length ? cutAt(idx[k + 1]) : al.durationSec, text: W.slice(w0, w1 + 1).map((w) => w.text).join(' '), wordRange: [w0, w1], props: props ?? {} } as Scene;
   });
   const chapters = (opts.chapters ?? []).map((c) => {
     const a = findPhrase(W, c.from);

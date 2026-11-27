@@ -4,7 +4,7 @@ import { AbsoluteFill, useCurrentFrame, useVideoConfig } from 'remotion';
 import { SceneProps, SceneShell, Kicker, displayStyle, bodyStyle, useEnter, headlineStyle } from './common';
 import { useTheme } from '../design/theme';
 import { useSceneTiming } from '../engine/wordContext';
-import { CountUp, formatNumber } from '../motion/infographics/Numbers';
+import { CountUp, formatNumber, RollingDigits } from '../motion/infographics/Numbers';
 import { BarChart, LineChart, DonutChart, UnitChart, ProgressBar } from '../motion/infographics/Charts';
 import { Crowd } from '../motion/svg/Illustrations';
 import { PulseRings } from '../motion/graphics/Geometry';
@@ -31,7 +31,15 @@ export const StatScene: React.FC<SceneProps<{ value: number; prefix?: string; su
       {pre && <div style={{ ...displayStyle(t, 260), color: t.palette.ink, lineHeight: 0.9, position: swap > 0 ? 'absolute' : 'relative', inset: 0, opacity: preIn * (1 - swap), transform: `translateY(${-swap * t.u(60)}px)`, filter: `blur(${swap * 10}px)`, whiteSpace: 'nowrap' }}>{pre}</div>}
       {(!pre || swap > 0) && (
         <div style={{ ...displayStyle(t, 260), color: t.palette.accent, lineHeight: 0.9, transform: `scale(${0.9 + 0.1 * pop})`, transformOrigin: 'left bottom', opacity: swap, filter: `blur(${Math.max(0, 1 - (frame - numAt + 4) / 8) * 12}px)` }}>
-          <CountUp to={props.value} prefix={props.prefix} suffix={props.suffix} decimals={props.decimals} start={numAt} duration={t.f(36)} />
+          {(() => {
+            const nt = t.typo.numbers;
+            const txt = `${props.prefix ?? ''}${formatNumber(props.value, { decimals: props.decimals })}${props.suffix ?? ''}`;
+            if (nt === 'odometer') return <>{props.prefix}<RollingDigits value={formatNumber(props.value, { decimals: props.decimals })} start={numAt} />{props.suffix}</>;
+            if (nt === 'slam') return <span style={{ display: 'inline-block', transform: `scale(${1 + Math.max(0, 1 - pop) * 0.6})` }}>{txt}</span>;
+            if (nt === 'outline') return <span style={{ color: 'transparent', WebkitTextStroke: `${t.u(4)}px ${t.palette.accent}` }}><CountUp to={props.value} prefix={props.prefix} suffix={props.suffix} decimals={props.decimals} start={numAt} duration={t.f(36)} /></span>;
+            if (nt === 'tabular') return <span style={{ fontFamily: `'${t.type.mono}'`, letterSpacing: '-0.04em' }}><CountUp to={props.value} prefix={props.prefix} suffix={props.suffix} decimals={props.decimals} start={numAt} duration={t.f(36)} /></span>;
+            return <CountUp to={props.value} prefix={props.prefix} suffix={props.suffix} decimals={props.decimals} start={numAt} duration={t.f(36)} />;
+          })()}
         </div>
       )}
     </div>

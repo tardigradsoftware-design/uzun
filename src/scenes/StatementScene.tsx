@@ -11,6 +11,7 @@ import { springStep } from '../core/springs';
 import { clamp } from '../core/timing';
 import { alpha } from '../design/palettes';
 import { upper } from '../motion/typography/split';
+import { TypeSet } from '../motion/typography/TypeSet';
 
 type Variant = 'center' | 'left' | 'stacked' | 'giant' | 'split';
 
@@ -38,7 +39,7 @@ export const StatementScene: React.FC<SceneProps<{ text?: string; emphasis?: str
   const ghost = tokens.find((tk) => emph.has(normalizeToken(tk)))?.replace(/[.,;:!?]+$/, '');
   const n = content.length;
   const base = props.size ?? (variant === 'giant' ? (n > 40 ? 130 : 190) : n > 120 ? 64 : n > 70 ? 80 : n > 35 ? 100 : 128);
-  const align = variant === 'left' || variant === 'stacked' ? 'flex-start' : 'center';
+  const align = variant === 'left' || variant === 'stacked' || t.typo.align !== 'center' ? 'flex-start' : 'center';
   const lastSpoken = starts.filter((s) => s <= frame).length - 1;
 
   const renderWord = (tk: string, i: number) => {
@@ -101,9 +102,7 @@ export const StatementScene: React.FC<SceneProps<{ text?: string; emphasis?: str
       )}
       <AbsoluteFill style={{ padding: t.u(t.layout.margin), display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: align, gap: t.u(30) }}>
         {props.kicker && <Kicker text={props.kicker} at={sceneIn} line={align !== 'center'} />}
-        <div style={{ ...displayStyle(t, base), display: 'flex', flexWrap: 'wrap', justifyContent: align, textAlign: align === 'center' ? 'center' : 'left', maxWidth: t.u(variant === 'giant' ? 1700 : 1500) }}>
-          {tokens.map(renderWord)}
-        </div>
+        <TypeSet text={content} starts={starts} emphasis={[...emph]} dimSpoken={props.dimSpoken} align={variant === 'left' ? 'left' : undefined} style={{ ...displayStyle(t, base), maxWidth: t.u(variant === 'giant' ? 1700 : 1500) }} />
       </AbsoluteFill>
     </SceneShell>
   );

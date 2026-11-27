@@ -11,13 +11,14 @@ import { DrawIcon } from '../motion/svg/DrawIcon';
 import { progress } from '../core/timing';
 import { alpha } from '../design/palettes';
 import { upper } from '../motion/typography/split';
+import { TypeSet } from '../motion/typography/TypeSet';
 
-export const EditorialScene: React.FC<SceneProps<{ kicker?: string; headline: string; body?: string; highlight?: Array<{ word: string; kind?: any }>; sideNumber?: { value: number; suffix?: string; prefix?: string; label: string; plain?: boolean; count?: boolean }; icon?: string; issue?: string }>> = ({ props }) => {
+export const EditorialScene: React.FC<SceneProps<{ kicker?: string; headline: string; body?: string; highlight?: Array<{ word: string; kind?: any }>; headlineEmphasis?: string[]; sideNumber?: { value: number; suffix?: string; prefix?: string; label: string; plain?: boolean; count?: boolean }; icon?: string; issue?: string }>> = ({ props }) => {
   const t = useTheme();
   const { sceneIn, at } = useSceneTiming();
   const lines = splitHeadline(props.headline, t.vertical ? 14 : 22);
   const bodyWords = (props.body ?? '').split(/\s+/);
-  const highlights = (props.highlight ?? []).map((h) => ({ index: bodyWords.findIndex((w) => w.toLocaleLowerCase('tr').startsWith(h.word.toLocaleLowerCase('tr'))), at: at(h.word, sceneIn + t.f(30)), kind: h.kind ?? 'marker' })).filter((h) => h.index >= 0);
+  const highlights = (props.highlight ?? []).map((h) => ({ index: bodyWords.findIndex((w) => w.toLocaleLowerCase('tr').startsWith(h.word.toLocaleLowerCase('tr'))), at: at(h.word, sceneIn + t.f(30)), kind: h.kind ?? ({ marker: 'marker', underline: 'underline', invert: 'box', color: 'color' } as any)[t.typo.emphasis] ?? 'marker' })).filter((h) => h.index >= 0);
   const body = useEnter(sceneIn + t.f(18), { y: 24 });
   const side = useEnter(sceneIn + t.f(12), { x: 60, y: 0 });
   return (
@@ -29,7 +30,7 @@ export const EditorialScene: React.FC<SceneProps<{ kicker?: string; headline: st
             {props.issue && <span style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(20), color: t.palette.muted, letterSpacing: '0.1em' }}>{props.issue}</span>}
           </div>
           <Rule at={sceneIn + t.f(2)} />
-          <MaskLines start={sceneIn + t.f(6)} lines={lines} lineStyle={displayStyle(t, lines.length > 2 ? 84 : 104)} />
+          <TypeSet text={props.headline} start={sceneIn + t.f(6)} unit="line" lineChars={t.vertical ? 14 : 22} align="left" style={displayStyle(t, lines.length > 2 ? 84 : 104)} emphasis={props.headlineEmphasis} />
           {props.body && (
             <div style={body}>
               <HighlightText text={props.body} highlights={highlights} style={{ ...bodyStyle(t, 34), color: t.palette.ink, maxWidth: t.u(1000) }} />

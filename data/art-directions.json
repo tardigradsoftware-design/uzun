@@ -1,0 +1,36 @@
+[
+  {
+    "id": "VID_003",
+    "at": "2026-11-27T21:22:36.332Z",
+    "tad": {
+      "name": "Kurumsal Plex · clipWipe · ticker",
+      "rationale": "İçerik profili (finance:2.17, civic:1.33, authoritative:1.13, legal:0.83). Font: Kurumsal Plex; giriş: clipWipe; vurgu: weight; altyazı: ticker; sayılar: tabular; hizalama: left. Son 0 videoda kullanılanlar cezalandırıldı.",
+      "fonts": {
+        "display": "IBM Plex Sans Variable",
+        "headline": "IBM Plex Sans Variable",
+        "body": "IBM Plex Sans Variable",
+        "mono": "IBM Plex Mono",
+        "serif": "Source Serif 4 Variable",
+        "caption": "IBM Plex Sans Variable"
+      },
+      "displayWeight": 700,
+      "headlineWeight": 600,
+      "tracking": -0.025,
+      "leading": 1.04,
+      "scale": 1.07,
+      "contrast": 0.96,
+      "case": "none",
+      "align": "left",
+      "entrance": "clipWipe",
+      "exit": "fade",
+      "unit": "line",
+      "emphasis": "weight",
+      "captions": "ticker",
+      "captionPosition": "bottom",
+      "numbers": "tabular",
+      "kicker": "ruleMono",
+      "chapter": "smallIndex",
+      "accent": "#1F5FA8"
+    }
+  }
+]

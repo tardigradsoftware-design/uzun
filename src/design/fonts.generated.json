@@ -102,6 +102,96 @@
       "pkg": "@fontsource/dm-serif-display",
       "role": "display serif",
       "license": "OFL-1.1"
+    },
+    {
+      "family": "Newsreader Variable",
+      "pkg": "@fontsource-variable/newsreader",
+      "role": "news serif",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Bricolage Grotesque Variable",
+      "pkg": "@fontsource-variable/bricolage-grotesque",
+      "role": "expressive grotesque",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Schibsted Grotesk Variable",
+      "pkg": "@fontsource-variable/schibsted-grotesk",
+      "role": "editorial grotesk",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Literata Variable",
+      "pkg": "@fontsource-variable/literata",
+      "role": "book serif",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Source Serif 4 Variable",
+      "pkg": "@fontsource-variable/source-serif-4",
+      "role": "text serif",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "DM Sans Variable",
+      "pkg": "@fontsource-variable/dm-sans",
+      "role": "geometric sans",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Plus Jakarta Sans Variable",
+      "pkg": "@fontsource-variable/plus-jakarta-sans",
+      "role": "modern sans",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Figtree Variable",
+      "pkg": "@fontsource-variable/figtree",
+      "role": "friendly sans",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Onest Variable",
+      "pkg": "@fontsource-variable/onest",
+      "role": "civic sans",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "IBM Plex Sans Variable",
+      "pkg": "@fontsource-variable/ibm-plex-sans",
+      "role": "institutional sans",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Work Sans Variable",
+      "pkg": "@fontsource-variable/work-sans",
+      "role": "workhorse sans",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Epilogue Variable",
+      "pkg": "@fontsource-variable/epilogue",
+      "role": "display grotesk",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Instrument Sans Variable",
+      "pkg": "@fontsource-variable/instrument-sans",
+      "role": "refined sans",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Hanken Grotesk Variable",
+      "pkg": "@fontsource-variable/hanken-grotesk",
+      "role": "neutral grotesk",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Young Serif",
+      "pkg": "@fontsource/young-serif",
+      "role": "soft display serif",
+      "license": "OFL-1.1"
     }
   ],
   "faces": [
@@ -572,6 +662,350 @@
       "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
       "subset": "latin",
       "pkg": "@fontsource/dm-serif-display"
+    },
+    {
+      "family": "Newsreader Variable",
+      "file": "fonts/fontsource-variable/newsreader/newsreader-latin-ext-wght-normal.woff2",
+      "weight": "200 800",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/newsreader"
+    },
+    {
+      "family": "Newsreader Variable",
+      "file": "fonts/fontsource-variable/newsreader/newsreader-latin-wght-normal.woff2",
+      "weight": "200 800",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/newsreader"
+    },
+    {
+      "family": "Newsreader Variable",
+      "file": "fonts/fontsource-variable/newsreader/newsreader-latin-ext-wght-italic.woff2",
+      "weight": "200 800",
+      "style": "italic",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/newsreader"
+    },
+    {
+      "family": "Newsreader Variable",
+      "file": "fonts/fontsource-variable/newsreader/newsreader-latin-wght-italic.woff2",
+      "weight": "200 800",
+      "style": "italic",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/newsreader"
+    },
+    {
+      "family": "Bricolage Grotesque Variable",
+      "file": "fonts/fontsource-variable/bricolage-grotesque/bricolage-grotesque-latin-ext-wght-normal.woff2",
+      "weight": "200 800",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/bricolage-grotesque"
+    },
+    {
+      "family": "Bricolage Grotesque Variable",
+      "file": "fonts/fontsource-variable/bricolage-grotesque/bricolage-grotesque-latin-wght-normal.woff2",
+      "weight": "200 800",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/bricolage-grotesque"
+    },
+    {
+      "family": "Schibsted Grotesk Variable",
+      "file": "fonts/fontsource-variable/schibsted-grotesk/schibsted-grotesk-latin-ext-wght-normal.woff2",
+      "weight": "400 900",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/schibsted-grotesk"
+    },
+    {
+      "family": "Schibsted Grotesk Variable",
+      "file": "fonts/fontsource-variable/schibsted-grotesk/schibsted-grotesk-latin-wght-normal.woff2",
+      "weight": "400 900",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/schibsted-grotesk"
+    },
+    {
+      "family": "Literata Variable",
+      "file": "fonts/fontsource-variable/literata/literata-latin-ext-wght-normal.woff2",
+      "weight": "200 900",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/literata"
+    },
+    {
+      "family": "Literata Variable",
+      "file": "fonts/fontsource-variable/literata/literata-latin-wght-normal.woff2",
+      "weight": "200 900",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/literata"
+    },
+    {
+      "family": "Literata Variable",
+      "file": "fonts/fontsource-variable/literata/literata-latin-ext-wght-italic.woff2",
+      "weight": "200 900",
+      "style": "italic",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/literata"
+    },
+    {
+      "family": "Literata Variable",
+      "file": "fonts/fontsource-variable/literata/literata-latin-wght-italic.woff2",
+      "weight": "200 900",
+      "style": "italic",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/literata"
+    },
+    {
+      "family": "Source Serif 4 Variable",
+      "file": "fonts/fontsource-variable/source-serif-4/source-serif-4-latin-ext-wght-normal.woff2",
+      "weight": "200 900",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/source-serif-4"
+    },
+    {
+      "family": "Source Serif 4 Variable",
+      "file": "fonts/fontsource-variable/source-serif-4/source-serif-4-latin-wght-normal.woff2",
+      "weight": "200 900",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/source-serif-4"
+    },
+    {
+      "family": "Source Serif 4 Variable",
+      "file": "fonts/fontsource-variable/source-serif-4/source-serif-4-latin-ext-wght-italic.woff2",
+      "weight": "200 900",
+      "style": "italic",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/source-serif-4"
+    },
+    {
+      "family": "Source Serif 4 Variable",
+      "file": "fonts/fontsource-variable/source-serif-4/source-serif-4-latin-wght-italic.woff2",
+      "weight": "200 900",
+      "style": "italic",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/source-serif-4"
+    },
+    {
+      "family": "DM Sans Variable",
+      "file": "fonts/fontsource-variable/dm-sans/dm-sans-latin-ext-wght-normal.woff2",
+      "weight": "100 1000",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/dm-sans"
+    },
+    {
+      "family": "DM Sans Variable",
+      "file": "fonts/fontsource-variable/dm-sans/dm-sans-latin-wght-normal.woff2",
+      "weight": "100 1000",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/dm-sans"
+    },
+    {
+      "family": "Plus Jakarta Sans Variable",
+      "file": "fonts/fontsource-variable/plus-jakarta-sans/plus-jakarta-sans-latin-ext-wght-normal.woff2",
+      "weight": "200 800",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/plus-jakarta-sans"
+    },
+    {
+      "family": "Plus Jakarta Sans Variable",
+      "file": "fonts/fontsource-variable/plus-jakarta-sans/plus-jakarta-sans-latin-wght-normal.woff2",
+      "weight": "200 800",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/plus-jakarta-sans"
+    },
+    {
+      "family": "Figtree Variable",
+      "file": "fonts/fontsource-variable/figtree/figtree-latin-ext-wght-normal.woff2",
+      "weight": "300 900",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/figtree"
+    },
+    {
+      "family": "Figtree Variable",
+      "file": "fonts/fontsource-variable/figtree/figtree-latin-wght-normal.woff2",
+      "weight": "300 900",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/figtree"
+    },
+    {
+      "family": "Onest Variable",
+      "file": "fonts/fontsource-variable/onest/onest-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/onest"
+    },
+    {
+      "family": "Onest Variable",
+      "file": "fonts/fontsource-variable/onest/onest-latin-wght-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/onest"
+    },
+    {
+      "family": "IBM Plex Sans Variable",
+      "file": "fonts/fontsource-variable/ibm-plex-sans/ibm-plex-sans-latin-ext-wght-normal.woff2",
+      "weight": "100 700",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/ibm-plex-sans"
+    },
+    {
+      "family": "IBM Plex Sans Variable",
+      "file": "fonts/fontsource-variable/ibm-plex-sans/ibm-plex-sans-latin-wght-normal.woff2",
+      "weight": "100 700",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/ibm-plex-sans"
+    },
+    {
+      "family": "IBM Plex Sans Variable",
+      "file": "fonts/fontsource-variable/ibm-plex-sans/ibm-plex-sans-latin-ext-wght-italic.woff2",
+      "weight": "100 700",
+      "style": "italic",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/ibm-plex-sans"
+    },
+    {
+      "family": "IBM Plex Sans Variable",
+      "file": "fonts/fontsource-variable/ibm-plex-sans/ibm-plex-sans-latin-wght-italic.woff2",
+      "weight": "100 700",
+      "style": "italic",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/ibm-plex-sans"
+    },
+    {
+      "family": "Work Sans Variable",
+      "file": "fonts/fontsource-variable/work-sans/work-sans-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/work-sans"
+    },
+    {
+      "family": "Work Sans Variable",
+      "file": "fonts/fontsource-variable/work-sans/work-sans-latin-wght-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/work-sans"
+    },
+    {
+      "family": "Epilogue Variable",
+      "file": "fonts/fontsource-variable/epilogue/epilogue-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/epilogue"
+    },
+    {
+      "family": "Epilogue Variable",
+      "file": "fonts/fontsource-variable/epilogue/epilogue-latin-wght-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/epilogue"
+    },
+    {
+      "family": "Instrument Sans Variable",
+      "file": "fonts/fontsource-variable/instrument-sans/instrument-sans-latin-ext-wght-normal.woff2",
+      "weight": "400 700",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/instrument-sans"
+    },
+    {
+      "family": "Instrument Sans Variable",
+      "file": "fonts/fontsource-variable/instrument-sans/instrument-sans-latin-wght-normal.woff2",
+      "weight": "400 700",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/instrument-sans"
+    },
+    {
+      "family": "Hanken Grotesk Variable",
+      "file": "fonts/fontsource-variable/hanken-grotesk/hanken-grotesk-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/hanken-grotesk"
+    },
+    {
+      "family": "Hanken Grotesk Variable",
+      "file": "fonts/fontsource-variable/hanken-grotesk/hanken-grotesk-latin-wght-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/hanken-grotesk"
+    },
+    {
+      "family": "Young Serif",
+      "file": "fonts/fontsource/young-serif/young-serif-latin-ext-400-normal.woff2",
+      "woff": "fonts/fontsource/young-serif/young-serif-latin-ext-400-normal.woff",
+      "weight": "400",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource/young-serif"
+    },
+    {
+      "family": "Young Serif",
+      "file": "fonts/fontsource/young-serif/young-serif-latin-400-normal.woff2",
+      "woff": "fonts/fontsource/young-serif/young-serif-latin-400-normal.woff",
+      "weight": "400",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource/young-serif"
     }
   ]
 }

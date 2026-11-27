@@ -4,6 +4,7 @@
  * narration clock (the supplied audio), so the edit is always locked to the real voice.
  */
 import { z } from 'zod';
+import { typoSchema } from '../design/typography';
 
 export const TRANSITION_KINDS = ['cut', 'blurDissolve', 'iris', 'shapeWipe', 'zoomThrough', 'whipPan', 'glitch', 'splitPanels', 'lightSweep', 'perspectiveFlip', 'maskReveal', 'pixelDissolve', 'slide', 'wipe', 'fade', 'cube', 'inkBleed'] as const;
 export const STYLE_NAMES = ['cinematic', 'editorial', 'minimalist', 'documentary', 'premium', 'infographic', 'technical', 'abstract', 'dramatic', 'illustrative', 'experimental', 'legal'] as const;
@@ -41,6 +42,8 @@ export const sceneSchema = z.object({
   props: z.record(z.string(), z.any()).default({}),
   transitionIn: transitionSchema.optional(),
   style: z.enum(STYLE_NAMES).optional(),
+  /** per-scene typographic deviation when the educational context requires it */
+  typo: typoSchema.partial().optional(),
   /** show global captions over this scene (statement scenes usually render the words themselves) */
   captions: z.boolean().optional(),
   /** move subtitles away from important UI for this scene */
@@ -54,7 +57,9 @@ export const storyboardSchema = z.object({
   version: z.literal(1),
   meta: z.object({ title: z.string(), slug: z.string(), language: z.string().default('tr'), topic: z.string().optional() }),
   format: z.object({ width: z.number().int(), height: z.number().int(), fps: z.number() }),
-  style: z.object({ name: z.enum(STYLE_NAMES), overrides: z.record(z.string(), z.any()).optional() }),
+  style: z.object({ name: z.enum(STYLE_NAMES), overrides: z.record(z.string(), z.any()).optional(),
+    /** typographic art direction for THIS video (pipeline/director/artDirection.ts) */
+    typo: typoSchema.optional() }),
   audio: z.object({
     /** path relative to /public (served via staticFile) */
     src: z.string().nullable(),

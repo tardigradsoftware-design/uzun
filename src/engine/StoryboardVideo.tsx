@@ -8,6 +8,7 @@ import { TransitionSeries } from '@remotion/transitions';
 import { ThemeProvider, useTheme } from '../design/theme';
 import { ensureFonts, FONT } from '../design/fonts';
 import { resolveStyle, styleFamilies, StyleName } from '../design/styles';
+import { typoFamilies } from '../design/typography';
 import { SCENE_REGISTRY } from '../scenes/registry';
 import { SceneTimingProvider } from './wordContext';
 import { computeTimeline } from './timeline';
@@ -59,8 +60,10 @@ export const StoryboardVideo: React.FC<{ storyboard: Storyboard }> = ({ storyboa
     const fams = new Set<string>(styleFamilies(baseStyle));
     sceneStyles.forEach((n) => styleFamilies(resolveStyle(n)).forEach((f) => fams.add(f)));
     fams.add(FONT.archivoBlack);
+    if (sb.style.typo) typoFamilies(sb.style.typo).forEach((f) => fams.add(f));
+    sb.scenes.forEach((sc) => sc.typo?.fonts && Object.values(sc.typo.fonts).forEach((f) => f && fams.add(f)));
     ensureFonts([...fams]);
-  }, [baseStyle, sceneStyles]);
+  }, [baseStyle, sceneStyles, sb.style.typo, sb.scenes]);
 
   const tl = useMemo(() => computeTimeline(sb, baseStyle), [sb, baseStyle]);
   const scenes = useMemo(() => [...sb.scenes].sort((a, b) => a.start - b.start), [sb.scenes]);
@@ -72,7 +75,7 @@ export const StoryboardVideo: React.FC<{ storyboard: Storyboard }> = ({ storyboa
   const words = sb.words;
 
   return (
-    <ThemeProvider style={baseStyle}>
+    <ThemeProvider style={baseStyle} typo={sb.style.typo}>
       <AbsoluteFill style={{ background: baseStyle.palette.bg }}>
         <TransitionSeries>
           {tl.scenes.flatMap((ts, i) => {
@@ -89,7 +92,7 @@ export const StoryboardVideo: React.FC<{ storyboard: Storyboard }> = ({ storyboa
             );
             els.push(
               <TransitionSeries.Sequence key={scene.id} durationInFrames={ts.duration} name={`${i + 1}. ${scene.type} — ${scene.id}`}>
-                {scene.style ? <ThemeProvider style={scene.style}>{body}</ThemeProvider> : body}
+                {scene.style || scene.typo ? <ThemeProvider style={scene.style ?? baseStyle} typo={scene.typo as any}>{body}</ThemeProvider> : body}
               </TransitionSeries.Sequence>,
             );
             return els;
