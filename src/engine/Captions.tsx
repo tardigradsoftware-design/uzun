@@ -41,7 +41,7 @@ export function buildPhrases(words: Word[], maxWords = 7, pauseSec = 0.35): Phra
   return out;
 }
 
-export const CaptionLayer: React.FC<{ sb: Storyboard; hiddenRanges: Array<[number, number]>; topRanges?: Array<[number, number]> }> = ({ sb, hiddenRanges, topRanges = [] }) => {
+export const CaptionLayer: React.FC<{ sb: Storyboard; hiddenRanges: Array<[number, number]>; topRanges?: Array<[number, number]>; treatRanges?: Array<[number, number, string]> }> = ({ sb, hiddenRanges, topRanges = [], treatRanges = [] }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = useTheme();
@@ -54,8 +54,10 @@ export const CaptionLayer: React.FC<{ sb: Storyboard; hiddenRanges: Array<[numbe
   const ph = phrases[idx];
   const inP = springStep((frame - Math.round(ph.start * fps) + 3) / fps, { stiffness: 260, damping: 26 });
   const outP = clamp((sec - ph.end - 0.35) / 0.25);
-  const treat = t.typo.captions;
-  const pos = topRanges.some(([a, b]) => frame >= a && frame < b) ? 'top' : t.typo.captionPosition ?? sb.captions.position;
+  // per-scene caption treatment (scene.typo.captions) overrides the video-level TAD
+  const treat = (treatRanges.find(([a, b]) => frame >= a && frame < b)?.[2] as typeof t.typo.captions) ?? t.typo.captions;
+  // a full-width ticker never moves to the top (it would cover UI headers); other treatments may
+  const pos = treat !== 'ticker' && topRanges.some(([a, b]) => frame >= a && frame < b) ? 'top' : t.typo.captionPosition ?? sb.captions.position;
   const bottomPad = t.vertical ? t.height * 0.2 : t.height * 0.085;
   const fs = t.u(treat === 'ticker' ? 34 : treat === 'editorial' ? 40 : treat === 'stack' ? 44 : 42);
   const keyColor = (kind: ReturnType<typeof captionKind>) => (kind === 'number' ? t.palette.accent : kind === 'term' ? t.palette.accent2 : kind === 'warn' ? t.palette.negative : undefined);
