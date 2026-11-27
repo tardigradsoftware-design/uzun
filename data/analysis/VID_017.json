@@ -1,0 +1,495 @@
+{
+  "id": "VID_017",
+  "subject": "Gizli Abonelikler Nasıl İptal Edilir ve Para İadesi Alınır? (iPhone, Android ve Banka)",
+  "objective": "Tüm gizli abonelikleri kökünden temizleme ve izinsiz yenilenen son ödemeyi geri alma sürecini beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Operatör",
+    "Banka"
+  ],
+  "platforms": [
+    "Operatör",
+    "Banka"
+  ],
+  "urls": [
+    "apple.com"
+  ],
+  "laws": [],
+  "deadlines": [
+    "48 saat",
+    "3 ila 7 iş günü",
+    "30 ila 45 gün",
+    "7 iş",
+    "45 günde"
+  ],
+  "amounts": [],
+  "warnings": [
+    "asla",
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "iade",
+    "itiraz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Ücretsiz deneme diye başlattığın veya uzun süre önce unuttuğun dijital uygulamalar her ay kredi kartından habersizce yüzlerce lira çekmeye devam eder.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Tüm gizli abonelikleri kökünden temizleme ve izinsiz yenilenen son ödemeyi geri alma sürecini beş net adımda anlatıyorum.",
+      "role": "cta",
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Çoğu kişi uygulamayı telefondan silince aboneliğin bittiğini sanıyor; oysa ikinci adımda göstereceğim banka katmanını kapatmazsan çekimler sürer.",
+      "role": "fact",
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, telefon uygulama mağazasından abonelikleri kapatmak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Sadece uygulamayı telefondan silmek aboneliği asla durdurmaz.",
+      "role": "warning",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 5,
+      "text": "iPhone’da Ayarlar, en üstte Apple Kimliğin ve Abonelikler menüsüne; Android’de Google Play Store, sağ üst profil simgesi, Ödemeler ve Abonelikler, ardından Abonelikler sekmesine gir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "login"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:operator:mobile"
+    },
+    {
+      "i": 6,
+      "text": "Aktif listedeki kullanmadığın her uygulamanın içine girip Aboneliği İptal Et butonuna bas ve bitiş tarihini gör.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, doğrudan web sitelerinden yapılan kart çekimlerini bankadan kesmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "Uygulama mağazası dışındaki spor, tasarım veya yapay zeka sitelerinin çekimlerini görmek için mobil bankacılığa gir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "login"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 9,
+      "text": "Kartlarım, Kart Ayarları ve Abonelik veya Tekrarlayan Ödeme Yönetimi bölümünden tanımadığın tüm işyerlerinin çekim iznini kapat.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Dijital platform desteği sana deneme süresi bittiği için otomatik yenilendi, politikamız gereği iade yapmıyoruz derse vereceğin net cevap şu: Açık onayım olmadan yenilenen ve hiç kullanmadığım dönemin iadesini talep ediyorum, aksi halde bankamdan ters ibraz başlatacağım.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 11,
+      "text": "Şimdi iade isteme adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 12,
+      "text": "Üçüncü adım, yeni yenilenen ödemeyi geri istemek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 13,
+      "text": "Haberin olmadan son 48 saat içinde para çekildiyse Apple için reportaproblem.apple.com adresine girip İade İste ve Aboneliği yenilemek istemedim seçeneğini işaretle.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "select",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "url",
+          "text": "apple.com",
+          "sentence": 13
+        },
+        {
+          "kind": "deadline",
+          "text": "48 saat",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 14,
+      "text": "Google Play’de ise Ödemeler Geçmişi üzerinden Sorun Bildir ve İade Talep Et adımını tamamla.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 15,
+      "text": "Senin kart ekstrende de unuttuğun bir uygulama veya dijital üyelik yüzünden aylarca gizlice para çekildiği oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 16,
+      "text": "Ne kadar fark ettin, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 17,
+      "text": "Dördüncü adım, site iade etmezse banka itirazı.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz",
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 18,
+      "text": "Yabancı bir web sitesi iptal ettiğin halde para çektiyse iptal ekran görüntünle bankanın Harcama İtirazı menüsünden ters ibraz başlat.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 19,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 20,
+      "text": "Tüm iptal yollarını unutmamak için ekrandaki gizli abonelik temizleme kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 21,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 22,
+      "text": "Bir daha hiçbir deneme üyeliğinde sürpriz çekim yaşamamak için hangi kalıcı kalkanı kurmalısın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 23,
+      "text": "Beşinci adım, kalıcı sanal kart kalkanı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 24,
+      "text": "Bundan sonra hiçbir deneme üyeliğine ana kartını girme; limitini sadece kullanacağın an açtığın sanal kart kullanarak sürpriz çekimleri tamamen bitir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 25,
+      "text": "Süreç takvimi nettir: Uygulama mağazası iadeleri genellikle 3 ila 7 iş gününde kartına döner; banka harcama itirazları ise 30 ila 45 günde sonuçlanır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 7 iş günü",
+          "sentence": 25
+        },
+        {
+          "kind": "deadline",
+          "text": "30 ila 45 gün",
+          "sentence": 25
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 25
+        },
+        {
+          "kind": "deadline",
+          "text": "7 iş",
+          "sentence": 25
+        },
+        {
+          "kind": "count",
+          "text": "30 ila",
+          "sentence": 25
+        },
+        {
+          "kind": "deadline",
+          "text": "45 günde",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 26,
+      "text": "Unutulan dijital abonelikleri kapatıp son ödemeyi geri istedin; eğer kart ekstrende hiç üye olmadığın bir yerden izinsiz çekim fark edersen normal iptal yetmez, bankadan ters ibraz başlatman gerekir.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "bank",
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 27,
+      "text": "Ekrandaki videoda izinsiz kart çekimini kuruşuna kadar nasıl geri alacağını anlattım, hemen kontrol et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımda",
+    "İkinci adım",
+    "apple.com",
+    "48 saat",
+    "Beşinci adım",
+    "3 ila 7 iş günü",
+    "30 ila 45 gün",
+    "3 ila",
+    "7 iş",
+    "30 ila",
+    "45 günde"
+  ]
+}

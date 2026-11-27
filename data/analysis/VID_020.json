@@ -1,0 +1,585 @@
+{
+  "id": "VID_020",
+  "subject": "Uçuş Rötarı ve İptal Tazminatı Nasıl Alınır? SHGM Yolcu Hakları Başvuru Rehberi",
+  "objective": "Sivil Havacılık Genel Müdürlüğü Yolcu Hakları Yönetmeliği kapsamında 100 Euro’dan 600 Euro’ya kadar nakit tazminat almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "GİB",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "3 saatten",
+    "2 saati",
+    "30 gün",
+    "2 ila 4 ay",
+    "30 gündür",
+    "4 ay",
+    "14 günlük"
+  ],
+  "amounts": [
+    "Biniş kartını",
+    "biniş kartın"
+  ],
+  "warnings": [
+    "zorunda değil",
+    "gecikme",
+    "yapma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tazminat",
+    "tüketici",
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Uçağın 3 saatten fazla rötar yaptıysa, seferin iptal edildiyse veya fazla bilet satıldığı için uçağa alınmadıysan, havayolunun verdiği bir sandviç veya kuponla yetinmek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 saatten",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Sivil Havacılık Genel Müdürlüğü Yolcu Hakları Yönetmeliği kapsamında 100 Euro’dan 600 Euro’ya kadar nakit tazminat almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "100 eurodan",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "600 euroya",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Havayolları genellikle nakit yerine düşük tutarlı uçuş kuponu teklif edip yolcuyu geçiştirir; üçüncü ve dördüncü adımda bunu nasıl reddedip nakit alacağını göstereceğim.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, hak kazandığın tazminat tutarını bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Şiddetli fırtına veya hava sahası kapanması gibi olağanüstü haller dışında, teknik arıza veya operasyonel sebepli gecikme ve iptallerde iç hatlarda 100 Euro, 1500 kilometreye kadar dış hatlarda 250 Euro, 3500 kilometreye kadar 400 Euro ve daha uzun uçuşlarda 600 Euro karşılığı TL nakit tazminat hakkın doğar.",
+      "role": "warning",
+      "step": 1,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "100 euro",
+          "sentence": 4
+        },
+        {
+          "kind": "date",
+          "text": "1500 kilometreye",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "250 euro",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "3500 kilometreye",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "400 euro",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "600 euro",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, havalimanında ücretsiz bakım ve kanıt toplamak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Biniş kartını kesinlikle atma; uçuş bilgi panosundaki rötar veya iptal saatini fotoğrafla ve havayolu bankosundan gecikme nedenini gösteren yazılı belge al.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "Biniş kartını",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 7,
+      "text": "Ayrıca 2 saati aşan gecikmede ücretsiz yemek-içecek, ertesi güne sarkan uçuşta ücretsiz otel ve transfer istemek yasal hakkındır.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 saati",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 8,
+      "text": "Havalimanı görevlisi sana tazminat yerine şu uçuş kuponunu veya indirim milini imzalayıp al, nakit verilmiyor derse vereceğin net cevap şu: Kupon kabul etmiyorum, SHY-Yolcu Yönetmeliği gereği nakit tazminat hakkımı saklı tutuyorum, gecikme yazımı verin.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "download",
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi resmi yazılı başvuruyu açıyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, havayoluna resmi yazılı başvuru yapmak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Havayolunun web sitesindeki Geri Bildirim veya Tazminat Formu’na gir, PNR ve bilet numaranı yaz, SHY-Yolcu Yönetmeliği gereği nakit tazminat talep ettiğini belirtip biniş kartın ile IBAN’ını yükle.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "login",
+        "type",
+        "send",
+        "apply",
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "biniş kartın",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Havayolu nakit yerine mil veya uçuş kuponu teklif ederse bunu kabul etmek zorunda değilsin; açıkça nakit ödeme iste.",
+      "role": "warning",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 13,
+      "text": "Senin de uçağın 3 saatten fazla rötar yapıp veya iptal olup sadece bir sandviçle geçiştirildiğin oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 saatten",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Hangi havayolunda yaşadığını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, 30 gün içinde cevap gelmezse veya reddedilirse SHGM’ye başvurmak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "e-Devlet arama çubuğuna Sivil Havacılık Genel Müdürlüğü Yolcu Hakları Başvurusu yaz ve Uygulamaya Git butonuna bas.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "type",
+        "click",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 17,
+      "text": "Havayolundan aldığın takip numarası, biniş kartın ve ret cevabını yükleyip ücretsiz şikayet aç.",
+      "role": "fact",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "biniş kartın",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "Mesafeye göre Euro tazminat tablosunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Peki havayolu 30 gün içinde reddederse veya hiç dönüş yapmazsa hangi iki resmi kurumdan paranı zorla alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "iki resmi",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, B planı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "SHGM incelemesi sonrası havayolu hala ödeme yapmazsa verilen haklılık raporuyla e-Devlet’ten Tüketici Hakem Heyeti’ne başvurup paranı kesin olarak tahsil edersin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply",
+        "check",
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi nettir: Havayolunun yasal cevap süresi 30 gündür; ödeme gelmezse SHGM ve hakem heyeti üzerinden ortalama 2 ila 4 ay içinde 600 Euro’ya kadar karşılığı TL nakit hesabına yatar.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "hakem"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gündür",
+          "sentence": 24
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ay",
+          "sentence": 24
+        },
+        {
+          "kind": "count",
+          "text": "600 euroya",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Uçuş rötarı ve iptalinde 600 Euro’ya kadar nakit tazminat hakkını artık biliyorsun; seyahat dışındaki günlük internet alışverişlerinde de satıcıların en sık ihlal ettiği hak 14 günlük koşulsuz iadedir.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "600 euroya",
+          "sentence": 25
+        },
+        {
+          "kind": "deadline",
+          "text": "14 günlük",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda kutusu açılan üründe iade reddini nasıl bozacağını anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "3 saatten",
+    "100 eurodan",
+    "600 euroya",
+    "beş net",
+    "100 euro",
+    "1500 kilometreye",
+    "250 euro",
+    "3500 kilometreye",
+    "400 euro",
+    "600 euro",
+    "İkinci adım",
+    "Biniş kartını",
+    "2 saati",
+    "biniş kartın",
+    "30 gün",
+    "iki resmi",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "30 gündür",
+    "2 ila",
+    "4 ay",
+    "14 günlük"
+  ]
+}

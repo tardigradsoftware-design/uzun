@@ -1,0 +1,479 @@
+{
+  "id": "VID_115",
+  "subject": "Kira Elden Ödeme Cezası ve Kiracının 5 İş Günü Koruma Kalkanı Nedir? (GİB Rehberi)",
+  "objective": "Ev sahibinin elden ödeme baskısına karşı kendini korumanın ve geçmişte elden ödediysen ceza yememenin beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "GİB",
+    "İcra Dairesi"
+  ],
+  "platforms": [
+    "Banka",
+    "GİB"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "5 iş",
+    "6 aydır"
+  ],
+  "amounts": [
+    "500 liralık"
+  ],
+  "warnings": [
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "icra",
+    "sözleşme",
+    "ihbar"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Kira tutarı ne olursa olsun konut ve işyeri kiralarının tamamının banka veya PTT üzerinden ödenmesi kanunen zorunludur.",
+      "role": "hook",
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Ev sahibinin elden ödeme baskısına karşı kendini korumanın ve geçmişte elden ödediysen ceza yememenin beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Ev sahibi seni elden ödemeye zorluyorsa, dördüncü adımda anlatacağım 5 iş günlük bildirim kalkanı sayesinde kiracı olarak tek kuruş ceza yemeden kurtulabilirsin.",
+      "role": "warning",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, yeni ceza kuralını bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Gelir İdaresi Başkanlığı düzenlemesiyle artık 500 liralık alt sınır tamamen kaldırıldı; tutarı ne olursa olsun elden kira alan ev sahibine olduğu gibi, elden kira ödeyen kiracıya da her bir tespit için kira bedelinin yüzde 10’u oranında ve belirli alt sınırın altında olmamak üzere özel usulsüzlük cezası kesilir.",
+      "role": "warning",
+      "step": 1,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "500 liralık",
+          "sentence": 4
+        },
+        {
+          "kind": "percent",
+          "text": "yüzde 10’u oranında",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "altında olmamak",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, ikinci kez ödeme tuzağından korunmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        },
+        {
+          "kind": "count",
+          "text": "ikinci kez",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Kira ödemesini ispat yükü kiracıdadır.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Elden makbuzsuz ödeme yaptığında ev sahibi sonradan 6 aydır kira ödemedi deyip sana icra çekerse ödeme yaptığını tanıkla ispatlayamaz ve aynı kirayı ikinci kez ödemek zorunda kalırsın.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 aydır",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "ikinci kez",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 8,
+      "text": "Ev sahibin sana vergiyle uğraşmayalım, kirayı her ay elden getir yoksa sözleşmeyi yenilemem derse vereceğin net cevap şu: Yeni kanunla elden kirada kiracıya da ağır vergi cezası kesiliyor, ödememi sadece banka hesabına veya PTT konutta ödemeli olarak yapabilirim.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "kanun"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi ev sahibi IBAN gizliyorsa PTT adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, ev sahibi IBAN vermiyorsa PTT konutta ödemeli gönder.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Ev sahibi vergi vermemek için banka hesabını gizliyorsa kiranı PTT şubesinden ev sahibinin adına ve adresine Konutta Ödemeli olarak yatırıp makbuzunu sakla; bu yasal geçerli ödemedir.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Senin ev sahibin de kirayı elden veya yarısını bankadan yarısını elden ödemeni istedi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Kiracıya da ceza geldiğini daha önce biliyor muydun, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, geçmişte elden ödediysen 5 iş günü ihbar kalkanı.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Güncel yasaya göre elden ödeme yaptıktan sonraki 5 iş günü içinde durumu kendiliğinden vergi dairesine bildiren kiracıya hiçbir ceza kesilmez, ceza sadece ev sahibine uygulanır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Yüzde 10 ceza kuralını ve 5 iş günü kalkanını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "Yüzde 10 ceza",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Elden kira dayatan ev sahibini hangi iki vergi ihbar kanalından bildirip kendini tam güvenceye alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki vergi",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, vergi ihbar kanalı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Elden kira dayatan ev sahibini Dijital Vergi Dairesi veya 189 VİMER üzerinden bildirip kendini tamamen güvenceye al.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "189 vimer",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 22,
+      "text": "Süreç kuralı nettir: Elden ödeme zorunda bırakıldıysan 5 iş günü içinde Maliye’ye bildirim yaptığında kiracı olarak sıfır ceza ile tamamen korunursun.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "sıfır ceza",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 23,
+      "text": "Elden kira ödemenin artık kiracıya da ağır vergi cezası getirdiğini ve 5 iş günü ihbar kalkanını öğrendin; kiranı bankadan gönderirken ev sahibinin yasal TÜFE tavanının üstünde zam dayatmasına karşı nasıl korunacağını da bilmen şart.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda güvenli kira zammı ve ödeme yolunu anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "5 iş",
+    "500 liralık",
+    "yüzde 10’u oranında",
+    "altında olmamak",
+    "İkinci adım",
+    "ikinci kez",
+    "6 aydır",
+    "Yüzde 10 ceza",
+    "iki vergi",
+    "Beşinci adım",
+    "189 vimer",
+    "sıfır ceza"
+  ]
+}

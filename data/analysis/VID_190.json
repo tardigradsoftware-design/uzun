@@ -1,0 +1,426 @@
+{
+  "id": "VID_190",
+  "subject": "Özel Hastane Ameliyat Malzeme Farkı ve Gizli Sarf Ücretlerine İtiraz ve SGK İade Rehberi",
+  "objective": "Haksız malzeme farkını önlemenin ve ödediysen geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "SGK",
+    "e-Nabız",
+    "e-Devlet",
+    "CİMER",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "SGK",
+    "e-Nabız",
+    "e-Devlet",
+    "CİMER",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "2 ila 4 ay",
+    "4 ayda"
+  ],
+  "amounts": [],
+  "warnings": [],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tüketici",
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Özel hastanelerde muayene fark ücreti tavanı bilinse de hastaların en çok mağdur edildiği gizli kalem, ameliyat veya doğum sırasında çıkarılan yüksek 'tıbbi sarf malzeme', 'kan tahlili' ve 'özel paket' ücretleridir.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Haksız malzeme farkını önlemenin ve ödediysen geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Hastaneler tek satırlık 'Ameliyat Paketi' faturası keserek SGK’nın ödediği malzemeyi gizler; dördüncü adımda kalem kalem barkodlu fatura isteme hakkını nasıl kullanacağını göreceksin.",
+      "role": "promise",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, SUT kapsamındaki temel sarf malzemeleri ücretsizdir.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Sağlık Uygulama Tebliği’ne göre SGK’nın paket işlem bedeli içinde zaten ödediği serum, enjektör, eldiven, dikiş ipi, standart laboratuvar tahlili ve temel ameliyat malzemeleri için özel hastane hastadan tek kuruş ek ücret isteyemez.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, işlem öncesi yazılı 'İlave Ücret Kabul Belgesi' şartı.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Özel hastane senden herhangi bir özel ithal malzeme veya ek ücret alacaksa, bunu işlem başlamadan önce tutarını net yazarak sana imzalatmak zorundadır; ameliyat sonrası sürpriz çıkarılan malzeme faturaları hukuken geçersizdir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Özel hastane mali işleri sana bu ameliyat paket fiyattır, tek satır fatura kesiyoruz, malzeme dökümü veremeyiz derse vereceğin net cevap şu: Sağlık Uygulama Tebliği gereği kalem kalem SUT kodlu ve barkodlu malzeme faturamı vermek zorundasınız, SGK’nın ödediği malzemeye ikinci kez ödeme yapmıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci kez",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi kan ürünleri yasağına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, kan ve kan ürünleri için ücret alınamaz.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Kızılay’dan temin edilen kan ve kan ürünleri ile bunların çapraz eşleştirme testleri için özel hastaneler ekstra ticari kar ekleyip fatura kesemez.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Senden de özel hastanede ameliyat veya doğum sonrası paket fiyat adı altında ne olduğu belirsiz tek satırlık yüksek malzeme faturası istendi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında ne",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, kalem kalem barkodlu malzeme faturası iste.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Çıkışta toplu 'Ameliyat Paketi' yazan tek satırlık faturayı kabul etme; kullanılan her malzemenin SUT kodu ve UBB barkod numarasının yazılı olduğu detaylı fatura ile e-Nabız Ziyaretlerim çıktısını karşılaştır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:enabiz:mobile"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "İlave Ücret Kabul Belgesi ve SUT kodlu fatura kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "SGK’nın ödediği malzemeyi senden de tahsil eden hastaneyi hangi iki resmi kanala aynı anda şikayet edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki resmi",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, haksız malzeme farkını SGK ve TÜBİS’ten geri al.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "SGK’nın zaten ödediği malzemeyi senden de tahsil eden hastaneyi detaylı faturanla e-Devlet CİMER’den Sosyal Güvenlik Kurumu’na ve Tüketici Hakem Heyeti’ne şikayet ederek paranı kuruşuna kadar geri al.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "cimer",
+        "sgk",
+        "hakem"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Barkodlu faturan ve e-Nabız kaydınla SGK ve e-Devlet TÜBİS başvurusu açıldığında mükerrer tahsil edilen tüm malzeme paraları ortalama 2 ila 4 ayda hesabına iade edilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk",
+        "enabiz"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Özel hastanede ameliyat ve doğum sırasında SGK’nın zaten ödediği sarf malzemeler için ikinci kez para ödememeyi öğrendin; malzeme dışında muayene ve ameliyatın kendisinde de hastanelerin yasal yüzde 200 fark tavanı vardır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci kez",
+          "sentence": 22
+        },
+        {
+          "kind": "percent",
+          "text": "yüzde 200 fark",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda e-Nabız’dan fazla hastane farkını yakalayıp geri almayı gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "İkinci adım",
+    "ikinci kez",
+    "altında ne",
+    "iki resmi",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ayda",
+    "yüzde 200 fark"
+  ]
+}

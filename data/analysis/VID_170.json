@@ -1,0 +1,506 @@
+{
+  "id": "VID_170",
+  "subject": "Üniversite Disiplin Cezasına Nasıl İtiraz Edilir? 7 Gün Savunma, 15 Gün Rektörlük ve İptal Davası",
+  "objective": "Üniversite hayatında kopya iddiası, tartışma veya sosyal medya paylaşımı gibi nedenlerle hakkında disiplin soruşturması açıldığında panikleyip yanlış savunma vermek okuldan uzaklaştırma ve burs kesilmesi gibi ağır sonuçlar doğurur.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB"
+  ],
+  "platforms": [
+    "GİB"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "7 günlük",
+    "7 gün",
+    "15 gün",
+    "60 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza"
+  ],
+  "ctas": [
+    "paylaş",
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "dilekçe",
+    "yönetmelik",
+    "itiraz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Üniversite hayatında kopya iddiası, tartışma veya sosyal medya paylaşımı gibi nedenlerle hakkında disiplin soruşturması açıldığında panikleyip yanlış savunma vermek okuldan uzaklaştırma ve burs kesilmesi gibi ağır sonuçlar doğurur.",
+      "role": "hook",
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Kendini hukuken korumanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Soruşturma açıldığında panikle aynı gün savunma yazıp veren öğrenciler, ilk adımdaki 7 günlük yasal hazırlanma ve dosya inceleme hakkını kendi elleriyle yakıyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "type",
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 günlük",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, en az 7 günlük yazılı savunma hakkını bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 günlük",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Yükseköğretim Kanunu madde 54’e göre soruşturmacı sana suçlamayı açıkça bildirmeden ve hazırlanman için en az 7 gün süre tanımadan kesinlikle ceza veremez; savunma alınmadan verilen ceza doğrudan iptal sebebidir.",
+      "role": "warning",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "54’e göre",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, soruşturma dosyasını ve kanıtları görme hakkını kullan.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Savunmanı yazmadan önce hakkında tutulan tutanağı, kamera kaydını veya tanık beyanlarını incelemek istediğini yazılı dilekçeyle soruşturmacıdan talep et.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply",
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 7,
+      "text": "Disiplin kurulu görevlisi sana şimdi şuraya hızlıca iki satır savunma yaz ver, olay uzamadan kapansın derse vereceğin net cevap şu: Yönetmelik gereği en az 7 günlük savunma sürem ve dosyamı inceleme hakkım vardır, süre dolmadan yazılı savunma vermiyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki satır",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "7 günlük",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "yönetmelik"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi somut delil yoksa cezayı kabul etmeme adımına geçiyoruz.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, somut delil yoksa cezayı kabul etme.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Kopya iddiasında gözetmenin tek başına şüphesi yetmez; somut kopya kağıdı, tutanak ve kopya çekmeye teşebbüs anının delillendirilmesi gerekir.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Savunmanda varsa lehine tanıkları ve kamera kayıtlarının incelenmesini mutlaka yazılı iste.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Senin veya bir arkadaşının üniversitede haksız kopya veya disiplin soruşturmasıyla karşılaştığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "7 gün savunma ve 15 gün itiraz hakkını biliyor muydun, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 13
+        },
+        {
+          "kind": "deadline",
+          "text": "15 gün",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, ceza tebliğinden itibaren 15 gün içinde üst kurula itiraz et.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 gün",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Aleyhine kınama veya uzaklaştırma cezası çıkarsa, kararın sana tebliğ edildiği günden itibaren tam 15 gün içinde Üniversite Yönetim Kurulu’na yani Rektörlüğe yazılı itiraz dilekçesi ver ve kayıt numaranı al; itiraz üzerine daha ağır ceza verilemez.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 gün",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "itiraz"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "7 gün savunma, 15 gün itiraz ve 60 gün dava takvimini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "15 gün",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Uzaklaştırma yüzünden dönem kaybetmemek ve bursunun kesilmemesi için 60 gün içinde hangi acil davayı açacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, 60 gün içinde İdare Mahkemesi’ne yürütmeyi durdurma davası.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Uzaklaştırma yüzünden dönem kaybetmemek için ret cevabından itibaren 60 gün içinde İdare Mahkemesi’nde Yürütmeyi Durdurma talepli iptal davası açarak okuluna ve bursuna kesintisiz devam et.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi nettir: 15 gün içinde Rektörlüğe itiraz edilir; ceza kalkmazsa 60 gün içinde İdare Mahkemesi’nden yürütmeyi durdurma kararı alınarak dönem ve burs kaybı önlenir.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 gün",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 23,
+      "text": "Üniversitede haksız kopya veya disiplin cezasına karşı 7 gün savunma, 15 gün Rektörlük itirazı ve yürütmeyi durdurma yolunu öğrendin; hocayla yaşanan anlaşmazlık notuna yansır ve kağıdını göstermeyi reddederse de bağımsız komisyon incelemesi isteme hakkın vardır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "15 gün",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda üniversite sınav notu itirazını anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "7 günlük",
+    "54’e göre",
+    "7 gün",
+    "İkinci adım",
+    "iki satır",
+    "15 gün",
+    "60 gün",
+    "Beşinci adım"
+  ]
+}

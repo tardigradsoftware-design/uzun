@@ -32,7 +32,7 @@ export const demoStoryboard: Storyboard = {
   style: { name: 'cinematic' },
   audio: { src: null, durationSec: sentEnd(3) + 1.2, volume: 1 },
   words,
-  captions: { mode: 'karaoke', position: 'bottom', maxWords: 7 },
+  captions: { mode: 'karaoke', position: 'bottom', maxWords: 7, emphasis: true },
   globalFx: {},
   visualLeadFrames: 2,
   scenes: [

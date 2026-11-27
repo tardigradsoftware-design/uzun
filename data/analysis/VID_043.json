@@ -1,0 +1,450 @@
+{
+  "id": "VID_043",
+  "subject": "Çalınan Instagram ve WhatsApp Hesabı Nasıl Kurtarılır? Hukuki Korunma Rehberi",
+  "objective": "Hem hesabını geri almanın hem de hakkında dolandırıcılık soruşturması açılmasını önlemenin beş acil adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "BTK"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "BTK"
+  ],
+  "urls": [
+    "instagram.com",
+    "whatsapp.com"
+  ],
+  "laws": [],
+  "deadlines": [
+    "beş dakikada",
+    "iki saatte",
+    "1 saat",
+    "1 saatte",
+    "1 dakikada"
+  ],
+  "amounts": [],
+  "warnings": [
+    "uyarı",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "paylaş",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Instagram, WhatsApp veya X hesabın çalındığında dolandırıcılar dakikalar içinde senin profilinden yakınlarına sahte yatırım, çekiliş veya acil borç mesajları atıp para toplamaya başlar.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Hem hesabını geri almanın hem de hakkında dolandırıcılık soruşturması açılmasını önlemenin beş acil adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş acil",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Sadece hesabı geri almaya odaklanıp dördüncü adımdaki resmi tutanağı atlayanlar, aylar sonra kendi profilinden dolandırılan kişilerin şikayetiyle ifade vermek zorunda kalıyor.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, ilk beş dakikada resmi kurtarma sayfasını başlatmak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "beş dakikada",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Instagram çalındıysa tarayıcıdan instagram.com/hacked adresine gir, Hesabım başkasının eline geçti seçeneğine tıkla.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "login",
+        "click",
+        "select"
+      ],
+      "facts": [
+        {
+          "kind": "url",
+          "text": "instagram.com",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Dolandırıcı e-postanı ve telefonunu değiştirmiş olsa bile Eski bilgilerini gir ve daha önce profilinde yüzünün göründüğü fotoğraflar varsa Video Selfie Doğrulaması göndererek hesabı kilitle ve geri al.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "login",
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "yüzünün göründüğü",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 6,
+      "text": "WhatsApp çalındıysa hattınla uygulamaya tekrar giriş yapıp SMS koduyla oturumu zorla düşür ve support@whatsapp.com adresine telefon numaranla acil dondurma maili at.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "login"
+      ],
+      "facts": [
+        {
+          "kind": "url",
+          "text": "whatsapp.com",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, ana e-posta ve bağlı tüm hesapları güvenceye almak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "Hesabına bağlı Gmail veya iCloud şifreni derhal değiştir, tüm açık cihaz oturumlarından çıkış yap ve SMS yerine kimlik doğrulama uygulaması tabanlı iki faktörlü korumayı aç.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki faktörlü",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 9,
+      "text": "Çoğu mağdur hesabı geri alınca olay bitti sanıp karakola gitmiyor; oysa hesabın çalıntı olduğu o iki saatte takipçilerinden para toplandıysa resmi tutanağın yoksa şüpheli olarak ifadeye çağrılırsın.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "iki saatte",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi yakınlarını uyarıp dolandırıcılık delillerini dondurma adımına geçiyoruz.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, yakınlarını uyar ve dolandırıcılık delillerini topla.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Aileni ve arkadaşlarını telefonla ya da başka bir kanaldan hemen uyar.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 13,
+      "text": "Çalınan hesabından arkadaşlarına atılan para isteme mesajlarının ve paylaşılan IBAN numaralarının ekran görüntülerini al.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Senin veya yakın çevrenden birinin sosyal medya hesabı çalınıp adına sahte yatırım ya da acil borç mesajı atıldığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 15,
+      "text": "Nasıl kurtardığınızı aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 16,
+      "text": "Dördüncü adım, aynı gün karakol veya savcılığa resmi tutanak tutturmak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 17,
+      "text": "Bu adım hukuken hayati önem taşır; en yakın polis merkezine veya Cumhuriyet Başsavcılığı’na gidip hesabının tam hangi tarih ve saatte ele geçirildiğini, atılan mesajların sana ait olmadığını resmi tutanağa bağlat.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "İlk 1 saat acil müdahale sırasını unutmamak için ekrandaki hesap kurtarma kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 saat",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Karakoldan veya savcılıktan aldığın o saatli tutanak ileride seni tam olarak nasıl koruyacak?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, ifade tutanağını saklamak.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "İleride çalınan hesabından dolandırılan biri seni şikayet ederse elindeki bu saatli tutanak seni soruşturmadan anında aklar.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi acildir: İlk 1 saatte hesap kurtarma ve aynı gün alınan polis veya savcılık tutanağı, ileride açılabilecek tüm dolandırıcılık soruşturmalarında seni tek belgede aklar.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 saatte",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 25,
+      "text": "Çalınan sosyal medya hesabını kurtarıp kendini hukuken aklama yolunu öğrendin; kimlik veya dijital güvenlik ihlali yaşandığında adına gizli telefon hattı açılıp açılmadığını kontrol etmek de hayati önem taşır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda e-Devlet BTK hat sorgulamayı 1 dakikada nasıl yapacağını gösteriyorum, hemen bak.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "btk"
+      ],
+      "actions": [
+        "search",
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 dakikada",
+          "sentence": 26
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    }
+  ],
+  "allowedFacts": [
+    "beş acil",
+    "beş dakikada",
+    "instagram.com",
+    "yüzünün göründüğü",
+    "whatsapp.com",
+    "İkinci adım",
+    "iki faktörlü",
+    "iki saatte",
+    "1 saat",
+    "Beşinci adım",
+    "1 saatte",
+    "1 dakikada"
+  ]
+}

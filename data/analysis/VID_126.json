@@ -1,0 +1,513 @@
+{
+  "id": "VID_126",
+  "subject": "Tadilat ve Özel Mobilya Ustası İşi Yarım Bırakır veya Kusurlu Yaparsa Ne Yapılır? (TBK 473)",
+  "objective": "Eser sözleşmesi hükümleriyle paranı ve tadilat zararını geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Noter",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "10 gün",
+    "7 ila 10 gün",
+    "2 ila 4 ay",
+    "10 günlük",
+    "4 ayda"
+  ],
+  "amounts": [],
+  "warnings": [
+    "asla",
+    "yapma",
+    "hak kaybı",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "ayıplı",
+    "sözleşme",
+    "kusur",
+    "ihtarname",
+    "kanun",
+    "madde",
+    "arabuluculuk",
+    "tüketici",
+    "tazminat",
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Ev tadilatı, mutfak yenileme, parke döşeme veya özel ölçü mobilya işlerinde ustanın peşinatı alıp işi yarım bırakması ya da ayıplı teslim etmesi en sık yaşanan mağduriyetlerden biridir.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ayıplı"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Eser sözleşmesi hükümleriyle paranı ve tadilat zararını geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "En büyük hata yarım kalan işi hemen başka bir ustaya düzeltirmektir; ikinci adımda delili bozmadan resmi tespiti nasıl yaptıracağını göstereceğim.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, baştan ödeme ve yazışma disiplini kurmak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Usta veya mobilyacıyla anlaşırken asla elden makbuzsuz nakit ödeme yapma; her avansı IBAN’dan gönderip açıklamaya mutlaka şu adresin mutfak tadilat ön ödemesi yaz.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type",
+        "send",
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 5,
+      "text": "İşin kapsamını, kullanılacak malzeme markasını ve teslim tarihini WhatsApp’tan yazıp onayını al; bu yazışma hukuken geçerli sözleşmedir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, işi yarım bıraktığında veya kusurlu yaptığında hemen tamir ettirme.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Kusurlu yapılan boya, tesisat veya dolabın her açısını günün tarihini söyleyerek videoya çek; başka ustaya söktürmeden önce delili dondur.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 8,
+      "text": "Yüksek tutarlı zararlarda Sulh Hukuk Mahkemesi’nden acil Delil Tespiti iste.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Tadilat veya mobilya ustası sana malzeme pahalandı, üstüne ekstra para vermezsen işi bırakır giderim, verdiğin peşinat da emeğime sayılır derse vereceğin net cevap şu: Anlaştığımız bedel ve yazışmalar elimde, kusurlu ve yarım işi Sulh Hukuk’tan tespit ettirip noter ihtarnamemi gönderiyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "type",
+        "send",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname",
+        "kusur"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi noterden kesin süre ihtarnamesine geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, noterden süre veren ihtarname gönder.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Türk Borçlar Kanunu madde 473 gereği noterden ihtarname çekip ustaya işi eksiksiz tamamlaması için 7 veya 10 gün kesin süre ver, aksi halde sözleşmeden dönüp ödediğin bedeli ve başka ustaya yaptırma masrafını talep edeceğini bildir.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "473 gereği",
+          "sentence": 12
+        },
+        {
+          "kind": "count",
+          "text": "7 veya",
+          "sentence": 12
+        },
+        {
+          "kind": "deadline",
+          "text": "10 gün",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "ihtarname",
+        "kanun",
+        "madde"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 13,
+      "text": "Senin de ev tadilatında veya özel mobilya siparişinde peşinatı alıp işi yarım bırakan ustayla mağduriyet yaşadığın oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Nasıl çözdüğünü aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, e-Devlet Tüketici Hakem Heyeti veya arabuluculuk.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "arabuluculuk",
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "İşletme vergi levhalı firma veya esnafsa tutara göre e-Devlet Tüketici Hakem Heyeti’ne ya da tüketici arabuluculuğuna dekont, WhatsApp yazışmaları ve kusur fotoğraflarıyla başvur.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "type",
+        "apply",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici",
+        "kusur"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "TBK 473 tadilat koruma sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "473 tadilat",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Usta peşinatı alıp hiç malzeme almadan ortadan kaybolduysa tazminat dışında hangi ceza şikayetini yapacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, dolandırıcılık kastı varsa savcılık.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Usta peşinatı alıp hiç malzeme almadan ve hiç işe başlamadan ortadan kaybolduysa dekontunla Cumhuriyet Başsavcılığı’na dolandırıcılık suç duyurusunda bulun.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi şöyledir: Delil tespiti ve 7 ila 10 günlük noter ihtarı sonrası e-Devlet TÜBİS veya arabuluculuk ortalama 2 ila 4 ayda hem peşinat iadesini hem tamamlama farkını tahsil ettirir.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "noter"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 ila 10 gün",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "7 ila",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "10 günlük",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "arabuluculuk",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "Tadilat ve mobilya ustası işi yarım bıraktığında ya da kusurlu teslim ettiğinde eser sözleşmesiyle paranı nasıl kurtaracağını öğrendin; bu dosyalarda ustanın WhatsApp’tan verdiği fiyat ve teslim sözleri en büyük delilindir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda WhatsApp mesajlarını mahkemede çürütülemez delil yapmanın 4 kuralını anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "4 kuralını",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımda",
+    "İkinci adım",
+    "473 gereği",
+    "7 veya",
+    "10 gün",
+    "473 tadilat",
+    "Beşinci adım",
+    "7 ila 10 gün",
+    "2 ila 4 ay",
+    "7 ila",
+    "10 günlük",
+    "2 ila",
+    "4 ayda",
+    "4 kuralını"
+  ]
+}

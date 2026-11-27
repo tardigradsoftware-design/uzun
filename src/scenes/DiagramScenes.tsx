@@ -120,7 +120,7 @@ export const ComparisonScene: React.FC<SceneProps<{ left: { title: string; items
   );
 };
 
-export const ListScene: React.FC<SceneProps<{ title?: string; kicker?: string; items: Array<{ text: string; icon?: string; cue?: string; detail?: string }>; layout?: 'list' | 'grid' }>> = ({ props }) => {
+export const ListScene: React.FC<SceneProps<{ title?: string; kicker?: string; items: Array<{ text: string; icon?: string; cue?: string; detail?: string }>; layout?: 'list' | 'grid'; check?: boolean }>> = ({ props }) => {
   const t = useTheme();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -145,7 +145,9 @@ export const ListScene: React.FC<SceneProps<{ title?: string; kicker?: string; i
           return (
             <div key={i} style={{ display: 'flex', alignItems: grid ? 'flex-start' : 'center', flexDirection: grid ? 'column' : 'row', gap: t.u(24), padding: grid ? t.u(big ? 54 : 34) : `${t.u(18)}px 0`, minHeight: big ? t.u(380) : undefined, justifyContent: big ? 'space-between' : undefined, borderRadius: t.layout.radius, background: grid ? t.palette.surface : undefined, borderBottom: grid ? undefined : `1.5px solid ${alpha(t.palette.ink, 0.1)}`,
               opacity: clamp(pre * 2) * (lit ? (activeIdx > i && !grid ? 0.55 : 1) : 0.28), transform: `translateY(${(1 - p) * 40}px) scale(${lit ? 1 + 0.02 * Math.max(0, 1 - (frame - cues[i]) / t.f(10)) : 0.98})`, boxShadow: grid && isActive ? `0 0 0 2px ${t.palette.accent}` : undefined }}>
-              {it.icon ? <DrawIcon name={it.icon} size={t.u(big ? 110 : grid ? 64 : 52)} color={t.palette.accent} start={cues[i]} /> : <span style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(28), color: t.palette.accent, fontWeight: 600 }}>{String(i + 1).padStart(2, '0')}</span>}
+              {props.check ? (
+                <span style={{ flex: 'none', width: t.u(54), height: t.u(54), borderRadius: t.u(14), border: `3px solid ${lit ? t.palette.positive : alpha(t.palette.ink, 0.25)}`, background: lit ? t.palette.positive : 'transparent', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{lit && <DrawIcon name="Check" size={t.u(36)} color="#fff" start={cues[i]} duration={t.f(10)} strokeWidth={3.2} />}</span>
+              ) : it.icon ? <DrawIcon name={it.icon} size={t.u(big ? 110 : grid ? 64 : 52)} color={t.palette.accent} start={cues[i]} /> : <span style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(28), color: t.palette.accent, fontWeight: 600 }}>{String(i + 1).padStart(2, '0')}</span>}
               <div>
                 <div style={{ ...headlineStyle(t, big ? 54 : grid ? 38 : 46) }}>{it.text}</div>
                 {it.detail && <div style={{ ...bodyStyle(t, 26), marginTop: t.u(8) }}>{it.detail}</div>}

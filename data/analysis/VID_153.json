@@ -1,0 +1,506 @@
+{
+  "id": "VID_153",
+  "subject": "Ev Sahibi Kiracının Elektriğini Suyunu Keserse veya Kilidi Değiştirirse Ne Yapılır? (TCK 116)",
+  "objective": "Kendini korumanın beş acil adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "GİB"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "GİB"
+  ],
+  "urls": [],
+  "laws": [
+    "3091"
+  ],
+  "deadlines": [
+    "üç ayrı"
+  ],
+  "amounts": [
+    "bina vanasından"
+  ],
+  "warnings": [
+    "ceza",
+    "asla",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "sözleşme",
+    "poliçe",
+    "tazminat"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Kira anlaşmazlığı yaşadığı kiracıyı mahkeme kararı olmadan yıldırmak için aboneliği kapattıran, bina vanasından suyu kesen veya kiracı yokken çilingirle eve girip kilidi değiştiren ev sahibi Türk Ceza Kanunu kapsamında ağır suç işlemiş olur.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "bina vanasından",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "stat"
+    },
+    {
+      "i": 1,
+      "text": "Kendini korumanın beş acil adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş acil",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Ev sahibi seni mahkeme kararı olmadan yıldırmak için vanayı kapatır ya da kilidi değiştirirse, ilk adımda göreceğin üzere üç ayrı hapis cezalı suçu aynı anda işlemiş olur.",
+      "role": "warning",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "üç ayrı",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, işlenen suçları net bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Ev sahibinin kira sözleşmesi devam ederken izinsiz eve girmesi TCK 116 Konut Dokunulmazlığının İhlali, kilidi değiştirip seni içeri sokmaması TCK 154 Hakkı Olmayan Yere Tecavüz ve elektrik-suyu keserek huzurunu bozması TCK 123 Huzur ve Sükunu Bozma suçudur.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "click"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "116 konut",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "154 hakkı",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "123 huzur",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, aynı dakika 112’yi arayıp polis tutanağı tuttur.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        },
+        {
+          "kind": "count",
+          "text": "112’yi arayıp",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Kilidin değiştirildiğini veya vananın kapatıldığını gördüğün an sakin kalıp kapıyı ve sayaç kutusunu videoya çek, hemen 112’yi ara ve polis ekibinin gelerek olay yeri tespit tutanağı düzenlemesini sağla; kira sözleşmeni ve ikametgahını polise göster.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "112’yi ara",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 7,
+      "text": "Ev sahibin sana kira konusunda anlaşamadık, ev benim, elektriğini kestim ve kilidi değiştirdim, eşyalarını kapıdan al derse kapıda asla tartışmaya girme; hemen 112’yi arayıp tutanak tuttur, çünkü konut dokunulmazlığı ihlali ve hakkı olmayan yere tecavüz suçunu işledi.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "click",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "112’yi arayıp",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi 3091 sayılı kanunla acil geri yerleşme adımına geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "3091 sayılı kanunla",
+          "sentence": 8
+        },
+        {
+          "kind": "count",
+          "text": "3091 sayılı",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, kaymakamlıktan 3091 sayılı kanunla acil zilyetlik koruması iste.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "3091 sayılı kanunla",
+          "sentence": 9
+        },
+        {
+          "kind": "count",
+          "text": "3091 sayılı",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Polis tutanağınla birlikte aynı gün ilçe kaymakamlığına başvurup 3091 Sayılı Kanun kapsamında müdahalenin derhal men’ini talep et; idare mahkeme beklemeden seni eve tekrar yerleştirir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "3091 Sayılı Kanun",
+          "sentence": 10
+        },
+        {
+          "kind": "count",
+          "text": "3091 sayılı",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 11,
+      "text": "Senin veya çevrendeki bir kiracının ev sahibi tarafından elektrik-suyu kesilerek veya kilidi değiştirilerek zorla çıkarılmaya çalışıldığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, elektrik-su-doğalgaz aboneliğini kendi üstüne al.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Ev sahibi kendi adına kayıtlı aboneliği kapattırdıysa kira sözleşmen ve DASK poliçenle e-Devlet’ten veya dağıtım şirketinden aboneliği doğrudan kendi adına açtırabilirsin; ev sahibinin onayı gerekmez.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "poliçe",
+        "sözleşme"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "TCK 116 ve 3091 sayılı kanun acil koruma sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "3091 sayılı kanun",
+          "sentence": 16
+        },
+        {
+          "kind": "count",
+          "text": "116 ve",
+          "sentence": 16
+        },
+        {
+          "kind": "count",
+          "text": "3091 sayılı",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Polis tutanağı ve videolarınla hem ceza şikayeti hem de otel-çilingir zararların için hangi yola başvuracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, savcılık suç duyurusu ve tazminat.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Tutanak ve videolarınla Cumhuriyet Başsavcılığı’na suç duyurusunda bulun; ayrıca çilingir, otel ve manevi zararların için tazminat davası açabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi çok hızlıdır: Polis tutanağıyla Kaymakamlığa yapılan 3091 başvurusu günler içinde evine geri yerleşmeni sağlar ve savcılık şikayetiyle ev sahibi hakkında ceza davası açılır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "3091 başvurusu",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Ev sahibinin elektrik-suyu kesmesi veya kilidi değiştirmesi gibi suç teşkil eden yıldırma hamlelerini 3091 sayılı kanun ve savcılıkla nasıl durduracağını öğrendin; bu krizlerin çoğu kira yenileme dönemindeki fahiş zam tartışmalarından çıkar.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "3091 sayılı kanun",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "3091 sayılı",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda yasal kira artışı ve güvenli ödeme kalkanını anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "bina vanasından",
+    "beş acil",
+    "üç ayrı",
+    "116 konut",
+    "154 hakkı",
+    "123 huzur",
+    "İkinci adım",
+    "112’yi arayıp",
+    "112’yi ara",
+    "3091 sayılı kanunla",
+    "3091 sayılı",
+    "3091 Sayılı Kanun",
+    "3091 sayılı kanun",
+    "116 ve",
+    "Beşinci adım",
+    "3091 başvurusu"
+  ]
+}

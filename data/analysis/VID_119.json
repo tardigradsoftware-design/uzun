@@ -1,0 +1,482 @@
+{
+  "id": "VID_119",
+  "subject": "İş Kazası Geçirince Ne Yapılmalı? Hastane Kodu, 3 İş Günü SGK Bildirimi ve Tazminat Rehberi",
+  "objective": "Hayat boyu haklarını korumanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "SGK",
+    "GİB",
+    "e-Devlet"
+  ],
+  "platforms": [
+    "SGK",
+    "GİB",
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "3 iş",
+    "2 gün",
+    "10 yıl"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza",
+    "sakın"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tazminat",
+    "ihbar"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "İşyerinde, görevle gönderildiğin dış sahada veya işveren servisinde kaza geçirdiğinde işverenler SGK cezası ve tazminattan kaçmak için olayı 'ev kazası' gibi göstermeye çalışır.",
+      "role": "hook",
+      "institutions": [
+        "sgk",
+        "gib"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Hayat boyu haklarını korumanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "İşverenin 'masrafını ben öderim, evde düştüm de' sözüne kanarsan dördüncü adımda göreceğin ömür boyu bağlanan sürekli iş göremezlik maaşını tek cümleyle yakarsın.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, acil serviste ilk saniyede 'İş Kazası' kodunu işlettir.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Hastaneye girdiğinde doktora ve kayıt bankosuna kesinlikle işyerinde kaza geçirdiğini söyle; hastane girişinin normal adli vaka değil, SGK İş Kazası koduyla açılması en kritik belgedir ve tedavinin tamamı ücretsiz yapılır.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, 3 iş günü SGK bildirim kuralını kontrol et.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        },
+        {
+          "kind": "deadline",
+          "text": "3 iş",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "İşveren kazayı en geç 3 iş günü içinde SGK’ya bildirmek zorundadır; bildirmezse ağır ceza yer.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 iş",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 7,
+      "text": "e-Devlet’ten İş Kazası ve Meslek Hastalığı e-Bildirim kaydının açılıp açılmadığını kontrol et.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Patronun veya şefin kaza anında sana sakın iş kazası deme, evde düştüm de, tüm hastane masrafını ben cebimden ödeyeceğim derse vereceğin net cevap şu: Gerçeği gizlemek ömür boyu sürekli iş göremezlik gelirimi yakar, acil serviste iş kazası kaydımı açtırıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi olay yeri delillerini ve şahitleri koruma adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, olay yeri delillerini ve şahitleri koru.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Kaza anındaki güvenlik kamerası kayıtlarının silinmemesi için karakol veya savcılığa bildir, olay yerinin fotoğrafını ve kaza anını gören iş arkadaşlarının isimlerini not et.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Senin veya bir yakınının işyerinde kaza geçirip işveren tarafından iş kazası kaydı açtırılmamaya çalışıldığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Aşağıya yaz, bu hayati hakkı herkes bilsin.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, ilk günden rapor parası ve sürekli iş göremezlik geliri.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "İş kazasında 2 gün bekleme şartı yoktur; raporun ilk gününden itibaren SGK tam ödeme yapar.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "upload",
+        "wait",
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 gün",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Eğer kazadan dolayı vücudunda yüzde 10 ve üzeri kalıcı iş gücü kaybı kalırsa SGK sana ömür boyu her ay Sürekli İş Göremezlik Geliri yani maaş bağlar.",
+      "role": "fact",
+      "step": 4,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 10 ve",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "İş kazası 3 iş günü ve sürekli gelir kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 iş",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "İşveren kazayı gizlemeye çalışıp tutanak tutmadıysa kaç yıl içinde hangi davaları açma hakkın var?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, işveren gizlemeye çalıştıysa ALO 170 ve tazminat davası.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "170 ve",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "İşveren tutanak tutmadıysa ALO 170’e ve savcılığa ihbar et; iş mahkemesinde 10 yıl içinde maddi ve manevi tazminat davası açma hakkın saklıdır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "170’e ve",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "10 yıl",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "ihbar"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi nettir: Hastanede iş kazası kodu açılıp 3 iş günü içinde SGK’ya bildirildiğinde ilk günden rapor paran yatar; kalıcı hasar varsa ömür boyu gelir bağlanır ve 10 yıl içinde tazminat davası açılabilir.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 iş",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "10 yıl",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "İş kazası anında acil serviste iş kazası kodu açtırmayı, 3 iş günü SGK bildirimini ve sürekli gelir hakkını öğrendin; tedavi süresince doktorun yazdığı istirahat raporlarının parasını PTT’de bekletmeden hesabına çekmek için e-Devlet’ten IBAN tanımlaman şart.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "open",
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 iş",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda rapor parası adımlarını gösteriyorum, hemen bak.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "İkinci adım",
+    "3 iş",
+    "2 gün",
+    "yüzde 10 ve",
+    "altında net",
+    "Beşinci adım",
+    "170 ve",
+    "170’e ve",
+    "10 yıl"
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "id": "VID_031",
+  "subject": "SGK Çıkış Kodu Sorgulama ve İtiraz Nasıl Yapılır? Kod 04 ve Kod 46 Düzeltme Rehberi",
+  "objective": "SGK çıkış kodunu kontrol edip hatalıysa düzelttirmenin beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "SGK",
+    "İŞKUR",
+    "e-Devlet",
+    "Noter"
+  ],
+  "platforms": [
+    "SGK",
+    "İŞKUR",
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "30 günlük",
+    "10 günlük",
+    "10 gün",
+    "30 gün",
+    "10-30 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "kaybedersin",
+    "yapma",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "ekran görüntüsü",
+    "aşağıya yaz",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tazminat",
+    "kıdem",
+    "ihbar",
+    "sözleşme",
+    "kusur",
+    "arabuluculuk",
+    "fesih",
+    "ihtarname"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "İşten çıkarıldığın halde işverenin SGK’ya bildirdiği tek bir çıkış kodu yüzünden hem kıdem ve ihbar tazminatını hem de işsizlik maaşını kaybedebilir, sonraki iş başvurularında sicil engeline takılabilirsin.",
+      "role": "hook",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kıdem",
+        "ihbar"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "SGK çıkış kodunu kontrol edip hatalıysa düzelttirmenin beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Çıkış kodun şu an yanlış girilmiş olsa bile dördüncü adımdaki 30 günlük İŞKUR hamlesini yapmazsan, sonradan davayı kazansan bile işsizlik maaşında gün kaybedersin.",
+      "role": "warning",
+      "institutions": [
+        "iskur"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 günlük",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, e-Devlet’ten çıkış kodunu hemen sorgulamak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "e-Devlet’e gir, arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, üst menüdeki İşten Ayrılış Bildirgesi sekmesine tıkla.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "login",
+        "search",
+        "type",
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 5,
+      "text": "Son işyerinin satırında İşten Ayrılış Nedeni karşısında yazan iki haneli kodu ve açıklamayı kontrol edip ekran görüntüsü al.",
+      "role": "cta",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki haneli",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, kodunun sana ne hak verdiğini bilmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Kod 04 belirsiz süreli iş sözleşmesinin işveren tarafından haklı sebep bildirilmeden feshidir; tazminat ve işsizlik maaşı haklarını tam korur.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "04 belirsiz",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 8,
+      "text": "Eğer işveren seni çıkardığı halde Kod 03 istifa veya Kod 42 ile 50 arası ahlak ve iyi niyet kurallarına aykırılık girdiyse işsizlik maaşın kesilir ve tazminatın engellenir.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "03 istifa",
+          "sentence": 8
+        },
+        {
+          "kind": "count",
+          "text": "42 ile",
+          "sentence": 8
+        },
+        {
+          "kind": "count",
+          "text": "50 arası",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "İnsan kaynakları sana çıkış kodunu yanlışlıkla istifa girmişiz ama merak etme tazminatını yatıracağız derse vereceğin net cevap şu: Kod değişmeden işsizlik maaşım yanar ve hak kaybı yaşarım, ilk 10 günlük süre dolmadan SGK kodunu yazılı olarak düzeltin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 günlük",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "ui-walkthrough:sgk:portal"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi ilk 10 gün hamlesine geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 gün",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, ilk 10 gün içinde işverenden yazılı düzeltme istemek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 gün",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "İşveren yanlış bildirdiği kodu çıkış tarihinden itibaren 10 gün içinde SGK sisteminden kendisi tek tıkla düzeltebilir; hemen insan kaynaklarına yazılı e-posta gönderip kodun Kod 04 olarak düzeltilmesini iste.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "type",
+        "click",
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 gün",
+          "sentence": 12
+        },
+        {
+          "kind": "count",
+          "text": "04 olarak",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:sgk:portal"
+    },
+    {
+      "i": 13,
+      "text": "Sen işten ayrıldığında e-Devlet’ten SGK çıkış kodunu kontrol ettin mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "İşten çıkarıldığın halde istifa veya kusur kodu girilen oldu mu, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, 30 gün dolmadan İŞKUR başvurusu yapıp hakkını kilitlemek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "iskur"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Kodun şu an yanlış olsa bile işten ayrıldıktan sonraki 30 gün içinde e-Devlet’ten İŞKUR İşsizlik Ödeneği Başvurusu yap; sistem reddetse bile başvuru tarihin kayda geçer.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "iskur"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "Kritik çıkış kodlarını ve 10-30 gün sürelerini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10-30 gün",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Peki işveren kodu kendi rızasıyla düzeltmezse SGK kayıtlarını resmen nasıl değiştireceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, arabuluculuk ve dava ile kodu resmen değiştirmek.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "arabuluculuk"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "İşveren düzeltmezse adliyedeki Arabuluculuk Bürosu’na başvur.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "arabuluculuk"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Arabuluculuk anlaşma tutanağı veya iş mahkemesi kesinleşmiş kararıyla SGK müdürlüğüne gittiğinde kodun düzeltilir ve İŞKUR tüm işsizlik maaşlarını geriye dönük topluca öder.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "sgk",
+        "iskur"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "arabuluculuk"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi nettir: İşveren ilk 10 gün içinde kodu sistemden anında düzeltebilir; düzeltmezse 30 gün içinde açtığın İŞKUR kaydı seni korur ve mahkeme kararıyla geçmiş tüm işsizlik maaşların toplu ödenir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "iskur"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 gün",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:iskur:web"
+    },
+    {
+      "i": 25,
+      "text": "SGK çıkış kodunu kontrol edip hatalıysa nasıl düzelttireceğini öğrendin; eğer işten henüz çıkmadıysan ama işveren haklarını ihlal ediyorsa kendi çıkışını haklı fesihle verip kıdem tazminatını alabilirsin.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kıdem",
+        "fesih"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda noter ihtarnamesi ve haklı fesih adımlarını anlattım, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname",
+        "fesih"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "30 günlük",
+    "iki haneli",
+    "İkinci adım",
+    "04 belirsiz",
+    "03 istifa",
+    "42 ile",
+    "50 arası",
+    "10 günlük",
+    "10 gün",
+    "04 olarak",
+    "30 gün",
+    "10-30 gün",
+    "Beşinci adım"
+  ]
+}

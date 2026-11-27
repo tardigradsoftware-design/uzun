@@ -1,0 +1,430 @@
+{
+  "id": "VID_080",
+  "subject": "Hatalı Estetik ve Diş Tedavisinde Tazminat Nasıl Alınır? Yargıtay Eser Sözleşmesi Rehberi",
+  "objective": "Yargıtay’ın eser sözleşmesi içtihadıyla hem ücret iadesi hem düzeltme masrafı hem de manevi tazminat almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Nabız",
+    "Noter",
+    "Tüketici Mahkemesi"
+  ],
+  "platforms": [
+    "e-Nabız"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "3 ila 4 hafta",
+    "4 haftada"
+  ],
+  "amounts": [],
+  "warnings": [
+    "risk"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tazminat",
+    "sözleşme",
+    "iade",
+    "kanun",
+    "tüketici",
+    "ihtarname",
+    "arabuluculuk",
+    "faiz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Yaptırdığın burun estetiği, diş implantı, zirkonyum kaplama, dolgu veya saç ekimi işlemi sonrasında vaat edilen sonucun tam tersi bir estetik ya da sağlık sorunu yaşadıysan ve klinik sorumluluk almıyorsa hukuk seni çok güçlü korur.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Yargıtay’ın eser sözleşmesi içtihadıyla hem ücret iadesi hem düzeltme masrafı hem de manevi tazminat almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "sözleşme",
+        "iade"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Estetik ve diş tedavisi normal ameliyatlardan farklı olarak eser sözleşmesi sayıldığı için klinik 'komplikasyon oldu' diyerek kolayca sıyrılamaz.",
+      "role": "statement",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, estetik ve diş işlemlerindeki eser sözleşmesi avantajını bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Normal tıbbi ameliyatlarda doktor yalnızca tıbbi özen göstermekle yükümlüdür.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Ancak Yargıtay kararlarına göre estetik operasyonlar ve diş protez-implant işlemleri Türk Borçlar Kanunu’nda Eser Sözleşmesi sayılır; yani hekim ve klinik, sana vaat ettiği estetik ve fonksiyonel sonucu eksiksiz teslim etmeyi garanti etmek zorundadır.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "kanun"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, tüm kanıt ve ödeme belgelerini topla.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "İşlem öncesi ve sonrası yüksek çözünürlüklü fotoğraflarını, klinikle yaptığın WhatsApp ve Instagram yazışmalarını, kredi kartı veya IBAN ödeme dekontlarını, faturanı ve imzaladığın aydınlatılmış onam formunun kopyasını arşivle.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Estetik veya diş kliniği sana her tıbbi işlemde komplikasyon riski vardır, imza attın, düzeltme için yeniden ücret ödemen gerekir derse vereceğin net cevap şu: Estetik ve protez işlemleri Yargıtay’a göre Eser Sözleşmesidir, vaat edilen sonucu sağlamakla yükümlüsünüz.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi devlet hastanesinden bağımsız tespit alma adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, bağımsız devlet veya üniversite hastanesinden resmi tespit al.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Başka bir devlet veya üniversite hastanesinin ilgili uzmanlık polikliniğine muayene ol; hatalı implantı, asimetriyi veya fonksiyon kaybını muayene kaydına ve e-Nabız’a işleterek objektif tıbbi delil oluştur.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Senin veya bir yakınının özel klinikte hatalı diş ya da estetik işlem yüzünden mağdur olduğu oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Klinik sorumluluk kabul etti mi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, noter ihtarı ve zorunlu tüketici arabuluculuğu.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Kliniğe noterden ihtarname göndererek ücret iadesi ve düzeltme giderini talep et; sonuç çıkmazsa adliyedeki Arabuluculuk Bürosu’na ücretsiz başvur.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "send",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname",
+        "arabuluculuk",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Eser sözleşmesi delil sırasını unutmamak için ekrandaki hasta hakları kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Arabuluculukta anlaşma olmazsa hem iadeyi hem düzeltme ameliyatı masrafını nereden tahsil edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "arabuluculuk",
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, Tüketici Mahkemesi ve SABİM şikayeti.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "tuketicimahkemesi"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Anlaşma olmazsa Tüketici Mahkemesi’nde dava açarak ödediğin bedeli, başka klinikte yapılacak düzeltme masrafını ve manevi tazminatı faiziyle al; ayrıca yetkisiz veya ruhsatsız işlem varsa 184 SABİM’e bildir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "tuketicimahkemesi"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "184 sabime",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "faiz",
+        "tüketici"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi şöyledir: Bağımsız devlet hastanesi raporuyla yapılan noter ihtarı ve tüketici arabuluculuğu 3 ila 4 haftada sonuçlanmazsa Tüketici Mahkemesi ödediğin bedeli, düzeltme ameliyatını ve manevi tazminatı hükmeder.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "tuketicimahkemesi",
+        "noter"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 4 hafta",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "4 haftada",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "tüketici"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Hatalı estetik ve diş işlemlerinde Yargıtay’ın eser sözleşmesi korumasıyla nasıl tazminat alacağını öğrendin; özel hastanelerdeki normal muayene ve ameliyatlarda da yasal fark ücreti tavanını bilmen şart.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda e-Nabız’dan fazla hastane ücretini yakalayıp geri almayı gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "İkinci adım",
+    "Beşinci adım",
+    "184 sabime",
+    "3 ila 4 hafta",
+    "3 ila",
+    "4 haftada"
+  ]
+}

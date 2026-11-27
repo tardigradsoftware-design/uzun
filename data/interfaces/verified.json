@@ -1,0 +1,10 @@
+{
+  "_note": "Interface facts verified against official/public sources. Simulations reproduce NAMES and FLOW only (no copied logos/screens); screens stay badged 'Temsilî arayüz'.",
+  "edevlet": {
+    "host": "turkiye.gov.tr",
+    "services": [
+      { "name": "Hayat Sigortası Poliçe ve Tazminat Bilgileri Sorgulama", "institution": "Sigorta Bilgi ve Gözetim Merkezi", "source": "https://www.turkiye.gov.tr/sigorta-bilgi-ve-gozetim-merkezi", "verifiedAt": "2026-11-27" },
+      { "name": "Hayat Sigortası Poliçe ve Tazminat Bilgileri Sorgulama (Mirasçısı Olduğunuz Kişi Adına)", "institution": "Sigorta Bilgi ve Gözetim Merkezi", "source": "https://www.turkiye.gov.tr/sigorta-bilgi-ve-gozetim-merkezi", "verifiedAt": "2026-11-27" }
+    ]
+  }
+}

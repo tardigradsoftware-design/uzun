@@ -16,7 +16,7 @@ export function splitSentences(text: string): string[] {
     cur += tokens[i];
     const tok = tokens[i];
     if (/\s/.test(tok) || !tok) continue;
-    const end = /[.!?…]+["”'’»)]*$/.test(tok) && !ABBR.test(tok) && !/^\d+\.$/.test(tok);
+    const end = /[.!?…]+["”'’»)]*$/.test(tok) && !ABBR.test(tok) && !/^\d+\.$/.test(tok) && !/^(\p{Lu}\.){1,3}$/u.test(tok);
     if (end) { out.push(cur.trim()); cur = ''; }
   }
   if (cur.trim()) out.push(cur.trim());

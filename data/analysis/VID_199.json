@@ -1,0 +1,504 @@
+{
+  "id": "VID_199",
+  "subject": "Yurt Dışı Çıkış Harcı ve Pasaport Harcı İadesi Nasıl Alınır? Vize Reddine İtiraz Rehberi",
+  "objective": "Yurt dışı seyahat planı yaparken ödenen yurt dışı çıkış harcı, pasaport harcı ve konsolosluk vize ücretlerinde yaşanan iptal veya ret durumlarında haklarını korumanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB",
+    "SGK",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "GİB",
+    "SGK",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [
+    "gib.gov.tr"
+  ],
+  "laws": [],
+  "deadlines": [
+    "15 ila 30 gün",
+    "30 gün",
+    "yediysen ayıplı",
+    "15 ila 45 gün",
+    "45 günde",
+    "30 günde"
+  ],
+  "amounts": [],
+  "warnings": [],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "dilekçe",
+    "iade",
+    "itiraz",
+    "madde",
+    "kusur",
+    "tüketici",
+    "ayıplı"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Yurt dışı seyahat planı yaparken ödenen yurt dışı çıkış harcı, pasaport harcı ve konsolosluk vize ücretlerinde yaşanan iptal veya ret durumlarında haklarını korumanın beş net adımını anlatıyorum.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Uçuşu iptal olan veya seyahatten vazgeçen binlerce yolcu ödediği çıkış harcının yandığını sanıyor; oysa pasaport kontrolünden geçmediğin sürece paranı kuruşuna kadar geri çekebilirsin.",
+      "role": "statement",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 2,
+      "text": "Birinci adım, kullanılmayan yurt dışı çıkış harcını online geri al.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 3,
+      "text": "Dijital Vergi Dairesi’nden ödediğin yurt dışı çıkış harcı, uçuşun iptal olduğu veya seyahatten vazgeçtiğin için pasaport kontrolünden geçilmeden kaldıysa yanmaz; dijital.gib.gov.tr adresinde Dilekçelerim menüsünden Fazla ve Yersiz Ödenen Harç İade Talebi oluşturup makbuz numaran ve IBAN’ınla parayı hesabına geri çek.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "url",
+          "text": "gib.gov.tr",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 4,
+      "text": "İkinci adım, yurt dışı çıkış harcından kimler muaftır?",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "Yurt dışında oturma izni bulunan Türk vatandaşları, 7 yaşını doldurmamış çocuklar ve pasaport çıkış tarihinde yurtdışı görevli ticari araç mürettebatı çıkış harcından tamamen muaftır; yanlışlıkla ödediysen iade alabilirsin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "7 yaşını",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "Birçok yolcu uçuşu iptal olunca veya vizesi reddedilince önceden ödediği yurt dışı çıkış harcının ve kullanılmayan pasaport harcının yandığını sanıp parasını devlette bırakıyor; oysa pasaporttan geçmediğin sürece tamamını online geri alabilirsin.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Şimdi pasaport harcı ve defter bedeli iadesine geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 8,
+      "text": "Üçüncü adım, pasaport harcı ve defter bedeli iadesi.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 9,
+      "text": "Harcı yatırıp nüfus randevusunda pasaport başvurusunu tamamlamadıysan yine Dijital Vergi Dairesi’nden harç iadesi talep edebilirsin.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 10,
+      "text": "Kullanılmayan yurt dışı çıkış harcını ve pasaport harcını Dijital Vergi Dairesi’nden IBAN’ına geri çekebildiğini daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 11,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 12,
+      "text": "Dördüncü adım, Schengen veya yabancı vize reddine resmi itiraz hakkı.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 13,
+      "text": "Konsolosluktan vize reddi geldiğinde sana verilen ret kağıdındaki işaretli maddeye yani örneğin madde 2 veya madde 10 geri dönüş şüphesi gerekçesine bak.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "2 veya",
+          "sentence": 13
+        },
+        {
+          "kind": "count",
+          "text": "10 geri",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 14,
+      "text": "Çoğu Schengen ülkesinde ret tebliğinden itibaren 15 ila 30 gün içinde konsolosluğa eksik belgeleri yani tapu, SGK dökümü, maaş bordrosu ve dönüş garantisini ekleyerek yazılı İtiraz yani Appeal dilekçesi verme hakkın vardır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "type",
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 ila 30 gün",
+          "sentence": 14
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 14
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "itiraz"
+      ],
+      "visual": "ui-walkthrough:sgk:portal"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Dijital Vergi Dairesi harç iadesi ve vize itiraz süresini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz",
+        "iade"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Vize danışmanlık firması evraklarını eksik yüklediği için ret yediysen ödediğin hizmet ücretini nereden geri isteyeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "yediysen ödediğin",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, vize aracı şirketi kusurluysa hizmet bedeli iadesi.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "kusur",
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Vize danışmanlık firması evraklarını eksik yüklediği için ret yediysen ayıplı hizmet nedeniyle e-Devlet Tüketici Hakem Heyeti’nden danışmanlık ücretini geri iste.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "yediysen ayıplı",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "tüketici",
+        "ayıplı"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Dijital Vergi Dairesi üzerinden yapılan harç iadeleri genellikle 15 ila 45 günde IBAN hesabına yatar; vize reddi itirazları ise konsolosluk süresine göre 15 ila 30 günde değerlendirilir.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 ila 45 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "15 ila 30 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "45 günde",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "30 günde",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 22,
+      "text": "Kullanılmayan yurt dışı çıkış harcını ve pasaport harcını Dijital Vergi Dairesi’nden geri çekmeyi, Schengen vize reddine itiraz etmeyi öğrendin; aynı Dijital Vergi Dairesi ekranından yanlışlıkla iki kez ödediğin MTV, IMEI veya tapu harçlarını da hesabına iade alabilirsin.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki kez",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda tüm fazla harç iadelerini gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "gib.gov.tr",
+    "İkinci adım",
+    "7 yaşını",
+    "2 veya",
+    "10 geri",
+    "15 ila 30 gün",
+    "15 ila",
+    "30 gün",
+    "altında net",
+    "yediysen ödediğin",
+    "Beşinci adım",
+    "yediysen ayıplı",
+    "15 ila 45 gün",
+    "45 günde",
+    "30 günde",
+    "iki kez"
+  ]
+}

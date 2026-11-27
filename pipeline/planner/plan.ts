@@ -183,7 +183,7 @@ export function chooseStyle(text: string, brief: Brief): StyleName {
   const c = (l: string[]) => has(text + ' ' + (brief.topic ?? ''), l).length;
   const nums = extractNumbers(text).length;
   const scores: Partial<Record<StyleName, number>> = {
-    infographic: nums * 0.6, documentary: c(LEX.history) * 1.2, technical: c(LEX.tech) * 1.0, editorial: c(LEX.legal) * 1.3 + 0.5,
+    infographic: nums * 0.6, documentary: c(LEX.history) * 1.2, technical: c(LEX.tech) * 1.0, legal: c(LEX.legal) * 1.3 + c(LEX.business) * 0.6 + 2.5, editorial: c(LEX.legal) * 0.5,
     dramatic: c(LEX.dramatic) * 1.1 + c(LEX.problem) * 0.4, premium: c(LEX.business) * 1.0, cinematic: c(LEX.science) * 1.1 + 1, illustrative: c(LEX.nature) * 1.0,
   };
   return (Object.entries(scores).sort((a, b) => (b[1] ?? 0) - (a[1] ?? 0))[0][0]) as StyleName;

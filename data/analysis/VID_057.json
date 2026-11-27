@@ -1,0 +1,453 @@
+{
+  "id": "VID_057",
+  "subject": "Kiralık Evde Kombi ve Tesisat Arızasını Kim Öder? Masrafı Kiradan Düşme Rehberi",
+  "objective": "Türk Borçlar Kanunu madde 306 kapsamında tamir bedelini yasal yoldan kiradan düşmenin beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB",
+    "Banka",
+    "İcra Dairesi"
+  ],
+  "platforms": [
+    "GİB",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "2026 yılı",
+    "7 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "kaydet",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "icra",
+    "itiraz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Kiralık oturduğun evde kombi anakartı yandıysa, su tesisatı duvar içinde patladıysa, çatı akıyorsa veya tesisat kaynaklı küf oluştuysa bu ağır tamir masraflarını kiracı olarak cebinden ödemek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Türk Borçlar Kanunu madde 306 kapsamında tamir bedelini yasal yoldan kiradan düşmenin beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "306 kapsamında",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Ancak ev sahibine yazılı süre vermeden ve üçüncü adımdaki o ifadeyi servis faturasına yazdırmadan kiradan kesinti yaparsan haksız temerrüde düşebilirsin.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, hangi arızanın ev sahibine ait olduğunu netleştirmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Ampul değişimi, musluk contası, kombi yıllık rutin bakımı gibi küçük kullanım giderleri kiracıya aittir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Ancak kombi kartı veya eşanjör arızası, gömme tesisat borusu patlaması, kalorifer peteği delinmesi, elektrik ana panosu ve çatı akması gibi demirbaş ve esaslı tamiratlar kesinlikle ev sahibinin sorumluluğundadır.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, arızayı belgele ve ev sahibine yazılı süre ver.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Arızanın fotoğrafını ve videosunu çek.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Ev sahibine WhatsApp veya SMS’ten durumu yazılı bildir, arızanın demirbaş kaynaklı olduğunu belirterek makul bir süre içinde yaptırmasını iste ve yanıtını kaydet.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 9,
+      "text": "Ev sahibin sana eve girdiğinde kombi çalışıyordu, sen bozmuşsun, kendi cebinden yaptır beni arama derse vereceğin net cevap şu: Yetkili servis raporunda arıza kullanıcı hatası değil kullanım ömrü ve demirbaş kaynaklı çıkarsa yasal olarak kiradan düşme hakkımı kullanacağım.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi yetkili servis raporuna yazdıracağın kritik cümleye geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, ev sahibi yaptırmazsa yetkili servisten kritik ibareli fatura al.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Ev sahibi ilgilenmez veya sen öde derse markanın yetkili servisini çağırıp tamiri yaptır.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 13,
+      "text": "Faturaya ve servis formuna arızanın kiracı kullanım hatasından değil, parça ömrü veya tesisat yıpranmasından kaynaklandığını mutlaka yazdır ve faturanı sakla.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 14,
+      "text": "Senin de kiralık evinde kombi, tesisat veya su ısıtıcısı bozulduğunda ev sahibin masrafı üstlenmeyi reddetti mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 15,
+      "text": "Nasıl çözdüğünü aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 16,
+      "text": "Dördüncü adım, faturayı gönderip kiradan açıklamalı mahsup et.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 17,
+      "text": "Faturanın fotoğrafını ev sahibine ilet.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 18,
+      "text": "Bir sonraki ayın kirasını gönderirken tamir tutarını düşüp kalan net tutarı bankadan yatır; EFT açıklamasına mutlaka 2026 yılı ilgili ay kirası, demirbaş kombi tamir faturası düşülerek kalan tutar yaz.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type",
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2026 yılı",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 19,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 20,
+      "text": "TBK 306 sırasını ve EFT açıklamasını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "306 sırasını",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 21,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 22,
+      "text": "Peki kiradan düşme sonrası ev sahibi sana eksik kira diye icra çekerse elindeki belgelerle nasıl durduracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 23,
+      "text": "Beşinci adım, ev sahibi icra çekerse savunman hazır.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 24,
+      "text": "Yazılı bildirim, servis raporu ve fatura elinde olduğu için olası bir icra takibine 7 gün içinde bu belgelerle itiraz ederek hakkını tam korursun.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 25,
+      "text": "Süreç takvimi nettir: Yazılı makul süre verip yetkili servisin demirbaş arızası raporuyla tamiri yaptırdığın ay, faturanı iletip tutarı açıklamalı şekilde o ayın kirasından güvenle düşersin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type",
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 26,
+      "text": "Kiralık evde kombi ve tesisat gibi demirbaş arızalarını yasal yoldan kiradan nasıl düşeceğini öğrendin; aynı kural apartman ve site yönetimlerinin istediği mantolama, çatı ve asansör yenileme giderlerinde de geçerlidir.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 27,
+      "text": "Ekrandaki videoda fahiş aidata itiraz ve kiracı-ev sahibi gider ayrımını anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "306 kapsamında",
+    "beş net",
+    "İkinci adım",
+    "2026 yılı",
+    "306 sırasını",
+    "Beşinci adım",
+    "7 gün"
+  ]
+}

@@ -11,10 +11,7 @@
     "fps": 30
   },
   "style": {
-    "name": "infographic",
-    "overrides": {
-      "palette": "midnightGold"
-    }
+    "name": "legal"
   },
   "audio": {
     "src": "projects/vid-003/narration.mp3",
@@ -3954,11 +3951,10 @@
   "captions": {
     "mode": "phrase",
     "position": "bottom",
-    "maxWords": 7
+    "maxWords": 7,
+    "emphasis": true
   },
   "globalFx": {
-    "grain": 0.03,
-    "vignette": 0.3,
     "chapters": [
       {
         "from": 33.435,
@@ -4003,9 +3999,10 @@
         "kicker": "Kredi hayat sigortası",
         "title": "Bu para bankada kalmak zorunda değil",
         "subtitle": "İhtiyaç · Taşıt · Konut kredisi",
-        "variant": "words"
+        "variant": "words",
+        "particles": false
       },
-      "intent": "Kanca: paranın bankada kalmak zorunda olmadığı vaadi"
+      "intent": "Kanca"
     },
     {
       "id": "s02-editorial",
@@ -4036,7 +4033,7 @@
       "transitionIn": {
         "kind": "blurDissolve"
       },
-      "intent": "Yasal dayanak — güven inşası"
+      "intent": "Yasal dayanak"
     },
     {
       "id": "s03-process",
@@ -4081,11 +4078,11 @@
       "transitionIn": {
         "kind": "zoomThrough"
       },
-      "intent": "Yol haritası: 5 adımın tamamı tek bakışta"
+      "intent": "Yol haritası"
     },
     {
-      "id": "s04-reveal",
-      "type": "reveal",
+      "id": "s04-warning",
+      "type": "warning",
       "start": 20.585,
       "end": 30.12,
       "text": "Şubeye gitmeden paranı geri alabilirsin ama bankaların neredeyse tamamı dördüncü adımda göstereceğim faiz artışı blöfüyle müşteriyi vazgeçirmeye çalışıyor.",
@@ -4095,16 +4092,19 @@
       ],
       "props": {
         "kicker": "Dikkat · 4. adım",
-        "word": "Faiz blöfü",
+        "title": "Faiz artışı blöfü",
+        "text": "Bankaların neredeyse tamamı müşteriyi bu söylemle vazgeçirmeye çalışıyor.",
         "cue": "blöfüyle",
-        "subline": "Bankaların neredeyse tamamı bu taktikle vazgeçirmeye çalışıyor",
-        "sublineFirst": true
+        "claim": {
+          "who": "Banka",
+          "text": "İptal edersen faizin artar",
+          "strikeCue": "vazgeçirmeye"
+        }
       },
       "transitionIn": {
-        "kind": "cut"
+        "kind": "whipPan"
       },
-      "style": "dramatic",
-      "intent": "Gerilim: bankaların ortak taktiği"
+      "intent": "Uyarı: bankaların ortak taktiği"
     },
     {
       "id": "s05-chapter",
@@ -4151,11 +4151,11 @@
       "transitionIn": {
         "kind": "zoomThrough"
       },
-      "intent": "Sayı: ilk 30 günde primin tamamı"
+      "intent": "İlk 30 günde primin tamamı"
     },
     {
-      "id": "s07-timeline",
-      "type": "timeline",
+      "id": "s07-calculation",
+      "type": "calculation",
       "start": 44.48,
       "end": 50.95,
       "text": "Otuz günü geçtiysen de vazgeçme; kalan vade günlerine denk gelen tutar gün bazlı hesaplanıp iade edilir.",
@@ -4164,28 +4164,33 @@
         110
       ],
       "props": {
-        "kicker": "30 günü geçtiysen",
-        "events": [
+        "kicker": "30 günü geçtiysen de vazgeçme",
+        "title": "Kalan vade kadar iade",
+        "ops": [
+          "→"
+        ],
+        "terms": [
           {
-            "label": "0",
-            "title": "Poliçe kesildi"
-          },
-          {
-            "label": "30",
-            "title": "Tam iade süresi biter",
-            "cue": "otuz"
-          },
-          {
-            "label": "30+",
-            "title": "Kalan günler kadar iade",
+            "label": "Kalan vade günleri",
+            "sub": "poliçenin kalan süresi",
             "cue": "kalan"
+          },
+          {
+            "label": "Gün bazlı hesap",
+            "sub": "günlük prim karşılığı",
+            "cue": "hesaplanıp"
           }
-        ]
+        ],
+        "result": {
+          "label": "İade",
+          "sub": "hesabına",
+          "cue": "iade"
+        }
       },
       "transitionIn": {
         "kind": "slide"
       },
-      "intent": "Süreç: 30 gün sonrası da kayıp değil, gün bazlı iade"
+      "intent": "Gün bazlı iade mantığı (sembolik, rakamsız)"
     },
     {
       "id": "s08-chapter",
@@ -4210,81 +4215,142 @@
       "intent": "Bölüm kartı — adım 2"
     },
     {
-      "id": "s09-process",
-      "type": "process",
+      "id": "s09-walkthrough",
+      "type": "walkthrough",
       "start": 54.495,
-      "end": 61.585,
-      "text": "e-Devlet’e gir, arama çubuğuna Hayat Sigortası Poliçe Sorgulama yaz ve Sigorta Bilgi ve Gözetim Merkezi hizmetini aç.",
+      "end": 68.155,
+      "text": "e-Devlet’e gir, arama çubuğuna Hayat Sigortası Poliçe Sorgulama yaz ve Sigorta Bilgi ve Gözetim Merkezi hizmetini aç. Aktif poliçenin üzerine tıkla; poliçe numarasını, başlangıç tarihini ve sigorta şirketinin tam adını not et.",
       "wordRange": [
         119,
-        135
+        150
       ],
       "props": {
-        "title": "e-Devlet’ten poliçeni bul",
+        "device": "browser",
+        "skin": "edevlet",
+        "homeTitle": "Hizmet ara",
+        "tiles": [
+          "Kurumlar",
+          "Belgelerim",
+          "Başvurularım",
+          "Bildirimler"
+        ],
+        "side": {
+          "kicker": "e-Devlet",
+          "title": "Poliçeni bul",
+          "points": [
+            {
+              "text": "e-Devlet’e giriş yap",
+              "cue": "gir"
+            },
+            {
+              "text": "“Hayat Sigortası Poliçe Sorgulama” yaz",
+              "cue": "arama"
+            },
+            {
+              "text": "SBM hizmetini aç",
+              "cue": "Sigorta Bilgi"
+            },
+            {
+              "text": "Aktif poliçeye tıkla",
+              "cue": "aktif"
+            },
+            {
+              "text": "Numara, tarih, şirket: not et",
+              "cue": "poliçe numarasını"
+            }
+          ]
+        },
         "steps": [
           {
-            "title": "e-Devlet’e gir",
-            "sub": "Giriş yap",
-            "icon": "LogIn",
+            "kind": "home",
             "cue": "gir"
           },
           {
-            "title": "Arama çubuğu",
-            "sub": "Hayat Sigortası Poliçe Sorgulama",
-            "icon": "Search",
+            "kind": "type",
+            "text": "Hayat Sigortası Poliçe Sorgulama",
             "cue": "arama"
           },
           {
-            "title": "SBM hizmeti",
-            "sub": "Sigorta Bilgi ve Gözetim Merkezi",
-            "icon": "MousePointerClick",
-            "cue": "Sigorta Bilgi"
+            "kind": "results",
+            "items": [
+              "Hayat Sigortası Poliçe ve Tazminat Bilgileri Sorgulama · Sigorta Bilgi ve Gözetim Merkezi",
+              "Hayat Sigortası Poliçe ve Tazminat Bilgileri Sorgulama (Mirasçısı Olduğunuz Kişi Adına)"
+            ],
+            "pick": 0,
+            "cue": "Hayat Sigortası Poliçe Sorgulama"
+          },
+          {
+            "kind": "open",
+            "cue": "hizmetini"
+          },
+          {
+            "kind": "page",
+            "heading": "Hayat Sigortası Poliçe ve Tazminat Bilgileri",
+            "breadcrumb": "e-Devlet › Sigorta Bilgi ve Gözetim Merkezi",
+            "cards": [
+              {
+                "title": "Kredi hayat sigortası",
+                "tag": "Aktif",
+                "fields": [
+                  {
+                    "label": "Poliçe numarası",
+                    "value": "XXXXXXXX"
+                  },
+                  {
+                    "label": "Başlangıç tarihi",
+                    "value": "GG.AA.YYYY"
+                  },
+                  {
+                    "label": "Sigorta şirketi",
+                    "value": "Şirketin tam adı"
+                  }
+                ]
+              },
+              {
+                "title": "Geçmiş poliçe",
+                "fields": [
+                  {
+                    "label": "Durum",
+                    "value": "Sona ermiş"
+                  }
+                ]
+              }
+            ],
+            "cue": "aktif"
+          },
+          {
+            "kind": "tap",
+            "target": "card:0",
+            "cue": "tıkla"
+          },
+          {
+            "kind": "focus",
+            "target": "card:0:0",
+            "note": "Poliçe numarasını not et",
+            "cue": "poliçe numarasını"
+          },
+          {
+            "kind": "focus",
+            "target": "card:0:1",
+            "note": "Başlangıç tarihini not et",
+            "cue": "başlangıç"
+          },
+          {
+            "kind": "focus",
+            "target": "card:0:2",
+            "note": "Şirketin tam adını not et",
+            "cue": "sigorta şirketinin"
           }
         ]
       },
       "transitionIn": {
         "kind": "blurDissolve"
       },
-      "intent": "Tıklama yolu: e-Devlet üzerinden poliçe sorgusu"
+      "captionPosition": "top",
+      "intent": "e-Devlet poliçe sorgusu — doğrulanmış hizmet adı"
     },
     {
-      "id": "s10-list",
-      "type": "list",
-      "start": 61.585,
-      "end": 68.155,
-      "text": "Aktif poliçenin üzerine tıkla; poliçe numarasını, başlangıç tarihini ve sigorta şirketinin tam adını not et.",
-      "wordRange": [
-        136,
-        150
-      ],
-      "props": {
-        "title": "Aktif poliçeden not al",
-        "layout": "grid",
-        "items": [
-          {
-            "text": "Poliçe numarası",
-            "icon": "Hash",
-            "cue": "poliçe numarasını"
-          },
-          {
-            "text": "Başlangıç tarihi",
-            "icon": "CalendarDays",
-            "cue": "başlangıç"
-          },
-          {
-            "text": "Sigorta şirketinin tam adı",
-            "icon": "Building2",
-            "cue": "sigorta şirketinin"
-          }
-        ]
-      },
-      "transitionIn": {
-        "kind": "wipe"
-      },
-      "intent": "Not alınacak 3 bilgi"
-    },
-    {
-      "id": "s11-quote",
+      "id": "s10-quote",
       "type": "quote",
       "start": 68.155,
       "end": 74.885,
@@ -4305,10 +4371,10 @@
       "transitionIn": {
         "kind": "whipPan"
       },
-      "intent": "Karşı taraf: bankanın klasik itirazı"
+      "intent": "Bankanın klasik itirazı"
     },
     {
-      "id": "s12-editorial",
+      "id": "s11-editorial",
       "type": "editorial",
       "start": 74.885,
       "end": 80.71,
@@ -4341,10 +4407,10 @@
       "transitionIn": {
         "kind": "splitPanels"
       },
-      "intent": "Cevap: kanuni dayanakla net yanıt"
+      "intent": "Kanuni dayanakla cevap"
     },
     {
-      "id": "s13-chapter",
+      "id": "s12-chapter",
       "type": "chapter",
       "start": 80.71,
       "end": 88.525,
@@ -4366,43 +4432,112 @@
       "intent": "Bölüm kartı — adım 3"
     },
     {
-      "id": "s14-comparison",
-      "type": "comparison",
+      "id": "s13-warning",
+      "type": "warning",
       "start": 88.525,
-      "end": 100.725,
-      "text": "Bankayı arayıp telefonda ikna edilmeye çalışma. Doğrudan ilgili sigorta şirketinin mobil uygulamasındaki Poliçe İşlemleri bölümünden veya resmi müşteri hizmetleri e-posta adresinden yazılı başvuru yap.",
+      "end": 91.745,
+      "text": "Bankayı arayıp telefonda ikna edilmeye çalışma.",
       "wordRange": [
         194,
-        217
+        199
       ],
       "props": {
-        "left": {
-          "title": "Telefon",
-          "items": [
-            "Bankayı arama",
-            "İkna edilmeye çalışılırsın"
-          ],
-          "tone": "negative"
-        },
-        "right": {
-          "title": "Yazılı başvuru",
-          "items": [
-            "Mobil uygulama › Poliçe İşlemleri",
-            "Resmî müşteri hizmetleri e-postası"
-          ],
-          "tone": "positive"
-        },
-        "rightCue": "doğrudan",
-        "vsLabel": "≠"
+        "tone": "caution",
+        "kicker": "Telefonla değil",
+        "title": "Bankayı arayıp ikna edilmeye çalışma",
+        "cue": "bankayı"
       },
       "transitionIn": {
         "kind": "blurDissolve"
       },
-      "intent": "Yanlış kanal vs doğru kanal"
+      "intent": "Yanlış kanal uyarısı"
     },
     {
-      "id": "s15-list",
-      "type": "list",
+      "id": "s14-walkthrough",
+      "type": "walkthrough",
+      "start": 91.745,
+      "end": 100.725,
+      "text": "Doğrudan ilgili sigorta şirketinin mobil uygulamasındaki Poliçe İşlemleri bölümünden veya resmi müşteri hizmetleri e-posta adresinden yazılı başvuru yap.",
+      "wordRange": [
+        200,
+        217
+      ],
+      "props": {
+        "device": "phone",
+        "skin": "insurer",
+        "homeTitle": "Hoş geldiniz",
+        "tiles": [
+          "Poliçe İşlemleri",
+          "Hasar",
+          "Belgelerim",
+          "İletişim"
+        ],
+        "side": {
+          "kicker": "Yazılı başvuru",
+          "title": "Doğrudan sigorta şirketine",
+          "points": [
+            {
+              "text": "Mobil uygulama › Poliçe İşlemleri",
+              "cue": "mobil"
+            },
+            {
+              "text": "veya resmî müşteri hizmetleri e-postası",
+              "cue": "e-posta"
+            },
+            {
+              "text": "Yazılı başvuruyu yap",
+              "cue": "yazılı başvuru"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "kind": "home",
+            "cue": "doğrudan"
+          },
+          {
+            "kind": "page",
+            "heading": "Poliçe İşlemleri",
+            "cards": [
+              {
+                "title": "Kredi hayat sigortası",
+                "tag": "Aktif",
+                "fields": [
+                  {
+                    "label": "İşlem",
+                    "value": "İptal talebi"
+                  },
+                  {
+                    "label": "Kanal",
+                    "value": "Yazılı başvuru"
+                  }
+                ]
+              }
+            ],
+            "cue": "Poliçe İşlemleri"
+          },
+          {
+            "kind": "tap",
+            "target": "card:0",
+            "cue": "bölümünden"
+          },
+          {
+            "kind": "toast",
+            "text": "Alternatif: resmî e-posta adresi",
+            "tone": "info",
+            "cue": "e-posta"
+          }
+        ]
+      },
+      "transitionIn": {
+        "kind": "zoomThrough"
+      },
+      "captionPosition": "top",
+      "intent": "Sigorta şirketi uygulaması — Poliçe İşlemleri (temsilî)"
+    },
+    {
+      "id": "s15-document",
+      "type": "document",
       "start": 100.725,
       "end": 113.745,
       "text": "Metne T.C. kimlik numaranı, poliçe numaranı, 30 gün cayma hakkın veya erken iptal hakkın kapsamında poliçenin iptalini ve prim bedelinin kendi adına kayıtlı IBAN numarana iadesini talep ettiğini yazıp gönder.",
@@ -4411,36 +4546,45 @@
         247
       ],
       "props": {
-        "kicker": "Başvuru metni",
-        "title": "Metne şunları yaz",
-        "layout": "list",
-        "items": [
+        "docTitle": "Poliçe iptal ve prim iade talebi",
+        "to": "İlgili Sigorta Şirketine",
+        "from": "Ad Soyad",
+        "side": {
+          "kicker": "Başvuru metni",
+          "title": "Bunları mutlaka yaz"
+        },
+        "lines": [
           {
-            "text": "T.C. kimlik numaran",
-            "icon": "IdCard",
+            "label": "T.C. kimlik numarası",
+            "text": "XXXXXXXXXXX",
             "cue": "kimlik"
           },
           {
-            "text": "Poliçe numaran",
-            "icon": "Hash",
+            "label": "Poliçe numarası",
+            "text": "XXXXXXXX",
             "cue": "poliçe numaranı"
           },
           {
-            "text": "Cayma veya erken iptal hakkı kapsamında iptal",
-            "icon": "FileX",
+            "label": "Talep",
+            "text": "30 gün cayma hakkım / erken iptal hakkım kapsamında poliçenin iptalini talep ediyorum.",
             "cue": "cayma"
           },
           {
-            "text": "Primin kendi adına kayıtlı IBAN’a iadesi",
-            "icon": "Banknote",
-            "cue": "IBAN"
+            "label": "İade",
+            "text": "Prim bedelinin adıma kayıtlı IBAN numarama iadesini talep ediyorum.",
+            "cue": "IBAN",
+            "highlight": true
           }
-        ]
+        ],
+        "stamp": {
+          "text": "Gönderildi",
+          "cue": "gönder"
+        }
       },
       "transitionIn": {
         "kind": "wipe"
       },
-      "intent": "Dilekçe kontrol listesi — tek tek işaretlenir"
+      "intent": "Dilekçe: metinde olması gerekenler"
     },
     {
       "id": "s16-question",
@@ -4510,69 +4654,67 @@
       "intent": "Bölüm kartı — adım 4"
     },
     {
-      "id": "s19-editorial",
-      "type": "editorial",
+      "id": "s19-decision",
+      "type": "decision",
       "start": 128.445,
-      "end": 139.2,
-      "text": "Banka iptal edersen kredi faizin artar derse kredi sözleşmeni kontrol et; sözleşmede sigortalı-sigortasız faiz farkı açıkça yazmıyorsa faizi değiştiremezler.",
+      "end": 151.165,
+      "text": "Banka iptal edersen kredi faizin artar derse kredi sözleşmeni kontrol et; sözleşmede sigortalı-sigortasız faiz farkı açıkça yazmıyorsa faizi değiştiremezler. Açıkça yazıyorsa bile bankanın pahalı poliçesini iptal edip dışarıdaki başka bir sigorta acentesinden çok daha ucuza aynı teminatlı poliçe yaptırarak bankaya dain-i mürtehin şerhiyle sunabilirsin.",
       "wordRange": [
         282,
-        300
+        325
       ],
       "props": {
-        "kicker": "Kredi sözleşmeni kontrol et",
-        "headline": "Faiz farkı açıkça yazmıyorsa faizi değiştiremezler",
-        "body": "Sözleşmede sigortalı ve sigortasız faiz oranı ayrı ayrı yazmalı.",
-        "highlight": [
-          {
-            "word": "ayrı",
-            "kind": "marker"
-          }
-        ],
-        "icon": "FileSearch"
+        "title": "Kredi sözleşmeni kontrol et",
+        "root": {
+          "text": "Sözleşmede sigortalı-sigortasız faiz farkı açıkça yazıyor mu?",
+          "cue": "sözleşmeni",
+          "children": [
+            {
+              "edge": "Hayır",
+              "node": {
+                "text": "Faizi değiştiremezler",
+                "tone": "positive",
+                "cue": "yazmıyorsa"
+              }
+            },
+            {
+              "edge": "Evet",
+              "node": {
+                "text": "Pahalı poliçeyi iptal et",
+                "tone": "neutral",
+                "cue": "pahalı",
+                "children": [
+                  {
+                    "edge": "Dış acente",
+                    "node": {
+                      "text": "Aynı teminatlı, çok daha ucuz poliçe",
+                      "tone": "positive",
+                      "cue": "dışarıdaki",
+                      "children": [
+                        {
+                          "edge": "Bankaya sun",
+                          "node": {
+                            "text": "Dain-i mürtehin şerhi",
+                            "tone": "positive",
+                            "cue": "dain-i"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
       },
       "transitionIn": {
         "kind": "slide"
       },
-      "intent": "Sözleşme kontrolü: yazmıyorsa faiz değişemez"
+      "intent": "Karar ağacı: sözleşmede faiz farkı yazıyor mu?"
     },
     {
-      "id": "s20-comparison",
-      "type": "comparison",
-      "start": 139.2,
-      "end": 151.165,
-      "text": "Açıkça yazıyorsa bile bankanın pahalı poliçesini iptal edip dışarıdaki başka bir sigorta acentesinden çok daha ucuza aynı teminatlı poliçe yaptırarak bankaya dain-i mürtehin şerhiyle sunabilirsin.",
-      "wordRange": [
-        301,
-        325
-      ],
-      "props": {
-        "left": {
-          "title": "Bankanın poliçesi",
-          "items": [
-            "Pahalı prim"
-          ],
-          "tone": "negative"
-        },
-        "right": {
-          "title": "Dış acente",
-          "items": [
-            "Aynı teminat",
-            "Çok daha ucuz",
-            "Dain-i mürtehin şerhiyle bankaya sun"
-          ],
-          "tone": "positive"
-        },
-        "rightCue": "dışarıdaki",
-        "vsLabel": "→"
-      },
-      "transitionIn": {
-        "kind": "splitPanels"
-      },
-      "intent": "Alternatif: dışarıdan daha ucuz, aynı teminatlı poliçe"
-    },
-    {
-      "id": "s21-summaryCard",
+      "id": "s20-summaryCard",
       "type": "summaryCard",
       "start": 151.165,
       "end": 170.94,
@@ -4636,10 +4778,10 @@
       "transitionIn": {
         "kind": "iris"
       },
-      "intent": "Ekran görüntüsü alınacak özet kart + abone çağrısı"
+      "intent": "Ekran görüntüsü özet kartı + abone çağrısı"
     },
     {
-      "id": "s22-question",
+      "id": "s21-question",
       "type": "question",
       "start": 170.94,
       "end": 177.895,
@@ -4660,7 +4802,7 @@
       "intent": "Gerilim sorusu → B planı"
     },
     {
-      "id": "s23-chapter",
+      "id": "s22-chapter",
       "type": "chapter",
       "start": 177.895,
       "end": 179.685,
@@ -4682,8 +4824,8 @@
       "intent": "Bölüm kartı — adım 5"
     },
     {
-      "id": "s24-process",
-      "type": "process",
+      "id": "s23-walkthrough",
+      "type": "walkthrough",
       "start": 179.685,
       "end": 196.77,
       "text": "Sigorta şirketi veya banka 15 iş günü içinde paranı iade etmezse, yazılı iptal talebin ve poliçe çıktınla e-Devlet üzerinden BDDK e-Şikayet ekranına ve sigortatahkim.org adresinden Sigorta Tahkim Komisyonu’na başvurarak paranı kuruşu kuruşuna alırsın.",
@@ -4692,41 +4834,77 @@
         423
       ],
       "props": {
-        "title": "İade gelmezse",
+        "device": "browser",
+        "skin": "edevlet",
+        "homeTitle": "Hizmet ara",
+        "side": {
+          "kicker": "İade gelmezse",
+          "title": "Şikâyet ve tahkim",
+          "points": [
+            {
+              "text": "15 iş günü doldu",
+              "cue": "15"
+            },
+            {
+              "text": "Yazılı talep + poliçe çıktısı hazır",
+              "cue": "yazılı iptal"
+            },
+            {
+              "text": "e-Devlet › BDDK e-Şikâyet",
+              "cue": "BDDK"
+            },
+            {
+              "text": "sigortatahkim.org › Tahkim başvurusu",
+              "cue": "sigortatahkim"
+            }
+          ]
+        },
         "steps": [
           {
-            "title": "15 iş günü",
-            "sub": "Bekleme süresi doldu",
-            "icon": "Timer",
+            "kind": "home",
             "cue": "15"
           },
           {
-            "title": "Belgeler",
-            "sub": "Yazılı talep + poliçe çıktısı",
-            "icon": "FolderOpen",
-            "cue": "yazılı iptal"
-          },
-          {
-            "title": "BDDK e-Şikâyet",
-            "sub": "e-Devlet üzerinden",
-            "icon": "Landmark",
+            "kind": "type",
+            "text": "BDDK e-Şikayet",
             "cue": "BDDK"
           },
           {
-            "title": "Sigorta Tahkim",
-            "sub": "sigortatahkim.org",
-            "icon": "Gavel",
-            "cue": "Sigorta Tahkim"
+            "kind": "form",
+            "heading": "BDDK e-Şikâyet",
+            "fields": [
+              {
+                "label": "Şikâyet edilen kuruluş",
+                "value": "Banka / sigorta şirketi"
+              },
+              {
+                "label": "Ekler",
+                "value": "Yazılı iptal talebi, poliçe çıktısı"
+              }
+            ],
+            "button": "Şikâyeti gönder",
+            "cue": "ekranına"
+          },
+          {
+            "kind": "submit",
+            "cue": "sigortatahkim"
+          },
+          {
+            "kind": "toast",
+            "text": "Sigorta Tahkim Komisyonu: sigortatahkim.org",
+            "tone": "info",
+            "cue": "Komisyonu"
           }
         ]
       },
       "transitionIn": {
         "kind": "whipPan"
       },
-      "intent": "Şikâyet ve tahkim yolu"
+      "captionPosition": "top",
+      "intent": "BDDK e-Şikâyet başvurusu (temsilî) + Sigorta Tahkim"
     },
     {
-      "id": "s25-timeline",
+      "id": "s24-timeline",
       "type": "timeline",
       "start": 196.77,
       "end": 208.255,
@@ -4761,7 +4939,7 @@
       "intent": "Takvim: 15 iş günü → 2–4 ay"
     },
     {
-      "id": "s26-endScreen",
+      "id": "s25-endScreen",
       "type": "endScreen",
       "start": 208.255,
       "end": 225.888,
@@ -4792,7 +4970,7 @@
       "transitionIn": {
         "kind": "lightSweep"
       },
-      "intent": "Köprü: VID_001 (unutulmuş paralar) bitiş ekranı"
+      "intent": "VID_001 bitiş ekranı"
     }
   ]
 }

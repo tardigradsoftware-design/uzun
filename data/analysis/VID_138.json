@@ -1,0 +1,410 @@
+{
+  "id": "VID_138",
+  "subject": "Boşanmada Düğün Takıları (Ziynet Eşyaları) Kime Aittir? Güncel Yargıtay İçtihadı Rehberi",
+  "objective": "Güncel Yargıtay kurallarına göre düğün takı haklarını beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB",
+    "Banka"
+  ],
+  "platforms": [
+    "GİB",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [],
+  "amounts": [],
+  "warnings": [
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "paylaş",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Düğün takılarının yani ziynet eşyalarının boşanmada kime ait olacağı konusunda Yargıtay 2. Hukuk Dairesi uzun yıllardır uygulanan eski kuralı değiştirdi ve yeni net bir ayrım getirdi.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "2. hukuk",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Güncel Yargıtay kurallarına göre düğün takı haklarını beş net adımda anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Eski 'tüm takılar kadının' ezberiyle mahkemeye gidenler, üçüncü ve dördüncü adımda göreceğin çeyrek altın ve takı sandığı ayrımı karşısında büyük sürpriz yaşıyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altın ve",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, önce eşler arası anlaşma ve yerel adet kontrol edilir.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Taraflar arasında takıların paylaşımına dair yazılı bir anlaşma yoksa veya yöresel kesin bir adet ispatlanamıyorsa yeni Yargıtay kuralı devreye girer.",
+      "role": "cta",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, kadına özgü ve erkeğe özgü takılar ayrılır.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Bilezik, gerdanlık, küpe, kolye seti gibi yalnızca kadının kullanımına özgü ziynet eşyaları, kimin tarafından ve hatta erkeğin yakasına takılmış olsa bile kadına aittir.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Erkeğe özgü kol saati gibi eşyalar erkeğe aittir.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Boşanma sürecinde eski ezberle düğünde takılan her şey tek bir tarafa aittir diyenlere karşı güncel Yargıtay kararını bilmen şart: Kadına ve erkeğe özgü takılar ayrılır, nakit ve çeyrek altınlar kime takıldığına göre değerlendirilir.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altınlar kime",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi çeyrek, yarım, tam altın ve nakit kuralına geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altın ve",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, çeyrek, yarım, tam altın ve nakit paralarda kritik ayrım.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altın ve",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Hem kadın hem erkeğin kullanabileceği veya yatırım aracı sayılan çeyrek, yarım, cumhuriyet altını ve nakit paralar kimin üzerine takıldıysa o eşin kişisel malı sayılır.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altını ve",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Yargıtay’ın düğün takıları konusundaki değişen yeni kuralını ve takı sandığı ayrımını daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, takı sandığına veya ortak keseye atılanlar yarı yarıya paylaşılır.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Gelin veya damadın üzerine takılmayıp doğrudan ortak sandığa ya da torbaya konulan altın ve paralar her iki eş arasında yüzde 50 ortak mal olarak bölünür.",
+      "role": "fact",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altın ve",
+          "sentence": 15
+        },
+        {
+          "kind": "count",
+          "text": "iki eş",
+          "sentence": 15
+        },
+        {
+          "kind": "percent",
+          "text": "yüzde 50 ortak",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Güncel Yargıtay ziynet paylaşım tablosunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Takılar düğün sonrası ev veya araba alımında bozdurulduysa iadesini hangi belgelerle ispatlayacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, ispat için düğün videosunu sakla.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Ziynet alacağı davasında en güçlü kanıt takı töreninin kesintisiz düğün videosu ve fotoğraflarıdır; takıların düğün sonrası ev-araba alımında bozdurulduğunu banka dekontlarıyla ispatlarsan iade talep edebilirsin.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 22,
+      "text": "Süreç kuralı nettir: Düğün videosu ve fotoğrafları mahkemede bilirkişi tarafından saniye saniye incelenir ve güncel Yargıtay ölçütlerine göre altınların aynen veya güncel kurdan bedel iadesine karar verilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Yargıtay’ın değişen güncel kararıyla boşanmada düğün takılarının kime ait olduğunu artık net biliyorsun; düğün altınları dışında evlilik içinde alınan ev, araba, banka birikimi ve mirasın nasıl bölüşüldüğü de en az takılar kadar kritik.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda mal paylaşımı kurallarını adım adım anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "2. hukuk",
+    "beş net",
+    "altın ve",
+    "İkinci adım",
+    "altınlar kime",
+    "altını ve",
+    "iki eş",
+    "yüzde 50 ortak",
+    "Beşinci adım"
+  ]
+}

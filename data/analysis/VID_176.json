@@ -1,0 +1,478 @@
+{
+  "id": "VID_176",
+  "subject": "Adli Sicil (Sabıka) ve Arşiv Kaydı Nasıl Sildirilir? 5 Yıl, 15 Yıl ve Memnu Hakların İadesi",
+  "objective": "Geçmişte yaşanmış ve cezası infaz edilmiş bir mahkumiyet kaydının yıllar sonra iş başvurularında veya resmi işlemlerde karşına çıkmasını engellemek için 5352 sayılı Adli Sicil Kanunu kapsamındaki sildirme sürecini beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet"
+  ],
+  "platforms": [
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [
+    "5352"
+  ],
+  "deadlines": [
+    "5 yıl",
+    "15 yıl",
+    "30 yıl",
+    "3 yıl",
+    "15 ila 45 gün",
+    "45 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza",
+    "hak kaybı",
+    "dikkat"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "iade",
+    "dilekçe"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Geçmişte yaşanmış ve cezası infaz edilmiş bir mahkumiyet kaydının yıllar sonra iş başvurularında veya resmi işlemlerde karşına çıkmasını engellemek için 5352 sayılı Adli Sicil Kanunu kapsamındaki sildirme sürecini beş net adımda anlatıyorum.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "5352 sayılı Adli Sicil Kanunu",
+          "sentence": 0
+        },
+        {
+          "kind": "count",
+          "text": "5352 sayılı",
+          "sentence": 0
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Birçok kişi cezasını yıllar önce ödediği halde hala sabıka kaydında çıkmasının sebebini bilmiyor; üçüncü adımdaki tek bir infaz fişi eksiği bunu anında çözebilir.",
+      "role": "warning",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 2,
+      "text": "Birinci adım, adli sicil ile arşiv kaydı farkını bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 3,
+      "text": "Ceza tamamen infaz edildiğinde yani adli para cezası ödendiğinde, denetim veya hapis bittiğinde kayıt normal Adli Sicil’den silinir ve Arşiv Kaydı’na alınır; HAGB yani hükmün açıklanmasının geri bırakılması kararları ise zaten normal sabıka kaydında hiç görünmez.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 4,
+      "text": "İkinci adım, arşiv kaydı silinme sürelerini kontrol et.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "Katalog dışı normal suçlarda arşiv kaydı, adli sicilden silinme koşullarının oluştuğu tarihten itibaren 5 yıl geçince tamamen silinir.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "Anayasanın 76. maddesindeki bazı suçlarda ise Memnu Hakların İadesi kararı alındıysa 15 yıl, alınmadıysa 30 yıl sonunda silinir.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "76. maddesindeki",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "15 yıl",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "30 yıl",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "madde",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 7,
+      "text": "Birçok kişi cezasını yıllar önce ödeyip bitirdiği halde sicil kaydı kendiliğinden temizlenir sanıyor; oysa mahkeme kalemi yerine getirme fişini sisteme işlemediği sürece kayıt yıllarca aktif kalır.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi infaz bittiği halde sicilde görünüyorsa yapacağın hamleye geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, infaz bittiği halde hala sicilde görünüyorsa yerine getirme fişini kontrol et.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Çoğu zaman ceza ödenmesine rağmen mahkeme kalemi infaz yazısını sisteme göndermeyi unutur; e-Devlet Adli Sicil Kaydı Sorgulama ekranında kayıt hala aktif görünüyorsa kararı veren mahkemeden Kesinleşme ve İnfaz Yerine Getirme Fişi’nin işlenmesini iste.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "type",
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 11,
+      "text": "Adli sicil ve arşiv kaydının infaz bittikten sonra bile tek bir yerine getirme fişi unutulduğu için e-Devlet’te görünmeye devam edebildiğini biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, Adli Sicil ve İstatistik Genel Müdürlüğü’ne dilekçe ver.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Süresi dolan kaydın silinmesi için kimlik fotokopin ve mahkeme infaz belgenle Ankara’daki Adli Sicil ve İstatistik Genel Müdürlüğü’ne doğrudan ya da bulunduğun adliyedeki Cumhuriyet Başsavcılığı aracılığıyla Adli Sicil ve Arşiv Kaydının Silinmesi dilekçesi gönder.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "send",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "5 yıl, 15 yıl ve Memnu Hakların İadesi kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 16
+        },
+        {
+          "kind": "deadline",
+          "text": "15 yıl",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Kamu görevine veya ruhsat alımına engel olan eski bir kayıtta kaç yıl sonra hangi kararla kısıtlamaları kaldıracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, memnu hakların iadesi kararı al.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Kamu görevine veya ruhsat başvurularına engel olan ağır kayıtlarda, infazdan itibaren 3 yıl iyi halli geçtikten sonra kararı veren mahkemeden Memnu Hakların İadesi talep ederek yasal kısıtlamaları kaldır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 yıl",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Yerine getirme fişi işlenip Adli Sicil ve İstatistik Genel Müdürlüğü’ne dilekçe gönderildiğinde kayıt genellikle 15 ila 45 gün içinde e-Devlet’ten temizlenir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 ila 45 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "45 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Adli sicil ve arşiv kaydını 5 yıl ve 15 yıl kurallarıyla sildirip memnu hakların iadesini almayı öğrendin; yeni bir soruşturmada haksız yere sicilinin bozulmaması için karakol veya savcılıkta ifade verirken CMK 147 haklarını bilmen hayati önem taşır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "15 yıl",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "147 haklarını",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda ifade verirken dikkat etmen gereken 4 hakkı anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "4 hakkı",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "5352 sayılı Adli Sicil Kanunu",
+    "5352 sayılı",
+    "beş net",
+    "İkinci adım",
+    "5 yıl",
+    "76. maddesindeki",
+    "15 yıl",
+    "30 yıl",
+    "Beşinci adım",
+    "3 yıl",
+    "15 ila 45 gün",
+    "15 ila",
+    "45 gün",
+    "147 haklarını",
+    "4 hakkı"
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "id": "VID_155",
+  "subject": "e-Devlet Kira Sözleşmesi Nasıl Yapılır? Ev Sahibi, Kiracı ve Emlakçı Onay Adımları",
+  "objective": "Hiçbir adımı atlamadan kurulumun beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Noter",
+    "Operatör"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Operatör"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "3 gün",
+    "3 dakikada"
+  ],
+  "amounts": [],
+  "warnings": [
+    "asla",
+    "dikkat"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "sözleşme",
+    "kefil",
+    "madde",
+    "fesih"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Hazine ve Maliye Bakanlığı tarafından devreye alınan e-Devlet Kira Sözleşmesi İşlemleri hizmeti sayesinde, hem ev sahipleri hem kiracılar sıfır noter masrafıyla zaman damgalı ve barkodlu resmi sözleşme düzenleyebiliyor.",
+      "role": "hook",
+      "institutions": [
+        "edevlet",
+        "noter"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır noter",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Hiçbir adımı atlamadan kurulumun beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Bu sistem sayesinde sonradan sayfa değiştirme, kayıp sözleşme veya kira başlangıç tarihi tartışması tamamen tarihe karışıyor.",
+      "role": "statement",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, taşınmaz sahibi veya yetkili emlakçı sözleşmeyi başlatır.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Ev sahibi e-Devlet’e girer, arama çubuğuna Kira Sözleşmesi İşlemleri yazar ve Hazine ve Maliye Bakanlığı hizmetini açar.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 5,
+      "text": "Taşınmaz Listesi’nden tapusu kendi adına kayıtlı konutu seçip Yeni Sözleşme Oluştur butonuna basar; dilerse emlak danışmanına yetki de verebilir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "select"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, kira tutarı, depozito ve özel şartlar eksiksiz girilir.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Sistemde kira başlangıç tarihi, aylık net kira bedeli, IBAN bilgisi, depozito tutarı, demirbaş listesi ve kefil varsa kefil T.C.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kefil"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 8,
+      "text": "kimlik numarası tek tek girilir; sözleşme taslağı oluşturulduğunda kiracıya SMS bildirimi gider.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 9,
+      "text": "Ev sahibi veya emlakçı sana e-Devlet kira sözleşmesiyle uğraşmayalım, kırtasiye kağıdına yazıp imzalayalım derse vereceğin net cevap şu: e-Devlet sözleşmesi hem tamamen ücretsiz hem barkodlu resmi belgedir, iki tarafı da tarih ve tutar tartışmasından korur.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "type",
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki tarafı",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi kiracının 3 gün içinde yapacağı onay adımına geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 gün",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, kiracı 3 gün içinde onaylar.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 gün",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Kiracı kendi e-Devlet hesabından Kira Sözleşmesi İşlemleri ekranına girer, tüm maddeleri, demirbaşları ve depozito tutarını dikkatle kontrol eder; hata yoksa Onayla butonuna basarak dijital sözleşmeyi imzalar.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 13,
+      "text": "Sen yeni ev kiralarken e-Devlet’in ücretsiz barkodlu kira sözleşmesi sistemini kullandın mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Aşağıya yaz, bu güvenli yolu herkes öğrensin.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, barkodlu resmi belgeyi indir.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Onay tamamlandığı an sistem zaman damgalı ve doğrulama kodlu barkodlu PDF kira sözleşmesi üretir; bu belge hem adres beyanında hem abonelik açılışlarında hem de mahkemelerde kesin resmi delildir.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "e-Devlet kira sözleşmesi onay sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "İleride evden çıkarken depozito ve anahtar teslimi tartışması yaşamamak için aynı e-Devlet ekranından son olarak ne yapacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, sözleşme feshi ve güncelleme.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "İleride kiracı çıkarken veya sözleşme sonlanırken yine aynı e-Devlet ekranından karşılıklı fesih kaydı girilerek anahtar ve depozito süreci güvenle kapatılır.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "fesih"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "İşlem takvimi anlıktır: Kiracı 3 gün içinde e-Devlet’ten onay verdiği saniye noter masrafı olmadan barkodlu resmi kira sözleşmen PDF olarak oluşur.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "noter"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 gün",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "e-Devlet üzerinden sıfır noter masrafıyla 3 dakikada barkodlu resmi kira sözleşmesi oluşturmayı öğrendin; sözleşmeni yaparken mutlaka netleştirmen gereken en kritik kalemlerden biri de çıkarken güncel değerinden geri alacağın depozitodur.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "noter"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır noter",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "3 dakikada",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda depozito kurallarını ve boya kesintisi tuzağını anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "sıfır noter",
+    "beş net",
+    "İkinci adım",
+    "iki tarafı",
+    "3 gün",
+    "Beşinci adım",
+    "3 dakikada"
+  ]
+}

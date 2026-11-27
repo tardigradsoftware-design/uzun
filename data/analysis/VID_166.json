@@ -1,0 +1,486 @@
+{
+  "id": "VID_166",
+  "subject": "SGK Cenaze Ödeneği Nedir, Kimler Alabilir ve Nasıl Başvurulur? (5 Yıl Geriye Dönük Hak)",
+  "objective": "Bu destek otomatik yatmadığı için mutlaka başvuru yapılması gerekir; eksiksiz başvuru sürecini beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "SGK",
+    "e-Devlet",
+    "Banka"
+  ],
+  "platforms": [
+    "SGK",
+    "e-Devlet",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "5 yılda",
+    "360 gün",
+    "5 yıl",
+    "5 yıllık",
+    "15 ila 30 gün",
+    "30 gün",
+    "900 gün",
+    "1800 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "hak kaybı",
+    "yapma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "prim",
+    "dilekçe",
+    "zamanaşımı"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Vefat eden sigortalı çalışan veya emeklinin yakınlarına SGK tarafından her yıl güncellenen tutarda nakit Cenaze Ödeneği ödenir.",
+      "role": "hook",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Bu destek otomatik yatmadığı için mutlaka başvuru yapılması gerekir; eksiksiz başvuru sürecini beş net adımda anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 2,
+      "text": "Bu ödeme otomatik olarak hesaba yatmadığı için her yıl binlerce aile hak ettiği parayı bilmeden SGK’da bırakıyor; üstelik son 5 yılda vefat varsa bugün bile alabilirsin.",
+      "role": "fact",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yılda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, kimlerin vefatında bu hak doğar?",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Vefat eden kişinin kendi adına emekli aylığı veya sürekli iş göremezlik geliri alması ya da vefatından önce adına en az 360 gün malullük, yaşlılık ve ölüm sigortası primi bildirilmiş olması yeterlidir; iş kazası ve meslek hastalığı sonucu vefatta hiç gün şartı aranmaz.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "360 gün",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, ödeneği sırayla kimler alabilir?",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Cenaze ödeneği sırasıyla önce vefat edenin eşine, eşi yoksa çocuklarına, çocukları da yoksa anne-babasına, onlar da yoksa kardeşlerine ödenir; hiçbir yakını yoksa cenazeyi kaldırdığını belgeleyen kişiye masrafı ödenir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Çoğu aile vefatın acısıyla bu ödeneği hiç bilmiyor ve SGK’nın parayı kendiliğinden hesaba yatıracağını sanıyor; oysa talep edilmediği sürece cenaze ödeneği 5 yıl boyunca kurumda bekler.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi e-Devlet’ten IBAN tanımlama ve başvuru adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, e-Devlet’ten IBAN tanımla ve başvuruyu başlat.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "e-Devlet arama çubuğuna Gelir Aylık Ödenek Talep Belgesinin Verilmesi yaz ve SGK ekranından Cenaze Ödeneği talebini oluştur ya da ölüm belgesiyle en yakın SGK ilçe müdürlüğüne tek sayfalık talep dilekçesi ver.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "search",
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 11,
+      "text": "Son 5 yıl içinde vefat eden yakını için SGK Cenaze Ödeneği’nin geriye dönük alınabildiğini ilk kez duyuyorsan aşağıya yaz, bilmeyen aileler de öğrensin.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:sgk:portal"
+    },
+    {
+      "i": 12,
+      "text": "Dördüncü adım, paranı PTT’de bekletme, IBAN’a çek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 13,
+      "text": "e-Devlet’te Şahıs Ödemeleri Banka Hesabı Tanımlama ekranından kendi adına kayıtlı IBAN’ını tanımla ve Şahıs Ödemeleri Sorgulama ekranından yatan tutarı takip et.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 14,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 15,
+      "text": "360 gün kuralını ve 5 yıl geriye dönük hakkı unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "360 gün",
+          "sentence": 15
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 16,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 17,
+      "text": "Yakınını son 5 yıl içinde kaybettiysen ve o gün başvuru yapmadıysan bugün geriye dönük nasıl alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 18,
+      "text": "Beşinci adım, 5 yıllık geriye dönük talep hakkını unutma.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 18
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yıllık",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 19,
+      "text": "Yakınını son 5 yıl içinde kaybettiysen ve o dönemde bu ödeneği hiç almadıysan, 5 yıllık zamanaşımı dolmadan bugün bile SGK’ya başvurup nakit cenaze ödeneğini alabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 19
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yıllık",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "zamanaşımı"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 20,
+      "text": "Süreç takvimi hızlıdır: e-Devlet’ten IBAN tanımlayıp talebi açtığında SGK cenaze ödeneği genellikle 15 ila 30 gün içinde doğrudan banka hesabına yatırılır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk",
+        "bank"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 ila 30 gün",
+          "sentence": 20
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 21,
+      "text": "SGK nakit Cenaze Ödeneği şartlarını ve 5 yıllık geriye dönük alma hakkını öğrendin; vefat eden yakının 900 gün SSK veya 1800 gün Bağ-Kur primi varsa cenaze ödeneğine ek olarak aileye her ay düzenli dul ve yetim aylığı da bağlanır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıllık",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "900 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "1800 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 22,
+      "text": "Ekrandaki videoda e-Devlet ölüm aylığı başvurusunu adım adım anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "5 yılda",
+    "360 gün",
+    "İkinci adım",
+    "5 yıl",
+    "Beşinci adım",
+    "5 yıllık",
+    "15 ila 30 gün",
+    "15 ila",
+    "30 gün",
+    "900 gün",
+    "1800 gün"
+  ]
+}

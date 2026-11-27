@@ -31,6 +31,7 @@ import { renderStills, renderVideo } from './render/render';
 import { contactSheetFromImages, contactSheetFromVideo } from './render/contactSheet';
 import { PRESETS } from './render/presets';
 import { qcVideo, writeQcReport } from './qc/qc';
+import { storyboardQc } from './qc/storyboardQc';
 import { creditsMarkdown, fetchAsset } from './assets/registry';
 import { searchOpenverse, searchWikimedia } from './assets/search';
 import { availableModels, whisperAvailable, WHISPER_BIN } from './align/whisper';
@@ -108,6 +109,11 @@ function cmdValidate(slug: string) {
   const total = tl.scenes.reduce((a, s) => a + s.duration, 0) - tl.scenes.reduce((a, s) => a + (s.transitionIn?.durationFrames ?? 0), 0);
   if (total !== tl.totalFrames) errs.push(`timeline frames ${total} ≠ audio frames ${tl.totalFrames}`);
   if (errs.length) throw new Error('validation failed: ' + errs.join('; '));
+  const planChecks = storyboardQc(sb);
+  const p = projectPaths(slug);
+  ensureDir(p.out);
+  console.log(writeQcReport(planChecks, join(p.out, 'plan-qc.json'), { storyboard: `${slug}/work/storyboard.json` }));
+  if (planChecks.some((c) => c.status === 'fail') && flags['allow-fail'] !== 'true') throw new Error('plan QC failed (see out/plan-qc.md)');
   log(`storyboard valid: ${sb.scenes.length} scenes, ${tl.totalFrames} frames @${sb.format.fps}fps, style ${sb.style.name}`);
   return { sb, tl };
 }
@@ -138,7 +144,9 @@ async function cmdQc(slug: string, file?: string, expected?: { width: number; he
   const p = projectPaths(slug);
   const sb = loadStoryboard(slug);
   const video = file ?? (flags.file ? join(p.dir, flags.file) : readdirSync(p.out).filter((f) => f.endsWith('.mp4')).map((f) => join(p.out, f)).sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs)[0]);
-  const { checks, ok } = qcVideo({ video, storyboard: sb, sourceAudio: narrationFile(slug).abs, expected, assetsRegistry: p.assets, framesDir: join(p.out, 'qc-frames') });
+  const exp = flags['no-resolution'] === 'true' ? undefined : expected;
+  const { checks: c0, ok: ok0 } = qcVideo({ video, storyboard: sb, sourceAudio: narrationFile(slug).abs, expected: exp, assetsRegistry: p.assets, framesDir: join(p.out, 'qc-frames') });
+  const checks = flags['no-resolution'] === 'true' ? c0.filter((c) => c.name !== 'resolution') : c0; const ok = ok0 || !checks.some((c) => c.status === 'fail');
   const sheet = contactSheetFromVideo(video, join(p.out, basename(video).replace(/\.mp4$/, '-contact.jpg')), 16, 4);
   const md = writeQcReport(checks, join(p.out, basename(video).replace(/\.mp4$/, '.qc.json')), { video: basename(video), contactSheet: basename(sheet) });
   console.log(md);

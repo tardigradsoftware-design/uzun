@@ -1,0 +1,595 @@
+{
+  "id": "VID_104",
+  "subject": "Evlilik Nedeniyle İşten Ayrılma ve Kıdem Tazminatı Alma Rehberi (1 Yıl Kuralı ve Dilekçe)",
+  "objective": "Hak kaybı yaşamadan bu tazminatı eksiksiz almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Noter"
+  ],
+  "platforms": [],
+  "urls": [],
+  "laws": [
+    "1475"
+  ],
+  "deadlines": [
+    "1 yıl",
+    "1 yıllık",
+    "1 yılı",
+    "tazminatı ile kullanılmayan yıl",
+    "6 hafta",
+    "3 ila 4 hafta",
+    "4 haftada",
+    "1 ay"
+  ],
+  "amounts": [],
+  "warnings": [
+    "hak kaybı",
+    "yapma",
+    "çalışma",
+    "zorunda değil"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tazminat",
+    "kıdem",
+    "kanun",
+    "madde",
+    "dilekçe",
+    "fesih",
+    "sözleşme",
+    "ihbar",
+    "ihtarname",
+    "arabuluculuk"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Evlenen kadın çalışanların 1475 sayılı İş Kanunu madde 14 ile korunan çok güçlü bir kıdem tazminatı hakkı vardır.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "1475 sayılı İş Kanunu",
+          "sentence": 0
+        },
+        {
+          "kind": "date",
+          "text": "1475 sayılı",
+          "sentence": 0
+        },
+        {
+          "kind": "count",
+          "text": "14 ile",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kıdem",
+        "kanun",
+        "madde"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 1,
+      "text": "Hak kaybı yaşamadan bu tazminatı eksiksiz almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Nikah tarihinden itibaren tam 1 yıl dolmadan ve mutlaka ikinci adımdaki doğru dilekçe formatıyla başvurmazsan hakkını kaybedebilirsin.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 2
+        },
+        {
+          "kind": "count",
+          "text": "ikinci adımdaki",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, 1 yıllık kesin süreyi ve 1 yıl kıdem şartını kontrol etmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıllık",
+          "sentence": 3
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [
+        "kıdem"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Aynı işyerinde en az 1 yıl çalışmış olman ve resmi nikah tarihinden itibaren tam 1 yıl dolmadan işten ayrılma bildirimini yapman gerekir; 1 yılı bir gün geçirirsen bu özel hak düşer.",
+      "role": "warning",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yılı",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, standart istifa dilekçesi imzalama, resmi evlilik fesih dilekçesi ver.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "fesih"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "İnsan kaynaklarının önüne koyduğu kendi isteğimle ayrılıyorum kağıdını imzalama.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 7,
+      "text": "Bunun yerine nikah tarihini belirten, ekine evlilik cüzdanı fotokopisi eklenmiş ve 1475 sayılı kanun madde 14 gereği evlilik nedeniyle iş sözleşmeni feshedip kıdem tazminatı ile kullanılmayan yıllık izin ücretlerini talep ettiğini yazan iki nüsha dilekçe ver.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "1475 sayılı kanun",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "tazminatı ile kullanılmayan yıl",
+          "sentence": 7
+        },
+        {
+          "kind": "date",
+          "text": "1475 sayılı",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "14 gereği",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "iki nüsha",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "sözleşme",
+        "dilekçe",
+        "kıdem",
+        "kanun",
+        "madde"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 8,
+      "text": "İşverenin sana evlilik tazminatını ödememiz için önce şu standart istifa formunu imzala ve 6 hafta ihbar çalış derse vereceğin net cevap şu: Evlilik nedeniyle haklı fesihte ihbar süresi yoktur ve standart istifa imzalamıyorum, resmi dilekçemi ve nikah belgemi teslim ediyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 hafta",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "dilekçe",
+        "ihbar",
+        "fesih"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi alındı belgesi ve noter adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, imzalı alındı belgesi veya noter ihtarı.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Dilekçenin ikinci nüshasına şirket kaşesi ve tarihli alındı imzası al; işveren almaktan kaçınırsa aynı gün noterden ihtarname göndererek süreyi resmileştir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "open",
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci nüshasına",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "ihtarname"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Evlilik nedeniyle 1 yıl içinde işten ayrılıp kıdem tazminatı alan veya bu süreçte işverenden baskı gören oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kıdem"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Tecrübeni aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, ihbar süresi çalışmak zorunda değilsin.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Evlilik nedeniyle fesihte işverene önceden haber verme yani ihbar öneli yoktur; dilekçeyi verdiğin gün işi bırakabilirsin ve senden ihbar tazminatı kesilemez.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "dilekçe",
+        "ihbar",
+        "fesih"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "1 yıl kuralını ve dilekçe örneğini unutmamak için ekrandaki evlilik tazminatı kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "dilekçe"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Peki evlilik tazminatını alıp çıktıktan sonra yeni bir iş bulup çalışmaya başlarsan eski işveren paranı geri isteyebilir mi?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, işveren ödemezse ve sonra tekrar çalışırsan.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Tazminat ödenmezse adliyedeki Arabuluculuk Bürosu’na ücretsiz başvur; ayrıca Yargıtay kararlarına göre evlilik tazminatını aldıktan sonra hayat şartları gereği başka bir işyerinde yeniden çalışmaya başlaman hakkın kötüye kullanımı sayılmaz ve tazminatı geri ödemezsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "arabuluculuk"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi nettir: Nikah tarihinden itibaren 1 yıl içinde yazılı bildirim yapıldığında kıdem tazminatı hemen doğar; işveren ödemezse arabuluculuk 3 ila 4 haftada masaya gelir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 4 hafta",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "4 haftada",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "arabuluculuk",
+        "kıdem"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Evlilik nedeniyle 1 yıl içinde istifa edip kıdem tazminatını almanın eksiksiz yolunu öğrendin; çıkış günü insan kaynakları önüne 'tüm haklarımı aldım' yazılı bir ibraname koyarsa haklarını yakmaman için kuralları bilmen şart.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kıdem"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda ibranamedeki 1 ay kuralını ve savunma cümlesini anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "1475 sayılı İş Kanunu",
+    "1475 sayılı",
+    "14 ile",
+    "beş net",
+    "1 yıl",
+    "ikinci adımdaki",
+    "1 yıllık",
+    "1 yılı",
+    "İkinci adım",
+    "1475 sayılı kanun",
+    "tazminatı ile kullanılmayan yıl",
+    "14 gereği",
+    "iki nüsha",
+    "6 hafta",
+    "ikinci nüshasına",
+    "altında net",
+    "Beşinci adım",
+    "3 ila 4 hafta",
+    "3 ila",
+    "4 haftada",
+    "1 ay"
+  ]
+}

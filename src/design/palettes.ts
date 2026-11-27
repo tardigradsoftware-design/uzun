@@ -95,6 +95,31 @@ export const PALETTES = {
     positive: '#7FC8A9', negative: '#E3735E', grid: 'rgba(244,233,213,0.07)',
     series: ['#F2B544', '#7FC8A9', '#E3735E', '#A3B8F0', '#D9C8A0', '#5E9E80'],
   },
+  /** Light-theme legal/civic family (default for the legal education channel) */
+  legalIvory: {
+    name: 'legalIvory', mode: 'light',
+    bg: '#FAF8F4', bg2: '#F2EEE6', surface: '#FFFFFF', surface2: '#F6F2EA',
+    ink: '#14213D', muted: '#5C6479', faint: '#D9D3C7',
+    accent: '#B4232C', accent2: '#1F5FA8', highlight: '#F2C14E',
+    positive: '#1E8A5A', negative: '#C2362F', grid: 'rgba(20,33,61,0.06)',
+    series: ['#B4232C', '#1F5FA8', '#1E8A5A', '#D08A1E', '#6B4FA0', '#2C8C93'],
+  },
+  civicBlue: {
+    name: 'civicBlue', mode: 'light',
+    bg: '#F7F9FC', bg2: '#EDF2F9', surface: '#FFFFFF', surface2: '#F1F5FB',
+    ink: '#0E1B33', muted: '#56637A', faint: '#D3DCE8',
+    accent: '#1F5FD6', accent2: '#E0483E', highlight: '#FFC53D',
+    positive: '#13A06F', negative: '#E0483E', grid: 'rgba(14,27,51,0.06)',
+    series: ['#1F5FD6', '#13A06F', '#E0483E', '#FFB224', '#7A5AF0', '#21A3C4'],
+  },
+  sageNotary: {
+    name: 'sageNotary', mode: 'light',
+    bg: '#F6F7F2', bg2: '#ECEFE6', surface: '#FFFFFF', surface2: '#F1F3EC',
+    ink: '#18231D', muted: '#5F6B63', faint: '#D5DBD0',
+    accent: '#1F6E54', accent2: '#B8732A', highlight: '#E9C46A',
+    positive: '#1F6E54', negative: '#B5432F', grid: 'rgba(24,35,29,0.06)',
+    series: ['#1F6E54', '#B8732A', '#3A6EA5', '#B5432F', '#6D5BA8', '#8AA34A'],
+  },
 } satisfies Record<string, Palette>;
 
 export type PaletteName = keyof typeof PALETTES;

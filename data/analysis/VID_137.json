@@ -1,0 +1,487 @@
+{
+  "id": "VID_137",
+  "subject": "Yol Çukuru ve Rögar Kapağı Araç Hasarı Belediyeden Nasıl Alınır? Tutanak ve Tazminat Rehberi",
+  "objective": "Beş net adımda süreci anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Belediye"
+  ],
+  "platforms": [
+    "Belediye"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "1 yıl",
+    "30 gün",
+    "60 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "uyarı",
+    "tuzak",
+    "yapma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tazminat",
+    "kusur",
+    "dilekçe",
+    "kanun",
+    "faiz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Bakımı yapılmamış yol, derin asfalt çukuru, çökmüş rögar kapağı veya işaretsiz kazı alanı yüzünden aracının lastiği yarıldıysa, jantı eğildiyse ya da ön takımı hasar gördüyse tüm masrafını sorumlu idareden tahsil edebilirsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Beş net adımda süreci anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Çukura düşüp doğrudan lastikçiye giden sürücüler ilk adımdaki polis tutanağını almadığı için tüm tazminat hakkını yol kenarında bırakıyor.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, olay yerinden ayrılmadan 112’yi arayıp tutanak tutturmak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "112’yi arayıp",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "En kritik adım budur: Aracı hemen tamirciye çekme.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Çukurun derinliğini, yolun uyarı levhasız halini, aracının plakasını ve patlayan lastiği ya da hasarlı jantı aynı karede tarihli fotoğraf ve videoya al.",
+      "role": "warning",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 6,
+      "text": "Ardından 112’yi arayıp trafik polisinin olay yerine gelerek Maddi Hasarlı Trafik Kazası ve Yol Kusuru Tespit Tutanağı düzenlemesini sağla.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "112’yi arayıp",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, yolun kime ait olduğunu tespit etmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "Ara sokaklar ilçe belediyesine, ana caddeler ve bulvarlar büyükşehir belediyesine, şehirlerarası devlet yolları ise Karayolları Genel Müdürlüğü’ne aittir; rögar veya su kazısıysa il su idaresi sorumludur.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:belediye:web"
+    },
+    {
+      "i": 9,
+      "text": "Belediye hattı sana yoldaki çukura hızla girmişsin, şoför hatası, bizim sorumluluğumuz yok derse vereceğin net cevap şu: Yolda uyarı levhası yoktu, olay yeri polis tutanağım ve yetkili servis hasar faturam hazır, hizmet kusuru gereği yazılı tazminat başvurumu yapıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kusur"
+      ],
+      "visual": "ui-walkthrough:belediye:web"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi yetkili servis faturası adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, yetkili servisten fatura ve çekici makbuzu al.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Aracını çekiciyle servise götürdüğünde çekici faturasını ve lastik-jant-alt takım tamir faturasını mutlaka kendi adına kestir.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 13,
+      "text": "Senin de belediye çukurunda veya açık rögar kapağında lastiğin, jantın ya da ön takımın kırıldığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Masrafı belediyeden alabildin mi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:belediye:web"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, 1 yıl içinde idareye yazılı tazminat başvurusu yap.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "İdari Yargılama Usulü Kanunu gereği olaydan itibaren en geç 1 yıl içinde sorumlu belediyenin veya kurumun yazı işlerine tutanak, fotoğraflar, ruhsat, faturalar ve IBAN bilgini ekleyerek tazminat dilekçesi verip evrak kayıt numarası al.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [
+        "type",
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "dilekçe",
+        "kanun"
+      ],
+      "visual": "ui-walkthrough:belediye:web"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "1 yıl başvuru ve polis tutanağı şartını unutmamak için ekrandaki yol kusuru kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 19,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "İdare 30 gün içinde ödeme yapmaz veya talebini reddederse kaç gün içinde hangi mahkemeye başvuracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, 30 gün içinde reddedilirse İdare Mahkemesi.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "İdare 30 gün içinde ödeme yapmazsa veya reddederse 60 gün içinde İdare Mahkemesi’nde Tam Yargı Davası açarak tüm masrafını ve değer kaybını yasal faiziyle alırsın.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open",
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi kesindir: Hasar tarihinden itibaren 1 yıl içinde idareye yazılı başvurulur; 30 gün içinde ödeme yapılmaz veya ret gelirse 60 gün içinde İdare Mahkemesi’nde tam yargı davası açılır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply",
+        "download",
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Belediye çukuru veya açık rögar kapağında kırılan jant ve lastik hasarını hizmet kusuruyla belediyeden almayı öğrendin; aracına hasar yolda değil de ücretli otoparkta, valede veya oto yıkamada verildiyse yine masraf sende kalmaz.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda otopark ve vale tazminatı alma yolunu anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "Beş net",
+    "112’yi arayıp",
+    "İkinci adım",
+    "1 yıl",
+    "30 gün",
+    "Beşinci adım",
+    "60 gün"
+  ]
+}

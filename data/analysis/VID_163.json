@@ -1,0 +1,444 @@
+{
+  "id": "VID_163",
+  "subject": "SED (Sosyal ve Ekonomik Destek) Yardımı Nedir? Şartları ve e-Devlet Başvuru Rehberi",
+  "objective": "Şartları ve başvuru sürecini beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Banka"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "2 dakika",
+    "2 dakikada",
+    "15 ila 45 gün",
+    "45 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "risk",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Ekonomik zorluk yaşayan ailelerin çocuklarının eğitiminden kopmaması ve temel ihtiyaçlarının karşılanması için Aile ve Sosyal Hizmetler Bakanlığı her ay düzenli nakit SED yani Sosyal ve Ekonomik Destek ödemesi yapıyor.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Şartları ve başvuru sürecini beş net adımda anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 2,
+      "text": "Üstelik ödeme tutarları her Ocak ve Temmuz’da memur maaşı oranında otomatik güncellenir; dördüncü adımdaki sosyal incelemeye hazırlıklı girmen onayı hızlandırır.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, kimlerin başvurabileceğini bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Okul öncesi, ilkokul, ortaokul, lise ve üniversite çağında çocuğu bulunan, ekonomik yetersizlik yaşayan aileler, eşi vefat etmiş veya boşanmış tek ebeveynli haneler ve koruyucu bakım ihtiyacı riski taşıyan aileler başvurabilir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, destek tutarı çocuğun okul kademesine göre artar.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Ödeme her yıl Ocak ve Temmuz aylarında memur maaş katsayısına göre otomatik zamlanır; okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim öğrencileri için kademeli olarak her ay düzenli nakit yatırılır.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Birçok aile bu destek sadece çok özel durumlara veriliyor, bize çıkmaz diyerek e-Devlet’te 2 dakika süren ön başvuruyu hiç yapmıyor; oysa çocuğun eğitim masraflarını karşılamakta zorlanan her hane başvurabilir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 dakika",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi e-Devlet’ten 2 dakikada başvuru adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, e-Devlet’ten 2 dakikada başvuru yap.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "e-Devlet arama çubuğuna Sosyal ve Ekonomik Destek Hizmeti Ön Başvurusu yaz ve Aile ve Sosyal Hizmetler Bakanlığı hizmetini aç.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 11,
+      "text": "Yeni Başvuru butonuna tıkla, çocuklarının öğrenci bilgilerini, hane gelirini ve iletişim bilgilerini eksiksiz doldurup gönder.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "click",
+        "send",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Senin çevrende çocuğu okuyan ailelere her ay ödenen SED nakit desteğinden yararlanan var mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Sosyal inceleme sonrası kaç günde bağlandı, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, sosyal inceleme sürecine hazırlan.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Başvuru sonrası ilçe Sosyal Hizmet Merkezi’nden görevli uzmanlar aileyi arayıp ev ziyareti ve sosyal inceleme yapar; çocuğun öğrenci belgesi, kira kontratı ve varsa sağlık raporlarını hazır tut.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "check",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "SED başvuru ekranını ve gerekli belgeleri unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 18,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Başvurun onaylandığında her ay yatan nakit tutarı e-Devlet’te hangi ekrandan kontrol edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, onay sonrası ödeme takibi.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Onay çıktığında ödemeler her ay Ziraat Bankası veya PTT hesabına yatar; durumunu e-Devlet Sosyal Yardım Bilgileri Sorgulama ekranından anlık takip edebilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi düzenlidir: e-Devlet ön başvurusu sonrası sosyal inceleme genellikle 15 ila 45 gün içinde tamamlanır ve onaylanan destek her ay düzenli olarak PTT veya banka hesabına yatar.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "apply",
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 ila 45 gün",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "45 gün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Çocuğu okuyan aileler için her ay düzenli ödenen nakit SED yardımının e-Devlet ön başvurusunu öğrendin; aynı e-Devlet Sosyal Yardım ekranından hanedeki elektrik ve doğalgaz faturaları için düzenli enerji desteğine de 2 dakikada başvurabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda fatura desteği başvuru adımlarını gösteriyorum, hemen kontrol et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "İkinci adım",
+    "2 dakika",
+    "2 dakikada",
+    "Beşinci adım",
+    "15 ila 45 gün",
+    "15 ila",
+    "45 gün"
+  ]
+}

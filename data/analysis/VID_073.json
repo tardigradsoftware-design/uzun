@@ -1,0 +1,428 @@
+{
+  "id": "VID_073",
+  "subject": "Kayıp veya Çalıntı Kimlik Sonrası Ne Yapılmalı? 4 Kritik Güvenlik Kilidi Rehberi",
+  "objective": "Hala birçok kişi gazeteye kayıp ilanı verince kurtulduğunu sanıyor; oysa hukuken sıfır etkisi olan gazete ilanı yerine beşinci adımdaki resmi tutanak seni kurtarır.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Banka",
+    "BTK"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Banka",
+    "BTK"
+  ],
+  "urls": [
+    "tkgm.gov.tr"
+  ],
+  "laws": [],
+  "deadlines": [
+    "beş dakikada",
+    "10 dakikada"
+  ],
+  "amounts": [],
+  "warnings": [
+    "yapma",
+    "hak kaybı",
+    "risk"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Yeni çipli kimlik kartını, ehliyetini veya cüzdanını kaybettiğinde ya da çaldırdığında gazeteye kayıp ilanı vermenin hiçbir hukuki koruması yoktur; sadece yeni kimlik çıkarmak da eski kartın kötüye kullanılmasını tek başına durdurmaz.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Aynı gün yapman gereken beş kritik güvenlik kilidini anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş kritik",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Hala birçok kişi gazeteye kayıp ilanı verince kurtulduğunu sanıyor; oysa hukuken sıfır etkisi olan gazete ilanı yerine beşinci adımdaki resmi tutanak seni kurtarır.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır etkisi",
+          "sentence": 2
+        },
+        {
+          "kind": "count",
+          "text": "beşinci adımdaki",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, ilk beş dakikada kimliği resmen iptal ettirmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "beş dakikada",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Alo 199 Nüfus ve Vatandaşlık İşleri çağrı merkezini ara veya e-Devlet’te Kayıp Kimlik Bildirimi ekranına girip eski kimlik kartının çipini ve seri numarasını anında iptal ettir; bu işlem eski kartın resmi sistemlerde doğrulanmasını keser.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "199 nüfus",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, cüzdanla giden tüm banka kartlarını kalıcı kapatmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Tüm bankalarının mobil uygulamasına girip temassız alışveriş ve internet harcaması yapılmaması için tüm banka ve kredi kartlarını Kayıp veya Çalıntı seçeneğiyle kalıcı olarak kapatıp yenile.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "select"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 7,
+      "text": "Çoğu kişi kimliğini kaybedince eski alışkanlıkla hemen yerel bir gazeteye kayıp ilanı verip işin bittiğini sanıyor; oysa gazete ilanının hiçbir hukuki koruyuculuğu yoktur, asıl kalkan e-Devlet kilitleridir.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi MERSİS şirket kilidini açma adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, e-Devlet MERSİS şirket kilidini açmak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "e-Devlet arama çubuğuna Ortak Yetkili Kısıtlama yaz, Yeni Başvuru’dan hem Ortak hem Yetkili kutularını işaretleyip onayla ki kayıp kimliğinle adına şirket açılamasın.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "type",
+        "select",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 11,
+      "text": "Senin veya bir yakınının cüzdanı ya da kimliği kaybolduğunda ilk aklına ne gelmişti?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Gazete ilanının hiçbir geçerliliği olmadığını biliyor muydun, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, tapu ve GSM kontrollerini kilitlemek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Adına tapu varsa webtapu.tkgm.gov.tr adresinden Beyan İşlemleri ve İşlem Yapılmaz Beyan Tesisi’ni aktif et; ayrıca sonraki haftalarda e-Devlet Mobil Hat Sorgulama ekranından adına yeni hat açılıp açılmadığını kontrol et.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "url",
+          "text": "tkgm.gov.tr",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Kayıp kimlik acil müdahale sırasını unutmamak için ekrandaki 5 kilit kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "5 kilit",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Gazete ilanı yerine kendini gelecekteki tüm suçlamalardan aklayacak asıl belgeyi nereden alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, karakoldan tarihli kayıp-çalıntı tutanağı almak.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Özellikle çalınma şüphesi varsa aynı gün en yakın polis merkezine gidip tarih ve saatli kayıp-çalıntı tutanağı al ve sakla; o kimlikle yapılan herhangi bir sahtecilikte seni anında aklar.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi anlıktır: Alo 199 iptali, kart blokajı, MERSİS ve Web Tapu kilitleri toplam 10 dakikada devreye girer; aynı gün alınan polis tutanağı ise gelecekteki tüm risklere karşı resmi kalkanın olur.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "199 iptali",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "10 dakikada",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 22,
+      "text": "Kayıp veya çalıntı kimlik sonrası açman gereken dört acil kilidi öğrendin; sonraki haftalarda adına gizlice GSM hattı açılıp açılmadığını düzenli denetlemek de korumanın kritik parçasıdır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "dört acil",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda e-Devlet BTK mobil hat sorgulamayı ve izinsiz hattı kapatma yolunu gösteriyorum, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "btk"
+      ],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    }
+  ],
+  "allowedFacts": [
+    "beş kritik",
+    "sıfır etkisi",
+    "beşinci adımdaki",
+    "beş dakikada",
+    "199 nüfus",
+    "İkinci adım",
+    "tkgm.gov.tr",
+    "5 kilit",
+    "Beşinci adım",
+    "199 iptali",
+    "10 dakikada",
+    "dört acil"
+  ]
+}

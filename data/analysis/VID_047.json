@@ -1,0 +1,491 @@
+{
+  "id": "VID_047",
+  "subject": "GSS Prim Borcu Nasıl Sorgulanır ve Sildirilir? Gelir Testi ve Mezun Muafiyeti Rehberi",
+  "objective": "Bu borcu kontrol edip şartların uyuyorsa tamamen sildirmenin beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "SGK",
+    "BES"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "SGK"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "2 yıllık",
+    "2 yıl",
+    "15 ila 30 gün",
+    "30 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "gecikme",
+    "çalışma",
+    "yapma",
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "prim",
+    "faiz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "İşten ayrıldığın, kendi işini kapattığın veya okuldan mezun olduğun için sigortan durduğunda, haberin olmadan her ay e-Devlet’te adına Genel Sağlık Sigortası prim borcu ve gecikme faizi birikiyor olabilir.",
+      "role": "hook",
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "prim",
+        "faiz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Bu borcu kontrol edip şartların uyuyorsa tamamen sildirmenin beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Özellikle yeni mezunlar ikinci adımdaki 2 yıllık muafiyet hakkını bilmediği için aslında borçsuz oldukları dönemlere faiz ödüyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımdaki",
+          "sentence": 2
+        },
+        {
+          "kind": "deadline",
+          "text": "2 yıllık",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, e-Devlet’ten GSS borcunu saniyeler içinde sorgulamak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "e-Devlet’e giriş yap, arama çubuğuna Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama yaz ve Sosyal Güvenlik Kurumu hizmetine tıkla.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "login",
+        "search",
+        "type",
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 5,
+      "text": "Adına işleyen aylık GSS borçları, başlangıç tarihi ve gecikme zammı ekranda kuruşu kuruşuna listelenir.",
+      "role": "warning",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, lise ve üniversite mezunu 2 yıl muafiyetini kontrol etmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "2 yıl",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Liseden mezun olduysan 20 yaşını, üniversiteden mezun olduysan 25 yaşını geçmemek şartıyla mezuniyet tarihinden itibaren tam 2 yıl boyunca GSS primi ödemezsin.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "20 yaşını",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "25 yaşını",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "2 yıl",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 8,
+      "text": "Sistem bu dönem için hatalı borç çıkardıysa e-Devlet’ten aldığın barkodlu mezuniyet belgesiyle SGK ilçe müdürlüğüne başvurup o dönemin borcunu anında sildirebilirsin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Çoğu yeni mezun veya çalışmayan kişi hiç hastaneye gitmedim, bana sağlık borcu çıkmaz diye düşünüyor; oysa GSS primi hastaneye hiç gitmesen bile her ay otomatik işleyip faiz biriktirir.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "prim",
+        "faiz"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi öğrencilik veya aile üstünden sigorta ile borç silme adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, öğrencilik veya eş/anne-baba üstünden bakılma kontrolü.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Aktif öğrenciysen veya sigortalı eşinin, anne-babanın sağlık güvencesinden yararlanma şartın varsa öğrenci belgenle SGK’dan aktivasyon yaptırıp borcu durdur.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 13,
+      "text": "Sen de e-Devlet’e girip baktığında haberin olmadan binlerce liralık GSS prim borcu biriktiğini gördün mü?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Gelir testiyle sildirebildin mi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, ücretsiz sağlık için Gelir Testi başvurusu yapmak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Hiçbir gelirin yoksa nüfus cüzdanınla ikametgahındaki kaymakamlık binasında bulunan Sosyal Yardımlaşma ve Dayanışma Vakfı’na gidip Gelir Testi yaptırmak istediğini söyle.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "2 yıl mezun muafiyetini ve gelir testi şartını unutmamak için ekrandaki GSS özet kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 yıl",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Gelir testinde hanedeki kişi başı gelir hangi sınırın altında çıkarsa tüm borcun silinir?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında çıkarsa",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, kişi başı gelir sınırı ve borcun silinmesi.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Hanedeki kişi başı aylık gelir brüt asgari ücretin üçte birinin altında çıkarsa GSS primini devlet öder, hastane hizmetlerinden tamamen ücretsiz faydalanırsın ve geriye dönük borcun silinir.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında çıkarsa",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi hızlıdır: Kaymakamlık gelir testi başvurusu genellikle 15 ila 30 gün içinde sonuçlanır ve gelir sınırının altında çıkarsan geçmiş GSS borçlarının tamamı silinir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 ila 30 gün",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "altında çıkarsan",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "e-Devlet’te gizlice biriken GSS prim borcunu nasıl sorgulayıp sildireceğini öğrendin; aynı SGK ekranındayken adına unutulmuş şahıs ödemesi, rapor parası veya eski BES birikimi kalıp kalmadığını da kontrol etmen şart.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk",
+        "bes"
+      ],
+      "actions": [
+        "search",
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda unutulan paralarını hesabına nasıl çekeceğini gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımdaki",
+    "2 yıllık",
+    "İkinci adım",
+    "2 yıl",
+    "20 yaşını",
+    "25 yaşını",
+    "altında çıkarsa",
+    "Beşinci adım",
+    "15 ila 30 gün",
+    "15 ila",
+    "30 gün",
+    "altında çıkarsan"
+  ]
+}

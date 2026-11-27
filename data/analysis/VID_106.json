@@ -1,0 +1,566 @@
+{
+  "id": "VID_106",
+  "subject": "İnternet Siparişi Geç Teslim Edilirse Ne Yapılır? 30 Gün Kuralı ve Chargeback Rehberi",
+  "objective": "Paranı faiziyle geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "Banka",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [
+    "6502"
+  ],
+  "deadlines": [
+    "60 gün",
+    "30 günü",
+    "30 günlük",
+    "30 gün",
+    "30. gün",
+    "15 gün",
+    "14 gün",
+    "30 günde"
+  ],
+  "amounts": [],
+  "warnings": [
+    "hak kaybı",
+    "gecikme"
+  ],
+  "ctas": [
+    "yorum",
+    "ekran görüntüsü",
+    "aşağıya yaz",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "faiz",
+    "sözleşme",
+    "yönetmelik",
+    "madde",
+    "iade",
+    "fesih",
+    "itiraz",
+    "tüketici"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "E-ticaret sitelerinden veya mobilya ve beyaz eşya mağazalarından aldığın ürün haftalar geçmesine rağmen teslim edilmiyor ve satıcı sürekli sonraki haftaya erteliyorsa kanun sana kesin bir bitiş çizgisi verir.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Paranı faiziyle geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Satıcılar sözleşmeye 60 gün teslimat yazsa bile ilk adımda göreceğin yönetmelik hükmü 30 günü kesin yasal üst sınır olarak belirler.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 2
+        },
+        {
+          "kind": "deadline",
+          "text": "30 günü",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "yönetmelik"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, 30 günlük yasal üst sınırı bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 günlük",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Mesafeli Sözleşmeler Yönetmeliği madde 16’ya göre satıcı, sipariş tarihinden itibaren en geç 30 gün içinde ürünü sana eksiksiz teslim etmek zorundadır; sözleşmede daha uzun bir süre yazsa bile kişiye özel üretim dışındaki ürünlerde 30 gün kesin yasal üst sınırdır.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "16’ya göre",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "madde"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, 30. gün dolmadan kanıt kaydı bırakmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        },
+        {
+          "kind": "deadline",
+          "text": "30. gün",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Platform destek sohbetinden veya satıcının e-posta adresinden sipariş numaranla birlikte 30 günlük yasal sürenin dolmak üzere olduğunu hatırlatıp yazışmaların ekran görüntüsünü al.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 günlük",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 7,
+      "text": "Satıcı müşteri hizmetleri sana kargo yoğunluğu var, ürün ön siparişte, 15 gün daha beklemek zorundasınız derse vereceğin net cevap şu: 6502 sayılı kanuna göre 30 günlük yasal teslimat süresi dolmuştur, tek taraflı fesih hakkımı kullanıyorum ve 14 gün içinde iademi istiyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı kanuna",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "15 gün",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "30 günlük",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "14 gün",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "iade",
+        "fesih"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi tek taraflı fesih bildirimine geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, 30 gün bittiği an tek taraflı fesih bildirimi yap.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Süre dolduğunda satıcıya yazılı olarak 6502 sayılı kanun kapsamında sözleşmeyi tek taraflı feshettiğini ve ödediğin tutarın teslimat masraflarıyla birlikte 14 gün içinde yasal faiziyle iadesini istediğini bildir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı kanun",
+          "sentence": 10
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 10
+        },
+        {
+          "kind": "deadline",
+          "text": "14 gün",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "faiz",
+        "sözleşme",
+        "kanun",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 11,
+      "text": "Senin de internetten aldığın bir sipariş 30 günü geçtiği halde gönderilmediği ve iptal etmekte zorlandığın oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 günü",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Hangi sitede yaşadığını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, kredi kartı ödediysen bankadan ters ibraz başlat.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Satıcı iadeyi geciktirirse kredi kartı bankanın Harcama İtirazı menüsünden Mal veya hizmet teslim edilmedi gerekçesiyle chargeback açarak parayı kartına geri çek.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz",
+        "iade"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "30 gün kuralını ve 14 gün iade zorunluluğunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 16
+        },
+        {
+          "kind": "deadline",
+          "text": "14 gün",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Banka itirazına ek olarak satıcıdan resmi karar ve gecikme zararı almak için hangi e-Devlet ekranına başvuracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, e-Devlet Tüketici Hakem Heyeti başvurusu.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Fesih yazışman, sipariş onayın ve dekontunla e-Devlet Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz iade ve zarar tazmini kararı aldır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici",
+        "iade",
+        "fesih"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: 30. gün dolduktan sonra gönderilen fesih bildiriminden itibaren satıcı 14 gün içinde paranı iade etmek zorundadır; ödemezse banka ters ibrazı ve TÜBİS süreci paranı kesin olarak geri çeker.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30. gün",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "14 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "iade",
+        "fesih"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "30 günde teslim edilmeyen internet siparişinde tek taraflı iptal ve faiz hakkını öğrendin; satıcı iadeyi oyalarsa en hızlı çözüm kredi kartı bankandan ters ibraz başlatmaktır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 günde",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "faiz",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda bankadan chargeback başvurusunu nasıl yapacağını adım adım gösteriyorum, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "60 gün",
+    "30 günü",
+    "30 günlük",
+    "16’ya göre",
+    "30 gün",
+    "İkinci adım",
+    "30. gün",
+    "6502 sayılı kanuna",
+    "15 gün",
+    "6502 sayılı",
+    "14 gün",
+    "6502 sayılı kanun",
+    "Beşinci adım",
+    "30 günde"
+  ]
+}

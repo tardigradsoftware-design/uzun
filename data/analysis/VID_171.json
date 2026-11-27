@@ -1,0 +1,509 @@
+{
+  "id": "VID_171",
+  "subject": "Okul Servisi Ücret Tavanı (UKOME), Rehber Personel Zorunluluğu ve Ücret İadesi Rehberi",
+  "objective": "Haklarını almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Belediye",
+    "Tüketici Hakem Heyeti",
+    "CİMER",
+    "e-Devlet"
+  ],
+  "platforms": [
+    "Belediye",
+    "Tüketici Hakem Heyeti",
+    "CİMER",
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "15 günlük",
+    "2 ila 4 ay",
+    "4 ayda"
+  ],
+  "amounts": [],
+  "warnings": [
+    "yapma",
+    "çalışma",
+    "hak kaybı",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "iade",
+    "tüketici",
+    "sözleşme",
+    "madde"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Okul servis firmalarının yıl ortasında keyfi ara zam yapması, belediyenin belirlediği resmi kilometre tarifesini aşması veya ilkokul-ortaokul aracında rehber personel bulundurmaması velilerin en çok mağdur olduğu alanlardır.",
+      "role": "hook",
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:belediye:web"
+    },
+    {
+      "i": 1,
+      "text": "Haklarını almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Servis firmaları 15 günlük yarıyıl tatilinde bile tam ay ücreti almaya çalışır; ikinci adımda yönetmeliğin bunu nasıl yasakladığını göreceksin.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 günlük",
+          "sentence": 2
+        },
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, ilindeki resmi UKOME servis tarifesini kontrol et.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Büyükşehirlerde UKOME, diğer illerde belediye meclisi her yıl kilometre aralıklarına göre kesin üst fiyat tarifesi açıklar.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Hiçbir okul veya servis firması bu tavan ücretin üzerinde tek kuruş talep edemez; rehber personel ücreti de tarifenin en fazla yüzde 35’i olabilir.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 35’i olabilir",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, 15 günlük tatil ve kayıt silme iadesini bil.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "15 günlük",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Okul Servis Araçları Yönetmeliği’ne göre 15 günlük yarıyıl tatilinde servis ücreti alınmaz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 günlük",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Öğrenci nakil olur veya servisi bırakırsa kalan ayların ücreti kesintisiz iade edilmek zorundadır.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Servis firması sana akaryakıt zamlandı, bizim okulumuzun fiyatı bu, ayrıca 15 tatilde de tam ay ücreti ödeyeceksin derse vereceğin net cevap şu: UKOME resmi tavan tarifesinin üstünde ücret alamazsınız, fazlalığı belediyeye ve Tüketici Hakem Heyeti’ne bildiriyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "hakem",
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "15 tatilde",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi güvenlik ve rehber personel şartına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, güvenlik ve rehber personel zorunluluğunu denetle.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "İlkokul ve ortaokul öğrencilerini taşıyan her araçta üç noktalı emniyet kemeri, sensörlü koltuk, iç kamera ve ayrı bir rehber personel bulunması mecburidir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "üç noktalı",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 13,
+      "text": "Senin çocuğunun okul servisi de resmi UKOME tavan tarifesinin üstünde ücret veya 15 tatil parası istedi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "15 tatil",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Hangi şehirde yaşadığını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, fazla ücret ve güvenlik ihlalini belediyeye ve CİMER’e şikayet et.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "cimer",
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Dekontun, sözleşmen ve varsa plaka fotoğrafınla Büyükşehir Belediyesi Çözüm Merkezi’ne yani Alo 153’e, e-Devlet CİMER’den Milli Eğitim ve Ulaştırma Bakanlıklarına şikayet oluştur; aracın çalışma ruhsatı iptal edilebilir.",
+      "role": "warning",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "cimer",
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "153’e, edevlet",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "UKOME tavanı, Alo 153 ve TÜBİS iade sırasını unutmamak için ekrandaki veli hakları kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "153 ve",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Resmi UKOME tarifesinin üstünde ödediğin fazla parayı hangi ücretsiz e-Devlet ekranından geri çekeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, ödediğin fazla parayı TÜBİS’ten geri al.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Resmi UKOME tarifesiyle ödediğin tutar arasındaki farkı geri almak için dekontlarınla e-Devlet Tüketici Hakem Heyeti’ne ücretsiz başvurup paranı tahsil et.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi nettir: Alo 153 ve belediye ulaşım şikayeti servis firmasına anında idari ceza getirirken, ödediğin fazla ücret e-Devlet TÜBİS’ten ortalama 2 ila 4 ayda hesabına iade edilir.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "153 ve",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 24,
+      "text": "Okul servislerinde resmi UKOME tavan tarifesini aşan fazla ücreti geri almayı ve güvenlik ihlallerini bildirmeyi öğrendin; aynı koruma çocuğunu özel okuldan, anaokulundan veya kreşten kayıt sildirdiğinde yemek ve servis parası iadesinde de geçerlidir.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda MEB madde 56 özel okul ücret iadesini anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "56 özel",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "madde",
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "15 günlük",
+    "ikinci adımda",
+    "yüzde 35’i olabilir",
+    "İkinci adım",
+    "15 tatilde",
+    "üç noktalı",
+    "15 tatil",
+    "153’e, edevlet",
+    "153 ve",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ayda",
+    "56 özel"
+  ]
+}

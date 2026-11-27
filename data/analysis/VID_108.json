@@ -1,0 +1,606 @@
+{
+  "id": "VID_108",
+  "subject": "Ayıplı Sıfır Araç Değişimi ve Para İadesi Nasıl Alınır? 20 İş Günü ve İkame Araç Rehberi",
+  "objective": "6502 sayılı Tüketici Kanunu ve Satış Sonrası Hizmetler Yönetmeliği kapsamındaki beş net adımı anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Noter",
+    "Tüketici Mahkemesi"
+  ],
+  "platforms": [],
+  "urls": [],
+  "laws": [
+    "6502"
+  ],
+  "deadlines": [
+    "6 ayda",
+    "2 yıllık",
+    "20 iş",
+    "10 iş",
+    "3 ila 4 hafta",
+    "4 hafta"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "tüketici",
+    "ayıplı",
+    "kusur",
+    "iade",
+    "ihtarname",
+    "tazminat"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Büyük birikimle aldığın sıfır kilometre araçta fabrika kaynaklı motor, şanzıman, boya hatası veya elektronik arıza çıktıysa bayinin 'tamir edelim geçer' oyalamasına katlanmak zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır kilometre",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "6502 sayılı Tüketici Kanunu ve Satış Sonrası Hizmetler Yönetmeliği kapsamındaki beş net adımı anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı Tüketici Kanunu",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "tüketici"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Bayilerin en sık yaptığı oyun, aynı arızayı kayıt açmadan tamir edip servis sayısını gizlemektir; ikinci adımda her girişte alman gereken o tek belgeyi göstereceğim.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, ayıplı araçta tamire mecbur olmadığını bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ayıplı"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Araç tesliminden itibaren ilk 6 ayda ortaya çıkan kusurlarda ispat yükü bayidedir; ayrıca 2 yıllık garanti boyunca aracın aynı veya farklı arızalarla sürekli servise girmesi ya da tamirin azami 20 iş gününü aşması halinde tamir yerine sıfır araçla değişim veya bedel iadesi seçme hakkın doğar.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "search",
+        "select",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 ayda",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "2 yıllık",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "sıfır araçla",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "kusur",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, her servis girişinde resmi İş Emri belgesi al.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Bayiler arıza sayısını gizlemek için aracı kayıtsız tamir etmeye çalışır; her girişte üzerinde tarih, kilometre ve arıza şikayetinin yazdığı imzalı iş emri fotokopisini mutlaka teslim al.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Yetkili bayi sana arabanı tekrar tamir edelim, sıfır araç değişimi fabrikadan onaylanmıyor derse vereceğin net cevap şu: 6502 sayılı kanuna göre seçimlik hak bana aittir, 20 iş günü aşımında veya tekrarlayan arızada tamiri reddedip sıfır araçla değişim istiyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "search",
+        "select",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı kanuna",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "sıfır araç",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "sıfır araçla",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi 10 iş gününde ücretsiz ikame araç hakkına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, 10 iş gününde ücretsiz ikame araç hakkını iste.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Aracın servis tamiri 10 iş gününü geçerse marka sana benzer özellikte ücretsiz ikame araç tahsis etmek zorundadır.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Senin veya bir yakınının sıfır kilometre aldığı araçta garanti süresinde kronik arıza çıktığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır kilometre",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Bayi değişim yaptı mı, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, noterden seçimlik hak ihtarnamesi çek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "select"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Arıza tekrarladığında veya 20 iş günü dolduğunda hem satıcı bayiye hem ithalatçı distribütöre noterden ihtarname gönderip aracın ayıpsız sıfır misli ile değişimini talep et.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "send",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 14
+        },
+        {
+          "kind": "count",
+          "text": "sıfır misli",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [
+        "ihtarname"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "10 iş günü ikame araç ve 20 iş günü değişim kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "search",
+        "note",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 16
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Bayi ve distribütör sıfır araç değişimini reddederse hangi zorunlu aşamadan geçip güncel rayiç veya sıfır araç alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır araç",
+          "sentence": 18
+        },
+        {
+          "kind": "count",
+          "text": "sıfır araç",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, tüketici arabuluculuğu ve dava.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Bayi değişimi reddederse zorunlu tüketici arabuluculuğuna ve ardından Tüketici Mahkemesi’ne başvur; bilirkişi kusuru onayladığında sıfır araç teslim edilir veya araç bedelinin güncel rayiç karşılığı ödenir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "tuketicimahkemesi"
+      ],
+      "actions": [
+        "search",
+        "apply",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır araç",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "tüketici",
+        "kusur"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi şöyledir: Noter seçimlik hak ihtarnamesi sonrası zorunlu tüketici arabuluculuğu 3 ila 4 hafta sürer; uzlaşma olmazsa Tüketici Mahkemesi sıfır araç değişimi veya güncel rayiç bedel iadesine hükmeder.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "tuketicimahkemesi",
+        "noter"
+      ],
+      "actions": [
+        "search",
+        "select",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 4 hafta",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "4 hafta",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "sıfır araç",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "ihtarname",
+        "tüketici",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 22,
+      "text": "Ayıplı çıkan sıfır kilometre aracında 20 iş günü ve sıfır araçla değişim hakkını öğrendin; aracını sorunsuz teslim aldıktan sonra trafikte başkasının kusuruyla kaza yaşarsan tamir dışında araç değer kaybı tazminatı da alabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır kilometre",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "sıfır araçla",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kusur",
+        "ayıplı"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda komisyonsuz değer kaybı başvurusunu anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    }
+  ],
+  "allowedFacts": [
+    "sıfır kilometre",
+    "6502 sayılı Tüketici Kanunu",
+    "6502 sayılı",
+    "beş net",
+    "ikinci adımda",
+    "6 ayda",
+    "2 yıllık",
+    "20 iş",
+    "sıfır araçla",
+    "İkinci adım",
+    "6502 sayılı kanuna",
+    "sıfır araç",
+    "10 iş",
+    "sıfır misli",
+    "Beşinci adım",
+    "3 ila 4 hafta",
+    "3 ila",
+    "4 hafta"
+  ]
+}

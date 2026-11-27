@@ -1,0 +1,473 @@
+{
+  "id": "VID_182",
+  "subject": "Google Haritalar Sahte ve İftira Yorumları Nasıl Sildirilir? Politika İtirazı ve Sulh Ceza Rehberi",
+  "objective": "Sahte yorumları temizlemenin ve sorumluları yakalatmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Noter"
+  ],
+  "platforms": [],
+  "urls": [],
+  "laws": [
+    "5651"
+  ],
+  "deadlines": [
+    "1 yıldızlı",
+    "1 yıldız",
+    "1 ila 2 hafta",
+    "2 hafta"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza",
+    "sakın",
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "ekran görüntüsü",
+    "aşağıya yaz",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "itiraz",
+    "kanun",
+    "tazminat"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Restoran, klinik, mağaza veya hizmet işletmelerinin Google Haritalar profillerine hiç müşteri olmamış sahte hesaplardan atılan organize 1 yıldızlı karalama yorumları ticari itibarını doğrudan vurur.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıldızlı",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 1,
+      "text": "Sahte yorumları temizlemenin ve sorumluları yakalatmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Sadece Google’daki 'yorumu bildir' butonuna basıp bekleyen işletmeler genelde sonuç alamıyor; dördüncü adımdaki Sulh Ceza kararı kesin kaldırma sağlar.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "click",
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, yorumları silinmeden kayıt altına al.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altına",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Karalama veya şantaj içeren sahte yorumların ekran görüntüsünü, profil linklerini ve aynı gün gelen organize yorum saldırısının tarih-saat listesini arşivle; büyük zararda Noter e-Tespit yaptır.",
+      "role": "cta",
+      "step": 1,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, Google İşletme Profili üzerinden politika ihlali bildirimi yap.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Google İşletme Profili Yöneticisi’ne gir, Yorumları Yönet sekmesinden sahte yorumun yanındaki üç noktaya bas ve Yorumu Bildir de.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "login",
+        "click"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "üç noktaya",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 7,
+      "text": "Gerekçe olarak Spam, Çıkar Çatışması yani Rakip Saldırısı veya İlgisiz İçerik seçeneğini işaretle.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "select"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Google’ın otomatik sistemi sahte 1 yıldızlı yoruma ilk itirazında politika ihlali tespit edilmedi diye kalıp ret cevabı verirse sakın pes etme; asıl kesin sonuç toplu kanıtlı destek talebi ve Sulh Ceza kararındadır.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıldızlı",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi toplu kanıt sunma adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, ret gelirse Google Destek üzerinden toplu itiraz aç.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Otomatik sistem kaldırmazsa Google İşletme Profili Yorum Yönetimi Aracı’ndan İtiraz Et sekmesini kullan; o kişilerin hiç fatura ve müşteri kaydı olmadığını ve aynı saatte bot saldırısı yapıldığını somut verilerle açıkla.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 12,
+      "text": "Senin veya bir tanıdığının işletmesine hiç müşteri olmadığı halde rakip veya sahte hesaplar tarafından organize 1 yıldız saldırısı yapıldı mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıldız",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, 5651 sayılı kanunla Sulh Ceza Hakimliği’nden kaldırma kararı al.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "5651 sayılı kanunla",
+          "sentence": 14
+        },
+        {
+          "kind": "count",
+          "text": "5651 sayılı",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Hakaret, iftira veya ticari itibara ağır saldırı içeren yorumlar için doğrudan Sulh Ceza Hakimliği’ne başvurup o yorum URL’lerine erişim engeli ve içerik kaldırma kararı aldır; mahkeme kararını Google Yasal Kaldırma Formu’na yüklediğinde yorumlar kesin olarak silinir.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "call",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Google itirazı ve Sulh Ceza kaldırma sırasını unutmamak için ekrandaki işletme koruma kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Yorumu sildirmek için senden para isteyen şantajcılar veya rakip firma hakkında hangi iki yasal işlemi başlatacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki yasal",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, haksız rekabet ve savcılık şikayeti.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Yorumları sildirmek için senden para isteyen şantajcılar veya rakip firmalar hakkında savcılığa suç duyurusu ve Türk Ticaret Kanunu gereği haksız rekabet tazminat davası açabilirsin.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kanun"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi şöyledir: Google destek incelemesi genellikle 1 ila 2 hafta sürer; kaldırmazsa 5651 sayılı kanun kapsamında Sulh Ceza Hakimliği günler içinde kesin içerik kaldırma kararı verir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "5651 sayılı kanun",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "1 ila 2 hafta",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "1 ila",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "2 hafta",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "5651 sayılı",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Google Haritalar profiline atılan sahte 1 yıldızlı iftira yorumlarını politika itirazı ve Sulh Ceza kararıyla nasıl sildireceğini öğrendin; Google arama sonuçlarında işletmen veya kendi adınla ilgili güncelliğini yitirmiş eski haberler çıkıyorsa Unutulma Hakkı ile onları da temizleyebilirsin.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "search"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıldızlı",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda Google içerik sildirme yolunu anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "1 yıldızlı",
+    "beş net",
+    "altına",
+    "İkinci adım",
+    "üç noktaya",
+    "1 yıldız",
+    "5651 sayılı kanunla",
+    "5651 sayılı",
+    "iki yasal",
+    "Beşinci adım",
+    "5651 sayılı kanun",
+    "1 ila 2 hafta",
+    "1 ila",
+    "2 hafta"
+  ]
+}

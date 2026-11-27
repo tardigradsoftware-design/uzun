@@ -1,0 +1,492 @@
+{
+  "id": "VID_191",
+  "subject": "SGK Diş Tedavisi Hakları: Ücretsiz Kanal-Protez, 18 Yaş Altı Diş Teli ve Özel Klinik Sevki",
+  "objective": "Beş net adımda SGK diş haklarını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "SGK",
+    "MHRS"
+  ],
+  "platforms": [
+    "SGK",
+    "MHRS"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "4 yılda",
+    "90 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "yönetmelik"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Diş tedavisi fiyatları arttıkça birçok vatandaş SGK’nın diş ve çene sağlığında neleri tamamen ücretsiz karşıladığını ve hangi şartlarda özel diş kliniklerine sevk verdiğini bilmediği için ağır borç altına giriyor.",
+      "role": "hook",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altına giriyor",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Beş net adımda SGK diş haklarını anlatıyorum.",
+      "role": "cta",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Özellikle ikinci ve üçüncü adımdaki 18 yaş altı ortodonti ile yüzde 40 engelli özel klinik sevk hakları çoğu hasta tarafından hiç bilinmediği için aileler boşuna yüksek borçlara giriyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci ve",
+          "sentence": 2
+        },
+        {
+          "kind": "count",
+          "text": "18 yaş",
+          "sentence": 2
+        },
+        {
+          "kind": "count",
+          "text": "altı ortodonti",
+          "sentence": 2
+        },
+        {
+          "kind": "percent",
+          "text": "yüzde 40 engelli",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, Ağız ve Diş Sağlığı Merkezlerinde tamamen ücretsiz işlemler.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "SGK’lı tüm vatandaşlar devletin Ağız ve Diş Sağlığı Merkezleri’nde yani ADSM’lerde diş çekimi, dolgu, kanal tedavisi, diş taşı temizliği, panoramik röntgen ve 4 yılda bir yenilenebilen hareketli protez ile kaplamaları ücretsiz yaptırabilir.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "4 yılda",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, 18 yaş altı çocuklarda ortodonti yani diş teli hakkı.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        },
+        {
+          "kind": "count",
+          "text": "18 yaş",
+          "sentence": 5
+        },
+        {
+          "kind": "count",
+          "text": "altı çocuklarda",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "18 yaşını doldurmamış çocukların ortodonti tedavisi devlet ve üniversite hastanelerinde SGK kapsamındadır; hastane randevu veremez veya sıraya alırsa Sağlık Kurulu Raporu ile özel kliniklere sevk hakkı doğar ve SGK tarife bedelini karşılar.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "18 yaşını",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Devlet hastanesi randevusunda sana bu tedavi veya 18 yaş altı diş teli burada uzun sürer, özelde kendi paranla yaptır denilirse vereceğin net cevap şu: Yönetmelik gereği ortodonti ve engelli özel klinik sevk şartlarımı kontrol edip resmi sevk raporumu istiyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "18 yaş",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "altı diş",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "yönetmelik"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi yüzde 40 ve üzeri engellilerde özel diş kliniği sevk hakkına geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 40 ve",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, yüzde 40 ve üzeri engelli vatandaşlarda özel diş kliniği sevki.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 40 ve",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Yüzde 40 ve üzeri engelli raporu bulunan hastalar, devlet hastanesinden sevk almadan veya gerekli durumlarda doğrudan özel diş hekimliklerinde tedavi olup SUT tarifesi üzerinden SGK geri ödemesinden yararlanabilir.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "Yüzde 40 ve",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 11,
+      "text": "SGK’nın 18 yaş altı çocuklarda ortodonti yani diş teli tedavisi ve engelli vatandaşlarda özel diş kliniği sevki karşıladığını daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "18 yaş",
+          "sentence": 11
+        },
+        {
+          "kind": "count",
+          "text": "altı çocuklarda",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, SGK’nın implant karşıladığı özel sağlık durumları.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Standart estetik implantı SGK ödemez; ancak doğuştan diş eksikliği, çene tümörü veya ağır travma sonrası kemik kaybı bulunan hastalarda sağlık kurulu raporuyla kemik içi implant bedelleri SGK tarafından karşılanır.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "ADSM ücretsiz hakları ve 90 gün sevk kuralını unutmamak için ekrandaki diş sağlığı kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "90 gün",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Devlet hastanesinden özel diş kliniği sevk raporun çıktığında tedavine en geç kaç gün içinde başlamalısın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, MHRS ADSM randevusu ve 90 gün sevk süresi.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "mhrs"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        },
+        {
+          "kind": "deadline",
+          "text": "90 gün",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "MHRS’den en yakın ADSM’ye randevu al; özel sevk raporu çıktığında 90 gün içinde tedavine başla ve faturalarını SGK’ya teslim et.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "sgk",
+        "mhrs"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "90 gün",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi kesindir: Devlet hastanesinden özel diş kliniği sevk raporun düzenlendiği günden itibaren en geç 90 gün içinde özel kliniğe başvurup tedavini SGK güvencesiyle başlatabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "apply",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "90 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "SGK’nın devlet hastanelerinde ücretsiz karşıladığı diş tedavilerini, 18 yaş altı diş telini ve özel diş kliniğine sevk haklarını öğrendin; düzenli kullandığın kronik ilaçlar varsa eczanede her ay katkı payı ödememek için de e-Rapor muafiyetini mutlaka çıkarmalısın.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "18 yaş",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "altı diş",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda raporlu ilaç muafiyetini anlattım, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "altına giriyor",
+    "Beş net",
+    "ikinci ve",
+    "18 yaş",
+    "altı ortodonti",
+    "yüzde 40 engelli",
+    "4 yılda",
+    "İkinci adım",
+    "altı çocuklarda",
+    "18 yaşını",
+    "altı diş",
+    "yüzde 40 ve",
+    "Yüzde 40 ve",
+    "90 gün",
+    "Beşinci adım"
+  ]
+}

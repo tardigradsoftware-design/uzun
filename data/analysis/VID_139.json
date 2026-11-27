@@ -1,0 +1,403 @@
+{
+  "id": "VID_139",
+  "subject": "Boşanma Davası Açmadan Tedbir Nafakası Nasıl Alınır? TMK 197 Ayrı Yaşama Hakkı Rehberi",
+  "objective": "Bu hakkı kullanmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [],
+  "platforms": [],
+  "urls": [],
+  "laws": [],
+  "deadlines": [],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "uyarı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "dilekçe"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Birçok kişi nafaka alabilmek için mutlaka boşanma davası açmak gerektiğini sanır; oysa Türk Medeni Kanunu madde 197 eşlere evlilik devam ederken ayrı yaşama ve bağımsız tedbir nafakası talep etme hakkı verir.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "open",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "197 eşlere",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Bu hakkı kullanmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Avukat tutacak veya mahkeme harcı ödeyecek bütçen yoksa bile dördüncü adımdaki ücretsiz adli yardım yoluyla hakkını sıfır masrafla arayabilirsin.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır masrafla",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, ayrı yaşamada haklı sebep şartını bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Eşin ortak konutu terk ettiyse, evin ve çocukların geçimini sağlamıyorsa, fiziksel ya da ekonomik şiddet uyguluyorsa veya güven sarsıcı davranışlarıyla ortak yaşamı çekilmez kıldıysa ayrı yaşamakta haklısın demektir.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, delil ve harcama belgelerini hazırla.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Çocukların okul, servis, kreş, sağlık ve kira faturalarını, eşinin geliri ve çalıştığı işyerine dair bilgileri, varsa terk veya geçimsizlik mesajlarını bir dosyada topla.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 7,
+      "text": "Eşin sana boşanma davası açmadığın sürece benden tek kuruş nafaka alamazsın, evi ben geçindirmek zorunda değilim derse bilmen gereken net kanun maddesi şu: TMK madde 197 gereği haklı sebeple ayrı yaşarken boşanmadan da Aile Mahkemesi’nden bağımsız tedbir nafakası bağlatabilirsin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "197 gereği",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi mahkemeye başvuru adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, Aile Mahkemesi’ne Bağımsız Tedbir Nafakası davası aç.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Yerleşim yerindeki adliyede Aile Mahkemesi’ne, yoksa Aile Mahkemesi sıfatıyla Asliye Hukuk Mahkemesi’ne hitaben TMK 197 uyarınca kendin ve müşterek çocukların için aylık tedbir nafakası bağlanması talepli dilekçe ver.",
+      "role": "warning",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "197 uyarınca",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 11,
+      "text": "Boşanma davası açmadan da ayrı yaşama ve tedbir nafakası istenebildiğini daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, maddi imkanın yoksa ücretsiz adli yardım iste.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Avukat tutacak ve mahkeme harcı ödeyecek gelirin yoksa önce ilindeki Baro Adli Yardım Bürosu’na başvurarak ücretsiz avukat ve yargılama harç muafiyeti talep et.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "TMK 197 şartlarını ve Adli Yardım yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "197 şartlarını",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Mahkeme kararı aylar sonra çıksa bile nafakan hangi tarihten itibaren birikmiş olarak hesabına bağlanır?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, nafaka dava açıldığı tarihten itibaren işler.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Hakim tarafların ekonomik ve sosyal durum araştırmasını yaptırır; karar çıktığında nafaka karar gününden değil, davayı açtığın ilk günden itibaren geriye dönük birikmiş olarak bağlanır ve ödenmezse maaş haczine konulabilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "search",
+        "open",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi güvence altındadır: Mahkeme kararı aylar sonra çıksa bile nafaka dava açtığın ilk günden itibaren birikmiş olarak hesaplanır ve geriye dönük toplu tahsil edilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 22,
+      "text": "Boşanma davası açmadan da TMK 197 ile ayrı yaşama ve tedbir nafakası almayı öğrendin; süreç ileride boşanmaya dönerse düğün takılarının ve ziynet eşyalarının güncel Yargıtay kararına göre kime ait olduğunu şimdiden bilmen büyük avantaj sağlar.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "197 ile",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda yeni altın kuralını anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altın kuralını",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "197 eşlere",
+    "beş net",
+    "sıfır masrafla",
+    "İkinci adım",
+    "197 gereği",
+    "197 uyarınca",
+    "197 şartlarını",
+    "altında net",
+    "Beşinci adım",
+    "197 ile",
+    "altın kuralını"
+  ]
+}

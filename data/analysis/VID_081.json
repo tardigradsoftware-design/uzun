@@ -1,0 +1,395 @@
+{
+  "id": "VID_081",
+  "subject": "Boşanmada Mal Paylaşımı Nasıl Yapılır? Kişisel Mal, Miras ve Edinilmiş Mal Rehberi",
+  "objective": "Tapu veya araç ruhsatı tek eşin üzerine kayıtlı diye paylaşıma girmez düşüncesi en pahalı yanılgıdır; ikinci ve üçüncü adımdaki ince ayrımlara dikkat et.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "Noter"
+  ],
+  "platforms": [
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "10 yıl"
+  ],
+  "amounts": [],
+  "warnings": [
+    "dikkat",
+    "asla",
+    "çalışma",
+    "hak kaybı",
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "paylaş",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "faiz",
+    "sözleşme",
+    "madde"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Evlilik sürecinde alınan ev, araba, banka birikimleri, şirket hisseleri veya aileden kalan mirasın boşanma anında kime ait olacağı konusunda halk arasında çok ciddi yanlış bilgiler dolaşır.",
+      "role": "hook",
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Türk Medeni Kanunu’ndaki Edinilmiş Mallara Katılma Rejimi’nin beş net kuralını eksiksiz anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Tapu veya araç ruhsatı tek eşin üzerine kayıtlı diye paylaşıma girmez düşüncesi en pahalı yanılgıdır; ikinci ve üçüncü adımdaki ince ayrımlara dikkat et.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci ve",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, asla paylaşılmayan kişisel malları bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Nikah tarihinden önce satın aldığın ev, araba ve birikimler, evlilik sürerken anne-babandan kalan miras malları, karşılıksız bağışlar ve Yargıtay kararlarına göre düğünde kadına takılan veya kadına özgü ziynet eşyaları kişisel maldır; boşanmada yarı yarıya paylaşıma kesinlikle girmez.",
+      "role": "cta",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, evlilik içinde çalışma geliriyle alınan her şey yarı yarıya paylaşılır.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Nikah gününden boşanma davasının açıldığı güne kadar maaş, ticaret veya kira geliriyle alınan ev, araba, arsa, yatırım hesabı ve şirket hisseleri, tapu veya ruhsat tek bir eşin üzerine kayıtlı olsa bile edinilmiş maldır ve değerinin yüzde 50’si diğer eşin hakkıdır.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 50’si diğer",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 7,
+      "text": "Boşanma aşamasında karşı taraf sana evin ve arabanın tapusu sadece benim üzerime, hiçbir hak talep edemezsin derse bilmen gereken net gerçek şu: Evlilik içinde çalışma geliriyle alınan her mal kimin adına kayıtlı olursa olsun yarı yarıya paylaşıma girer.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi kişisel malın kira ve faiz geliri istisnasına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, kişisel malın kira ve faiz geliri istisnasına dikkat.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Evlenmeden önce aldığın bir dairenin kendisi kişisel malındır ama evlilik boyunca o daireden tahsil ettiğin kira gelirleri veya miras kalan paranın banka faizi edinilmiş mal sayılır ve paylaşıma girer.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 11,
+      "text": "Evlilik öncesi alınan bir evin kredisinin evlilik içinde ödenen kısmının paylaşıma girdiğini daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aklındaki en kritik soruyu aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, evlilik öncesi alınan evin kredisi evlilikte ödendiyse ne olur?",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Evi evlenmeden önce krediyle aldıysan ama taksitlerin yarısı evlilik içindeki gelirle ödendiyse, sadece evlilik içinde ödenen taksit oranına denk gelen güncel değer artışı paylaşıma dahil edilir.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Mal paylaşımı temel kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Eşler kendi adına aldıkları malların tamamen kendilerine ait kalmasını isterse hangi resmi sözleşmeyi yapabilir?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, mal ayrılığı sözleşmesi hakkı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Eşler isterse evlenmeden önce nikah memurluğunda ya da evlilik sürerken herhangi bir noterde Mal Ayrılığı Sözleşmesi yaparak herkesin kendi adına aldığı malların tamamen kendisine ait kalmasını yasal olarak düzenleyebilir.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 21,
+      "text": "Süreç kuralı nettir: Mal rejimi tasfiye davası boşanma kararının kesinleşmesinden itibaren 10 yıl içinde açılabilir ve tüm banka, tapu ve kredi kayıtları mahkemece geriye dönük incelenir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 yıl",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 22,
+      "text": "Evlilik ve boşanmada kişisel mal ile edinilmiş mal ayrımını net şekilde öğrendin; aile içi kefaletlerde ve günlük hayatta imzaladığın tüm sözleşmelerde de eş rızası ve gizli madde tuzaklarını bilmen şart.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda imza atmadan önce kontrol etmen gereken 5 tuzağı anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "5 tuzağı",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci ve",
+    "İkinci adım",
+    "yüzde 50’si diğer",
+    "Beşinci adım",
+    "10 yıl",
+    "5 tuzağı"
+  ]
+}

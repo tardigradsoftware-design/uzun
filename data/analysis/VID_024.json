@@ -1,0 +1,578 @@
+{
+  "id": "VID_024",
+  "subject": "Araç Değer Kaybı Tazminatı Nasıl Alınır? Komisyonsuz Sigorta ve Tahkim Başvuru Rehberi",
+  "objective": "Aracı komisyonculara yüzde 20-30 pay kaptırmadan araç değer kaybı tazminatını bizzat kendin almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Sigorta şirketi",
+    "e-Devlet",
+    "Sigorta Bilgi ve Gözetim Merkezi",
+    "Sigorta Tahkim Komisyonu",
+    "UYAP"
+  ],
+  "platforms": [
+    "Sigorta şirketi",
+    "e-Devlet",
+    "Sigorta Tahkim Komisyonu",
+    "UYAP"
+  ],
+  "urls": [
+    "sigortatahkim.org"
+  ],
+  "laws": [],
+  "deadlines": [
+    "2 yıl",
+    "15 iş",
+    "2 ila 4 ay",
+    "4 ayda",
+    "15 günde"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kusur",
+    "tazminat",
+    "yönetmelik",
+    "tahkim",
+    "iade",
+    "dilekçe",
+    "faiz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Kusursuz veya az kusurlu olduğun bir trafik kazasında sigorta arabanı tamir ettirse bile, araç artık hasar kayıtlı olduğu için ikinci el satış değeri ciddi oranda düşer.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Aracı komisyonculara yüzde 20-30 pay kaptırmadan araç değer kaybı tazminatını bizzat kendin almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 20-30 pay",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Sigorta şirketleri ilk başvuruda genellikle gerçek zararın üçte birini yatırıp kapatmaya çalışır; dördüncü adımda kalan farkı nasıl söke söke alacağını göstereceğim.",
+      "role": "promise",
+      "institutions": [
+        "insurer"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, iki temel şartı kontrol etmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki temel",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Kaza tarihinin üzerinden en fazla 2 yıl geçmiş olmalı ve kazada yüzde yüz kusurlu olmamalısın.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 yıl",
+          "sentence": 4
+        },
+        {
+          "kind": "percent",
+          "text": "yüzde yüz kusurlu",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 5,
+      "text": "Anayasa Mahkemesi ve güncel yönetmelik gereği araç yaşı veya kilometre sınırı yoktur; değişen ve boyanan kaporta parçaları için değer kaybı talep edilebilir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "yönetmelik"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, başvuru dosyanı tek klasörde hazırlamak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Kaza tespit tutanağını, e-Devlet’ten veya SBM’den alacağın kesinleşmiş kusur oranı çıktısını, kaza anı ve tamir aşaması fotoğraflarını, servis onarım faturasını, araç ruhsat fotokopisini ve kendi adına IBAN bilgini tek PDF’te birleştir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "sbm"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 8,
+      "text": "Kaza sonrası seni arayan hasar takipçisi sana bu işi biz olmadan alamazsın, yüzde 30 vekalet ver hemen çözelim derse vereceğin net cevap şu: Komisyon vermiyorum, başvurumu doğrudan karşı sigorta şirketine ve Sigorta Tahkim’e kendim yapıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "tahkim",
+        "insurer"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 30 vekalet",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "tahkim"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi doğrudan sigortaya başvuru adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, karşı tarafın trafik sigortasına doğrudan başvurmak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Kusurlu aracın zorunlu trafik sigortasını yapan şirketin web sitesindeki Hasar ve Değer Kaybı Başvuru ekranından ya da iadeli taahhütlü postayla yazılı başvuru yap.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kusur",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Dilekçeye plakanı, kaza tarihini, kusur oranını ve gerçek piyasa değer kaybının 15 iş günü içinde IBAN’ına ödenmesini talep ettiğini yaz.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 iş",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "kusur"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 13,
+      "text": "Senin de kazadan hemen sonra telefon numaranı bulup arayan hasar danışmanları oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Sigortadan kendi başına değer kaybı alabildin mi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, 15 iş günü sonunda eksik ödeme veya ret gelirse Tahkim’e git.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 iş",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [
+        "tahkim"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Sigorta şirketleri genellikle ya cevap vermez ya da çok düşük rakam yatırır.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [
+        "insurer"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "15 iş günü dolduğunda sigortatahkim.org adresine gir, Online Başvuru sekmesinden evraklarını ve düşük ödeme dekontunu yükleyip başvuru ücretini yatır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "tahkim"
+      ],
+      "actions": [
+        "login",
+        "apply",
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "url",
+          "text": "sigortatahkim.org",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "15 iş",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [
+        "tahkim"
+      ],
+      "visual": "ui-walkthrough:tahkim:web"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "Gerekli belgeleri ve 15 iş günü kuralını unutmamak için ekrandaki değer kaybı kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 iş",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Sigorta şirketi 15 iş günü içinde eksik ödeme yaparsa gerçek piyasa kaybını hangi bağımsız kurumdan alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "insurer"
+      ],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 iş",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, bağımsız eksper raporu ve tahsilat.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "Tahkim Komisyonu’nun atadığı bağımsız eksper gerçek değer kaybını hesaplar ve sigorta şirketi aradaki tüm farkı yasal faizi ve başvuru masrafıyla birlikte hesabına yatırmak zorunda kalır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "insurer"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "faiz",
+        "tahkim"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi nettir: Karşı sigorta şirketinin yasal ödeme süresi 15 iş günüdür; eksik yatarsa Sigorta Tahkim Komisyonu ortalama 2 ila 4 ayda kalan gerçek değer kaybını hesabına aktarır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "tahkim",
+        "insurer"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "15 iş",
+          "sentence": 24
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "tahkim"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Kaza sonrası araç değer kaybını aracı komisyonculara pay vermeden almayı öğrendin; trafikte sürücülerin en sık para kaybettiği bir diğer alan ise levhasız radar ve hatalı trafik cezalarıdır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda adliyeye gitmeden UYAP’tan 15 günde ceza iptalini gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "uyap"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 günde",
+          "sentence": 26
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "ikinci el",
+    "yüzde 20-30 pay",
+    "beş net",
+    "iki temel",
+    "2 yıl",
+    "yüzde yüz kusurlu",
+    "İkinci adım",
+    "yüzde 30 vekalet",
+    "15 iş",
+    "sigortatahkim.org",
+    "altında net",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ayda",
+    "15 günde"
+  ]
+}

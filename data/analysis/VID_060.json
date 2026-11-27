@@ -1,0 +1,513 @@
+{
+  "id": "VID_060",
+  "subject": "Doğum Yardımı ve SGK Emzirme Ödeneği (Süt Parası) Nasıl Alınır? e-Devlet Rehberi",
+  "objective": "Hem Doğum Yardımı’nı hem de SGK Emzirme Ödeneği’ni yani süt parasını evinden çıkmadan almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "SGK",
+    "e-Devlet",
+    "Banka",
+    "BES"
+  ],
+  "platforms": [
+    "SGK",
+    "e-Devlet",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "iki ayrı",
+    "5 yıllık",
+    "120 gün",
+    "İki ayrı",
+    "5 yıl",
+    "15 ila 30 gün",
+    "30 gün"
+  ],
+  "amounts": [],
+  "warnings": [],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "kaydet",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "prim",
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Yeni bebek sahibi olan her Türk vatandaşı aileye devletin sunduğu iki ayrı nakit destek vardır ve çoğu aile prosedürü bilmediği için bu paraları çekmeden bırakır.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "iki ayrı",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Hem Doğum Yardımı’nı hem de SGK Emzirme Ödeneği’ni yani süt parasını evinden çıkmadan almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Üstelik bebeğin birkaç yıl önce doğduysa bile geç kalmadın; beşinci adımda 5 yıllık geriye dönük alma hakkının detayını göreceksin.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beşinci adımda",
+          "sentence": 2
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yıllık",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, bebeğin nüfus kaydını tamamlamak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Doğum raporuyla nüfus müdürlüğünde bebeğin kimlik tescilini yaptırdığın gün her iki desteğe de hak kazanırsın.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki desteğe",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, Aile Bakanlığı Doğum Yardımı’na e-Devlet’ten başvurmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "e-Devlet arama çubuğuna Doğum Yardımı Başvurusu yaz ve Aile ve Sosyal Hizmetler Bakanlığı hizmetine tıkla.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "type",
+        "click",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 7,
+      "text": "Yeni Başvuru butonuna bas, çocuk bilgilerini seç ve onayla; bu destekte hiçbir gelir sınırı veya sigorta şartı aranmaz ve güncel çocuk sayısına göre belirlenen nakit destek annenin hesabına tanımlanır.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "click",
+        "select",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 8,
+      "text": "Birçok yeni anne baba bu destekler sadece geliri düşük ailelere veriliyor sanıp hiç başvurmuyor; oysa Doğum Yardımı gelir şartı olmadan her Türk vatandaşı aileye, süt parası ise 120 gün primi olan her sigortalıya ödenir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "120 gün",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi SGK Emzirme Ödeneği şartlarına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, SGK Emzirme Ödeneği yani süt parası şartını kontrol etmek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Doğumdan önceki son bir yıl içinde annenin veya sigortalı babanın en az 120 gün 4A ya da 4B sigorta primi yatmışsa, SGK tarafından tek seferlik nakit emzirme ödeneği ayrıca tanımlanır.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "120 gün",
+          "sentence": 11
+        },
+        {
+          "kind": "count",
+          "text": "4A ya",
+          "sentence": 11
+        },
+        {
+          "kind": "count",
+          "text": "4B sigorta",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 12,
+      "text": "Sen bu iki nakit bebek desteğinin ikisini birden aldın mı, yoksa birini kaçırdığını şimdi mi fark ettin?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki nakit",
+          "sentence": 12
+        },
+        {
+          "kind": "count",
+          "text": "ikisini birden aldın",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Aşağıya yaz, yeni ebeveynler de kaçırmasın.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, e-Devlet’ten IBAN’ını bağlayıp parayı çekmek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Ödemenin PTT’de beklememesi için e-Devlet’te Şahıs Ödemeleri Banka Hesabı Tanımlama ekranına girip kendi IBAN’ını kaydet; ardından Şahıs Ödemeleri Sorgulama ekranından yatan tutarı kontrol et.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "search",
+        "note",
+        "check",
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "İki ayrı bebek desteğini ve 5 yıl kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "İki ayrı",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Bebeğin doğalı yıllar olduysa ve bu paraları hiç almadıysan geriye dönük nasıl talep edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, 5 yıllık geriye dönük hak.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yıllık",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Çocuğun birkaç yıl önce doğduysa ve bu ödemeleri hiç almadıysan, doğum tarihinden itibaren tam 5 yıl içinde SGK merkezine veya e-Devlet’ten başvurarak geriye dönük alabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi nettir: e-Devlet başvurusu ve IBAN tanımlaması sonrası Doğum Yardımı takip eden ay içinde, SGK süt parası ise genellikle 15 ila 30 gün içinde hesabına yatar.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 ila 30 gün",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Yeni bebek için Doğum Yardımı ve SGK emzirme ödeneğini e-Devlet’ten nasıl alacağını öğrendin; aynı SGK şahıs ödemeleri ekranında başka sağlık iadelerin veya eski işyerlerinden kalan unutulmuş BES birikimlerin de bekliyor olabilir.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk",
+        "bes"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda tüm unutulmuş paralarını tek ekrandan nasıl çekeceğini gösteriyorum, hemen bak.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "iki ayrı",
+    "beş net",
+    "beşinci adımda",
+    "5 yıllık",
+    "iki desteğe",
+    "İkinci adım",
+    "120 gün",
+    "4A ya",
+    "4B sigorta",
+    "iki nakit",
+    "ikisini birden aldın",
+    "İki ayrı",
+    "5 yıl",
+    "Beşinci adım",
+    "15 ila 30 gün",
+    "15 ila",
+    "30 gün"
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "id": "VID_092",
+  "subject": "Veri Sızıntısı Kontrolü ve e-Devlet İki Aşamalı Giriş Güvenlik Zırhı Nasıl Kurulur?",
+  "objective": "Veri sızıntısı kontrolü yapıp dijital hesaplarını 2 dakikada zırhlamanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Banka",
+    "KVKK"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Banka",
+    "KVKK"
+  ],
+  "urls": [
+    "kvkk.gov.tr"
+  ],
+  "laws": [],
+  "deadlines": [
+    "2 dakikada",
+    "30 gün",
+    "2 dakika",
+    "1 dakikalık"
+  ],
+  "amounts": [],
+  "warnings": [
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "madde"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Üye olduğun bir alışveriş sitesi, kargo firması veya mobil uygulama siber saldırıya uğradığında, orada kullandığın e-posta ve şifre kombinasyonu dakikalar içinde karanlık ağda satışa çıkar ve banka ile e-Devlet hesaplarına girmek için denenir.",
+      "role": "hook",
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 1,
+      "text": "Veri sızıntısı kontrolü yapıp dijital hesaplarını 2 dakikada zırhlamanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Sadece şifre değiştirmek yetmez; üçüncü adımda açacağın e-Devlet uygulama kilidi olmadan çalınan şifreyle tüm resmi kayıtlarına erişilebilir.",
+      "role": "promise",
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, KVKK resmi veri ihlali listesini kontrol et.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "kvkk"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Tarayıcıdan kvkk.gov.tr adresine gir ve Veri İhlali Bildirimleri bölümünü aç.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [
+        "kvkk"
+      ],
+      "actions": [
+        "login"
+      ],
+      "facts": [
+        {
+          "kind": "url",
+          "text": "kvkk.gov.tr",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:kvkk:web"
+    },
+    {
+      "i": 5,
+      "text": "Türkiye’de faaliyet gösteren ve sızıntı yaşayan tüm markalar resmi olarak burada duyurulur; üye olduğun bir firma varsa hemen o hesaptan şifreni değiştir.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, en kritik üç hesabının şifresini tamamen ayrıştır.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "count",
+          "text": "üç hesabının",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Birçok kişi tüm sitelerde aynı şifreyi kullanır.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Ana e-posta adresin, mobil bankacılık uygulamaların ve e-Devlet şifren kesinlikle başka hiçbir alışveriş sitesinde kullanılmamış, tamamen benzersiz şifreler olmalıdır.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Çoğu kişi benim hesabım zaten önemli değil, çalsalar ne olacak diye düşünüyor; oysa tek bir e-posta ve aynı şifreyle e-Devlet’ten bankacılığa kadar tüm dijital kimliğin ele geçirilebilir.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi kırılmaz e-Devlet İki Aşamalı Giriş kilidini açma adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İki aşamalı",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, e-Devlet İki Aşamalı Giriş kilidini mutlaka aç.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İki aşamalı",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "e-Devlet’e gir, sağ üstte adının altındaki Güvenlik ve Ayarlar menüsüne tıkla, İki Aşamalı Giriş İşlemleri sekmesinden mobil uygulama onayını aktif et.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "login",
+        "click"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İki aşamalı",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 13,
+      "text": "Artık şifreni çalan biri bile telefonundan senin verdiğin anlık onay olmadan e-Devlet’e giremez.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 14,
+      "text": "Sen e-Devlet’te İki Aşamalı Giriş kilidini daha önce aktif etmiş miydin?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İki aşamalı",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 15,
+      "text": "Şifrelerini farklı platformlarda aynı kullanıyorsan bugün değiştireceğini aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 16,
+      "text": "Dördüncü adım, kullanmadığın sitelerden verilerini yasal olarak sildir.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 17,
+      "text": "KVKK madde 11 kapsamında artık kullanmadığın firmaların destek e-postasına kişisel verilerinin ve kayıtlı kart bilgilerinin tamamen silinmesi talebini gönder; firma 30 gün içinde silip cevap vermek zorundadır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "kvkk"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "11 kapsamında",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "Üçlü dijital koruma adımını unutmamak için ekrandaki veri güvenliği kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Verilerinin gereksiz sitelerde durmasını önlemek için KVKK madde 11 hakkını nasıl kullanacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "kvkk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "11 hakkını",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, e-posta oturum geçmişini temizle.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "Gmail veya iCloud güvenlik ayarlarından açık olan tüm tanınmayan cihazlardan çıkış yaparak gizli erişimleri kes.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 24,
+      "text": "Kurulum toplam 2 dakika sürer: İki aşamalı giriş açıldığı saniye telefon onayın olmadan kimse şifreni bilse bile e-Devlet hesabına adım atamaz.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 dakika",
+          "sentence": 24
+        },
+        {
+          "kind": "count",
+          "text": "İki aşamalı",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Veri sızıntılarını KVKK’dan kontrol edip e-Devlet iki aşamalı giriş kilidini açtın; kimlik bilgilerin daha önce sızdıysa adına sahte şirket kurulmasını engelleyen MERSİS kilidini de aynı e-Devlet ekranından hemen açmalısın.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "kvkk"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki aşamalı",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda 1 dakikalık şirket kilidini gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 dakikalık",
+          "sentence": 26
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "2 dakikada",
+    "beş net",
+    "kvkk.gov.tr",
+    "İkinci adım",
+    "üç hesabının",
+    "İki aşamalı",
+    "11 kapsamında",
+    "30 gün",
+    "11 hakkını",
+    "Beşinci adım",
+    "2 dakika",
+    "iki aşamalı",
+    "1 dakikalık"
+  ]
+}

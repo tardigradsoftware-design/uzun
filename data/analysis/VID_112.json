@@ -1,0 +1,406 @@
+{
+  "id": "VID_112",
+  "subject": "IBAN Kiralama ve Hesap Kullandırma Suçu Nedir? Tuzağa Düşüldüyse Acil Savcılık Rehberi",
+  "objective": "Kendini korumanın ve bu tuzağa bilmeden düştüysen yapman gereken beş kritik adımı anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka"
+  ],
+  "platforms": [
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "10 dakikalığına",
+    "24 saatteki"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza",
+    "yapma",
+    "asla",
+    "risk",
+    "uyarı",
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "iade",
+    "ihbar"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Özellikle gençleri ve öğrencileri hedef alan IBAN kiralama veya hesaba gelen parayı komisyon karşılığı aktarma teklifleri, Türk Ceza Kanunu madde 158 kapsamında bilişim sistemleri aracılığıyla nitelikli dolandırıcılık suçuna ortaklık sayılır ve her bir mağdur için ayrı ayrı hapis cezası doğurur.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "158 kapsamında",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 1,
+      "text": "Kendini korumanın ve bu tuzağa bilmeden düştüysen yapman gereken beş kritik adımı anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş kritik",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Mahkemelerde 'arkadaşıma iyilik yaptım, hesabıma gelen paradan haberim yoktu' savunması tek başına beraat getirmiyor; dördüncü adımdaki hamle bu yüzden hayati önem taşır.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "yüzden hayati",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, kırmızı çizgiyi net bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Hiçbir tanıdığın, arkadaşın veya internetten iş teklifi yapan kişi adına kendi banka hesabına para kabul edip başka hesaba veya kripto cüzdanına gönderme; ben sadece hesabımı verdim, haberim yoktu savunması mahkemelerde tek başına beraat sağlamaz.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "send",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, bilmeden para aldıysan ilk saniyede hareket et.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Hesabına tanımadığın bir kişiden para geldiğini ve aracı edildiğini fark ettiğin an o parayı kesinlikle üçüncü bir kişiye aktarma veya nakit çekip verme.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Sana kolay para teklif eden kişi sadece 10 dakikalığına hesabımdan para geçsin, hiçbir riski yok, kendi aramızda hallediyoruz derse vereceğin tek net cevap şu: Başkasının parası için hesabımı asla kullandırmıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 dakikalığına",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi bilmeden para geldiyse parayı nasıl güvenli iade edeceğine geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, parayı geldiği hesaba açıklamalı iade et veya bankayı bilgilendir.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Kendi bankanı arayıp hesabına bilgisi dışında şüpheli kaynaklı para geldiğini bildir, kayıt numarası al ve parayı sadece gönderen asıl kişiye iade edilmesi için bloke ettir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "send",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 11,
+      "text": "Senin veya bir yakınının karşısına sosyal medyada yüksek komisyonlu IBAN kiralama veya evden para transferi ilanı çıktı mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz, gençler bu ağır ceza tuzağını görsün.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, derhal Cumhuriyet Başsavcılığı’na kendin ihbarda bulun.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Mağdur şikayet etmeden önce sen bizzat savcılığa gidip elindeki tüm WhatsApp yazışmalarını, seni yönlendiren kişinin telefon numarasını ve dekontları sunarak suç duyurusunda bulun.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "IBAN kiralama kırmızı çizgilerini unutmamak için ekrandaki güvenlik uyarı kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Soruşturma başlamadan önce kendi rızanla savcılığa gidip delil sunman mahkemede neyi değiştirir?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, etkin pişmanlık ve şüpheden kurtulma.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Savcılık soruşturması başlamadan kendi rızanla gidip gerçeği delilleriyle ihbar etmen, suç kastının olmadığını ispatlamanı ve ağır ceza riskinden korunmanı sağlayan en güçlü hukuki hamledir.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 21,
+      "text": "Süreç hayati önem taşır: Bilmeden hesabına şüpheli para geldiği ilk saat içinde parayı geldiği hesaba açıklamalı geri gönderip savcılığa kendi rızanla başvurduğunda ceza dosyasından kendini koruma şansın en yüksek seviyede olur.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "send",
+        "apply",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "IBAN kiralama tuzağının neden ağır ceza suçu olduğunu ve bilmeden içine düştüysen kendini savcılık ihbarıyla nasıl koruyacağını öğrendin; eğer dolandırıcılıkta parayı gönderen mağdur konumundaysan ilk 24 saatteki bloke hamlesi her şeyi belirler.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "24 saatteki",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda acil para kurtarma planını anlattım, mutlaka izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "158 kapsamında",
+    "beş kritik",
+    "yüzden hayati",
+    "İkinci adım",
+    "10 dakikalığına",
+    "Beşinci adım",
+    "24 saatteki"
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "id": "VID_100",
+  "subject": "SGK Şehir Dışı Tedavi Yol ve Refakatçi Gideri Nasıl Alınır? Hasta Sevk Formu Rehberi",
+  "objective": "Yaşadığın şehirdeki devlet veya üniversite hastanesinde tedavin ya da ameliyatın yapılamadığı için başka bir ildeki hastaneye sevk edildiğinde, şehirlerarası otobüs veya tren bilet paranı ve gerekiyorsa refakatçinin yol ile gündelik masraflarını SGK’dan nakit geri alabilirsin.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "SGK",
+    "e-Devlet",
+    "Banka"
+  ],
+  "platforms": [
+    "SGK",
+    "e-Devlet",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "15 ila 30 gün",
+    "30 gün"
+  ],
+  "amounts": [],
+  "warnings": [],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "kaydet",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Yaşadığın şehirdeki devlet veya üniversite hastanesinde tedavin ya da ameliyatın yapılamadığı için başka bir ildeki hastaneye sevk edildiğinde, şehirlerarası otobüs veya tren bilet paranı ve gerekiyorsa refakatçinin yol ile gündelik masraflarını SGK’dan nakit geri alabilirsin.",
+      "role": "hook",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Sağlık Uygulama Tebliği kapsamında bu ödemeyi eksiksiz almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Tedavi bittikten sonra ikinci adımdaki kaşeyi hastaneden almadan şehrine dönersen, tüm biletlerin elinde olsa bile SGK ödeme yapmıyor.",
+      "role": "fact",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "send",
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımdaki",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, hastaneden resmi Hasta Sevk Formu almadan yola çıkma.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Kendi isteğinle başka şehre tedaviye gitmek bu kapsama girmez; ilk muayene olduğun devlet veya üniversite hastanesinin düzenlediği resmi sevk belgesi şarttır.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 5,
+      "text": "Tıbben tek başına yolculuk edemeyecek durumdaysan veya 18 yaş altı çocuk hastaysa, doktorun sevk kağıdına mutlaka Refakatçi ile gitmesi tıbben gereklidir ibaresini yazıp imzalamasını sağla.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type",
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "18 yaş",
+          "sentence": 5
+        },
+        {
+          "kind": "count",
+          "text": "altı çocuk",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, gittiğin hastanede sevk formunun arkasını kaşelet.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Sevk edildiğin diğer şehirdeki hastanede muayene veya yatışın bittiğinde, hastaneden ayrılmadan önce sevk formunun arka yüzündeki tedavi başlangıç ve bitiş tarihlerini ilgili polikliniğe ya da başhekimliğe mutlaka kaşeletip imzalat.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Çoğu hasta şehir dışına sevk edilince otobüs bileti ve yemek parasını kendi cebinden ödeyip faturayı atıyor; oysa sevk kağıdının arkasını mühürletip saklarsan hem kendi hem refakatçinin yol ve gündelik parasını SGK öder.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi gidiş-dönüş biletlerini ve evraklarını saklama adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, gidiş-dönüş biletlerini ve evraklarını sakla.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Şehirlerarası otobüs, tren veya doktor raporunda özellikle belirtildiyse uçak biletlerini kendi ve refakatçinin adına kestirip sakla; biletin yoksa bile SGK en düşük mutad taşıt tarifesi üzerinden ödeme yapar.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "send",
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Şehir dışına devlet hastanesi sevkinde yol ve refakatçi gündelik parasını SGK’nın ödediğini daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Aşağıya yaz, tedavi için şehir değiştiren hastalar da öğrensin.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, e-Devlet’ten IBAN numaranı sisteme tanımla.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Paranın PTT şubesinde beklememesi için e-Devlet arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz, Yeni Hesap Ekle butonuna bas ve kendi adına kayıtlı TL IBAN’ını kaydet.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "search",
+        "type",
+        "click",
+        "note",
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Sevk kaşesi, bilet ve IBAN adımını unutmamak için ekrandaki SGK yol parası kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "note",
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 18,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Evraklarını SGK ilçe müdürlüğüne teslim ettikten sonra hesabına yatan tutarı nereden takip edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, şehrine döndüğünde belgeleri SGK’ya teslim et.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Kaşeli sevk belgeni, epikriz örneğini ve biletlerini ikametgahındaki SGK il veya ilçe müdürlüğü şahıs ödemeleri servisine teslim et; yol giderin ve gündelik tutarın doğrudan banka hesabına yatırılır, ödemeni e-Devlet Şahıs Ödemeleri Sorgulama ekranından takip edebilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk",
+        "bank"
+      ],
+      "actions": [
+        "search",
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi nettir: Kaşeli sevk belgen ve biletlerinle SGK ilçe müdürlüğüne teslim ettiğin başvuru genellikle 15 ila 30 gün içinde onaylanır ve tutar tanımladığın IBAN hesabına yatar.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "send",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 ila 30 gün",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Şehir dışına devlet hastanesi sevkinde yol ve refakatçi gündelik paranı SGK’dan nakit geri almayı öğrendin; aynı e-Devlet SGK Şahıs Ödemeleri ekranında geçmişten kalan başka rapor paraların veya sağlık iadelerin de bekliyor olabilir.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda unutulmuş tüm paralarını hesabına çekmeyi gösteriyorum, hemen kontrol et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımdaki",
+    "18 yaş",
+    "altı çocuk",
+    "İkinci adım",
+    "Beşinci adım",
+    "15 ila 30 gün",
+    "15 ila",
+    "30 gün"
+  ]
+}

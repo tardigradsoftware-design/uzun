@@ -1,0 +1,542 @@
+{
+  "id": "VID_007",
+  "subject": "İstifa Eden İşçi Kıdem Tazminatı Nasıl Alır? Haklı Fesih ve Noter İhtarname Rehberi",
+  "objective": "İşveren yasal yükümlülüklerini ihlal ediyorsa İş Kanunu madde 24 kapsamında haklı fesih yaparak kendi çıkışını verip kıdem tazminatını alabilirsin.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "SGK",
+    "Banka",
+    "Noter",
+    "BES"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "SGK",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "20 gün",
+    "3 iş",
+    "3 ila 4 hafta",
+    "4 hafta"
+  ],
+  "amounts": [],
+  "warnings": [
+    "asla",
+    "risk",
+    "sakın",
+    "gecikme",
+    "tuzak",
+    "yapma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tazminat",
+    "kıdem",
+    "kanun",
+    "madde",
+    "fesih",
+    "sözleşme",
+    "dilekçe",
+    "ihtarname",
+    "faiz",
+    "arabuluculuk"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "İstifa eden işçi asla kıdem tazminatı alamaz düşüncesi tamamen yanlıştır.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kıdem"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "İşveren yasal yükümlülüklerini ihlal ediyorsa İş Kanunu madde 24 kapsamında haklı fesih yaparak kendi çıkışını verip kıdem tazminatını alabilirsin.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "24 kapsamında",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kıdem",
+        "kanun",
+        "madde",
+        "fesih"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 2,
+      "text": "Hiçbir hataya düşmeden süreci yönetmenin beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Ancak tek bir yanlış imzayla yılların tazminatını saniyeler içinde yakma riski var; üçüncü adımda önüne konulacak o tehlikeli kağıdı net şekilde göstereceğim.",
+      "role": "warning",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 4,
+      "text": "Birinci adım, haklı fesih şartlarını doğrulamak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "Maaşın sözleşmedeki günden 20 gün veya düzenli şekilde geç yatıyorsa, maaşının bir kısmı elden ödenip sigortan düşük gösteriliyorsa, fazla mesailerin ya da resmi tatil ücretlerin ödenmiyorsa, yıllık izinlerin kullandırılmıyorsa veya sistematik mobbing varsa haklı fesih hakkın vardır.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 gün",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "fesih"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, işten ayrılmadan önce eksiksiz delil toplamak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "e-Devlet’ten barkodlu SGK Tescil ve Hizmet Dökümü’nü indir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Banka maaş dekontlarını, maaş bordrolarını, vardiya çizelgelerini, iş e-postalarını ve elden ödeme ya da mesai yazışmalarını mutlaka kendi kişisel telefonuna veya diskine yedekle.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 9,
+      "text": "İnsan kaynakları sana istifa dilekçeni ver, tazminatını sonra aramızda hallederiz derse vereceğin net cevap şu: Haklı fesih gerekçelerim mevcut, noter ihtarnamem dışında hiçbir standart istifa belgesi imzalamıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "dilekçe",
+        "ihtarname",
+        "fesih"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi tüm tazminatı yakabilecek en büyük tuzağa geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, en büyük tuzağa sakın düşmemek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "İnsan kaynaklarının önüne koyduğu Kendi isteğimle istifa ediyorum, hiçbir alacağım yoktur yazılı standart istifa dilekçesini kesinlikle imzalama; o imzayı atarsan tüm tazminat hakkını yakarsın.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "dilekçe"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Senin işyerinde de maaş gecikmesi, eksik sigorta veya fazla mesai yüzünden ayrılmak zorunda kalan oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Nasıl bir baskı kurduklarını aşağıya yaz, çalışanlar bu oyunlara karşı uyanık olsun.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, noterden haklı fesih ihtarnamesi göndermek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname",
+        "fesih"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "İşe gitmeyi bırakmadan hemen önce bir notere git.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "İhtarnamede İş Kanunu madde 24/2 gereği sözleşmeni haklı nedenle feshettiğini, somut gerekçelerini tek tek sayarak yaz ve kıdem tazminatı ile ödenmeyen mesai ve izin alacaklarının 3 iş günü içinde IBAN numarana ödenmesini talep et.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "24/2 gereği",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "3 iş",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "sözleşme",
+        "ihtarname",
+        "kıdem",
+        "kanun",
+        "madde"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "Haklı fesih sırasını eksiksiz uygulamak için ekrandaki adım özet kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Peki noter ihtarnamesine rağmen işveren ödemeyi yapmazsa paranı en yüksek mevduat faiziyle nasıl tahsil edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz",
+        "ihtarname"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, arabuluculuk ve iş mahkemesi.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "arabuluculuk"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "İşveren ödeme yapmazsa ikametgahındaki veya işyerinin bulunduğu adliyedeki Arabuluculuk Bürosu’na kimliğin ve ihtarnamenle ücretsiz başvur.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname",
+        "arabuluculuk"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Anlaşma sağlanmazsa anlaşmama tutanağıyla iş mahkemesinde dava açıp tazminatını en yüksek banka mevduat faiziyle tahsil edersin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "faiz"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 25,
+      "text": "Süreç takvimi şöyledir: Noter ihtarı sonrası zorunlu arabuluculuk en fazla 3 ila 4 hafta içinde sonuçlanır; anlaşma olmazsa iş mahkemesi kıdem tazminatına en yüksek mevduat faizini işletir.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 4 hafta",
+          "sentence": 25
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 25
+        },
+        {
+          "kind": "deadline",
+          "text": "4 hafta",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "faiz",
+        "arabuluculuk",
+        "kıdem"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 26,
+      "text": "Haklı fesihle kıdem tazminatını koruma altına aldın; işten ayrılmadan veya ayrıldıktan hemen sonra eski şirketlerinin senin adına kesip unuttuğu otomatik BES birikimlerini ve SGK şahıs ödemelerini de mutlaka taramalısın.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "sgk",
+        "bes"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altına aldın",
+          "sentence": 26
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kıdem",
+        "fesih"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 27,
+      "text": "Ekrandaki videoda e-Devlet’ten bu paraları nasıl hesabına çekeceğini gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "24 kapsamında",
+    "beş net",
+    "20 gün",
+    "İkinci adım",
+    "24/2 gereği",
+    "3 iş",
+    "Beşinci adım",
+    "3 ila 4 hafta",
+    "3 ila",
+    "4 hafta",
+    "altına aldın"
+  ]
+}

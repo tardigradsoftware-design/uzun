@@ -1,0 +1,593 @@
+{
+  "id": "VID_109",
+  "subject": "Yetkili Serviste 20 İş Günü ve 10 İş Günü Yedek Cihaz Hakkı Nasıl Kullanılır? (İade Rehberi)",
+  "objective": "Satış Sonrası Hizmetler Yönetmeliği’nin sana verdiği kesin hakları beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "20 iş",
+    "10 iş",
+    "21. iş",
+    "2 ila 4 ay",
+    "4 ay",
+    "20 günü",
+    "6 ay"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "tüketici",
+    "yönetmelik",
+    "madde",
+    "iade",
+    "itiraz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Garanti kapsamındaki elektronik cihazını veya beyaz eşyanı yetkili servise teslim ettiğinde markanın parça tedariki bahanesiyle seni aylarca mağdur etmesine kanun izin vermez.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Satış Sonrası Hizmetler Yönetmeliği’nin sana verdiği kesin hakları beş net adımda anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Üstelik birçok tüketici cumartesi günlerinin de bu 20 iş gününe dahil olduğunu bilmediği için haftalarca fazladan bekliyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, teslim tarihini kanıtlayan Servis Kabul Fişi’ni saklamak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Cihazı kargoyla veya elden servise verdiğin gün üzerinde teslim tarihi, seri numarası ve arıza kaydı bulunan servis fişini veya kargo teslim çıktısını mutlaka sakla; yasal sayaç bu tarihten başlar.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, 10 iş gününde ücretsiz yedek cihaz hakkını talep et.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        },
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Yönetmelik madde 14’e göre tamir süresi 10 iş gününü aşarsa, üretici veya yetkili servis tamir bitene kadar kullanman için benzer özellikte ücretsiz ikame cihaz yani yedek telefon, bilgisayar veya buzdolabı vermek zorundadır.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "14’e göre",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "yönetmelik",
+        "madde"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 7,
+      "text": "Yetkili servis sana parça yurt dışından gelecek, 20 iş günü dolsa da beklemek zorundasınız, yedek cihazımız yok derse vereceğin net cevap şu: Cumartesi günleri dahil 20 iş günü yasal azami tamir süresidir, süre dolduğu an tamiri reddedip sıfır ürün veya para iadesi talep ediyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call",
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "sıfır ürün",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi 20 iş günü kuralına geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, 20 iş günü dolduğu an tamir zorunluluğu biter.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Azami tamir süresi çoğu üründe 20 iş günüdür; cumartesi günleri de iş günü sayılır, sadece pazar ve resmi tatiller hariçtir.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "20 iş günü dolduğunda cihaz hala teslim edilmediyse artık tamir edilmiş ürünü almak zorunda değilsin.",
+      "role": "warning",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 12,
+      "text": "Senin de telefonun, bilgisayarın veya beyaz eşyan yetkili serviste 20 iş gününden uzun bekletildi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Cumartesi günlerinin de sayıldığını biliyor muydun, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, sıfır değişim veya para iadesini yazılı bildir.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır değişim",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "21. iş günü markanın resmi destek e-postasına servis fişi numaranla birlikte 20 iş günü yasal süresinin aşıldığını, bu nedenle ürünün sıfır misli ile değişimini ya da fatura bedeli iadesini seçtiğini yazılı bildir.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "select"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "21. iş",
+          "sentence": 15
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 15
+        },
+        {
+          "kind": "count",
+          "text": "sıfır misli",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "10 iş günü yedek cihaz ve 20 iş günü tamir tavanını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Marka 20 iş günü aşıldığı halde sıfır ürün veya iade talebini reddederse hangi ücretsiz e-Devlet ekranından karar çıkartacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 19
+        },
+        {
+          "kind": "count",
+          "text": "sıfır ürün",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, ret gelirse e-Devlet TÜBİS başvurusu.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Fatura, servis kabul fişi ve yazılı bildiriminle e-Devlet Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz karar çıkartıp sıfır ürününü veya paranı kesin olarak alırsın.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır ürününü",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi nettir: 20 iş günü dolduğu gün yazılı sıfır değişim talebi gönderilir; marka reddederse e-Devlet TÜBİS ortalama 2 ila 4 ay içinde kesin değişim veya nakit iade kararı verir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "type",
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "sıfır değişim",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ay",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 23,
+      "text": "Yetkili serviste 10 iş gününde yedek cihaz ve 20 iş gününde sıfır ürün hakkını öğrendin; eğer servis 20 günü beklemeden cihazına 'kullanıcı hatası' yazıp senden tamir parası isterse 6 ay kuralı devreye girer.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type",
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "sıfır ürün",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "20 günü",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda kullanıcı hatası itirazıyla ücretsiz değişim alma yolunu anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "20 iş",
+    "İkinci adım",
+    "10 iş",
+    "14’e göre",
+    "sıfır ürün",
+    "sıfır değişim",
+    "21. iş",
+    "sıfır misli",
+    "altında net",
+    "Beşinci adım",
+    "sıfır ürününü",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ay",
+    "20 günü",
+    "6 ay"
+  ]
+}

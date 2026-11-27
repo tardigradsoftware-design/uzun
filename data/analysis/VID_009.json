@@ -1,0 +1,493 @@
+{
+  "id": "VID_009",
+  "subject": "Yasal Kira Artış Oranı Nasıl Hesaplanır? Ev Sahibi Yüksek Zam İsterse Kiracı Ne Yapmalı?",
+  "objective": "Türk Borçlar Kanunu madde 344 kapsamında kendini tam güvenceye almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "İcra Dairesi",
+    "e-Devlet"
+  ],
+  "platforms": [
+    "Banka",
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "12 aylık",
+    "beş yıl",
+    "2026 yılı",
+    "5 yıl"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "asla",
+    "yapma",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "sözleşme",
+    "kanun",
+    "madde",
+    "icra"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Kira sözleşmesi yenileme döneminde ev sahibin çevredeki yüksek ilanları gösterip yasal oranın üstünde zam istiyorsa bu baskıya boyun eğmek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Türk Borçlar Kanunu madde 344 kapsamında kendini tam güvenceye almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "344 kapsamında",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Fakat ev sahibi yeni kirayı reddedip seni temerrüde düşürmek için hesabını kapatabilir; dördüncü adımda bu tahliye tuzağını nasıl bozacağını göstereceğim.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, kesin yasal tavanı doğru yerden hesaplamak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Sözleşme yenileme ayının başında TÜİK’in açıkladığı 12 aylık TÜFE ortalamasına bak.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "12 aylık",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 5,
+      "text": "Kira sözleşmende sabit yüksek bir oran yazsa bile konut kiralarında yasal tavan bu 12 aylık TÜFE ortalamasıdır ve tek kuruş üstüne çıkılamaz.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "12 aylık",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, beş yıl dolmadan tahliye ve tespit davası açılamayacağını bilmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "beş yıl",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Aynı evde beşinci kira yılını doldurmadığın sürece ev sahibi emsal kira tespit davası açamaz ve yasal TÜFE zammını düzenli ödediğin için seni asla tahliye edemez.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beşinci kira",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Ev sahibin sana çevrede kiralar iki katına çıktı, yasal zammı kabul etmiyorum, ya bu rakamı öde ya çık derse vereceğin net cevap şu: Türk Borçlar Kanunu kapsamındaki yasal TÜFE tavanını gününde banka hesabına yatırıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki katına",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi mahkemede seni tamamen koruyacak EFT açıklamasına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, kirayı zamanında ve açıklamalı yatırmak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Ev sahibi telefonda bu rakamı kabul etmiyorum dese bile sen eski kiranı yasal TÜFE oranıyla çarpıp çıkan net tutarı tam gününde ev sahibinin banka hesabına gönder.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "EFT veya FAST açıklama kısmına mutlaka şu ifadeyi yaz: 2026 yılı Kasım ayı yasal 12 aylık TÜFE artışlı kira bedeli.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2026 yılı",
+          "sentence": 12
+        },
+        {
+          "kind": "deadline",
+          "text": "12 aylık",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 13,
+      "text": "Senin ev sahibin de yasal 12 aylık TÜFE sınırının üstünde kira zammı dayattı mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "12 aylık",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Nasıl bir çözüm bulduğunu aşağıya yaz, benzer durumdaki kiracılar da tecrübenden faydalansın.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, ev sahibi hesabı kapatırsa B planı.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Ev sahibi seni temerrüde düşürüp icra çekebilmek için banka hesabını kapatır veya parayı geri gönderirse asla ödemeden bekleme.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "bank",
+        "icra"
+      ],
+      "actions": [
+        "send",
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 17,
+      "text": "Hemen PTT şubesine gidip ev sahibinin adresine Konutta Ödemeli olarak gönder ya da Sulh Hukuk Mahkemesi’ne başvurup Tevdi Mahalli yani resmi ödeme yeri tayini isteyerek parayı mahkeme hesabına yatır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "send",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "Yasal kira ödemesi ve PTT B planını unutmamak için ekrandaki kiracı koruma kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Süreci hukuken tamamen zırhlamak için iletişimde hangi kurala uymalısın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, yazılı iletişim kuralı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type",
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "Ev sahibiyle zam konuşmalarını telefon yerine yazılı mesajla yapıp yasal oranda ödeme iradeni belge altında tut.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında tut",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi açıktır: Yasal TÜFE artışlı kira her ay gününde ve doğru açıklamayla yattığı sürece ev sahibi 5 yıl dolmadan hiçbir zam veya tahliye davasından sonuç alamaz.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 25,
+      "text": "Kira artışında yasal tavanı korudun; evdeki sabit giderlerden gereksiz ödeme yapmamak için taahhüt bitmeden internet veya telefon aboneliğini cezasız kapatma hakkını da bilmelisin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda e-Devlet’ten cayma bedeli ödemeden iptal yolunu adım adım gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "344 kapsamında",
+    "beş net",
+    "12 aylık",
+    "İkinci adım",
+    "beş yıl",
+    "beşinci kira",
+    "iki katına",
+    "2026 yılı",
+    "altında net",
+    "Beşinci adım",
+    "altında tut",
+    "5 yıl"
+  ]
+}

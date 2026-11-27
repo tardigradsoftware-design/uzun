@@ -1,0 +1,501 @@
+{
+  "id": "VID_038",
+  "subject": "Hasarlı veya Eksik Kargo İadesi Nasıl Alınır? Kurye Tutanak Tutmazsa Yasal Hakların",
+  "objective": "Kanunun satıcıya yüklediği kesin teslim sorumluluğunu kullanarak paranı kuruşu kuruşuna geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [
+    "6502"
+  ],
+  "deadlines": [
+    "2 ila 4 ay",
+    "4 ay",
+    "14 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "kaydet",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "beğen",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "iade",
+    "tüketici",
+    "cayma hakkı"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "İnternetten sipariş ettiğin ürün kırık, ezik veya eksik geldiğinde kargo kuryesi 'tutanak tutamam, işim var' deyip gidiyorsa mağduriyet elinde kalmaz.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Kanunun satıcıya yüklediği kesin teslim sorumluluğunu kullanarak paranı kuruşu kuruşuna geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Satıcılar sürekli kargo tutanağı yoksa iade alamam bahanesini öne sürer; üçüncü adımda kanunun bu yükü doğrudan kimin sırtına verdiğini göreceksin.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kanun",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, kapıda hasar görürsen teslim alma veya tutanak iste.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Kargo poşeti yırtık, ıslak veya kutusu belirgin şekilde ezikse kuryeden Hasar Tespit Tutanağı düzenlemesini iste.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Kurye tutanak tutmayı reddederse imza atma, teslim kodunu verme ve paketi Hasarlı olduğu için teslim alınmadı gerekçesiyle geri gönder.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, kurye gittikten sonra açıyorsan kesintisiz video çek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Paket dıştan sağlam görünüyorsa kutuyu bıçakla açmadan önce telefon kamerasını aç.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Kargo barkodunu, adını, bantların henüz kesilmediğini net göstererek kutuyu açıp içindeki hasarı veya eksik ürünü tek parça, durdurulmamış videoya kaydet.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open",
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 9,
+      "text": "Satıcı sana kargo tutanağı tutturmamışsın, ürün kırık geldiyse kargo şirketiyle kendin uğraş derse vereceğin net cevap şu: 6502 sayılı kanuna göre ürün sağlam teslim edilene kadar tüm sorumluluk satıcıya aittir, açılış videomla resmi iade talebimi açıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı kanuna",
+          "sentence": 9
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "iade"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi kanunun satıcıya yüklediği sorumluluğa geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, kanundaki satıcı sorumluluğunu bilmek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "6502 sayılı kanuna göre mal sana hasarsız teslim edilene kadar taşıma sırasındaki tüm kayıp ve hasardan satıcı sorumludur.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı kanuna",
+          "sentence": 12
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 13,
+      "text": "Satıcı kargo tutanağı yoksa iade alamam diyemez; aynı gün e-ticaret platformunun destek panelinden Hasarlı veya Eksik Ürün Bildirimi açıp videonu yükle.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "open",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 14,
+      "text": "Senin de kargon kırık veya eksik geldiğinde kurye beklemeyip gittiği için satıcının iadeyi reddettiği oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 15,
+      "text": "Hangi firmada yaşadığını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 16,
+      "text": "Dördüncü adım, satıcı reddederse e-Devlet Tüketici Hakem Heyeti’ne başvur.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 17,
+      "text": "e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranına gir, faturan üzerindeki satıcı vergi numarasını yaz, talep türüne Bedel İadesi veya Ayıpsız Misli ile Değişim seç.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "login",
+        "type",
+        "select",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici",
+        "iade"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 18,
+      "text": "Faturanı, açılış videondan alınmış net kareleri, video bulut linkini ve satıcının ret yazışmasını yükleyip onayla.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 20,
+      "text": "Açılış videosu kuralını ve TÜBİS adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 21,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 22,
+      "text": "Hakem heyeti kararı çıktığında kargo şirketiyle uğraşmadan paranı kimden tahsil edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "hakem"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 23,
+      "text": "Beşinci adım, ücretsiz karar ve kesin tahsilat.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 24,
+      "text": "Heyet karar verdiğinde satıcı kargo firmasını bahane edemeden paranı iade etmek veya yeni ürünü göndermek zorundadır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 25,
+      "text": "Süreç takvimi nettir: Açılış videosuyla e-Devlet TÜBİS’e başvurduğunda ortalama 2 ila 4 ay içinde kargo şirketiyle hiç uğraşmadan satıcıdan tam para iadesi veya yenisiyle değişim kararı çıkar.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 25
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 25
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ay",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 26,
+      "text": "Hasarlı veya eksik gelen kargoda kurye tutanak tutmasa bile paranı satıcıdan almayı öğrendin; ürün sağlam geldi ama beğenmeyip iade etmek istediğinde satıcı 'kutusu açıldı' diyerek reddediyorsa yine kanun senden yana.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kanun",
+        "iade"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 27,
+      "text": "Ekrandaki videoda 14 gün cayma hakkını nasıl kullanacağını gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "14 gün",
+          "sentence": 27
+        }
+      ],
+      "legalTerms": [
+        "cayma hakkı"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "İkinci adım",
+    "6502 sayılı kanuna",
+    "6502 sayılı",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ay",
+    "14 gün"
+  ]
+}

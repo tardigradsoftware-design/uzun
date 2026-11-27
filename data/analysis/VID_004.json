@@ -1,0 +1,593 @@
+{
+  "id": "VID_004",
+  "subject": "Özel Hastane Acil Servis Ücreti Nasıl Geri Alınır? e-Nabız ve SGK İade Rehberi",
+  "objective": "Özel hastanenin acil servisine başvurduğunda senden muayene, tahlil, röntgen veya serum adı altında ücret alındıysa, ödediğin parayı kuruşu kuruşuna geri alabilirsin.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "SGK",
+    "e-Nabız",
+    "e-Devlet",
+    "CİMER",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "SGK",
+    "e-Nabız",
+    "e-Devlet",
+    "CİMER",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "7 ila 15 gün",
+    "2 ila 4 ay",
+    "15 gün",
+    "4 ayda"
+  ],
+  "amounts": [],
+  "warnings": [
+    "tuzak",
+    "yapma",
+    "asla",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "ekran görüntüsü",
+    "aşağıya yaz",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "iade",
+    "tüketici"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Özel hastanenin acil servisine başvurduğunda senden muayene, tahlil, röntgen veya serum adı altında ücret alındıysa, ödediğin parayı kuruşu kuruşuna geri alabilirsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında ücret",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Sağlık Uygulama Tebliği’ne göre hastanenin SGK anlaşması olsun ya da olmasın, acil hallerde hiçbir özel hastane vatandaştan tek kuruş ilave ücret isteyemez.",
+      "role": "statement",
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 2,
+      "text": "Hastanelerin en sık kurduğu tuzakları bozarak paranı geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Başvuruyu yapmak birkaç dakika sürüyor; ancak özel hastanelerin önemli bir kısmı ikinci adımda yakalayacağımız poliklinik tuzağıyla ilk talebi reddettiriyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 4,
+      "text": "Birinci adım, hastaneden çıkarken üç belgeyi eksiksiz almak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "üç belgeyi",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "Acil anda tartışmak istemeyip kartla ödeme yaptıysan bile asla sadece POS slibiyle çıkma.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "Vezneye gidip şu üç belgeyi mutlaka iste: Yapılan işlemlerin kalem kalem yazılı olduğu detaylı hizmet faturası, ödeme dekontu ve doktorun acil müdahaleyi yazdığı acil servis epikriz raporu.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "üç belgeyi",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Epikriz vermekten kaçınırlarsa Hasta Hakları Yönetmeliği gereği tıbbi kayıt örneği almanın yasal hakkın olduğunu hatırlat.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "İkinci adım, yeşil alan ve poliklinik tuzağını e-Nabız’dan yakalamak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 9,
+      "text": "Bazı hastaneler ücret kesebilmek için acil girişini sisteme normal poliklinik veya acil olmayan yeşil alan olarak işler.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "e-Nabız’a gir, sol menüden Ziyaretlerim sekmesine tıkla, ilgili hastane kaydını aç.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [
+        "login",
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:enabiz:mobile"
+    },
+    {
+      "i": 11,
+      "text": "Bölüm adının Acil Servis göründüğünü ve tanı kodlarını kontrol edip ekran görüntüsü al; acil gittiğin halde poliklinik yazılmışsa şikayet metninde bu usulsüzlüğü mutlaka vurgula.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 12,
+      "text": "Hastane veznesi sana acil servisimiz sistemde ücretli görünüyor, iade yapamıyoruz derse vereceğin net cevap şu: Acil giriş kaydımı ve bu reddi gösteren kaşeli belgeyi yazılı olarak verin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 13,
+      "text": "Şimdi e-Devlet üzerinden resmi şikayeti açma adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 14,
+      "text": "Üçüncü adım, e-Devlet üzerinden SGK şikayeti oluşturmak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "e-Devlet’te CİMER yazıp uygulamaya git, başvuru türünü mutlaka Şikayet seç.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "cimer"
+      ],
+      "actions": [
+        "type",
+        "select",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 16,
+      "text": "Metin kutusuna şu tarihte şu hastanenin acil servisine başvurduğunu, Sağlık Uygulama Tebliği’ne aykırı olarak şu tutarda haksız ilave ücret alındığını, tutarın kendi IBAN numarana iadesini ve hastaneye yaptırım uygulanmasını talep ettiğini yaz.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 17,
+      "text": "Dosya Ekle bölümünden fatura, dekont, epikriz ve e-Nabız görüntünü yükle; kurum olarak Sosyal Güvenlik Kurumu’nu seçip onayla.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "sgk",
+        "enabiz"
+      ],
+      "actions": [
+        "select",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:sgk:portal"
+    },
+    {
+      "i": 18,
+      "text": "Senden de özel hastane acil servisinde muayene, tahlil veya serum ücreti istendi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Hangi bahaneyi öne sürdüler, aşağıya yaz ki kimse aynı tuzağa düşmesin.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Dördüncü adım, 184 SABİM paralel kaydı açmak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "184 sabim",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Aynı gün 184 Sağlık Bakanlığı iletişim merkezini arayıp fatura numaranla haksız acil ücreti bildirimi oluştur; çift denetim açıldığında hastaneler genellikle hızla arayıp iade yapar.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "send",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "184 sağlık",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 23,
+      "text": "Unutmamak için ekranda gördüğün üç belge ve çifte şikayet özet kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "üç belge",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 24,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 25,
+      "text": "Peki çift denetime rağmen hastane iadeyi geciktirirse kesin sonuç aldıran B planı nedir?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 26,
+      "text": "Beşinci adım, B planı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 26
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 27,
+      "text": "İade gecikirse elindeki aynı belgelerle e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına girip bedel iadesi talebi aç; karar çıktığında paran hesabına yatar ve hastaneye idari ceza kesilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 28,
+      "text": "Süreç takvimi şöyledir: 184 SABİM ve CİMER çifte kaydı açıldığında hastaneler genellikle 7 ila 15 gün içinde seni arayıp iade teklif eder; hakem heyeti yolu ise ortalama 2 ila 4 ayda kesin iadeyle biter.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "cimer",
+        "hakem"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 ila 15 gün",
+          "sentence": 28
+        },
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 28
+        },
+        {
+          "kind": "count",
+          "text": "184 sabim",
+          "sentence": 28
+        },
+        {
+          "kind": "count",
+          "text": "7 ila",
+          "sentence": 28
+        },
+        {
+          "kind": "deadline",
+          "text": "15 gün",
+          "sentence": 28
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 28
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 28
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 29,
+      "text": "Özel hastanede ödediğin haksız acil ücretini geri alma yolunu artık biliyorsun; buna ek olarak e-Devlet SGK şahıs ödemeleri ekranında rapor parası veya sağlık iadesi olarak adına bekleyen başka tutarlar da olabilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 30,
+      "text": "Ekrandaki videoda bu ödemeleri doğrudan IBAN’ına nasıl çekeceğini gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "altında ücret",
+    "beş net",
+    "ikinci adımda",
+    "üç belgeyi",
+    "İkinci adım",
+    "184 sabim",
+    "184 sağlık",
+    "üç belge",
+    "altında net",
+    "Beşinci adım",
+    "7 ila 15 gün",
+    "2 ila 4 ay",
+    "7 ila",
+    "15 gün",
+    "2 ila",
+    "4 ayda"
+  ]
+}

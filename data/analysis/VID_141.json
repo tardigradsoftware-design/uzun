@@ -1,0 +1,500 @@
+{
+  "id": "VID_141",
+  "subject": "6284 Sayılı Kanun Uzaklaştırma Kararı Nasıl Alınır? KADES, İhlal ve Zorlama Hapsi Rehberi",
+  "objective": "Beş acil adımı anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [],
+  "platforms": [],
+  "urls": [],
+  "laws": [
+    "6284"
+  ],
+  "deadlines": [
+    "6 aya",
+    "3 ila 10 gün",
+    "15 ila 30 gün",
+    "10 gün",
+    "30 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "asla",
+    "uyarı",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Eşinden, eski sevgilinden, aile bireyinden veya ısrarlı takip eden herhangi bir kişiden şiddet, tehdit, hakaret ya da psikolojik baskı görüyorsan 6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun sana aynı gün koruma sağlar.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "6284 sayılı",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Beş acil adımı anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beş acil",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Birçok mağdur 'darp raporum yok, şahidim yok' diye başvurmaktan çekiniyor; oysa ilk adımda göreceğin madde 8 hükmü hiçbir ön delil aramadan aynı gün koruma verir.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "8 hükmü",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, delil ve belge aranmaz kuralını bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Kanun madde 8’e göre koruma ve uzaklaştırma kararı verilmesi için darp raporu, kamera kaydı veya şahit getirme şartı yoktur; şiddet tehlikesi altındaki kişinin beyanı karar için yeterlidir ve işlem tamamen ücretsizdir.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "8’e göre",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, acil tehlike anında KADES ve 112’yi kullan.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        },
+        {
+          "kind": "count",
+          "text": "112’yi kullan",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Telefonuna KADES uygulamasını kur; tek dokunuşla konumun en yakın polis ekibine düşer ve ekip dakika içinde olay yerine ulaşır.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 7,
+      "text": "Tehdit veya şiddet anında sana darp raporun veya şahidin yoksa mahkeme koruma kararı vermez diyenlere asla kulak asma; 6284 sayılı kanun madde 8 uyarınca hiçbir ön delil ve harç aranmadan aynı gün uzaklaştırma kararı çıkar.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6284 sayılı kanun",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "6284 sayılı",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "8 uyarınca",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi karakol, savcılık ve Aile Mahkemesi başvurusuna geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, karakol, savcılık veya Aile Mahkemesi’nden aynı gün karar al.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "En yakın polis merkezine, jandarmaya, Cumhuriyet Başsavcılığı’na, kaymakamlığa veya doğrudan adliyedeki Aile Mahkemesi’ne başvurup 6284 kapsamında uzaklaştırma, iletişim yasağı, adres gizleme ve gerekiyorsa geçici maddi yardım ile sığınma talebinde bulun.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "send",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "6284 kapsamında",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 11,
+      "text": "6284 uzaklaştırma kararı için darp raporu, şahit veya tek kuruş mahkeme harcı gerekmediğini daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "6284 uzaklaştırma",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Bu bilgiyi ihtiyacı olanlara ulaştırmak için aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, uzaklaştırma kararı neleri kapsar?",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Hakim 6 aya kadar failin evine, işyerine ve okuluna yaklaşmasını, seni telefonla ya da sosyal medyadan arayıp mesaj atmasını kesin olarak yasaklar; ortak konut failin üzerine tapulu olsa bile evi sana tahsis edebilir.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 aya",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "6284 acil koruma ve KADES adımlarını unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "6284 acil",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Fail uzaklaştırma kararına rağmen seni arar veya kapına gelirse ilk ihlalde kaç gün zorlama hapsi uygulanır?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, fail kararı tek kez ihlal ederse zorlama hapsi.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Karara rağmen seni arar veya kapına gelirse hemen 112’yi arayıp tutanak tuttur; ilk ihlalde 3 ila 10 gün, tekrarında 15 ila 30 gün derhal zorlama hapsi uygulanır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 10 gün",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "15 ila 30 gün",
+          "sentence": 20
+        },
+        {
+          "kind": "count",
+          "text": "112’yi arayıp",
+          "sentence": 20
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "10 gün",
+          "sentence": 20
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi aynı gündür: KADES veya Aile Mahkemesi başvurusu saatler içinde karara bağlanır; fail kararı tek bir mesajla bile ihlal ederse 3 ila 10 gün zorlama hapsi derhal uygulanır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 10 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "10 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "6284 sayılı kanunla delil ve harç aranmadan aynı gün uzaklaştırma kararı almayı öğrendin; ani bir tehdit veya şiddet anında elinde somut kayıt tutmak istersen ses veya video kaydının ne zaman yasal delil sayıldığını da bilmen gerekir.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6284 sayılı kanunla",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "6284 sayılı",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda Yargıtay’ın kesin sınırlarını anlattım, mutlaka izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "6284 sayılı",
+    "Beş acil",
+    "8 hükmü",
+    "8’e göre",
+    "İkinci adım",
+    "112’yi kullan",
+    "6284 sayılı kanun",
+    "8 uyarınca",
+    "6284 kapsamında",
+    "6284 uzaklaştırma",
+    "6 aya",
+    "6284 acil",
+    "Beşinci adım",
+    "3 ila 10 gün",
+    "15 ila 30 gün",
+    "112’yi arayıp",
+    "3 ila",
+    "10 gün",
+    "15 ila",
+    "30 gün",
+    "6284 sayılı kanunla"
+  ]
+}

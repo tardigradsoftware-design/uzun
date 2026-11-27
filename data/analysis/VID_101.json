@@ -1,0 +1,448 @@
+{
+  "id": "VID_101",
+  "subject": "İzinsiz Kredi Kartı Limit Artışı ve KMH (Ek Hesap) Nasıl Kapatılır? Haksız Faiz İadesi",
+  "objective": "Açık onayın olmadan yapılan bu işlemleri kapatmanın ve haksız kesilen faizi geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "BDDK",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "Banka",
+    "BDDK",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "15 iş",
+    "60 günde",
+    "10 yıla"
+  ],
+  "amounts": [],
+  "warnings": [
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "vade",
+    "faiz",
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Bankalar çoğu zaman fark ettirmeden kredi kartı limitini otomatik artırır veya vadesiz hesabına Kredili Mevduat Hesabı yani Ek Hesap tanımlayıp eksiye düştüğün an yüksek günlük faiz keser.",
+      "role": "hook",
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "vade",
+        "faiz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Açık onayın olmadan yapılan bu işlemleri kapatmanın ve haksız kesilen faizi geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Birçok müşteri hesabının eksiye düştüğünü ancak aylar sonra yüksek KMH faizi kesildiğinde fark ediyor; üçüncü ve dördüncü adımda hem hesabı kapatıp hem kesilen faizi geri alacağız.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, BDDK açık onay kuralını bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "bddk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Banka Kartları ve Kredi Kartları Yönetmeliği’ne göre müşterinin açık talebi ve onayı olmadan kredi kartı limiti otomatik artırılamaz ve ek hesap açılamaz.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, mobil bankacılıktan otomatik limit iznini kapatmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Banka uygulamana gir, Kartlarım, Kart Ayarları ve Limit İşlemleri menüsüne tıkla; Düzenli Limit Artışı Talimatı kutucuğu açıksa derhal kapat ve limitini istediğin tutara düşür.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "login",
+        "click",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 7,
+      "text": "Banka çağrı merkezi sana ek hesabın açık kalması acil durumlarda avantajlı, kapatırsan tekrar açılmaz derse vereceğin net cevap şu: Açık onayım olmadan tanımlanan KMH ve düzenli limit artışını istemiyorum, derhal kapatıp kayıt numarası verin.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi kullanmadığın Ek Hesap’ı sıfırlayıp kapatma adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, kullanmadığın KMH yani Ek Hesap’ı sıfırlayıp kapatmak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Hesaplarım menüsünden Ek Hesap veya KMH sekmesine gir, bakiye sıfırsa Kapatma Talebi oluştur; uygulamada buton yoksa müşteri hizmetlerinden kayıt numarası alarak kapattır.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "login"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfırsa kapatma",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Senin bankan da haberin olmadan kredi kartı limitini yükselttiği veya hesabına KMH yani Ek Hesap açtığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 12,
+      "text": "Hangi bankada yaşadığını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, izinsiz açılan hesap veya faiz için yazılı iade istemek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "faiz",
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Onayın olmadan açılan KMH’dan kesilen faiz ve vergilerin ekstresini PDF indirip banka iletişim formundan yazılı iade talep et.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type",
+        "send",
+        "apply",
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "faiz",
+        "iade"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "BDDK açık onay kuralını ve KMH kapatma yolunu unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "bddk"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Banka iade talebini reddederse hangi iki ücretsiz üst kuruma başvurup paranı zorla alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki ücretsiz",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, banka reddederse B planı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Gelen ret cevabı ve ekstreyle e-Devlet’ten BDDK e-Şikayet ekranına ve Türkiye Bankalar Birliği Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı geri alırsın.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "bddk",
+        "hakem",
+        "bank"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi hızlıdır: Otomatik limit izni mobil uygulamadan saniyeler içinde kapanır; haksız KMH faizi iadesi ise yazılı başvurudan sonra 15 iş gününde, ret gelirse TBB Hakem Heyeti’nden ortalama 60 günde alınır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "hakem"
+      ],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 iş",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "60 günde",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "faiz",
+        "iade"
+      ],
+      "visual": "ui-walkthrough:hakem:portal"
+    },
+    {
+      "i": 22,
+      "text": "Bankanın onayın olmadan artırdığı kredi kartı limitini ve gizlice açtığı Ek Hesap yani KMH’yı kapatıp haksız faizden kurtuldun; kart ekstreni kontrol etmişken bankanın her yıl kestiği kart aidatlarını da son 10 yıla kadar nakit geri alabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "open",
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 yıla",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda e-Devlet’ten aidat iadesini gösteriyorum, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "İkinci adım",
+    "sıfırsa kapatma",
+    "iki ücretsiz",
+    "Beşinci adım",
+    "15 iş",
+    "60 günde",
+    "10 yıla"
+  ]
+}

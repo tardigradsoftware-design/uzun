@@ -9,6 +9,19 @@ import { useTheme } from '../design/theme';
 import { alpha } from '../design/palettes';
 import { springStep } from '../core/springs';
 import { clamp } from '../core/timing';
+import { LEGAL_TERMS, INSTITUTIONS, WARNINGS } from '../../pipeline/analysis/legalLexicon';
+
+const fold = (x: string) => x.toLocaleLowerCase('tr-TR').replace(/[^\p{L}\p{N}%-]+/gu, '');
+const KEY_STEMS = [...LEGAL_TERMS.flatMap((x) => x.split(' ')), ...INSTITUTIONS.filter((i) => i.key !== 'bank').flatMap((i) => i.match.map((m) => m.split(' ')[0]))].map(fold).filter((x) => x.length >= 3);
+const WARN_STEMS = WARNINGS.map((w) => fold(w.split(' ')[0]));
+/** caption keyword class: number/date/amount, legal term/institution, warning */
+export function captionKind(word: string): 'number' | 'term' | 'warn' | null {
+  const f = fold(word);
+  if (/\d/.test(word) || /^%/.test(word)) return 'number';
+  if (WARN_STEMS.some((w) => w.length >= 4 && f.startsWith(w))) return 'warn';
+  if (KEY_STEMS.some((k) => f.startsWith(k) && f.length - k.length <= 5)) return 'term';
+  return null;
+}
 
 export type Phrase = { words: Array<Word & { i: number }>; start: number; end: number };
 
@@ -28,7 +41,7 @@ export function buildPhrases(words: Word[], maxWords = 7, pauseSec = 0.35): Phra
   return out;
 }
 
-export const CaptionLayer: React.FC<{ sb: Storyboard; hiddenRanges: Array<[number, number]> }> = ({ sb, hiddenRanges }) => {
+export const CaptionLayer: React.FC<{ sb: Storyboard; hiddenRanges: Array<[number, number]>; topRanges?: Array<[number, number]> }> = ({ sb, hiddenRanges, topRanges = [] }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = useTheme();
@@ -41,7 +54,7 @@ export const CaptionLayer: React.FC<{ sb: Storyboard; hiddenRanges: Array<[numbe
   const ph = phrases[idx];
   const inP = springStep((frame - Math.round(ph.start * fps) + 3) / fps, { stiffness: 260, damping: 26 });
   const outP = clamp((sec - ph.end - 0.35) / 0.25);
-  const pos = sb.captions.position;
+  const pos = topRanges.some(([a, b]) => frame >= a && frame < b) ? 'top' : sb.captions.position;
   const bottomPad = t.vertical ? t.height * 0.2 : t.height * 0.085;
   const mode = sb.captions.mode;
   const fs = t.u(mode === 'bold' ? 54 : mode === 'minimal' ? 36 : 42);
@@ -57,8 +70,10 @@ export const CaptionLayer: React.FC<{ sb: Storyboard; hiddenRanges: Array<[numbe
           const spoken = sec >= w.start - 0.02;
           const active = spoken && sec < w.end + 0.05;
           const karaoke = mode === 'karaoke' || mode === 'bold';
+          const kind = sb.captions.emphasis === false ? null : captionKind(w.text);
+          const kc = kind === 'number' ? t.palette.accent : kind === 'term' ? t.palette.accent2 : kind === 'warn' ? t.palette.negative : undefined;
           return (
-            <span key={w.i} style={{ color: karaoke ? (active ? t.palette.accent : spoken ? t.palette.ink : alpha(t.palette.ink, 0.55)) : undefined, transform: karaoke && active ? 'scale(1.06)' : undefined, display: 'inline-block', marginRight: '0.28em', textTransform: mode === 'bold' ? 'uppercase' : undefined }}>
+            <span key={w.i} style={{ color: kc ?? (karaoke ? (active ? t.palette.accent : spoken ? t.palette.ink : alpha(t.palette.ink, 0.55)) : undefined), fontWeight: kind ? 750 : undefined, transform: karaoke && active ? 'scale(1.06)' : undefined, display: 'inline-block', marginRight: '0.28em', textTransform: mode === 'bold' ? 'uppercase' : undefined }}>
               {w.text}
             </span>
           );

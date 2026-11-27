@@ -1,0 +1,605 @@
+{
+  "id": "VID_008",
+  "subject": "Yetkili Servis Kullanıcı Hatası İtirazı Nasıl Yapılır? Ücretsiz Değişim ve Para İadesi Rehberi",
+  "objective": "6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralıyla cihazını ücretsiz sıfırıyla değiştirmek veya paranı geri almak için beş net adımı eksiksiz anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti",
+    "İcra Dairesi",
+    "Banka"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [
+    "6502"
+  ],
+  "deadlines": [
+    "altı ay",
+    "6 ay",
+    "altı ayda",
+    "2 ila 4 ay",
+    "4 ay",
+    "10 yıla"
+  ],
+  "amounts": [],
+  "warnings": [
+    "yapma",
+    "zorunda değil",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "tüketici",
+    "kusur",
+    "iade",
+    "madde",
+    "icra"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Bozulan telefonuna, bilgisayarına veya beyaz eşyana yetkili servis kullanıcı hatası deyip yüksek onarım ücreti çıkardıysa bunu hemen kabul edip ödeme.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralıyla cihazını ücretsiz sıfırıyla değiştirmek veya paranı geri almak için beş net adımı eksiksiz anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı Tüketici Kanunu",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 1
+        },
+        {
+          "kind": "deadline",
+          "text": "altı ay",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "sıfırıyla değiştirmek",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "tüketici"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Çoğu tüketici servis ücretini ödeyip geçiyor; oysa ilk adımda göreceğin 6 ay kuralı ispat yükünü tamamen satıcının sırtına yüklüyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, ilk altı ay ispat yükü kuralını bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "altı ay",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Ürünü teslim aldığın tarihten itibaren ilk altı ay içinde ortaya çıkan arızalarda kanun, kusurun satış anında var olduğunu kabul eder.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "altı ay",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 5,
+      "text": "Yani cihazı senin bozduğunu satıcı teknik olarak kanıtlamak zorundadır; ispat yükü tüketiciye yüklenemez.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, ücret onayı vermeden servis belgesini teslim almak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Servis senden ücretli tamir onayı istediğinde kesinlikle onay verme.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Ürünü teslim alırken üzerinde cihaz seri numarası, başvuru tarihi, arıza açıklaması ve Kullanıcı Hatası ifadesi yazılı imzalı teknik servis formunu ve alış faturanı mutlaka sakla.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Yetkili servis sana bu arıza kullanıcı hatası, tamir ücretini ödemeden cihazı yapmayız derse vereceğin net cevap şu: İlk altı ayda ispat yükü sizdedir, ücret onayı vermiyorum, kaşeli servis raporunuzu teslim edin.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "altı ayda",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi kanunun sana verdiği dört güçlü seçimlik hakka geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "select"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "dört güçlü",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, dört seçimlik hakkından en avantajlısını seçmek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "select"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "dört seçimlik",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Kanuna göre sadece ücretsiz onarımı beklemek zorunda değilsin; ürünün ayıpsız sıfır misli ile değişimini ya da ödediğin fatura bedelinin iadesini doğrudan seçme hakkın vardır.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "select",
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır misli",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 13,
+      "text": "Sana da garantili telefon, bilgisayar veya beyaz eşya için kullanıcı hatası denilip yüksek tamir faturası çıkarıldı mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Hangi markada yaşadığını aşağıya yaz, herkes bilsin.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "e-Devlet’te Tüketici Hakem Heyetlerine Başvuru yazıp uygulamaya gir, Yeni Başvuru’ya tıkla.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "login",
+        "type",
+        "click",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 17,
+      "text": "Faturandaki satıcı vergi numarasını gir, tutarı yaz ve talep türü olarak Ayıpsız Misli ile Değişim veya Bedel İadesi seç.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "login",
+        "type",
+        "select"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 18,
+      "text": "Açıklama kutusuna ürünün ilk altı ayda arızalandığını, 6502 sayılı kanun madde 10 gereği ispat yükünün satıcıda olduğunu yazıp fatura ve servis formunu PDF olarak yükle.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı kanun",
+          "sentence": 18
+        },
+        {
+          "kind": "deadline",
+          "text": "altı ayda",
+          "sentence": 18
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 18
+        },
+        {
+          "kind": "count",
+          "text": "10 gereği",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 19,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 20,
+      "text": "Başvuru belgelerini ve 6 ay kuralını unutmamak için ekrandaki garanti hakları özet kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 22,
+      "text": "Peki hakem heyeti sürecinde bilirkişi ücretini kim öder ve karar sonrası satıcı direnirse ne yapılır?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "hakem"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 23,
+      "text": "Beşinci adım, ücretsiz bilirkişi incelemesi ve icra.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 24,
+      "text": "Heyet cihazı tarafsız bilirkişiye ücretsiz inceletir; lehine karar çıktığında satıcı uymazsa kararla birlikte doğrudan icra takibi başlatıp hakkını alırsın.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 25,
+      "text": "Süreç takvimi nettir: e-Devlet TÜBİS başvurusu sonrası ücretsiz bilirkişi incelemesi yapılır ve ortalama 2 ila 4 ay içinde sıfır ürün değişimi veya tam para iadesi kararı kesinleşir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply",
+        "check",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 25
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 25
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ay",
+          "sentence": 25
+        },
+        {
+          "kind": "count",
+          "text": "sıfır ürün",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 26,
+      "text": "Yetkili servisin kullanıcı hatası bahanesini e-Devlet Tüketici Hakem Heyeti ile nasıl bozacağını gördün; aynı ücretsiz ekranı kullanarak bankanın her yıl kestiği kredi kartı aidatlarını da geriye dönük 10 yıla kadar nakit geri alabilirsin.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem",
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 yıla",
+          "sentence": 26
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 27,
+      "text": "Ekrandaki videoda tam başvuru adımlarını anlattım, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    }
+  ],
+  "allowedFacts": [
+    "6502 sayılı Tüketici Kanunu",
+    "6502 sayılı",
+    "altı ay",
+    "sıfırıyla değiştirmek",
+    "beş net",
+    "6 ay",
+    "İkinci adım",
+    "altı ayda",
+    "dört güçlü",
+    "dört seçimlik",
+    "sıfır misli",
+    "6502 sayılı kanun",
+    "10 gereği",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ay",
+    "sıfır ürün",
+    "10 yıla"
+  ]
+}

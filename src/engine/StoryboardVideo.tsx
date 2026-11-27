@@ -64,7 +64,8 @@ export const StoryboardVideo: React.FC<{ storyboard: Storyboard }> = ({ storyboa
 
   const tl = useMemo(() => computeTimeline(sb, baseStyle), [sb, baseStyle]);
   const scenes = useMemo(() => [...sb.scenes].sort((a, b) => a.start - b.start), [sb.scenes]);
-  const hiddenRanges = useMemo(() => tl.scenes.filter((ts, i) => scenes[i].captions === false || (scenes[i].captions === undefined && ['statement', 'question', 'quote', 'title', 'reveal', 'definition', 'conclusion', 'chapter', 'summaryCard'].includes(scenes[i].type))).map((ts) => [ts.boundaryStart, ts.boundaryEnd] as [number, number]), [tl, scenes]);
+  const hiddenRanges = useMemo(() => tl.scenes.filter((ts, i) => scenes[i].captionPosition === 'none' || scenes[i].captions === false || (scenes[i].captions === undefined && ['statement', 'question', 'quote', 'title', 'reveal', 'definition', 'conclusion', 'chapter', 'summaryCard', 'warning'].includes(scenes[i].type))).map((ts) => [ts.boundaryStart, ts.boundaryEnd] as [number, number]), [tl, scenes]);
+  const topRanges = useMemo(() => tl.scenes.filter((_, i) => scenes[i].captionPosition === 'top').map((ts) => [ts.boundaryStart, ts.boundaryEnd] as [number, number]), [tl, scenes]);
 
   const voiceVol = sb.audio.volume ?? 1;
   const music = sb.audio.music;
@@ -94,7 +95,7 @@ export const StoryboardVideo: React.FC<{ storyboard: Storyboard }> = ({ storyboa
             return els;
           })}
         </TransitionSeries>
-        <CaptionLayer sb={sb} hiddenRanges={hiddenRanges} />
+        <CaptionLayer sb={sb} hiddenRanges={hiddenRanges} topRanges={topRanges} />
         <FilmGrain amount={sb.globalFx.grain ?? baseStyle.effects.grain} />
         <Vignette amount={sb.globalFx.vignette ?? baseStyle.effects.vignette} />
         {sb.globalFx.chapters && <ChapterHUD chapters={sb.globalFx.chapters} hidden={tl.scenes.filter((_, i) => ['chapter', 'title', 'summaryCard', 'endScreen'].includes(scenes[i].type)).map((ts) => [ts.boundaryStart - Math.round(fps * 0.4), ts.boundaryEnd + Math.round(fps * 0.1)] as [number, number])} />}

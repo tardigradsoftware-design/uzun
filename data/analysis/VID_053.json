@@ -1,0 +1,435 @@
+{
+  "id": "VID_053",
+  "subject": "Kimlik Fotokopisi Güvenli Nasıl Verilir? Otellerde KVKK Yasağı ve Şikayet Rehberi",
+  "objective": "Kendini korumanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Operatör",
+    "KVKK",
+    "GİB",
+    "Banka",
+    "Noter",
+    "e-Devlet"
+  ],
+  "platforms": [
+    "Operatör",
+    "KVKK",
+    "GİB",
+    "Banka",
+    "e-Devlet"
+  ],
+  "urls": [
+    "kvkk.gov.tr"
+  ],
+  "laws": [],
+  "deadlines": [
+    "1 dakikada"
+  ],
+  "amounts": [],
+  "warnings": [
+    "sakın",
+    "hak kaybı",
+    "yapma",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "paylaş",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "sözleşme"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Bir otele giriş yaparken, kargo alırken veya abonelik açtırırken senden kimlik fotokopisi istiyorlarsa bunu korumasız şekilde sakın verme.",
+      "role": "hook",
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "login",
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:operator:mobile"
+    },
+    {
+      "i": 1,
+      "text": "Üzerine hiçbir not düşülmeden verilen tek bir kimlik fotokopisiyle adına hat, sahte senet veya şirket açılabiliyor; üstelik otellerin kimlik fotokopisi alması tamamen yasak.",
+      "role": "statement",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 2,
+      "text": "Kendini korumanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Özellikle ikinci adımda göstereceğim çapraz notu yanlış yere, boş kenara yazanların kimlik görseli kesilerek yine sahte sözleşmelerde kullanılabiliyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 4,
+      "text": "Birinci adım, otel ve konaklama yerlerindeki KVKK yasağını bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "kvkk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "Kişisel Verileri Koruma Kurulu’nun kesin ilke kararına göre otel, pansiyon ve günlük kiralık işletmeler kimliğini sadece Emniyet Kimlik Bildirim Sistemi’ne girmek için görebilir; kimlik fotokopini çekip dosyalaması kesinlikle yasaktır.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [
+        "kvkk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "Bunu kibarca reddetme hakkın vardır.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, zorunlu yerlerde çapraz amaç notu yazmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "Banka, noter veya GSM operatörü gibi yasal zorunluluk olan yerlere fotokopi verirken boş beyaz kenara değil, doğrudan kimlik görselinin bir köşesine temas edecek şekilde çapraz olarak Sadece şu tarihteki şu abonelik işlemi için verilmiştir, başka amaçla kullanılamaz yaz, günün tarihini ekle ve parafla.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "gib",
+        "bank",
+        "operator",
+        "noter"
+      ],
+      "actions": [
+        "type",
+        "call",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:gib:web"
+    },
+    {
+      "i": 9,
+      "text": "Otel resepsiyonu veya işletme sana kimlik fotokopini almadan odanı veremeyiz, kuralımız böyle derse vereceğin net cevap şu: KVKK kararı gereği sadece kimliğime bakıp bilgimi sisteme işleyebilirsiniz, fotokopi almanız yasaktır.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "kvkk"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi siyah-beyaz kopya ve maskeleme kurallarına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, siyah-beyaz kopya ve maskeleme kuralı.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Mümkünse renkli değil siyah-beyaz fotokopi ver; işlemin için zorunlu değilse kimliğin arka yüzündeki çip ve ek bilgileri paylaşma.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Senden de son dönemde otelde, spor salonunda veya bir kursta üzerine not yazdırmadan kimlik fotokopisi isteyen oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Aşağıya yaz, bu ihlali hangi sektörlerin sürdürdüğünü görelim.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, WhatsApp’tan çıplak kimlik fotoğrafı atma.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Kiralık ev bakarken veya ikinci el satışta karşı tarafa WhatsApp’tan kimlik fotoğrafı göndermen gerekiyorsa fotoğraf düzenleyiciden üzerine yine çapraz şekilde Sadece şu işlem içindir yazıp gönder.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "send",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "Çapraz not örneğini ve KVKK kuralını unutmamak için ekrandaki kimlik güvenliği kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "kvkk"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Yasağa rağmen kimlik fotokopisi vermeden giriş yapmayan işletmeye nasıl ceza kestireceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "login"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, fotokopide ısrar eden işletmeyi şikayet etmek.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Yasağa rağmen kimlik fotokopisi vermeden giriş yapmayan işletmeyi sikayet.kvkk.gov.tr adresinden e-Devlet şifrenle bildirip idari ceza kesilmesini ve verilerinin imha edilmesini sağla.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "kvkk"
+      ],
+      "actions": [
+        "login"
+      ],
+      "facts": [
+        {
+          "kind": "url",
+          "text": "kvkk.gov.tr",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 23,
+      "text": "Süreç nettir: Çapraz amaç notu kimliğinin başka amaçla kullanılmasını anında engeller; yasağa rağmen fotokopide ısrar eden işletmeler KVKK şikayetiyle ağır idari para cezası alır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "kvkk"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 24,
+      "text": "Kimlik fotokopisini güvenli vermenin ve otel yasağının detaylarını öğrendin; eğer geçmişte bir yere üzerine not düşmeden kimlik fotokopisi verdiysen dolandırıcıların adına şirket kurmasını engellemek için e-Devlet kilidini mutlaka açmalısın.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda MERSİS kilidini 1 dakikada nasıl koyacağını gösteriyorum, hemen kontrol et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 dakikada",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımda",
+    "İkinci adım",
+    "ikinci el",
+    "Beşinci adım",
+    "kvkk.gov.tr",
+    "1 dakikada"
+  ]
+}

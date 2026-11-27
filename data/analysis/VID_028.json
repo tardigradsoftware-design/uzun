@@ -1,0 +1,526 @@
+{
+  "id": "VID_028",
+  "subject": "Yanlış IBAN'a EFT ve FAST İle Giden Para Nasıl Geri Alınır? TCK 160 ve İcra Rehberi",
+  "objective": "Mobil bankacılıktan para gönderirken tek bir rakam hatasıyla yanlış IBAN’a EFT veya FAST yaptıysan ve alıcı parayı geri göndermiyorsa paranı yasal yoldan kuruşu kuruşuna geri alabilirsin.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "İcra Dairesi"
+  ],
+  "platforms": [
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "3 ila 7 iş günü",
+    "7 iş"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza",
+    "yapma",
+    "risk",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "madde",
+    "iade",
+    "kanun",
+    "dilekçe",
+    "faiz",
+    "icra"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Mobil bankacılıktan para gönderirken tek bir rakam hatasıyla yanlış IBAN’a EFT veya FAST yaptıysan ve alıcı parayı geri göndermiyorsa paranı yasal yoldan kuruşu kuruşuna geri alabilirsin.",
+      "role": "hook",
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "send",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Bankanın yetki sınırını ve karşı tarafı ödemeye mecbur bırakan beş net adımı anlatıyorum.",
+      "role": "cta",
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Banka parayı tek taraflı geri çekemez ama ikinci ve dördüncü adımda devreye sokacağın ceza maddesi, parayı vermeyen kişiyi hızla masaya oturtur.",
+      "role": "warning",
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci ve",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, ilk saatte bankana resmi hatalı transfer kaydı açtırmak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Kendi bankanın çağrı merkezini ara veya mobil uygulamadaki Destek bölümünden Hatalı Transfer İade Talebi oluştur.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 5,
+      "text": "Transfer dekontunu PDF olarak indir ve bankanın verdiği kayıt numarasını not et.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "note",
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "Bankan, alıcı bankaya resmi iade mesajı iletir; ancak alıcı onay vermezse banka hesaptan zorla para çekemez.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "send",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, karşı tarafın işlediği suçu bilmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "Hesabına yanlışlıkla gelen parayı iade etmeyen veya harcayan kişi sadece borçlu olmaz; Türk Ceza Kanunu madde 160 gereği Hata Sonucu Ele Geçmiş Eşya Üzerinde Tasarruf suçunu işlemiş olur ve hapis ya da adli para cezasıyla yargılanır.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "160 gereği",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Paranın yanlış gittiği kişi sana ben senden para istemedim, kendi hatan, harcadım veremem derse vereceğin net cevap şu: Hata ile ele geçen parayı iade etmemek TCK madde 160 kapsamında hapis cezalı suçtur, bankamın kaydıyla savcılığa başvuruyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "apply",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "160 kapsamında",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "madde",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi bankadan resmi olumsuz dönüş yazısını alma adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, bankadan olumsuz dönüş yazısını almak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Alıcı iadeyi reddeder veya bankaya dönüş yapmazsa, bankandan iade talebinin sonuçsuz kaldığına dair yazılı e-posta veya belge iste.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 13,
+      "text": "Senin veya bir yakınının yanlış IBAN’a FAST veya EFT gönderdiği oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 14,
+      "text": "Karşı taraf parayı gönüllü iade etti mi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, Cumhuriyet Başsavcılığı’na suç duyurusu yapmak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Dekontun, kimlik fotokopin ve bankanın yazılı dönüşüyle en yakın adliyedeki Cumhuriyet Başsavcılığı’na gidip TCK 160 kapsamında şikayet dilekçesi ver.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "160 kapsamında",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 17,
+      "text": "Alıcı ifadeye çağrıldığında sabıka riski nedeniyle çoğu zaman parayı derhal iade edip uzlaşmak ister.",
+      "role": "warning",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "TCK 160 ve banka adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "160 ve",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Savcılık sürecine paralel olarak paranı yasal faiziyle tahsil etmenin ikinci yolu nedir?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci yolu",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, eş zamanlı ilamsız icra takibi başlatmak.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "Türk Borçlar Kanunu Sebepsiz Zenginleşme hükümlerine dayanarak dekontunla icra takibi başlatıp paranı yasal faizi ve tüm takip masraflarıyla birlikte tahsil edebilirsin.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz",
+        "icra",
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi şöyledir: Banka karşı tarafa genellikle 3 ila 7 iş gününde ulaşır; iade olmazsa savcılık soruşturması ve ilamsız icra takibiyle para yasal faiziyle tahsil edilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank",
+        "icra"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 7 iş günü",
+          "sentence": 24
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "7 iş",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "faiz",
+        "icra",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Yanlış IBAN’a giden EFT veya FAST parasını yasal yolla nasıl geri alacağını öğrendin; eğer para transferi değil de kredi kartından haberin olmadan internet alışverişi çekildiyse çok daha hızlı çalışan ters ibraz hakkın var.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda chargeback sürecini adım adım anlattım, hemen incele.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci ve",
+    "İkinci adım",
+    "160 gereği",
+    "160 kapsamında",
+    "160 ve",
+    "ikinci yolu",
+    "Beşinci adım",
+    "3 ila 7 iş günü",
+    "3 ila",
+    "7 iş"
+  ]
+}

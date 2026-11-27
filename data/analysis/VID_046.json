@@ -1,0 +1,535 @@
+{
+  "id": "VID_046",
+  "subject": "Kiralık Ev Satılırsa Kiracı Hakları Nelerdir? 1 Ay İhtar ve 6 Ay Oturma Kuralı",
+  "objective": "Haklarını korumanın beş net adımını eksiksiz anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Noter"
+  ],
+  "platforms": [],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "1 aylık",
+    "1 ay",
+    "altı ay",
+    "6 aylık",
+    "6 ay",
+    "3 yıl",
+    "1 yıllık"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "yapma",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "sözleşme",
+    "ihtarname",
+    "tazminat"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Kiralık oturduğun ev satıldı diye yeni ev sahibinin telefon açıp 'evi aldım, bir aya boşalt' baskısına boyun eğmek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Türk Borçlar Kanunu madde 351 kiracıya çok net bir zaman ve usul kalkanı verir.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "351 kiracıya",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 2,
+      "text": "Haklarını korumanın beş net adımını eksiksiz anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Yeni ev sahiplerinin büyük kısmı ikinci adımdaki 1 aylık noter ihtarı süresini kaçırdığı için o yıl tahliye hakkını tamamen kaybediyor.",
+      "role": "fact",
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımdaki",
+          "sentence": 3
+        },
+        {
+          "kind": "deadline",
+          "text": "1 aylık",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 4,
+      "text": "Birinci adım, mevcut kira sözleşmenin aynen devam ettiğini bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "Ev satıldığında yeni malik kanunen eski kira sözleşmenin tüm şartlarıyla tarafı olur; yeni sözleşme imzalamaya veya fahiş zam yapmaya seni zorlayamaz.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, yeni malikin 1 aylık noter ihtarı şartını kontrol etmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "1 aylık",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Yeni ev sahibi sadece kendisi, eşi, altsoyu, üstsoyu veya bakmakla yükümlü olduğu yakınının gerçek ve samimi konut ihtiyacı varsa tahliye isteyebilir.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Bunun için de tapuyu devraldığı tarihten itibaren tam 1 ay içinde sana noterden yazılı ihtarname göndermek zorundadır; tapudan sonra bir ayı bir gün bile geçirirse bu özel hakkını kaybeder ve kira dönem sonunu beklemek zorunda kalır.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "type",
+        "send",
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "ihtarname"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Yeni ev sahibi seni arayıp evi yeni aldım, bir ay içinde boşalt yoksa kiranı üç katına çıkarırım derse vereceğin net cevap şu: Tapu devrinden itibaren bir ay içinde noter ihtarı çekilse bile kanunen altı ay oturma hakkım vardır, yasal prosedüre uyun.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "üç katına",
+          "sentence": 9
+        },
+        {
+          "kind": "deadline",
+          "text": "altı ay",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi 6 aylık kesin kalkanın detayına geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 aylık",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, 6 aylık kesin oturma süresini bilmek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 aylık",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "İhtarname zamanında eline ulaşsa bile seni anında çıkaramaz; kanuna göre tapu devrinden itibaren tam 6 ay dolmadan tahliye davası dahi açılamaz.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [
+        "ihtarname",
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 13,
+      "text": "Oturduğun ev satıldığında yeni ev sahibi seni yasal süreyi beklemeden hemen çıkarmaya çalıştı mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Süreci nasıl yönettiğini aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, yeni IBAN’a ödeme yapmadan belge istemek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Evi satın aldığını söyleyen kişiye hemen para gönderme; yeni tapu fotokopisini ve kendi adına kayıtlı IBAN bilgisini yazılı olarak talep et, ardından kiranı açıklamalı şekilde yeni hesaba yatır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "send",
+        "apply",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "1 ay ihtar ve 6 ay kuralını unutmamak için ekrandaki kiracı kalkanı kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 18
+        },
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Peki yeni malik seni ihtiyaç diyerek çıkardıktan sonra evi başkasına kiralarsa hangi hakkın doğar?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, 3 yıl yeniden kiralama yasağını unutma.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "3 yıl",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Yeni ev sahibi ihtiyaç nedeniyle tahliye ettirdikten sonra 3 yıl içinde evi başkasına kiraya verirse ona karşı da 1 yıllık kira bedeli tutarında tazminat davası açabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 yıl",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıllık",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi nettir: Yeni malik tapudan sonra 1 ay içinde noter ihtarı çekmezse o yıl tahliye hakkını kaybeder; ihtar çekse bile en az 6 ay oturma ve ardından dava süreci boyunca evde kalma güvencen sürer.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "Oturduğun ev satıldığında 1 ay ihtar ve 6 ay oturma kalkanını öğrendin; eğer yeni ev sahibi ihtiyaç gerekçesiyle seni çıkardıktan sonra 3 yıl içinde evi başkasına daha pahalıya kiralarsa sana 1 yıllık kira tazminatı ödemek zorundadır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "3 yıl",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıllık",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda bu tazminatı nasıl alacağını anlattım, mutlaka izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "351 kiracıya",
+    "beş net",
+    "ikinci adımdaki",
+    "1 aylık",
+    "İkinci adım",
+    "1 ay",
+    "üç katına",
+    "altı ay",
+    "6 aylık",
+    "6 ay",
+    "Beşinci adım",
+    "3 yıl",
+    "1 yıllık"
+  ]
+}

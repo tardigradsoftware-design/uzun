@@ -1,0 +1,523 @@
+{
+  "id": "VID_186",
+  "subject": "Hatalı MTV Borcu Silme ve %5 Kasko Değeri MTV İndirimi Nasıl Alınır? (Dijital Vergi Dairesi)",
+  "objective": "Hatalı MTV’yi sildirmenin ve fazla ödediğini geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "GİB",
+    "Noter"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "GİB"
+  ],
+  "urls": [
+    "gib.gov.tr"
+  ],
+  "laws": [],
+  "deadlines": [
+    "1 ay",
+    "5 yılın",
+    "5 yıllık",
+    "15 ila 30 gün",
+    "30 gün"
+  ],
+  "amounts": [
+    "Yüz binlerce"
+  ],
+  "warnings": [
+    "hak kaybı",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "dilekçe",
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Çalınan, trafikten çekilen, hurdaya ayrılan, kasko değeri yüksek göründüğü için üst dilimden vergilendirilen veya yanlış motor hacmiyle kaydedilen araçlarda vatandaşlara yıllarca haksız MTV borcu çıkabiliyor.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Hatalı MTV’yi sildirmenin ve fazla ödediğini geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Yüz binlerce araç sahibi ilk adımda göreceğin yüzde 5 kasko değeri sınırını bilmediği için yıllarca bir üst dilimden gereksiz yere yüksek MTV ödüyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "Yüz binlerce",
+          "sentence": 2
+        },
+        {
+          "kind": "percent",
+          "text": "yüzde 5 kasko",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, kasko değeri yüzde 5 indirim hakkını kontrol et.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "check",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 5 indirim",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Aracının yıllık MTV tutarı, Türkiye Sigorta Birliği’nin açıkladığı o yılki Kasko Değer Listesi bedelinin yüzde 5’ini aşıyorsa, bir alt kademeden daha düşük MTV ödeme hakkın vardır; çoğu sürücü bunu bilmediği için fazla vergi öder.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 5’ini aşıyorsa",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, çalınan veya hurda araçta vergi durdurma.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Aracın çalındıysa karakol tutanağından 1 ay sonra trafikten kaydını çalıntı olarak düşürttüğün an MTV işlemeyi durdurur; pert veya hurdaya ayrılan araçta hurda belgeni vergi dairesine işleterek eski borçları temizle.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Birçok araç sahibi vergi dairesinin çıkardığı MTV rakamını hiç sorgulamadan her Ocak ve Temmuz’da otomatik ödüyor; oysa aracının kasko değeri düşük kaldığında yüzde 5 sınırı sayesinde bir alt dilimden ödeyip son 5 yılın fazlasını bile geri alabilirsin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 5 sınırı",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yılın",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi Dijital Vergi Dairesi dilekçe adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, Dijital Vergi Dairesi’ne girip dilekçe oluştur.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "dijital.gib.gov.tr adresine e-Devlet şifrenle giriş yap, Dilekçelerim ve Yeni Dilekçe Oluştur menüsüne tıkla.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "gib"
+      ],
+      "actions": [
+        "login",
+        "click"
+      ],
+      "facts": [
+        {
+          "kind": "url",
+          "text": "gib.gov.tr",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 11,
+      "text": "Sen aracının MTV tutarını kasko değerinin yüzde 5’iyle hiç karşılaştırdın mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 5’iyle hiç",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Bir alt dilimden indirim hakkın çıkıp çıkmadığını kontrol edip aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, doğru dilekçe türünü seç.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "select"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Kasko değer indirimi için Kasko Değerine Göre MTV Düzeltme Talebi’ni, hatalı hacim veya satılmış-hurda araç için Motorlu Taşıtlar Vergisi Terkin ve Düzeltme Dilekçesi’ni seçip ruhsat veya noter satış senedini PDF yükle.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "search",
+        "select",
+        "call",
+        "download",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Yüzde 5 kasko indirimi ve Dijital Vergi Dairesi yolunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "Yüzde 5 kasko",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Geçmiş yıllarda kasko indirimini bilmeden fazla ödediğin MTV’leri kaç yıl geriye dönük IBAN’ına alabilirsin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, son 5 yılın fazla MTV’sini IBAN’ına geri al.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yılın",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Geçmiş yıllarda kasko indirimi hakkın varken ya da yanlış motor hacmiyle fazla MTV ödediysen, aynı ekrandan 5 yıllık düzeltme ve nakit iade talebi açıp paranı hesabına çek.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıllık",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Dijital Vergi Dairesi’nden gönderilen kasko indirimi ve düzeltme dilekçesi genellikle 15 ila 30 gün içinde onaylanır ve son 5 yılın fazla MTV’si IBAN’ına iade edilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "send",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "15 ila 30 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yılın",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "MTV’de yüzde 5 kasko değeri indirimini, hatalı borç sildirmeyi ve son 5 yılın fazla MTV’sini geri almayı öğrendin; aynı Dijital Vergi Dairesi dilekçe ekranından yanlışlıkla iki kez ödediğin pasaport, IMEI, tapu harcı veya trafik cezalarını da IBAN’ına geri çekebilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 5 kasko",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yılın",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "iki kez",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda fazla ödenen harç iadesini gösteriyorum, hemen bak.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "Yüz binlerce",
+    "yüzde 5 kasko",
+    "yüzde 5 indirim",
+    "yüzde 5’ini aşıyorsa",
+    "İkinci adım",
+    "1 ay",
+    "yüzde 5 sınırı",
+    "5 yılın",
+    "gib.gov.tr",
+    "yüzde 5’iyle hiç",
+    "Yüzde 5 kasko",
+    "Beşinci adım",
+    "5 yıllık",
+    "15 ila 30 gün",
+    "15 ila",
+    "30 gün",
+    "iki kez"
+  ]
+}

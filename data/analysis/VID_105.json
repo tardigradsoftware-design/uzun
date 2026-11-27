@@ -1,0 +1,472 @@
+{
+  "id": "VID_105",
+  "subject": "Askerlik ve Bedelli Askerlik Nedeniyle Kıdem Tazminatı Nasıl Alınır? e-Devlet Sevk Belgesi",
+  "objective": "Muvazzaf askerlik görevi nedeniyle işten ayrılan her erkek çalışan, aynı işyerinde en az bir yılı doldurduysa kıdem tazminatını eksiksiz alma hakkına sahiptir.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Noter"
+  ],
+  "platforms": [
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "1 ay",
+    "2 ay",
+    "3 aylık"
+  ],
+  "amounts": [],
+  "warnings": [
+    "dikkat",
+    "çalışma",
+    "zorunda değil",
+    "yapma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tazminat",
+    "kıdem",
+    "mevzuat",
+    "dilekçe",
+    "ihtarname",
+    "ihbar",
+    "kanun",
+    "madde"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Muvazzaf askerlik görevi nedeniyle işten ayrılan her erkek çalışan, aynı işyerinde en az bir yılı doldurduysa kıdem tazminatını eksiksiz alma hakkına sahiptir.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kıdem"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Bedelli askerlik dahil süreci doğru yönetmenin beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Bedelli askerlikte ücretsiz izin formunu imzalayan çalışanlar farkında olmadan tazminat haklarını donduruyor; ikinci adımdaki kritik ayrıma dikkat et.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımdaki",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, e-Devlet’ten resmi askerlik sevk belgeni indir.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "e-Devlet arama çubuğuna Askerlik Sevk Belgesi Başvurusu yaz ve Milli Savunma Bakanlığı ekranından barkodlu sevk belgeni PDF olarak al; bu belge olmadan yapılan ayrılışlarda işveren tazminatı reddedebilir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, bedelli askerlikte kritik ayrımı bilmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Güncel mevzuatta bedelli askerlik yapanlar da fiilen askere gitmek üzere işten ayrılırsa ücretsiz izin yerine kesin çıkış yapıp sevk belgesini sunduğunda kıdem tazminatını alma hakkına sahiptir; ücretsiz izin formunu imzalarsan tazminat doğmaz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kıdem",
+        "mevzuat"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 7,
+      "text": "İnsan kaynakları sana bedelli askerlik 1 ay sürüyor, tazminat veremeyiz, ücretsiz izin kağıdını imzala git gel derse vereceğin net cevap şu: Ücretsiz izin formunu imzalamıyorum, muvazzaf askerlik sevk belgemle kıdem tazminatlı çıkış hakkımı kullanıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kıdem"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi dilekçe ve noter ihtarnamesi adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe",
+        "ihtarname"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, dilekçe veya noter ihtarnamesi vermek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe",
+        "ihtarname"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Sevk tarihinden makul bir süre önce işverene sevk belgeni ekleyerek Muvazzaf askerlik görevi nedeniyle iş akdimi feshediyorum, kıdem tazminatım ve birikmiş izin ücretlerimin IBAN’ıma ödenmesini talep ediyorum yazılı iki nüsha dilekçe ver ve tarihli alındı imzası al; sorun çıkarırlarsa noterden gönder.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "type",
+        "send",
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki nüsha",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "dilekçe",
+        "kıdem"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 11,
+      "text": "Bedelli askerlikte ücretsiz izin formunu imzalamadan kıdem tazminatını eksiksiz alan var mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kıdem"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "İşverenin nasıl tepki verdiğini aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, ihbar tazminatı kesilemez.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "ihbar"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Askerlik nedeniyle ayrılışta ihbar öneli çalışmak zorunda değilsin ve işveren senden ihbar tazminatı talep edemez.",
+      "role": "warning",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "ihbar"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Sevk belgesi, bedelli ayrımı ve 2 ay işe dönüş hakkını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ay",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Askerlik bittiğinde eski işyerine geri dönmek istersen kaç ay içinde başvurmalısın ve işveren almazsa ne öder?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, terhis sonrası 2 ay içinde işe geri dönme hakkı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        },
+        {
+          "kind": "deadline",
+          "text": "2 ay",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "İş Kanunu madde 31 gereği askerliğin bitiminden itibaren 2 ay içinde eski işyerine yazılı başvurursan işveren boş kadro varsa seni öncelikli işe almak zorundadır; almazsa 3 aylık ücret tutarında ek tazminat öder.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "31 gereği",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "2 ay",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "3 aylık",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kanun",
+        "madde"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Sevk belgesiyle yapılan yazılı bildirim sonrası ihbar kesintisi olmadan kıdem tazminatın doğar; ayrıca terhis sonrası 2 ay içinde eski işyerine geri dönme başvurusu yapma hakkın saklı kalır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ay",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kıdem",
+        "ihbar"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Askerlik veya bedelli askerlik nedeniyle işten ayrılırken kıdem tazminatını nasıl alacağını öğrendin; çıkış hesabın yapılırken içeride biriken ve kullanmadığın yıllık izin günlerinin de son brüt maaşından nakit ödenmesi zorunludur.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kıdem"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda yıllık izin alacağını nasıl hesaplayacağını anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımdaki",
+    "İkinci adım",
+    "1 ay",
+    "iki nüsha",
+    "2 ay",
+    "Beşinci adım",
+    "31 gereği",
+    "3 aylık"
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "id": "VID_005",
+  "subject": "İnternet Cayma Bedeli Ödemeden İptal Nasıl Edilir? e-Devlet Abonelik Fesih Rehberi",
+  "objective": "Çağrı merkeziyle saatlerce ikna görüşmesi yapmadan, 6502 sayılı Tüketici Kanunu’nun verdiği hakla cezasız çıkış sürecini beş net adımda eksiksiz anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Operatör",
+    "e-Devlet",
+    "BTK",
+    "Tüketici Hakem Heyeti",
+    "GİB",
+    "Banka"
+  ],
+  "platforms": [
+    "Operatör",
+    "e-Devlet",
+    "BTK",
+    "Tüketici Hakem Heyeti",
+    "GİB",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [
+    "6502"
+  ],
+  "deadlines": [
+    "12 aydan",
+    "24 saat"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "yapma",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "kaydet",
+    "ekran görüntüsü",
+    "aşağıya yaz",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "tüketici",
+    "sözleşme",
+    "ayıplı",
+    "fesih",
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "İnternet veya telefon aboneliğini kapatırken önüne konulan yüksek cayma bedelini ödemek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Çağrı merkeziyle saatlerce ikna görüşmesi yapmadan, 6502 sayılı Tüketici Kanunu’nun verdiği hakla cezasız çıkış sürecini beş net adımda eksiksiz anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı Tüketici Kanunu",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "tüketici"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Çağrı merkeziyle saatlerce ikna görüşmesi yapmana gerek yok; fakat dördüncü adımdaki modem teslim tuzağını atlayanlara aylar sonra cihaz faturası kesiliyor.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, cezasız çıkış hakkı veren üç yasal gerekçeden hangisine girdiğini belirlemek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "üç yasal",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Taahhüt sözleşmen 12 aydan uzunsa, operatörün altyapısının bulunmadığı bir adrese taşınıyorsan veya sözleşmede vaat edilen internet hızını alamadığın sürekli kopma ve hizmet ayıbı varsa kanunen tek kuruş cayma bedeli ödemeden çıkabilirsin.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "12 aydan",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, reddedilemez kanıt dosyanı hazırlamak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Sözlü şikayetler geçersizdir.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Taşınıyorsan e-Devlet’ten Yerleşim Yeri Belgesi indir ve yeni adresinde altyapı olmadığına dair operatör sorgu ekranının görüntüsünü al.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "operator"
+      ],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Hız veya kopma sorunu yaşıyorsan farklı günlerde üç kez hız testi yapıp tarihli ekran görüntüsü kaydet ve operatörden aldığın arıza takip numaralarını tek klasörde topla.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "üç kez",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 9,
+      "text": "Müşteri temsilcisi sana taahhüdün bitmedi, binlerce lira cayma bedeli çıkmadan iptal edemeyiz derse vereceğin net cevap şu: Hizmet ayıplı olduğu için e-Devlet üzerinden fesih hakkımı kullanıyorum, görüşmeyi kayıt altında tutun.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında tutun",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "ayıplı",
+        "fesih"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi çağrı merkezini tamamen aşan e-Devlet adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, müşteri hizmetlerini aramadan e-Devlet’ten resmi fesih başlatmak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "e-Devlet’e gir, arama çubuğuna Abonelik Fesih Başvurusu yaz ve BTK hizmetini aç.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "btk",
+        "operator"
+      ],
+      "actions": [
+        "login",
+        "search",
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 13,
+      "text": "Listeden internet veya GSM operatörünü seç, abonelik numaranın yanındaki Fesih Başvurusu Yap butonuna bas, gerekçeni seçip onayla.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "click",
+        "select",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "ui-walkthrough:operator:mobile"
+    },
+    {
+      "i": 14,
+      "text": "Bu işlem resmi bildirim sayılır ve operatör 24 saat içinde ücretlendirmeyi durdurup iptal sürecini başlatmak zorundadır.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "24 saat",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 15,
+      "text": "Senin internet veya telefon operatörün de iptal etmek istediğinde yüksek cayma bedeli çıkardı mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 16,
+      "text": "Hangi operatörde ne kadar ceza istediklerini aşağıya yaz, herkes görsün.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:operator:mobile"
+    },
+    {
+      "i": 17,
+      "text": "Dördüncü adım, modem iadesi tuzağını engellemek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 18,
+      "text": "Kiralık modem veya TV kutusu varsa, fesih sonrası belirlenen süre içinde yetkili bayiye teslim et ve üzerinde cihaz seri numarası yazan ıslak imzalı teslim fişini mutlaka sakla; yoksa cihaz bedeli fatura edilir.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 19,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 20,
+      "text": "Fesih adımlarını ve 24 saat kuralını kaçırmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "24 saat",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 21,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 22,
+      "text": "Peki resmi fesih yapmana rağmen son faturaya hala cayma bedeli yansıtılırsa onu nasıl sildireceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 23,
+      "text": "Beşinci adım, son faturaya yine de cayma bedeli yansıtılırsa B planı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 24,
+      "text": "Fatura PDF’ini, fesih kaydını ve kanıtlarını e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından yükle, faturadaki vergi numarasıyla operatörü seç ve haksız cayma bedelinin iptalini talep et; ücretsiz bu kararla ceza tamamen silinir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem",
+        "operator"
+      ],
+      "actions": [
+        "select",
+        "apply",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici",
+        "fesih"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 25,
+      "text": "Süreç takvimi nettir: e-Devlet fesih onayından itibaren 24 saat içinde ücretlendirme durur, cihaz iadesi tamamlandığında dosya sıfır cezayla kapanır.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "24 saat",
+          "sentence": 25
+        },
+        {
+          "kind": "count",
+          "text": "sıfır cezayla",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "iade",
+        "fesih"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 26,
+      "text": "İnternet operatörünün haksız cayma bedelini ödemekten kurtuldun; bankaların da kredi çekerken zorunluymuş gibi kestiği binlerce liralık hayat sigortası ücretini aynı netlikle geri alabilirsin.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "gib",
+        "bank",
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 27,
+      "text": "Ekrandaki videoda şubeye bile gitmeden kredi sigortası iadesini nasıl alacağını adım adım anlattım, hemen incele.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "6502 sayılı Tüketici Kanunu",
+    "6502 sayılı",
+    "beş net",
+    "üç yasal",
+    "12 aydan",
+    "İkinci adım",
+    "üç kez",
+    "altında tutun",
+    "24 saat",
+    "Beşinci adım",
+    "sıfır cezayla"
+  ]
+}

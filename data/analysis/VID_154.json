@@ -1,0 +1,476 @@
+{
+  "id": "VID_154",
+  "subject": "Sözlü Kira Sözleşmesi Geçerli mi? Yazılı Kontratı Olmayan Kiracının Hakları ve İspat Yolları",
+  "objective": "Yazılı kontratın yoksa haklarını ispatlamanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Noter",
+    "Banka",
+    "e-Devlet"
+  ],
+  "platforms": [
+    "Banka",
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "yıl ile 10 yıl",
+    "5 yıl",
+    "10 yıllık",
+    "5 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "kaydet",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "sözleşme",
+    "kanun",
+    "madde"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Kira sözleşmesi yaparken noter onayı bulunmaması, yazılı kontratın kaybolması veya baştan sadece sözlü anlaşmayla eve girilmesi kiracının yasal haklarını kesinlikle ortadan kaldırmaz.",
+      "role": "hook",
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Yazılı kontratın yoksa haklarını ispatlamanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Birçok kiracı elinde kağıt sözleşme yok diye ev sahibinin 'yarın çık' baskısına boyun eğiyor; oysa ikinci adımdaki düzenli banka dekontu senin en güçlü yazılı sözleşmendir.",
+      "role": "fact",
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımdaki",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, şekil şartı olmadığını bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Türk Borçlar Kanunu madde 299’a göre kira sözleşmesi hiçbir yazılı veya noter şartına bağlı değildir; evin anahtarının verilip kira ödenmesiyle sözlü kira sözleşmesi hukuken tam olarak kurulmuş sayılır ve 5 yıl ile 10 yıllık tüm kiracı korumaları aynen geçerlidir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "yıl ile 10 yıl",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "299’a göre",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "10 yıllık",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "kanun",
+        "madde"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, banka dekontun senin yazılı sözleşmendir.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Her ay kiranı mutlaka ev sahibinin IBAN’ına gönder ve açıklamaya şu adresin ilgili ay kira bedeli yaz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 7,
+      "text": "Düzenli banka dekontları mahkemede kira ilişkisinin, başlangıç tarihinin ve kira tutarının tartışmasız kesin delilidir.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Ev sahibin sana elinde yazılı kira kontratın yok, yarın çık yoksa polis çağırıp işgalci diye attırırım derse vereceğin net cevap şu: Banka kira dekontlarım, ikametgahım ve adıma kayıtlı faturalarım yasal kira sözleşmesinin kesin ispatıdır, beni mahkeme kararı olmadan çıkaramazsın.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi ikametgah ve fatura kalkanına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, ikametgah ve faturaları kendi üstüne al.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "e-Devlet’ten adresini o konuta taşı ve elektrik, su veya internet faturalarını kendi adına kaydettir; bu resmi kayıtlar o evde yasal kiracı olarak oturduğunu ispatlar.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 12,
+      "text": "Yazılı kira sözleşmesi olmadan yıllardır oturduğun bir evde ev sahibinin kontrat yok baskısıyla karşılaştığın oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Nasıl karşılık verdiğini aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, ev sahibi 'işgalcisiniz' diye kaymakamlığa başvurursa ne yapacaksın?",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Elindeki kira banka dekontlarını, WhatsApp konuşmalarını ve faturaları gösterdiğin an fuzuli işgal iddiası anında düşer; ev sahibi ancak mahkeme yoluyla yasal tahliye şartları varsa dava açabilir.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "TBK 299 sözlü kira ispat belgelerini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "299 sözlü",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Bundan sonraki yeni kiralamalarda hiçbir tarih veya tutar tartışması yaşamamak için hangi ücretsiz devlet sistemini kullanmalısın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, yeni kiralamalarda e-Devlet Kira Sözleşmesi’ni kullan.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "İleride yaşanacak tarih ve tutar tartışmalarını sıfırlamak için bundan sonra tüm yeni kira kontratlarını e-Devlet üzerinden karşılıklı dijital onayla oluştur.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 22,
+      "text": "Hukuki kural kesindir: Düzenli banka kira dekontları ve ikametgah kaydı seni yazılı sözleşmeli kiracıyla birebir aynı yasal güvenceye alır ve kaymakamlık işgal talebini anında reddeder.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type",
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 23,
+      "text": "Yazılı kontratın olmasa bile sözlü kira sözleşmesini banka dekontları ve faturalarla nasıl ispatlayacağını öğrendin; tam da bu yüzden kiranı kesinlikle elden değil bankadan ödemen hayati önem taşır, çünkü güncel yasayla elden ödeyen kiracıya da ağır vergi cezası kesiliyor.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "yüzden kiranı",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda elden kira cezasını ve 5 gün kalkanını anlattım, hemen bak.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 gün",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımdaki",
+    "yıl ile 10 yıl",
+    "299’a göre",
+    "5 yıl",
+    "10 yıllık",
+    "İkinci adım",
+    "299 sözlü",
+    "altında net",
+    "Beşinci adım",
+    "yüzden kiranı",
+    "5 gün"
+  ]
+}

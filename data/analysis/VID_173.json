@@ -1,0 +1,421 @@
+{
+  "id": "VID_173",
+  "subject": "E-Ticaret ve Bilet Sitelerinde Gizli Hizmet Bedeli ve Karanlık Tasarım Şikayeti (Reklam Kurulu)",
+  "objective": "E-ticaret sitelerinde, konser-etkinlik bilet platformlarında ve yemek sipariş uygulamalarında ilan edilen fiyatla ödeme adımında kesilen tutar arasında sürpriz ek kalemler çıkması Ticaret Bakanlığı tarafından 'aldatıcı ticari uygulama' sayılıyor.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "2 ila 4 ay",
+    "4 ayda"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "ekran görüntüsü",
+    "kaydet",
+    "aşağıya yaz",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "iade",
+    "ihbar",
+    "tüketici"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "E-ticaret sitelerinde, konser-etkinlik bilet platformlarında ve yemek sipariş uygulamalarında ilan edilen fiyatla ödeme adımında kesilen tutar arasında sürpriz ek kalemler çıkması Ticaret Bakanlığı tarafından 'aldatıcı ticari uygulama' sayılıyor.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Kendini korumanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Özellikle ikinci adımda göreceğin önceden işaretli kutucuk yani karanlık tasarım yasağı sayesinde, fark etmeden ödediğin ekstra sigorta ve hızlı kargo ücretlerini geri isteyebilirsin.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, yasal şeffaf fiyat kuralını bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Ticaret Uygulamaları ve Reklam Yönetmeliği’ne göre bir mal veya hizmetin toplam satış fiyatı tüm vergiler ve zorunlu ek ücretler dahil olarak ilk aşamada açıkça gösterilmek zorundadır; ödeme ekranında sonradan çıkarılan zorunlu hizmet bedeli ve gizli kurye ücreti hukuka aykırıdır.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, önceden işaretli kutucuk yani karanlık tasarım yasağı.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Sepet ekranında senin açık onayın olmadan kendiliğinden tikli gelen sigorta, ekstra garanti, hızlı kargo veya bağış kutucukları kesinlikle yasaktır; bu yüzden haberin olmadan ödediğin ek bedeli geri isteme hakkın vardır.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "yüzden haberin",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "E-ticaret veya bilet sitesi desteği sana ödeme ekranında onay kutusuna basmışsınız, hizmet bedeli ve ek sigorta iade edilmez derse vereceğin net cevap şu: Önceden işaretli kutucuk yani karanlık tasarım ve son aşamada çıkan sürpriz ücret kanunen yasaktır, Reklam Kurulu’na ve TÜBİS’e başvuruyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "send",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kanun",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi iki aşamanın ekran görüntüsünü alma adımına geçiyoruz.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki aşamanın",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, iki aşamanın ekran görüntüsünü al.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki aşamanın",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Ürün veya biletin ilk ilan sayfasındaki fiyatının ekran görüntüsünü ve ödeme adımında eklenen hizmet bedeli dökümü ile e-faturanı kaydet.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "note",
+        "send",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 11,
+      "text": "Senin de tam ödeme yaparken son saniyede sepete eklenen sürpriz hizmet bedeli veya önceden işaretli sigorta kutucuğuyla karşılaştığın oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "upload",
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Hangi sitedeydi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, Ticaret Bakanlığı Reklam Kurulu’na ihbar et.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "e-Devlet arama çubuğuna Reklam Kurulu Başvuru yaz, Ticaret Bakanlığı ekranından aldatıcı fiyat gösterimi ve karanlık tasarım şikayeti açıp ekran görüntülerini yükle; firmaya milyonlarca liraya varan idari para cezası kesilir.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "type",
+        "open",
+        "apply",
+        "call",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Reklam Kurulu ve TÜBİS çifte başvurusunu unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 17,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Ceza bildirimine ek olarak cebinden fazladan çıkan hizmet bedelini nereden nakit geri alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, fazla kesilen bedeli TÜBİS’ten geri al.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Faturan ve ekran görüntülerinle e-Devlet Tüketici Hakem Heyeti’ne başvurup son adımda izinsiz veya gizlice yansıtılan ek hizmet bedelinin iadesini talep et.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Reklam Kurulu gizli ücret koyan firmaya ağır idari ceza keserken, cebinden fazladan çıkan tutar e-Devlet TÜBİS kararıyla ortalama 2 ila 4 ayda hesabına iade edilir.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 22,
+      "text": "Ödeme ekranında son saniyede çıkan sürpriz hizmet bedellerini ve karanlık tasarım kutucuklarını Reklam Kurulu’na şikayet edip geri almayı öğrendin; e-ticaret sitelerinin bir diğer yaygın aldatmacası ise indirimli siparişini 'stok bitti' deyip iptal etmektir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda ürünü eski fiyattan alma yolunu anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımda",
+    "İkinci adım",
+    "yüzden haberin",
+    "iki aşamanın",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ayda"
+  ]
+}

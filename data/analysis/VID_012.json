@@ -1,0 +1,464 @@
+{
+  "id": "VID_012",
+  "subject": "Market Raf ve Kasa Fiyat Farkı Hakları Nelerdir? Etiket Şikayeti ve Para İadesi Rehberi",
+  "objective": "Kasada direnirlerse yapman gereken beş net adımı anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [
+    "6502"
+  ],
+  "deadlines": [
+    "6 ay"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "yapma",
+    "ceza",
+    "dikkat",
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "tüketici",
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Markette veya mağazada raftaki fiyat etiketiyle kasada okutulan fiyat farklıysa, kasiyerin 'etiket güncellenmemiş, sistem ne diyorsa o' bahanesini kesinlikle kabul etmek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "6502 sayılı Tüketici Kanunu madde 54 gereği tüketici lehine olan düşük fiyat geçerlidir.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı Tüketici Kanunu",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "54 gereği",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde",
+        "tüketici"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 2,
+      "text": "Kasada direnirlerse yapman gereken beş net adımı anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Üstelik sadece mağazaya ceza kestirmekle kalmayıp dördüncü adımda fazla ödediğin farkı kuruşuna kadar nasıl geri alacağını göstereceğim.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 4,
+      "text": "Birinci adım, raftan ayrılmadan kanıt fotoğrafı çekmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "Farkı gördüğün an hemen rafa dön; ürünün adı, gramajı, barkod numarası ve düşük fiyatı aynı karede net okunacak şekilde fotoğraf çek.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, mağaza sorumlusuna kanunu hatırlatmak ve fişi almak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Mağaza müdürüne 6502 sayılı kanun gereği etiket ile kasa arasında fark varsa düşük fiyatın uygulanmak zorunda olduğunu sakin şekilde söyle.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı kanun",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 8,
+      "text": "Düşük fiyattan satmayı reddederlerse ve ürünü aldıysan kasa fişini kesinlikle atma; barkodun fişle eşleşmesi en güçlü kanıttır.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Kasiyer veya mağaza sorumlusu sana raf etiketi eski kalmış, sistemde yeni fiyat geçiyor, bu fiyattan geçmek zorundayız derse vereceğin net cevap şu: Fiyat Etiketi Yönetmeliği gereği tüketici lehine olan düşük raf fiyatını uygulamak zorundasınız, faturamı kesin.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi ceza bildirimine geçiyoruz.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, Ticaret Bakanlığı HFA Mobil veya e-Devlet şikayeti açmak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Telefonuna Haksız Fiyat Artışı Bildirimi yani HFA Mobil uygulamasını indir veya e-Devlet’te Haksız Fiyat Artışı Şikayet Bildirimi ekranını aç.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 13,
+      "text": "Şikayet türü olarak Etiket ve Kasa Fiyat Farkı seçeneğini işaretle; marketin tam şube adını, açık adresini yazıp raf etiketi fotoğrafı ile kasa fişini yükleyerek gönder.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "select",
+        "send",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 14,
+      "text": "Ticaret müdürlüğü denetiminde mağazaya etiket ihlalinden idari para cezası kesilir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 15,
+      "text": "Senin de başına markette rafta ucuz görünüp kasada yüksek fiyat çıkması geldi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 16,
+      "text": "Hangi zincirde veya üründe yaşadığını aşağıya yaz, tüketiciler dikkatli olsun.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 17,
+      "text": "Dördüncü adım, fazla ödediğin farkı geri almak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 18,
+      "text": "Sadece ceza kestirmekle kalma; aradaki farkı geri almak için aynı fiş ve etiket fotoğrafını e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına yükleyip ücretsiz bedel iadesi talebi oluştur.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 19,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 20,
+      "text": "Kasa başında atman gereken adımları unutmamak için ekrandaki etiket hakları özet kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 21,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 22,
+      "text": "Peki fiyat farkı dışında reyonlarda en sık yapılan gizli gramaj oyununu nasıl yakalarsın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 23,
+      "text": "Beşinci adım, gramaj ve gizli zam kontrolü.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 24,
+      "text": "Etikette birim fiyatın yani kilo veya litre fiyatının yazması da zorunludur; birim fiyatı gizleyen reyonları da aynı ekrandan bildirebilirsin.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 25,
+      "text": "Süreç takvimi nettir: HFA Mobil bildirimiyle ticaret müfettişleri aynı hafta denetime çıkar ve aykırı her ürün etiketi için mağazaya ayrı idari para cezası kesilir; fark iaden ise hakem heyetinden kesin alınır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "hakem"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 26,
+      "text": "Market kasasında fazla fiyat ödememenin yolunu artık biliyorsun; peki aldığın bir elektronik ürün ya da beyaz eşya kısa sürede bozulduğunda servis kullanıcı hatası deyip senden yüksek tamir parası isterse ne yapacaksın?",
+      "role": "question",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 27,
+      "text": "Ekrandaki videoda 6 ay kuralıyla ücretsiz sıfır ürün alma yolunu anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 27
+        },
+        {
+          "kind": "count",
+          "text": "sıfır ürün",
+          "sentence": 27
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "6502 sayılı Tüketici Kanunu",
+    "6502 sayılı",
+    "54 gereği",
+    "beş net",
+    "İkinci adım",
+    "6502 sayılı kanun",
+    "Beşinci adım",
+    "6 ay",
+    "sıfır ürün"
+  ]
+}

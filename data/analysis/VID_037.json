@@ -1,0 +1,485 @@
+{
+  "id": "VID_037",
+  "subject": "İkinci El Araçta Gizli Ayıp ve Hatalı Ekspertiz Hakları Nelerdir? Tazminat ve İade Rehberi",
+  "objective": "Türk Borçlar Kanunu ve Ticaret Bakanlığı yönetmeliği kapsamında paranı kurtarmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Noter",
+    "Tüketici Mahkemesi"
+  ],
+  "platforms": [
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "3 ila 4 hafta",
+    "4 haftada"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "ihtarname",
+    "kusur",
+    "iade",
+    "faiz",
+    "arabuluculuk",
+    "tüketici",
+    "tazminat"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "İkinci el otomobil aldın, ekspertiz firması sorunsuz raporu verdi ama birkaç hafta sonra motor, şanzıman arızası veya kilometre düşürme ortaya çıktıysa tüm tamir masrafını cebinden ödemek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci el",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 1,
+      "text": "Türk Borçlar Kanunu ve Ticaret Bakanlığı yönetmeliği kapsamında paranı kurtarmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "En büyük hata arızayı görünce hemen sanayide söktürmektir; ilk adımda delili yok etmeden nasıl resmi tespit alacağını göstereceğim.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, aracı kesinlikle hemen sanayide söktürmemek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "En büyük hata arızayı görünce ustaya tamir ettirmektir; tamir yapılınca gizli ayıbı ispatlayan fiziksel delil yok olur.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Önce markanın yetkili servisinden arızanın satış tarihinden öncesine dayandığını gösteren yazılı tespit al; yüksek tutarlı motor-şanzıman sorunlarında ise Sulh Hukuk Mahkemesi’nden acil Delil Tespiti iste.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, kilometre düşürme varsa PTT ve TÜVTÜRK kaydını çekmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "e-Devlet’te Araç Muayene Sorgulama ve 5664 SMS kaydıyla geçmiş muayene kilometrelerini çıkar; kilometre düşürüldüyse bu sadece ayıp değil, nitelikli dolandırıcılık suçudur ve doğrudan savcılığa suç duyurusu yapılır.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "5664 sms",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 8,
+      "text": "Satıcı veya galeri sana ikinci el araba aldın, ekspertize de soktun, kapıdan çıktıktan sonra beni ilgilendirmez derse vereceğin net cevap şu: Gizli ayıp ve ağır kusurda hem satıcının hem TSE belgeli ekspertiz firmasının yasal sorumluluğu sürer, noter ihtarnamemi gönderiyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "ihtarname",
+        "kusur"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi çifte ihtarname adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, hem satıcıya hem ekspertize noter ihtarnamesi göndermek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Gizli ayıbı öğrendiğin an vakit kaybetmeden noterden hem aracı satan galeri ya da şahsa hem de hatalı rapor düzenleyen TSE belgeli ekspertiz firmasına ihtarname çek.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 12,
+      "text": "İhtarnamede tamir masrafının ödenmesini, bedel indirimini veya aracı iade edip güncel satış parasının geri verilmesini talep et.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ihtarname",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 13,
+      "text": "Senin veya bir yakınının ikinci el araç aldıktan sonra ekspertizde çıkmayan gizli motor, şanzıman veya kilometre sorunuyla karşılaştığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, ekspertiz firmasının yasal sorumluluğunu kullanmak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "İkinci El Motorlu Kara Taşıtları Yönetmeliği’ne göre TSE belgeli ekspertiz firmaları verdikleri rapordaki hatalardan doğrudan sorumludur ve zararını karşılamak zorundadır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci el",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "Gizli ayıp delil sırasını unutmamak için ekrandaki ikinci el araç koruma kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "search",
+        "note",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Peki satıcı şahıs mı galeri mi olduğuna göre hangi yasal yoldan paranı faiziyle alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, arabuluculuk ve dava.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "arabuluculuk"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Satıcı galeriyse zorunlu tüketici arabuluculuğu ve Tüketici Mahkemesi, şahıssa Asliye Hukuk Mahkemesi üzerinden tamir masrafını veya araç bedelini faiziyle tahsil edersin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "tuketicimahkemesi"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "faiz",
+        "tüketici"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi şöyledir: Noter ihtarı sonrası zorunlu arabuluculuk 3 ila 4 haftada tamamlanır; uzlaşma olmazsa mahkeme bilirkişi raporuyla tamir masrafını, değer düşüşünü veya araç bedelini faiziyle tahsil ettirir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 4 hafta",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "4 haftada",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "faiz",
+        "arabuluculuk"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "İkinci el araçta gizli ayıp ve hatalı ekspertiz zararına karşı haklarını öğrendin; aracını güvenle aldıktan sonra trafikte haklı olduğun bir kaza yaşarsan tamir dışında araç değer kaybı tazminatı da senin hakkındır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci el",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda komisyonsuz değer kaybı alma yolunu anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "İkinci el",
+    "beş net",
+    "İkinci adım",
+    "5664 sms",
+    "ikinci el",
+    "Beşinci adım",
+    "3 ila 4 hafta",
+    "3 ila",
+    "4 haftada"
+  ]
+}

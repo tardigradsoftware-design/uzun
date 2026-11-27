@@ -1,0 +1,448 @@
+{
+  "id": "VID_048",
+  "subject": "Otopark, Vale ve Oto Yıkama Hasar Sorumluluğu Nedir? Masraf ve Değer Kaybı Alma Rehberi",
+  "objective": "O tabela hukuken tamamen geçersizdir; tüm masrafını ve değer kaybını almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "2 ila 4 ay",
+    "4 ay"
+  ],
+  "amounts": [],
+  "warnings": [
+    "hak kaybı",
+    "yapma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "sözleşme",
+    "tüketici",
+    "arabuluculuk",
+    "faiz",
+    "tazminat",
+    "kusur"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Ücretli otoparkta, valede veya oto yıkamada aracına vurulup çizildiğinde ya da eşyan çalındığında işletmenin duvardaki 'hasar ve kayıplardan sorumlu değiliz' tabelasını göstermesi seni yıldırmasın.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "O tabela hukuken tamamen geçersizdir; tüm masrafını ve değer kaybını almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Tek bir yanlış hareketle davanı kaybedebilirsin: Hasarı görüp otopark kapısından dışarı çıktığın an işletme hasarın yolda olduğunu iddia eder.",
+      "role": "statement",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, aracı kesinlikle yerinden oynatmadan delil toplamak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Hasarı fark ettiğin an otoparktan veya yıkamacıdan dışarı çıkma; dışarı çıktığın an işletme hasarın yolda olduğunu iddia eder.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Giriş fişini, vale biletini veya ödeme slipini sakla; aracın hasarlı yerini, plakasını ve işletmenin tabelasını aynı kesintisiz videoda çek.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, 112’yi arayıp olay yeri tespit tutanağı tutturmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "count",
+          "text": "112’yi arayıp",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "İşletme hasarı kabul etmezse hemen 112’yi arayıp polis çağır, olay yeri tespit tutanağı tuttur ve güvenlik kamerası görüntülerinin silinmemesi için polisin kayıt altına almasını talep et.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "112’yi arayıp",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "altına almasını",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 8,
+      "text": "Otopark veya vale sorumlusu sana duvardaki yazıyı görmedin mi, hasardan ve çalınmadan biz sorumlu değiliz derse vereceğin net cevap şu: Borçlar Kanunu’na göre tek taraflı sorumsuzluk tabelası geçersizdir, aracımı oynatmıyorum ve polis tespit tutanağı tutturuyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi o tabelanın neden sıfır hükmünde olduğuna geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır hükmünde",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, duvardaki yazının neden sıfır hükmünde olduğunu bilmek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır hükmünde",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Türk Borçlar Kanunu’na göre aracını ve anahtarını teslim ettiğin an Saklama Sözleşmesi kurulur.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 12,
+      "text": "İşletme aracını özenle korumakla yükümlüdür; tek taraflı asılan sorumlu değiliz tabelası tüketici hukukunda haksız şarttır ve geçersizdir.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 13,
+      "text": "Senin de otoparkta, valede veya oto yıkamada aracın çizilip sorumluluk kabul edilmediği oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Hangi bahaneyi öne sürdüler, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, yetkili servisten detaylı fatura ve ekspertiz almak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Aracını yetkili serviste tamir ettir, parça ve işçilik kalemlerini gösteren resmi faturanı kendi adına kestir.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "Otopark ve vale hasar protokolünü unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "İşletme tamir faturanı ödemeyi reddederse hem tamiri hem değer kaybını hangi kanaldan alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, ödeme yapmazlarsa TÜBİS veya arabuluculuk.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "arabuluculuk"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "İşletme faturanı ödemezse tutanak, fiş ve servis faturanla tutara göre e-Devlet Tüketici Hakem Heyeti’ne ya da tüketici arabuluculuğuna başvur; hem tamir parasını hem de araç değer kaybını faiziyle tahsil edersin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "search",
+        "apply",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "faiz",
+        "tüketici"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi şöyledir: Olay yeri polis tutanağı ve yetkili servis faturasıyla yapılan TÜBİS veya arabuluculuk başvurusu ortalama 2 ila 4 ay içinde hem tamir masrafını hem değer kaybını tahsil ettirir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ay",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "arabuluculuk"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Otoparkta, valede veya yıkamada aracına verilen hasarı 'sorumlu değiliz' tabelasına rağmen nasıl alacağını öğrendin; trafikte başka bir aracın kusuruyla kaza yaşadığında ise tamir dışında araç değer kaybı tazminatı da alabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kusur"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda komisyonsuz değer kaybı başvurusunu gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "İkinci adım",
+    "112’yi arayıp",
+    "altına almasını",
+    "sıfır hükmünde",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ay"
+  ]
+}

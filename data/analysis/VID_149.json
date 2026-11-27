@@ -1,0 +1,415 @@
+{
+  "id": "VID_149",
+  "subject": "Apartman Ortak Alan (Bahçe, Otopark, Teras, Koridor) İşgali Nasıl Kaldırılır? (KMK 16)",
+  "objective": "İşgali hukuken sonlandırmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB",
+    "Belediye",
+    "e-Devlet",
+    "CİMER",
+    "İcra Dairesi"
+  ],
+  "platforms": [
+    "GİB",
+    "Belediye",
+    "e-Devlet",
+    "CİMER"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "7 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "ihbar",
+    "icra"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Apartman ve sitelerde merdiven boşluğu, sığınak, bahçe, teras, kömürlük ve otopark gibi ortak alanların tek bir daire sahibi veya giriş kat sakini tarafından işgal edilmesi Kat Mülkiyeti Kanunu’na kesin olarak aykırıdır.",
+      "role": "hook",
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "İşgali hukuken sonlandırmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Birçok daire sakini 'yönetici izin vermiş' diyerek ortak alan işgaline sessiz kalıyor; oysa ilk adımda göreceğin üzere tapudaki yönetim planı değişmeden kimse ortak alanı sahiplenemez.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, tapudaki mimari projeyi ve yönetim planını kontrol et.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Kat Mülkiyeti Kanunu madde 16’ya göre yönetim planında açıkça tek bir daireye tahsis edilmediği sürece bahçe, otopark, teras ve koridorlar tüm kat maliklerinin arsa payı oranında ortak alanıdır; yöneticinin sözlü izniyle bile kimse sahiplenemez.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "16’ya göre",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, işgali tarihli fotoğraf ve video ile belgele.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Kapatılan bahçeyi, otoparka çakılan özel demir dubayı veya merdiven sahanlığına konulan ayakkabılık ve dolapları net şekilde fotoğrafla.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Ortak bahçeyi veya otoparkı kapatan komşun sana yöneticiyle konuştum izin verdi, burayı yıllardır ben kullanıyorum derse vereceğin net cevap şu: Kat Mülkiyeti Kanunu madde 16 gereği tüm kat maliklerinin oy birliği olmadan kimse ortak alanı sahiplenemez, resmi imar ve mahkeme sürecini başlatıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "16 gereği",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi kaçak yapılaşmada belediye şikayetine geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, kaçak yapılaşma varsa belediye imar şikayeti aç.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Eğer komşun terası cam balkon veya duvarla kapatıp odaya çevirdiyse ya da bahçeye sabit yapı yaptıysa ilçe belediyesi İmar ve Zabıta Müdürlüğü’ne ve e-Devlet CİMER’e mimari projeye aykırı kaçak yapı ihbarında bulun; belediye para cezası ve yıkım kararı çıkarır.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "cimer",
+        "belediye"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Senin apartmanında veya sitende ortak otoparkı, bahçeyi, terası ya da koridoru kendi özel alanı gibi kapatan komşu oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Nasıl çözdünüz, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, yönetime yazılı ihtar ver ve karar defterine işlet.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Apartman yönetimine yazılı başvurup işgalciye 7 gün içinde eski hale getirme ihtarı gönderilmesini sağla.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "send",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "KMK 16 ortak alan haklarını ve şikayet sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "16 ortak",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Tek bir kat maliki olarak bile açabileceğin o davanın sonunda işgalin söküm masrafını kim öder?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, Sulh Hukuk Mahkemesi’nde Müdahalenin Men’i davası.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "İşgal kaldırılmazsa tek bir kat maliki olarak bile Sulh Hukuk Mahkemesi’ne El Atmanın Önlenmesi ve Eski Hale Getirme davası açabilirsin; mahkeme işgalin masrafları işgalciye ait olmak üzere icra zoruyla sökülmesine hükmeder.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi etkilidir: Kaçak yapılaşmada belediye zabıtası yıkım ve para cezası uygular; Sulh Hukuk’ta tek malik olarak bile açacağın müdahalenin men’i davasında söküm masrafını işgalci komşu öder.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [
+        "open",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:belediye:web"
+    },
+    {
+      "i": 22,
+      "text": "Apartman bahçesi, otopark, teras veya koridor gibi ortak alanları işgal eden komşuya karşı belediye yıkımı ve mahkeme yolunu öğrendin; apartman yaşamında sürekli gece gürültüsü ve balkondan çöp atma gibi ihlallerde de resmi tutanakla yaptırım uygulatabilirsin.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "gib",
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda gürültücü komşuyu durdurma yolunu anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "16’ya göre",
+    "İkinci adım",
+    "16 gereği",
+    "7 gün",
+    "16 ortak",
+    "altında net",
+    "Beşinci adım"
+  ]
+}

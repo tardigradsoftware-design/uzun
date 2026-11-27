@@ -1,0 +1,539 @@
+{
+  "id": "VID_085",
+  "subject": "Reddi Miras Nasıl Yapılır? 3 Ay Süresi, Borca Batıklık ve Hükmen Red Rehberi",
+  "objective": "Türk Medeni Kanunu madde 606 kapsamında borçlu mirastan tamamen kurtulmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "İcra Dairesi",
+    "e-Devlet",
+    "Noter"
+  ],
+  "platforms": [
+    "Banka",
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "3 ay",
+    "3 ayda",
+    "3 aylık",
+    "3 ayı",
+    "1 ila 3 hafta",
+    "3 hafta",
+    "7 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "süreyi kaçır",
+    "yapma",
+    "asla"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "icra",
+    "kanun",
+    "madde",
+    "hak düşürücü",
+    "dilekçe",
+    "itiraz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Vefat eden bir yakınının geride mal varlığı değil, yüklü banka, vergi ve icra borçları bıraktığını öğrendiysen, 3 ay içinde harekete geçmezsen mirasçı olarak tüm o borçlar senin maaşına ve mal varlığına kalır.",
+      "role": "hook",
+      "institutions": [
+        "bank",
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ay",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Türk Medeni Kanunu madde 606 kapsamında borçlu mirastan tamamen kurtulmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "606 kapsamında",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "İlk 3 ayda vefat edenin hesabından küçük bir tutar bile çekersen ikinci adımda göreceğin örtülü kabul kuralı yüzünden tüm red hakkın anında yanar.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ayda",
+          "sentence": 2
+        },
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, 3 aylık hak düşürücü süreyi kaçırmadan borç durumunu araştır.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 aylık",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [
+        "hak düşürücü"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Ölümü öğrendiğin tarihten itibaren tam 3 ay içinde mirası reddetme hakkın vardır.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ay",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Önce noterden veya Sulh Hukuk Mahkemesi’nden Veraset İlamı yani mirasçılık belgesi çıkar, ardından e-Devlet Veraset İlamı Sorgulama ve banka-tapu-vergi dairesi kayıtlarıyla vefat edenin malı mı yoksa borcu mu fazla hızlıca tespit et.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet",
+        "bank",
+        "noter"
+      ],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, en tehlikeli hata: 3 ay içinde hiçbir malına dokunma.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "click"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "3 ay",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Vefat edenin banka hesabından para çekmek, aracını kullanmak veya kiracısından kira toplamak kanunen mirası örtülü kabul sayılır ve reddi miras hakkını anında yakar; karar verene kadar terekeye kesinlikle dokunma.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "click",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 8,
+      "text": "Akrabalar veya banka sana vefat edenin aracını şimdilik kullan, borçları sonra düşünürüz derse vereceğin net cevap şu: İlk 3 ayda mirastan tek bir mal bile kullanmak örtülü kabul sayılır ve reddi miras hakkımı yakar, hiçbir şeye dokunmadan mahkemeye başvuruyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "click",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ayda",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi Sulh Hukuk başvuru adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, Sulh Hukuk Mahkemesi’ne kayıtsız şartsız ret dilekçesi ver.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Vefat edenin son yerleşim yerindeki Sulh Hukuk Mahkemesi’ne kimliğin ve veraset ilamınla bizzat git.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Dilekçede Mirası kayıtsız ve şartsız olarak reddediyorum beyanını yazıp harcını yatır; mahkeme reddi tescil edip karar verir.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Vefat eden yakınının hesabından küçük bir tutar çekmenin bile borçlu mirası kabul etmiş sayıldığını daha önce duymuş muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, altsoyun yani çocuklarının durumunu unutma.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Sen mirası reddettiğinde borç senin payından kendi çocuklarına geçebilir; eğer 18 yaş altı çocuğun varsa veli sıfatıyla onlar adına da mutlaka reddi miras işlemi yapmalısın.",
+      "role": "warning",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "18 yaş",
+          "sentence": 16
+        },
+        {
+          "kind": "count",
+          "text": "altı çocuğun",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "3 ay süresi ve örtülü kabul yasağını unutmamak için ekrandaki reddi miras kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ay",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Peki 3 aylık süreyi çoktan kaçırdıysan ama borçların maldan fazla olduğu açıksa hangi davayla kurtulacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 aylık",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, 3 ayı kaçırdıysan B planı: Hükmen Red davası.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "3 ayı",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Vefat anında borçların mal varlığından fazla olduğu yani borca batıklık açıkça belliyse, 3 ay geçmiş olsa bile hiçbir süreye bağlı olmadan Asliye Hukuk Mahkemesi’nde Mirasın Hükmen Reddi davası açıp borçlardan yine kurtulabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ay",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi hızlıdır: Ölümü öğrendiğin tarihten itibaren 3 ay içinde Sulh Hukuk Mahkemesi’ne verilen reddi miras dilekçesi genellikle 1 ila 3 hafta içinde tescil edilir ve tüm borçlardan tamamen kurtulursun.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ila 3 hafta",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "3 ay",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "1 ila",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "3 hafta",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "Borçlu mirastan 3 ay içinde reddi mirasla kurtulmayı ve süreyi kaçırdıysan hükmen red yolunu öğrendin; eğer bu süreçte veya başka bir sebeple adına haksız bir icra ödeme emri gelirse 7 gün içinde durdurman şart.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ay",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda icra itiraz dilekçesini adım adım gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe",
+        "itiraz",
+        "icra"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "3 ay",
+    "606 kapsamında",
+    "beş net",
+    "3 ayda",
+    "ikinci adımda",
+    "3 aylık",
+    "İkinci adım",
+    "18 yaş",
+    "altı çocuğun",
+    "Beşinci adım",
+    "3 ayı",
+    "1 ila 3 hafta",
+    "1 ila",
+    "3 hafta",
+    "7 gün"
+  ]
+}

@@ -14,7 +14,7 @@ export type TransitionKind =
 
 export type StyleName =
   | 'cinematic' | 'editorial' | 'minimalist' | 'documentary' | 'premium' | 'infographic'
-  | 'technical' | 'abstract' | 'dramatic' | 'illustrative' | 'experimental';
+  | 'technical' | 'abstract' | 'dramatic' | 'illustrative' | 'experimental' | 'legal';
 
 export type DesignStyle = {
   name: StyleName;
@@ -52,6 +52,16 @@ export type DesignStyle = {
 const base = (p: PaletteName) => PALETTES[p];
 
 export const STYLES: Record<StyleName, DesignStyle> = {
+  legal: {
+    name: 'legal', description: 'Premium light legal-education look: ivory paper, navy ink, one civic red accent, serif headlines, crisp UI simulations.',
+    palette: base('legalIvory'),
+    type: { display: FONT.interTight, headline: FONT.interTight, body: FONT.inter, mono: FONT.jetbrains, serif: FONT.fraunces, displayTracking: -0.035, displayWeight: 700, headlineWeight: 650, caption: FONT.inter, uppercaseDisplay: false },
+    motion: { spring: SPRINGS.snappy, ease: 'emphasized', exitEase: 'exit', wordStagger: 2.5, charStagger: 1, enterFrames: 14, cameraDrift: 0.03, energy: 0.6 },
+    effects: { grain: 0, vignette: 0, glow: 0, chromatic: 0, lightLeaks: false, motionBlur: false },
+    layout: { margin: 120, grid: 12, radius: 22 },
+    transitions: { primary: ['blurDissolve', 'zoomThrough', 'whipPan', 'slide'], accent: ['maskReveal', 'iris', 'splitPanels'], durationFrames: 14 },
+    background: 'paper',
+  },
   cinematic: {
     name: 'cinematic', description: 'Film-title feel: wide serif/sans pairing, slow camera, light, grain, depth.',
     palette: base('midnightGold'),

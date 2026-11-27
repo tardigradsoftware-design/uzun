@@ -1,0 +1,436 @@
+{
+  "id": "VID_111",
+  "subject": "Yüksek Gelen Elektrik, Su ve Doğalgaz Faturasına Nasıl İtiraz Edilir? Sayaç Muayene Rehberi",
+  "objective": "EPDK ve belediye tarifeleri kapsamında faturanı düzelttirmenin ve fazla ödediğini geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Belediye",
+    "İcra Dairesi",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "Belediye",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "6 aylık"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "risk",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "itiraz",
+    "icra",
+    "tüketici",
+    "iade",
+    "tazminat"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Her ay düzenli gelen elektrik, su veya doğalgaz faturan hiçbir kullanım değişmediği halde aniden iki üç katına fırladıysa bunu sessizce ödemek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki üç katına",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "EPDK ve belediye tarifeleri kapsamında faturanı düzelttirmenin ve fazla ödediğini geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Ancak faturayı itiraz etmeden doğrudan ödersen düzeltme zorlaşır; dördüncü adımda aboneliğin kesilmeden ihtirazi kayıtla nasıl güvende kalacağını göstereceğim.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, sayaç endeksini kendi gözünle kontrol etmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Faturanın üzerindeki Son Endeks rakamını evindeki elektrik, su veya doğalgaz sayacının ekranındaki güncel rakamla karşılaştır ve tarihli fotoğraf çek.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Eğer faturadaki rakam sayacın üstündeki rakamdan büyükse açıkça yanlış okuma yapılmıştır.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, son ödeme tarihinden önce resmi itiraz kaydı açmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Dağıtım şirketinin veya belediye su idaresinin online işlemler ekranından Fatura İtirazı ve Sayaç Muayene Talebi oluştur; çektiğin sayaç fotoğrafını ve geçmiş 6 aylık ortalama faturalarını ekle.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "belediye"
+      ],
+      "actions": [
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 aylık",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 8,
+      "text": "Dağıtım şirketi gişesi sana sayaç ne yazdıysa tüketimin odur, faturayı ödeyip git, itiraz etsen de değişmez derse vereceğin net cevap şu: Son ödeme tarihi geçmeden resmi sayaç muayene talebimi açıyorum ve itiraz kayıt numaramı yazılı istiyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi sayaç laboratuvar testi ve ücret kuralına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, sayaç laboratuvar testi ve ücret kuralı.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Kurum sayacını söküp yerine yedek sayaç takarak Sanayi ve Teknoloji Bakanlığı denetimindeki muayene istasyonuna gönderir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Sayaç hatalı veya hızlı dönüyor çıkarsa hiçbir muayene ücreti ödemezsin ve son faturaların geriye dönük ortalama tüketimine göre yeniden hesaplanır.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 13,
+      "text": "Sana da bir ay normalin üç dört katı gelen akıl almaz elektrik, su veya doğalgaz faturası oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "üç dört katı",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Sayaç testinden ne sonuç çıktı, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, icra ve kesme riskine karşı ödeme taktiği.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "İtiraz sürerken aboneliğinin kesilmemesi için faturaya İhtirazi kayıtla ödenmiştir notu düşerek ödeyebilir; hata tespit edildiğinde tüm fazlalığı nakit ya da sonraki faturalardan indirimle geri alırsın.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "Sayaç kontrolü ve ihtirazi kayıt adımını unutmamak için ekrandaki fatura itiraz kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Dağıtım şirketi haklı itirazını reddederse hangi iki resmi e-Devlet kanalına başvuracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki resmi",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, kurum reddederse B planı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Haksız ret gelirse sayaç fotoğrafı ve geçmiş faturalarla e-Devlet’ten EPDK’ya ve Tüketici Hakem Heyeti’ne ücretsiz başvur.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi nettir: Sanayi ve Teknoloji Bakanlığı laboratuvarında sayaç hatalı çıkarsa test ücreti alınmaz, faturan düzeltilir ve ihtirazi kayıtla ödediğin fazla tutar doğrudan hesabına iade edilir.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Normalin kat kat üstünde gelen elektrik, su ve doğalgaz faturasında sayaç muayenesi ve itiraz yolunu öğrendin; elektrik tarafında voltaj dalgalanması yüzünden kombin veya beyaz eşyan arızalandıysa tüm tamir masrafını da dağıtım şirketi ödemek zorundadır.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda cihaz hasarı tazminatını anlattım, hemen bak.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "iki üç katına",
+    "beş net",
+    "İkinci adım",
+    "6 aylık",
+    "üç dört katı",
+    "iki resmi",
+    "Beşinci adım"
+  ]
+}

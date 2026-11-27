@@ -1,0 +1,501 @@
+{
+  "id": "VID_123",
+  "subject": "Düğün Salonu, Organizasyon ve Fotoğrafçı Kapora İadesi Nasıl Alınır? (TBK 177 ve TÜBİS)",
+  "objective": "Paranı geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Noter",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [
+    "6502"
+  ],
+  "deadlines": [
+    "2 ila 4 ay",
+    "4 ay"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "çalışma",
+    "hak kaybı",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kusur",
+    "sözleşme",
+    "iade",
+    "madde",
+    "kanun",
+    "tüketici",
+    "fesih",
+    "faiz",
+    "arabuluculuk",
+    "cezai şart"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Düğün salonu, organizasyon şirketi, fotoğrafçı veya gelinlik atölyesiyle yaptığın anlaşmayı iptal etmek zorunda kaldığında ya da düğün günü vaat edilen ses, yemek ve fotoğraf hizmeti kusurlu çıktığında paranı yakmak zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Paranı geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "İşletme iptal yüzünden gerçekten somut zarar ettiğini yani o günü başkasına satamadığını ispatlayamazsa, sözleşmede iade yok yazsa bile kaporanı geri vermek zorundadır.",
+      "role": "statement",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, 'kapora yanar' maddesinin hukuken geçersiz olduğunu bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "6502 sayılı Tüketici Kanunu’na göre tüketiciyle pazarlık edilmeden matbu sözleşmeye yazılan 'iptal halinde kapora iade edilmez' maddesi haksız şarttır.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı Tüketici Kanunu",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "kanun",
+        "madde",
+        "tüketici",
+        "iade"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 5,
+      "text": "Türk Borçlar Kanunu madde 177 gereği verilen ön ödeme bağlanma parasıdır; işletme iptal nedeniyle gerçekten zarara uğradığını örneğin o tarihi başkasına satamadığını ispatlayamazsa paranın tamamını iade etmek zorundadır.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "177 gereği",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, iptali mümkün olan en erken tarihte yazılı bildir.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Düğün tarihine aylar varken iptal ediyorsan işletmeye noterden, iadeli taahhütlü postayla veya resmi e-postadan yazılı fesih bildirimi yap ki o günü başkasına kiralama şansı olduğunu kanıtla.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade",
+        "fesih"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 8,
+      "text": "Düğün salonu veya fotoğrafçı sana sözleşmede kapora iade edilmez yazıyor, iptal edersen tüm paran yanar derse vereceğin net cevap şu: Türk Borçlar Kanunu madde 177 gereği o tarihi başkasına satamayıp somut zarar ettiğinizi ispatlamadan kaporamı yakamazsınız, yazılı iade talebimi teslim alın.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "177 gereği",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "kanun",
+        "madde",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi düğün günü kusurlu hizmet kanıtına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, düğün günü kusurlu hizmet varsa anında kanıtla.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Yemekler soğuk çıktıysa, salon klimaları çalışmadıysa, vaat edilen video teslim edilmediyse o an fotoğraf, video ve misafir tanıklığı topla.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Senin veya bir yakınının düğün salonu, organizasyon ya da fotoğrafçıya verdiği kapora iade edilmeyip yakılmaya çalışıldı mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Geri alabildiniz mi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, ödeme dekontlarını ve sözleşmeyi dosyala.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Elden para verme; IBAN’a gönderirken açıklamaya mutlaka tarih ve düğün organizasyon ön ödemesi yaz.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "send",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "TBK 177 bağlanma parası ve dekont kurallarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "177 bağlanma",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Salon veya fotoğrafçı kaporanı iade etmeyi reddederse tutara göre hangi iki yoldan paranı faiziyle alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki yoldan",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "faiz",
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, e-Devlet TÜBİS veya tüketici arabuluculuğu.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "İşletme kaporanı veya kusurlu hizmet indirimi bedelini ödemezse tutar sınırına göre e-Devlet Tüketici Hakem Heyeti’ne veya zorunlu tüketici arabuluculuğuna başvurup paranı yasal faiziyle geri alırsın.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply",
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "faiz",
+        "tüketici",
+        "kusur"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi nettir: Erken yazılı iptal ve ödeme dekontlarıyla yapılan e-Devlet TÜBİS veya arabuluculuk başvurusu ortalama 2 ila 4 ay içinde haksız tutulan kaporayı faiziyle geri aldırır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ay",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "faiz",
+        "arabuluculuk"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 23,
+      "text": "Düğün salonu, organizasyon ve fotoğrafçı sözleşmelerinde 'kapora yanar' maddesinin geçersizliğini ve paranı geri almayı öğrendin; yüksek tutarlı hizmet sözleşmelerine kalemi değdirmeden önce gizli cezai şartları baştan ayıklaman çok daha güvenlidir.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "madde",
+        "cezai şart"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda her sözleşmedeki 5 tuzağı anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "5 tuzağı",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "6502 sayılı Tüketici Kanunu",
+    "6502 sayılı",
+    "177 gereği",
+    "İkinci adım",
+    "177 bağlanma",
+    "iki yoldan",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ay",
+    "5 tuzağı"
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "id": "VID_116",
+  "subject": "İcra ve Banka Borçlarında Zamanaşımı Süreleri Nelerdir? (3, 5 ve 10 Yıl Kuralı Rehberi)",
+  "objective": "Zamanaşımı savunmasını doğru kullanmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "İcra Dairesi",
+    "UYAP",
+    "e-Devlet",
+    "BDDK",
+    "KVKK"
+  ],
+  "platforms": [
+    "Banka",
+    "UYAP",
+    "e-Devlet",
+    "BDDK",
+    "KVKK"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "On yıl",
+    "10 yıldır",
+    "5 yıl",
+    "3 yıldır",
+    "7 günde",
+    "7 gün",
+    "10 yıl",
+    "10 yıllık"
+  ],
+  "amounts": [
+    "'100 lira",
+    "100 lira",
+    "100 tl",
+    "10 lira"
+  ],
+  "warnings": [
+    "uyarı",
+    "yapma",
+    "tuzak",
+    "hak kaybı",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "icra",
+    "zamanaşımı",
+    "sözleşme",
+    "kanun",
+    "vade",
+    "haciz",
+    "itiraz",
+    "dilekçe",
+    "madde"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "On yıl önce kapanmış sandığın bir banka borcu, telefon faturası veya senet için aniden icra uyarısı ya da tahsilat araması geldiğinde panikle ödeme yaparsan düşmüş bir borcu kendi elinle yeniden canlandırmış olursun.",
+      "role": "hook",
+      "institutions": [
+        "bank",
+        "icra"
+      ],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "On yıl",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Zamanaşımı savunmasını doğru kullanmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "zamanaşımı"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Varlık şirketlerinin en zekice tuzağı üçüncü adımda göreceğin '100 lira sembolik ödeme yapın' teklifidir; o tek transferle düşmüş borcu kendi elinle yeniden canlandırırsın.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "'100 lira",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, borç türüne göre zamanaşımı süresini bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "zamanaşımı"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Türk Borçlar Kanunu’na göre genel sözleşme, banka kredisi ve kredi kartı borçlarında zamanaşımı 10 yıldır.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 yıldır",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "zamanaşımı",
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 5,
+      "text": "Kira borçları ve işçi alacakları 5 yıl, çek ve bono yani senetlerde ise vadeden itibaren 3 yıldır.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 5
+        },
+        {
+          "kind": "deadline",
+          "text": "3 yıldır",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [
+        "vade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, UYAP’tan dosyanın son işlem tarihini kontrol et.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "uyap"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "e-Devlet İcra Dosyası Sorgulama ve UYAP Vatandaş Portalı’ndan dosyanın safahatına bak.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "uyap",
+        "icra"
+      ],
+      "actions": [
+        "search",
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 8,
+      "text": "Alacaklı icra dosyasında uzun yıllar boyunca hiçbir haciz veya yenileme işlemi yapmadıysa ve son işlemden itibaren zamanaşımı süresi dolduysa dosya takipten düşmüştür.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "zamanaşımı",
+        "icra",
+        "haciz"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 9,
+      "text": "Varlık yönetim şirketi seni arayıp eski dosyanı kapatmak için bugün sadece 100 lira sembolik ödeme yap, gerisini bölelim derse vereceğin net cevap şu: Borç zamanaşımına uğramıştır, telefonda hiçbir ödeme sözü vermiyorum ve tek kuruş yatırmıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call",
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "100 lira",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "zamanaşımı"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi tam bu en tehlikeli 100 TL tuzağının detayına geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "100 tl",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, en büyük tuzak: Telefonda borcu kabul etme ve 10 lira bile yatırma.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "10 lira",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Varlık şirketleri zamanaşımına uğramış borcu canlandırmak için 100 lira sembolik ödeme yapın veya borcumu taksitle ödeyeceğim mesajı atın der; küçük bir ödeme bile yaparsan borcu ikrar etmiş sayılırsın ve zamanaşımı sıfırlanır.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "100 lira",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [
+        "zamanaşımı"
+      ],
+      "visual": "stat"
+    },
+    {
+      "i": 13,
+      "text": "Seni de yıllar önce kapanmış veya unutulmuş eski bir borç için arayıp küçük bir ödeme yap dosyanı açalım diyen varlık şirketi oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "open",
+        "call",
+        "pay"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, yeni ödeme emrinde 7 günde zamanaşımı itirazı.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 günde",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "zamanaşımı"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Eski borç için yeni icra açıldıysa 7 gün içinde icra dairesine Borç zamanaşımına uğramıştır, borca ve ferilerine itiraz ediyorum dilekçesi ver.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "itiraz",
+        "zamanaşımı",
+        "icra"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "3, 5, 10 yıl zamanaşımı tablosunu unutmamak için ekrandaki borç savunma kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "3, 5",
+          "sentence": 18
+        },
+        {
+          "kind": "count",
+          "text": "5, 10",
+          "sentence": 18
+        },
+        {
+          "kind": "deadline",
+          "text": "10 yıl",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [
+        "zamanaşımı"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Takip yıllar önce kesinleştiyse ama son işlemden beri zamanaşımı dolduysa hangi mahkemede dosya kapatma davası açacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "zamanaşımı"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, kesinleşmiş eski dosyada İcranın Geri Bırakılması.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Takip kesinleştikten sonra zamanaşımı dolduysa İcra Hukuk Mahkemesi’ne İİK madde 71 kapsamında İcranın Geri Bırakılması davası açarak takibi tamamen durdur.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "71 kapsamında",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "zamanaşımı",
+        "icra",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi kesindir: Zamanaşımı dolmuş borca tek kuruş yatırmadan 7 gün içinde icra itirazı veya İcra Hukuk Mahkemesi’nde İcranın Geri Bırakılması davası açtığında dosya tamamen düşer.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "open",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "zamanaşımı",
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Eski banka veya icra borçlarında 3, 5 ve 10 yıllık zamanaşımı savunmasını ve sembolik 100 TL tuzağını öğrendin; bu borçlar için varlık yönetim şirketleri veya hukuk büroları aileni arayıp taciz ediyorsa buna da anında ağır ceza kestirebilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank",
+        "icra"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "3, 5",
+          "sentence": 24
+        },
+        {
+          "kind": "count",
+          "text": "5 ve",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "10 yıllık",
+          "sentence": 24
+        },
+        {
+          "kind": "amount",
+          "text": "100 tl",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "zamanaşımı",
+        "icra"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda KVKK ve BDDK şikayet yolunu anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "bddk",
+        "kvkk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "On yıl",
+    "beş net",
+    "'100 lira",
+    "10 yıldır",
+    "5 yıl",
+    "3 yıldır",
+    "İkinci adım",
+    "100 lira",
+    "100 tl",
+    "10 lira",
+    "7 günde",
+    "7 gün",
+    "3, 5",
+    "5, 10",
+    "10 yıl",
+    "Beşinci adım",
+    "71 kapsamında",
+    "5 ve",
+    "10 yıllık"
+  ]
+}

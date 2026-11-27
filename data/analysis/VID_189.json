@@ -1,0 +1,528 @@
+{
+  "id": "VID_189",
+  "subject": "Devlet ve Üniversite Hastanesinde Tıbbi İhmal (Malpraktis) Tazminatı: 1 Yıl Ön Başvuru Rehberi",
+  "objective": "Doğru hukuki yolu beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB",
+    "e-Nabız"
+  ],
+  "platforms": [
+    "GİB",
+    "e-Nabız"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "1 yıl",
+    "5 yıl",
+    "komplikasyon ile malpraktis ay",
+    "60 gün",
+    "30 günde",
+    "30 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "yapma",
+    "risk",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "hak düşürücü",
+    "tazminat",
+    "madde",
+    "kanun",
+    "dilekçe",
+    "kusur",
+    "sözleşme",
+    "tüketici"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Kamu hastanesinde veya devlet üniversitesi hastanesinde yaşanan ağır tıbbi hata yani malpraktis sonucunda hasta zarar gördüyse, yanlış mahkemeye başvurmak hem yıllar kaybettirir hem de hak düşürücü süreyi yakar.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "hak düşürücü"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Doğru hukuki yolu beş net adımda anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Kamu hastanesindeki bir doktor hatasında özel hastanedeki gibi doğrudan hekime dava açanlar, ilk iki adımdaki usul kuralı yüzünden davayı baştan kaybediyor.",
+      "role": "fact",
+      "institutions": [
+        "gib"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki adımdaki",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:gib:web"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, kamu hastanesinde davalı doktor değil idaredir.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Anayasa madde 129/5 gereği devlet hastanesindeki hekim hatasında doğrudan doktorun şahsına değil, Sağlık Bakanlığı’na; üniversite hastanesinde ise ilgili Üniversite Rektörlüğü’ne karşı İdare Mahkemesi’nde Tam Yargı yani tazminat davası açılır.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "date",
+          "text": "129/5 gereği",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "madde"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, 1 yıl içinde idareye yazılı ön başvuru şartını kaçırma.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "İdari Yargılama Usulü Kanunu madde 13’e göre tıbbi hatayı ve zararı öğrendiğin tarihten itibaren en geç 1 yıl ve her halde olaydan itibaren 5 yıl içinde önce Sağlık Bakanlığı’na ya da Rektörlüğe yazılı tazminat başvurusu yapmak zorunludur; ön başvuru yapmadan doğrudan dava açarsan usulden reddedilir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "open",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "13’e göre",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kanun",
+        "madde"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 7,
+      "text": "Kamu hastanesinde tıbbi hata yaşadığında birçok kişi özel hastanedeki gibi doğrudan doktora tazminat davası açmaya çalışıp davayı usulden kaybediyor; oysa ilk 1 yıl içinde doğrudan idareye yani Bakanlığa veya Rektörlüğe ön başvuru zorunludur.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [
+        "open",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "ui-walkthrough:gib:web"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi tüm tıbbi dosyanı güvenceye alma adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, e-Nabız ve hastane dosyasının tamamını güvenceye al.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Ameliyat notları, hemşire gözlem formları, anestezi kayıtları, epikriz, tüm kan tahlilleri ve radyoloji CD’lerinin onaylı fotokopisini Hasta Hakları Yönetmeliği gereği yazılı dilekçeyle hastane başhekimliğinden eksiksiz teslim al.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Devlet ve üniversite hastanelerindeki tıbbi hatalarda 1 yıl içinde idareye ön başvuru yapmadan dava açılamadığını daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, komplikasyon ile malpraktis ayrımını bil.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "komplikasyon ile malpraktis ay",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Beklenebilen ve önceden aydınlatılmış onam formunda sana anlatılan tıbbi riskler komplikasyondur; ancak tıp kurallarına aykırı özensizlik, içeride gazlı bez unutulması veya yanlış organ müdahalesi malpraktistir ve tam tazminat doğurur.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "İYUK 13 1 yıl ön başvuru ve 60 gün dava kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "13",
+          "sentence": 16
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 16
+        },
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 17,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Ön başvuruna 30 günde cevap gelmezse kaç gün içinde hangi mahkemede Tam Yargı davası açacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 günde",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, 30 günde ret gelirse İdare Mahkemesi ve ceza şikayeti.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        },
+        {
+          "kind": "deadline",
+          "text": "30 günde",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Ön başvuruna 30 gün içinde cevap verilmez veya reddedilirse 60 gün içinde İdare Mahkemesi’nde maddi-manevi tazminat davası aç; ağır kusur varsa eş zamanlı Cumhuriyet Başsavcılığı’na taksirle yaralama suç duyurusu yap.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kusur"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi kesindir: Hatayı öğrendiğin tarihten itibaren 1 yıl içinde yapılan ön başvuruya 30 gün içinde cevap gelmez veya ret verilirse 60 gün içinde İdare Mahkemesi’nde Tam Yargı davası açılır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Devlet ve üniversite hastanelerinde tıbbi ihmal yani malpraktis durumunda 1 yıl ön başvuru ve İdare Mahkemesi yolunu öğrendin; eğer hatalı işlem özel bir klinikte yapılan estetik veya diş tedavisi ise orada Eser Sözleşmesi gereği çok daha hızlı tüketici tazminatı devreye girer.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "sözleşme",
+        "tüketici"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda estetik ve diş hatası tazminatını anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "iki adımdaki",
+    "129/5 gereği",
+    "İkinci adım",
+    "1 yıl",
+    "13’e göre",
+    "5 yıl",
+    "komplikasyon ile malpraktis ay",
+    "13",
+    "60 gün",
+    "altında net",
+    "30 günde",
+    "Beşinci adım",
+    "30 gün"
+  ]
+}

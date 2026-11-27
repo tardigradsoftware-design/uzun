@@ -1,0 +1,491 @@
+{
+  "id": "VID_091",
+  "subject": "Özel Öğrenci Yurdundan Erken Ayrılma, Ücret İadesi ve Senet Geri Alma Rehberi",
+  "objective": "Gençlik ve Spor Bakanlığı Özel Öğrenci Barınma Hizmetleri Yönetmeliği ve Tüketici Kanunu kapsamında cezasız çıkış ve senet iadesinin beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "İcra Dairesi",
+    "Noter",
+    "e-Devlet",
+    "CİMER",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "CİMER",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "5-7 gün",
+    "2 ila 4 ay",
+    "4 ayda"
+  ],
+  "amounts": [],
+  "warnings": [
+    "ceza",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "sözleşme",
+    "kanun",
+    "tüketici",
+    "iade",
+    "icra",
+    "fesih",
+    "madde",
+    "cezai şart",
+    "dilekçe",
+    "yönetmelik",
+    "itiraz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Üniversite veya lise dönemi ortasında özel öğrenci yurdundan ayrılmak istediğinde yurt yönetimi 'yıllık sözleşme ve senet imzaladın, yıl sonuna kadar tüm ayları ödemek zorundasın' diye baskı yapıyorsa hemen ödeme.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 1,
+      "text": "Gençlik ve Spor Bakanlığı Özel Öğrenci Barınma Hizmetleri Yönetmeliği ve Tüketici Kanunu kapsamında cezasız çıkış ve senet iadesinin beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "tüketici",
+        "iade"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Çoğu öğrenci odasını boşaltıp sözlü olarak ayrıldığı için aylar sonra icra kağıdıyla karşılaşıyor; ikinci ve üçüncü adımdaki yazılı fesih adımı seni tamamen kurtarır.",
+      "role": "fact",
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci ve",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "icra",
+        "fesih"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, sözleşmedeki 'ayrılırsan tüm yıl tahsil edilir' maddesi geçersizdir.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "madde"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Yönetmeliğe ve yerleşik Yargıtay kararlarına göre hizmetten yararlanmaktan vazgeçen öğrenciden kalmadığı gelecek ayların ücreti tahsil edilemez; bu tür tek taraflı cezai şartlar tüketici aleyhine haksız şarttır.",
+      "role": "warning",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tüketici",
+        "cezai şart"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, mutlaka tarihli yazılı ayrılma dilekçesi ver.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Sözlü olarak çıkıyorum demek yeterli değildir.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 7,
+      "text": "Yurt müdürlüğüne ayrılma tarihini, kayıt silme talebini, kalan peşin ücretin iadesini ve gelecek aylara ait senetlerin teslimini isteyen iki nüsha dilekçe yaz; bir kopyasına yurt kaşesi ve tarihli alındı imzası al.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki nüsha",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 8,
+      "text": "Özel yurt yönetimi sana dönem ortasında çıkıyorsun, tüm yılın senetlerini ödemeden eşyalarını ve senetlerini alamazsın derse vereceğin net cevap şu: Sözleşmedeki tüm yıl ödeme maddesi haksız şarttır, yazılı ayrılma dilekçemi ve anahtar teslim tutanağımı kayda alın.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme",
+        "dilekçe",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi dilekçeyi almazlarsa noter ihtarı adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, dilekçeni teslim almazlarsa noter ihtarı çek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Yönetim dilekçeyi imzalamaktan kaçınırsa aynı gün noterden veya iadeli taahhütlü postayla yazılı fesih göndererek ayrıldığın günü hukuken belgele ve oda anahtarını tutanakla teslim et.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "type",
+        "open",
+        "send",
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe",
+        "iade",
+        "fesih"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Senin veya bir yakınının özel öğrenci yurdundan ayrılırken tüm yılın senetleri yüzünden sorun yaşadığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Nasıl çözdüğünüzü aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, yasal kesinti sınırını kontrol et.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Yurt yalnızca fiilen kaldığın günlerin barınma bedelini ve yönetmelikteki sınırlı kayıt-depozito kesintisini alabilir; kullanmadığın ayların peşin ödemesini ve ileri tarihli senetlerini geri vermek zorundadır.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "yönetmelik"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Yazılı fesih, TÜBİS ve GSB şikayet sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Yurt yönetimi senetlerini vermeyip icraya koymaya kalkarsa kaç gün içinde nasıl durduracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, senetlerini vermezlerse TÜBİS ve GSB şikayeti.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Sözleşmen, ödeme makbuzların ve fesih belgenle e-Devlet Tüketici Hakem Heyeti’ne ve CİMER’den Gençlik ve Spor Bakanlığı’na başvur; senetler icraya konulursa 5-7 gün içinde menfi tespit ve itiraz yoluyla durdur.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "cimer",
+        "hakem",
+        "icra"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5-7 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "sözleşme",
+        "itiraz",
+        "icra",
+        "tüketici",
+        "fesih"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi nettir: Yazılı fesih veya noter ihtarı sonrası yurt senetleri vermezse GSB denetimi ve TÜBİS başvurusu ortalama 2 ila 4 ayda senet iptali ve fazla ödeme iadesiyle sonuçlanır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "noter"
+      ],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "iade",
+        "fesih"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Özel öğrenci yurdundan ayrılırken kalan ayları ödememeyi ve senetlerini geri almayı öğrendin; aynı koruma özel okullar, kreşler ve sınav hazırlık kurslarında da MEB madde 56 ile geçerlidir.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "56 ile",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda özel okul ve kurs ücret iadesi adımlarını anlattım, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci ve",
+    "İkinci adım",
+    "iki nüsha",
+    "Beşinci adım",
+    "5-7 gün",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ayda",
+    "56 ile"
+  ]
+}

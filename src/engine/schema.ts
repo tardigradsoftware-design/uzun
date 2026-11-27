@@ -6,8 +6,8 @@
 import { z } from 'zod';
 
 export const TRANSITION_KINDS = ['cut', 'blurDissolve', 'iris', 'shapeWipe', 'zoomThrough', 'whipPan', 'glitch', 'splitPanels', 'lightSweep', 'perspectiveFlip', 'maskReveal', 'pixelDissolve', 'slide', 'wipe', 'fade', 'cube', 'inkBleed'] as const;
-export const STYLE_NAMES = ['cinematic', 'editorial', 'minimalist', 'documentary', 'premium', 'infographic', 'technical', 'abstract', 'dramatic', 'illustrative', 'experimental'] as const;
-export const SCENE_TYPES = ['title', 'statement', 'editorial', 'stat', 'chart', 'process', 'timeline', 'comparison', 'list', 'quote', 'map', 'metaphor', 'question', 'reveal', 'threeD', 'beforeAfter', 'definition', 'image', 'conclusion', 'chapter', 'summaryCard', 'endScreen'] as const;
+export const STYLE_NAMES = ['cinematic', 'editorial', 'minimalist', 'documentary', 'premium', 'infographic', 'technical', 'abstract', 'dramatic', 'illustrative', 'experimental', 'legal'] as const;
+export const SCENE_TYPES = ['title', 'statement', 'editorial', 'stat', 'chart', 'process', 'timeline', 'comparison', 'list', 'quote', 'map', 'metaphor', 'question', 'reveal', 'threeD', 'beforeAfter', 'definition', 'image', 'conclusion', 'chapter', 'summaryCard', 'endScreen', 'walkthrough', 'document', 'decision', 'table', 'warning', 'calculation', 'notification'] as const;
 
 export const wordSchema = z.object({
   text: z.string(),
@@ -43,6 +43,8 @@ export const sceneSchema = z.object({
   style: z.enum(STYLE_NAMES).optional(),
   /** show global captions over this scene (statement scenes usually render the words themselves) */
   captions: z.boolean().optional(),
+  /** move subtitles away from important UI for this scene */
+  captionPosition: z.enum(['bottom', 'top', 'none']).optional(),
   /** why this scene exists (planner rationale; kept for review) */
   intent: z.string().optional(),
 });
@@ -66,7 +68,9 @@ export const storyboardSchema = z.object({
     mode: z.enum(['none', 'karaoke', 'phrase', 'minimal', 'bold']).default('phrase'),
     position: z.enum(['bottom', 'center', 'top']).default('bottom'),
     maxWords: z.number().default(7),
-  }).default({ mode: 'phrase', position: 'bottom', maxWords: 7 }),
+    /** highlight numbers / legal terms / institutions / warnings inside subtitles */
+    emphasis: z.boolean().default(true),
+  }).default({ mode: 'phrase', position: 'bottom', maxWords: 7, emphasis: true }),
   globalFx: z.object({ grain: z.number().optional(), vignette: z.number().optional(), progressBar: z.boolean().optional(),
     /** persistent chapter chip (e.g. 'ADIM 2/5 · …') shown between from/to seconds, hidden over chapter scenes */
     chapters: z.array(z.object({ from: z.number(), to: z.number(), label: z.string() })).optional() }).default({}),

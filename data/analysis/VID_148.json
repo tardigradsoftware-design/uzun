@@ -1,0 +1,459 @@
+{
+  "id": "VID_148",
+  "subject": "İkinci El İlan ve Sahte Param Güvende Dolandırıcılığı: Korunma ve Para Kurtarma Rehberi",
+  "objective": "Tuzağa düşmemenin ve para kaptırdıysan kurtarmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB",
+    "Banka"
+  ],
+  "platforms": [
+    "GİB",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "5 dakikada",
+    "24 saatte"
+  ],
+  "amounts": [],
+  "warnings": [
+    "asla",
+    "uyarı",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "itiraz",
+    "dilekçe",
+    "ihbar"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Sahibinden, Dolap veya Letgo gibi ikinci el platformlarında hem alıcıları hem satıcıları hedef alan sahte güvenli ödeme linki dolandırıcılığı en yaygın siber suç haline geldi.",
+      "role": "hook",
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Tuzağa düşmemenin ve para kaptırdıysan kurtarmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Dolandırıcılar artık sadece alıcıları değil, ilan koyan satıcıları da 'parayı attım, şu linke kartını gir' tuzağıyla saniyeler içinde soyuyor.",
+      "role": "statement",
+      "institutions": [],
+      "actions": [
+        "login"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, sahte linki 3 saniyede tanı.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "3 saniyede",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Hiçbir gerçek ikinci el platformu WhatsApp veya SMS üzerinden harici ödeme linki göndermez; ödeme yalnızca resmi uygulamanın kendi içinden yapılır.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 5,
+      "text": "Ayrıca alıcı gibi davranıp sana 'parayı yatırdım, hesabına geçmesi için şu linke kart bilgini gir' diyen herkes kesinlikle dolandırıcıdır.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [
+        "login"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:gib:web"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, ödeme yaptıysan ilk 5 dakikada kartı kapat ve ters ibraz aç.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "5 dakikada",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Sahte sayfaya kart bilgilerini girdiysen mobil bankacılıktan kartını kayıp-çalıntı olarak hemen kalıcı iptal et, ardından 3D onaysız veya dolandırıcılık çekimi için Harcama İtirazı yani chargeback kaydı başlat.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "3D onaysız",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 8,
+      "text": "Sahte alıcı sana ödemeyi sistem üzerinden yaptım, paranı hesabına çekmek için şu linke girip kart bilgini ve SMS kodunu onaylaman yeterli derse bil ki yüzde yüz dolandırıcıdır; ödeme almak için asla kart şifresi veya SMS kodu girilmez.",
+      "role": "warning",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde yüz dolandırıcıdır",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi EFT yaptıysan banka dolandırıcılık masası adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, EFT veya FAST yaptıysan banka dolandırıcılık masasına bloke uyarısı geç.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Bankanı arayıp paranın gittiği IBAN’a şüpheli işlem bildirimi açtır ve kayıt numarası al.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "open",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 12,
+      "text": "Senin de ikinci el ilan koyduğunda karşına sahte Param Güvende veya sahte kargo linki gönderen dolandırıcılar çıktı mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 13,
+      "text": "Nasıl anladığını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, ilan numarasını ve sahte linki dondur.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "İlan silinmeden önce ilan numarasını, satıcının profilini, WhatsApp numarasını, sana gönderilen sahte site adresini ve dekontu ekran kaydıyla arşivle.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Sahte link işaretlerini ve acil kurtarma sırasını unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "select",
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Savcılığa vereceğin suç duyurusu dilekçesinde paranın uçmasını önlemek için hangi acil tedbiri özellikle yazacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, aynı gün Siber Suçlara ve Savcılığa başvur.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Tüm delillerinle Cumhuriyet Başsavcılığı’na veya Siber Suçlarla Mücadele Şubesi’ne gidip karşı IBAN’lara acil tedbiren bloke konulması talepli suç duyurusunda bulun.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi dakikalıktır: İlk 5 dakikada kart blokajı ve banka dolandırıcılık ihbarı, aynı gün savcılık tedbir talebiyle birleştiğinde para karşı hesaptan çekilmeden yakalanma şansı en yüksek seviyeye çıkar.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 dakikada",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "İkinci el ilan sitelerindeki sahte Param Güvende linki tuzağını 3 saniyede tanımayı ve kart bloke yolunu öğrendin; herhangi bir sahte siteye EFT veya kartla para kaptırıldığında ilk 24 saatte uygulanacak savcılık tedbir planını da tüm detaylarıyla bilmen şart.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci el",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "3 saniyede",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "24 saatte",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda acil para kurtarma adımlarını anlattım, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "ikinci el",
+    "beş net",
+    "3 saniyede",
+    "İkinci adım",
+    "5 dakikada",
+    "3D onaysız",
+    "yüzde yüz dolandırıcıdır",
+    "Beşinci adım",
+    "İkinci el",
+    "24 saatte"
+  ]
+}

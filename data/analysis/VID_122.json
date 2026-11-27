@@ -1,0 +1,553 @@
+{
+  "id": "VID_122",
+  "subject": "Kredi Kartı Nasıl Kesin Kapatılır? 7 Gün Kuralı, Taksit Tuzağı ve BDDK Şikayet Rehberi",
+  "objective": "Kredi kartını kesin ve hızlı kapatmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "e-Devlet",
+    "Operatör",
+    "BDDK"
+  ],
+  "platforms": [
+    "Banka",
+    "e-Devlet",
+    "Operatör",
+    "BDDK"
+  ],
+  "urls": [],
+  "laws": [
+    "5464"
+  ],
+  "deadlines": [
+    "7 gün",
+    "6 ay",
+    "7 günde",
+    "10 yıla"
+  ],
+  "amounts": [],
+  "warnings": [
+    "zorunda değil",
+    "gecikme",
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "ekran görüntüsü",
+    "aşağıya yaz",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "vade",
+    "iade"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Kullanmadığın kredi kartını kapattırmak istediğinde çağrı merkezinin seni ikna birimlerine aktarıp saatlerce bekletmesine veya 'devam eden taksitlerin var, kapatamayız' bahanesine boyun eğmek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Kredi kartını kesin ve hızlı kapatmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Çağrı merkezlerinin en büyük oyalama cümlesi 'taksitlerin bitmeden kart kapanmaz' sözüdür; ikinci adımda bunun kanuna tamamen aykırı olduğunu göreceksin.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, 7 gün yasal kapatma zorunluluğunu bilmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu madde 24’e göre kart hamili iptal talebinde bulunduğunda banka kartı anında kullanıma kapatmak ve en geç 7 gün içinde tamamen iptal etmek zorundadır.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "5464 sayılı",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "24’e göre",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, taksitli borcun olması kart kapatmaya engel değildir.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Bankaların en sık söylediği 'taksitlerin bitmeden kart kapanmaz' cümlesi yanlıştır; kart hemen harcamaya kapatılır ve kalan taksitlerin eski vadesinde aynen ödenmeye devam eder.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "vade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 7,
+      "text": "Banka temsilcisi sana kartında 6 ay daha devam eden taksitler var, taksitlerin tamamını kapatmadan kartını iptal edemeyiz derse vereceğin net cevap şu: 5464 sayılı kanun madde 24 gereği taksitli borç kart kapatmaya engel değildir, kartımı 7 gün içinde kapatın.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "5464 sayılı kanun",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "5464 sayılı",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "24 gereği",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi yazılı kapatma kanallarına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, telefon yerine yazılı veya e-Devlet kanalı kullan.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Mobil bankacılıktaki İletişim Formu’ndan veya bankanın resmi destek e-postasından kartının son 4 hanesini yazıp 5464 sayılı kanun gereği derhal iptalini istediğini bildir ve ekran görüntüsü al.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type",
+        "note",
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "5464 sayılı kanun",
+          "sentence": 10
+        },
+        {
+          "kind": "count",
+          "text": "4 hanesini",
+          "sentence": 10
+        },
+        {
+          "kind": "count",
+          "text": "5464 sayılı",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 11,
+      "text": "Ayrıca bankan destekliyorsa e-Devlet’te Banka Kartı/Kredi Kartı İptal Talebi veya internet şubesi Kart İptal adımını kullan.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Senin de kredi kartını kapatmak istediğinde taksit bahanesiyle veya sonu gelmeyen ikna görüşmeleriyle oyalandığın oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Hangi bankada yaşadığını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, otomatik ödemeleri ve abonelikleri taşımayı unutma.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Kartı kapatmadan önce bağlı fatura talimatlarını ve dijital aboneliklerini iptal et ki faturaların gecikmeye düşmesin.",
+      "role": "warning",
+      "step": 4,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "5464 madde 24 ve 7 gün kapatma kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "5464 madde",
+          "sentence": 17
+        },
+        {
+          "kind": "count",
+          "text": "24 ve",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Banka 7 gün dolmasına rağmen kartını hala aktif tutuyorsa hangi e-Devlet şikayetiyle anında kapattıracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, 7 günde kapatmazlarsa BDDK şikayeti.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "bddk"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        },
+        {
+          "kind": "deadline",
+          "text": "7 günde",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "7 gün sonunda kartın hala aktif görünüyorsa yazılı talebinin görüntüsüyle e-Devlet BDDK e-Şikayet ekranına başvur; hem kart anında kapanır hem de kart aidatı kesilemez.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "bddk"
+      ],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 22,
+      "text": "Süreç takvimi kesindir: Yazılı kapatma talebinden itibaren banka en geç 7 gün içinde kartı iptal etmek zorundadır; kapatmazsa e-Devlet BDDK şikayetiyle birkaç gün içinde kesin kapatılır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "bddk",
+        "bank"
+      ],
+      "actions": [
+        "type",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 23,
+      "text": "Kredi kartını 7 gün kuralıyla taksitlerin bitmeden bile kesin olarak nasıl kapatacağını öğrendin; kartı kapatmadan önce bankanın bugüne kadar her yıl kestiği yıllık üyelik aidatlarını da son 10 yıla kadar nakit geri isteyebilirsin.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "10 yıla",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda kart aidatı iade adımlarını gösteriyorum, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımda",
+    "7 gün",
+    "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu",
+    "5464 sayılı",
+    "24’e göre",
+    "İkinci adım",
+    "5464 sayılı kanun",
+    "6 ay",
+    "24 gereği",
+    "4 hanesini",
+    "5464 madde",
+    "24 ve",
+    "Beşinci adım",
+    "7 günde",
+    "10 yıla"
+  ]
+}

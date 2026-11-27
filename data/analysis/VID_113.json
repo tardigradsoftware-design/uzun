@@ -1,0 +1,485 @@
+{
+  "id": "VID_113",
+  "subject": "Klonlanmış IMEI Telefon Nasıl Açılır? Tek Hat Eşleştirme ve Satıcıdan Para İadesi Rehberi",
+  "objective": "Klonlanmış veya kayıtsız IMEI uyarısı aldığında telefonunu kurtarmanın ve paranı satıcıdan geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "BTK",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "BTK",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "30 gün",
+    "14 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "yapma",
+    "uyarı",
+    "asla",
+    "hak kaybı",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tüketici",
+    "ayıplı",
+    "iade",
+    "kanun"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "İkinci el telefon satın alırken yapılan en pahalı hata IMEI kaydını e-Devlet’ten kontrol etmeden ödeme yapmaktır.",
+      "role": "hook",
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "check",
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci el",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Klonlanmış veya kayıtsız IMEI uyarısı aldığında telefonunu kurtarmanın ve paranı satıcıdan geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Faturan varsa telefonun asla kapanmaz; ikinci adımda göstereceğim tek hat eşleştirme işlemiyle cihazı ömür boyu sorunsuz kullanabilirsin.",
+      "role": "warning",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, satın almadan önce e-Devlet’ten IMEI sorgula.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Telefonun arama ekranında yıldız kare sıfır altı kare tuşla ve 15 haneli IMEI numarasını gör.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "search"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "sıfır altı kare",
+          "sentence": 4
+        },
+        {
+          "kind": "count",
+          "text": "15 haneli",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "e-Devlet arama çubuğuna IMEI Sorgulama yazıp BTK ekranına gir; cihazın marka-modelinin elindeki telefonla birebir eşleştiğini ve ithalat yoluyla kaydedildiğini mutlaka doğrula.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet",
+        "btk"
+      ],
+      "actions": [
+        "login",
+        "search",
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, cihazın faturası varsa tek telefon numarasıyla eşleştir.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Telefonun faturalı ama başkasının cihazına klonlandığı için kapanma mesajı geldiyse panik yapma; cihazı satın aldığın ithalatçı firmaya veya markanın yetkili servisine faturanla başvur.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 8,
+      "text": "Firma BTK sisteminde o IMEI’yi sadece senin T.C.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "btk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "kimlik numarana kayıtlı telefon hattınla eşleştirir ve telefonun ömür boyu sorunsuz çalışır.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Telefonu aldığın satıcı sana IMEI klonlanması bizim suçumuz değil, BTK’ya sor, biz iade almayız derse vereceğin net cevap şu: Faturasız veya klonlu cihaz satışı ayıplı maldır, hem Tüketici Hakem Heyeti’ne hem Ticaret Bakanlığı’na başvuruyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "hakem",
+        "btk"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici",
+        "ayıplı",
+        "iade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 11,
+      "text": "Şimdi çift SIM’li cihazlardaki kritik detaya geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Üçüncü adım, çift SIM’li cihazda iki IMEI’yi de bildir.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki ımeıyi",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 13,
+      "text": "Başvuruda kutudaki ve telefondaki hem IMEI 1 hem IMEI 2 numaralarını birlikte ver.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "1 hem",
+          "sentence": 13
+        },
+        {
+          "kind": "count",
+          "text": "2 numaralarını",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 14,
+      "text": "Senin telefonuna da hiç IMEI numaranız klonlanmıştır, 30 gün içinde kapanacaktır mesajı geldi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 gün",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 15,
+      "text": "Tek hat eşleştirmeyle kurtarabildin mi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 16,
+      "text": "Dördüncü adım, satıcı sana kaçak veya klonlu cihaz sattıysa ayıplı mal iadesi iste.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ayıplı",
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 17,
+      "text": "Cihaz faturasız ve sahte IMEI atılmış çıktıysa bu gizli ayıptır; satıcı telefoncu veya mağazaysa fatura ya da ödeme dekontu ve BTK klon mesajıyla e-Devlet Tüketici Hakem Heyeti’ne başvurup paranı eksiksiz geri al.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "hakem",
+        "btk"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "IMEI sorgulama ve tek hat eşleştirme adımlarını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "search",
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Cihazı bir mağazadan değil şahıstan satın aldıysan hangi ceza şikayetiyle süreci başlatacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, şahıstan aldıysan savcılık şikayeti.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "Elektronik Haberleşme Kanunu’na göre IMEI klonlamak suçtur; dekont ve yazışmalarınla Cumhuriyet Başsavcılığı’na dolandırıcılık ve IMEI klonlama suç duyurusu yap.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi hızlıdır: Faturalı cihazlarda ithalatçı veya BTK eşleştirmesi birkaç gün içinde hattına kilitlenir ve telefonun ömür boyu kapanmaz; kaçak satışta ise TÜBİS ve savcılık paranı geri aldırır.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "btk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 25,
+      "text": "Klonlanmış IMEI uyarısı alan telefonu tek hat eşleştirmesiyle kurtarmayı ve kaçak satışta paranı satıcıdan almayı öğrendin; internetten aldığın elektronik cihazlarda 14 gün içinde kutusunu açsan bile koşulsuz iade hakkın olduğunu da unutma.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "14 gün",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda iade reddini bozma adımlarını gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "İkinci el",
+    "beş net",
+    "ikinci adımda",
+    "sıfır altı kare",
+    "15 haneli",
+    "İkinci adım",
+    "iki ımeıyi",
+    "1 hem",
+    "2 numaralarını",
+    "30 gün",
+    "Beşinci adım",
+    "14 gün"
+  ]
+}

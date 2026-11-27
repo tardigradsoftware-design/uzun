@@ -1,0 +1,504 @@
+{
+  "id": "VID_058",
+  "subject": "Elektrik, Su ve Doğalgaz Güvence Bedeli Nasıl Sorgulanır ve Güncel Değeriyle Alınır?",
+  "objective": "Paranı hesabına çekmenin beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Operatör",
+    "Tüketici Hakem Heyeti",
+    "SGK",
+    "GİB",
+    "BES"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Operatör",
+    "Tüketici Hakem Heyeti",
+    "SGK",
+    "GİB"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "5 yıl",
+    "5 iş"
+  ],
+  "amounts": [
+    "300 liralık",
+    "300 lira"
+  ],
+  "warnings": [
+    "hak kaybı",
+    "yapma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "iade",
+    "fesih",
+    "mevzuat",
+    "tüketici"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Yıllar önce taşındığın eski evlerde kapatmayı unuttuğun ya da kapattığın halde iadesini almadığın elektrik, su ve doğalgaz güvence bedelleri dağıtım şirketlerinde adına beklemeye devam ediyor olabilir.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Üstelik bu depozito eski tutardan değil, güncel enflasyon oranında artırılarak ödenmek zorundadır.",
+      "role": "statement",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 2,
+      "text": "Paranı hesabına çekmenin beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Çoğu abone şirketlerin eski düşük tutarı yatırmasına sessiz kalıyor; oysa ikinci adımda göreceğin EPDK kuralı enflasyon güncellemesini zorunlu kılıyor.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 4,
+      "text": "Birinci adım, e-Devlet’ten tüm eski aboneliklerini taramak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "edevlet",
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "e-Devlet’e giriş yap, arama çubuğuna yaşadığın ve daha önce yaşadığın illerdeki elektrik, doğalgaz ve su dağıtım şirketlerinin adını yaz.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "login",
+        "search",
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 6,
+      "text": "Açılan Abonelik Bilgileri Sorgulama ve Fesih ekranlarında adına açık kalmış veya sonlandırılmış tüm eski tesisat numaralarını listele.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "fesih"
+      ],
+      "visual": "ui-walkthrough:operator:mobile"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, enflasyon güncellemesi kuralını bilmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "EPDK mevzuatına göre abonelik açarken yatırdığın güvence bedeli, iptal tarihine kadar TÜFE artış oranıyla güncellenerek hesaplanır; şirket sana yıllar önceki düşük rakamı kesinlikle ödeyemez.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "mevzuat"
+      ],
+      "visual": "ui-walkthrough:operator:mobile"
+    },
+    {
+      "i": 9,
+      "text": "Enerji şirketi sana 5 yıl önce yatırdığın 300 liralık eski güvence bedelini aynen 300 lira olarak iade ediyoruz derse vereceğin net cevap şu: EPDK yönetmeliği gereği güvence bedelimi güncel TÜFE enflasyon katsayısıyla hesaplayıp IBAN’ıma yatırın.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 9
+        },
+        {
+          "kind": "amount",
+          "text": "300 liralık",
+          "sentence": 9
+        },
+        {
+          "kind": "amount",
+          "text": "300 lira",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi açık kalmış eski abonelikleri online feshetme adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, açık kalmış eski abonelikleri online feshetmek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Eski evinde senin üzerine açık kalmış bir abonelik görürsen e-Devlet’teki Abonelik Fesih Başvurusu ekranından sonlandırma talebi ver ve iade için kendi adına kayıtlı IBAN numaranı gir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "operator"
+      ],
+      "actions": [
+        "login",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade",
+        "fesih"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 13,
+      "text": "Sen e-Devlet’te eski aboneliklerini kontrol ettiğinde unuttuğun bir elektrik veya doğalgaz güvence bedeli buldun mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "operator"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Ne kadar çıktığını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, kapalı aboneliklerde unutulan depozitoyu çekmek.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "İlgili elektrik, su veya doğalgaz şirketinin internet sitesindeki Online İşlemler ve Güvence Bedeli İade Sorgulama menüsüne T.C.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 17,
+      "text": "kimlik numaranla girip bekleyen alacağını IBAN’ına aktar.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "5 iş günü ve TÜFE güncelleme kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Peki şirket 5 iş günü içinde ödemeyi yapmaz veya enflasyon farkını eksik yatırırsa nereye şikayet edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, 5 iş günü ödeme süresi ve şikayet.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "Şirket fesih sonrası en geç 5 iş günü içinde güncel tutarı hesabına yatırmak zorundadır; yatırmazsa veya eski tutardan ödeme yaparsa e-Devlet’ten EPDK’ya ve Tüketici Hakem Heyeti’ne başvurup farkı al.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply",
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "tüketici",
+        "fesih"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi çok hızlıdır: Fesih ve iade talebini gönderdikten sonra dağıtım şirketi enflasyonla güncellenmiş güvence bedelini en geç 5 iş günü içinde doğrudan IBAN hesabına yatırır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "iade",
+        "fesih"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 25,
+      "text": "Eski elektrik, su ve doğalgaz güvence bedellerini enflasyon güncellemesiyle geri almayı öğrendin; e-Devlet tarafında eski işyerlerinden kalan BES birikimleri ve SGK şahıs ödemeleri gibi başka unutulmuş paraların da olabilir.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk",
+        "gib",
+        "bes"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda tamamını tek seferde nasıl sorgulayacağını gösteriyorum, hemen kontrol et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "search",
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımda",
+    "İkinci adım",
+    "5 yıl",
+    "300 liralık",
+    "300 lira",
+    "5 iş",
+    "Beşinci adım"
+  ]
+}

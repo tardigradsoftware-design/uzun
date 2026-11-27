@@ -1,0 +1,524 @@
+{
+  "id": "VID_165",
+  "subject": "SGK Dul ve Yetim (Ölüm) Aylığı Şartları ve Eşi Vefat Edenlere Düzenli Yardım Başvuru Rehberi",
+  "objective": "Eşini kaybeden vatandaşların hem SGK ölüm aylığı hem de Aile Bakanlığı sosyal yardım haklarında en çok gözden kaçırılan şartları ve e-Devlet başvuru adımlarını beş net basamakta anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "SGK",
+    "Banka",
+    "BES"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "SGK",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "5 yıl",
+    "900 gün",
+    "2 dakikada",
+    "iki ayda",
+    "30 ila 60 gün",
+    "60 gün"
+  ],
+  "amounts": [],
+  "warnings": [
+    "çalışma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "prim",
+    "tazminat"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Eşini kaybeden vatandaşların hem SGK ölüm aylığı hem de Aile Bakanlığı sosyal yardım haklarında en çok gözden kaçırılan şartları ve e-Devlet başvuru adımlarını beş net basamakta anlatıyorum.",
+      "role": "hook",
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 1,
+      "text": "Çoğu kişi kendi maaşı olduğu için dul aylığı alamayacağını sanıyor; oysa üçüncü adımda göreceğin üzere çalışan veya emekli eş de yüzde 50 oranıyla dul aylığı alabilir.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 50 oranıyla",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 2,
+      "text": "Birinci adım, SGK ölüm yani dul-yetim aylığı prim şartını bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 3,
+      "text": "Vefat eden eş 4A yani SSK’lı ise sadece en az 5 yıl sigortalılık süresi ve toplam 900 gün prim yatmış olması dul eşe ve hak sahibi çocuklara maaş bağlanması için yeterlidir; 4B Bağ-Kur ve 4C Emekli Sandığı’nda ise 1800 prim günü gerekir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "4A yani",
+          "sentence": 3
+        },
+        {
+          "kind": "deadline",
+          "text": "5 yıl",
+          "sentence": 3
+        },
+        {
+          "kind": "deadline",
+          "text": "900 gün",
+          "sentence": 3
+        },
+        {
+          "kind": "count",
+          "text": "4B bağkur",
+          "sentence": 3
+        },
+        {
+          "kind": "count",
+          "text": "4C emekli",
+          "sentence": 3
+        },
+        {
+          "kind": "date",
+          "text": "1800 prim",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 4,
+      "text": "İkinci adım, e-Devlet’ten 2 dakikada SGK ölüm aylığı başvurusu yap.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "e-Devlet arama çubuğuna Ölüm Yardımı ve Aylık Talebi veya Gelir Aylık Ödenek Talep Belgesinin Verilmesi yaz ve SGK ekranını aç.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "sgk"
+      ],
+      "actions": [
+        "search",
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 6,
+      "text": "Yeni Başvuru butonundan Ölüm Aylığı seçeneğini işaretle, vefat eden eşin bilgilerini ve maaşın yatacağı bankayı seçip onayla.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "select",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 7,
+      "text": "Çoğu kişi kendi maaşım veya emekliliğim var, vefat eden eşimden dul aylığı bağlanmaz diyerek başvurmuyor; oysa çalışan veya emekli eş de yüzde 50 oranıyla ömür boyu dul aylığı alabilir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 50 oranıyla",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi tam bu çalışan eş hakkının detayına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, çalışan eş de dul aylığı alabilir.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Kendi sigortalı işinde çalışıyor ya da kendi emekli maaşını alıyor olman vefat eden eşinden dul aylığı almana engel değildir; yalnızca pay oranı yüzde 75 yerine yüzde 50 olarak bağlanır.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 75 yerine",
+          "sentence": 10
+        },
+        {
+          "kind": "percent",
+          "text": "yüzde 50 olarak",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 11,
+      "text": "Çalışan veya kendi emekli maaşı olan eşin de 900 gün SSK primi bulunan vefat etmiş eşinden dul aylığı alabildiğini biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "900 gün",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, sigortasız ve gelirsiz eş için Aile Bakanlığı düzenli nakit yardımı.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Vefat eden eşin hiç primi yoksa ve sosyal güvencen bulunmuyorsa, e-Devlet Sosyal Yardım Başvuru Hizmeti’nden Eşi Vefat Etmiş Kadınlara Yönelik Düzenli Nakit Yardım Programı’na başvur; iki ayda bir düzenli ödeme yapılır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply",
+        "call",
+        "pay"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "iki ayda",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [
+        "prim"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "900 gün SSK şartını ve e-Devlet başvuru ekranını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "note",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "900 gün",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 17,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Çocuklar eğitimlerine devam ediyorsa kaç yaşına kadar yetim aylığı almaya devam edebilirler?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, çocukların eğitimde yetim aylığı yaşı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Kız çocukları evlenmedikçe ve çalışmadıkça, erkek çocukları ise lisede 20, üniversitede 25 yaşına kadar yetim aylığı almaya devam eder.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "20, üniversitede",
+          "sentence": 20
+        },
+        {
+          "kind": "count",
+          "text": "25 yaşına",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: e-Devlet’ten 2 dakikada yapılan ölüm aylığı başvurusu genellikle 30 ila 60 gün içinde bağlanır ve başvuru tarihini izleyen ay başından itibaren birikmiş olarak ödenir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "30 ila 60 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "30 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "60 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "SGK ölüm yani dul ve yetim aylığı için 900 gün SSK şartını ve e-Devlet başvurusunu öğrendin; yakınını kaybettiğinde farklı bankalarda unutulmuş mevduatları, BES birikimleri veya hayat sigortası tazminatlarını da şube gezmeden tek ekrandan taraman şart.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk",
+        "bes",
+        "bank"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "900 gün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda mirasçı varlık sorgulama yolunu anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "yüzde 50 oranıyla",
+    "4A yani",
+    "5 yıl",
+    "900 gün",
+    "4B bağkur",
+    "4C emekli",
+    "1800 prim",
+    "İkinci adım",
+    "2 dakikada",
+    "yüzde 75 yerine",
+    "yüzde 50 olarak",
+    "iki ayda",
+    "Beşinci adım",
+    "20, üniversitede",
+    "25 yaşına",
+    "30 ila 60 gün",
+    "30 ila",
+    "60 gün"
+  ]
+}

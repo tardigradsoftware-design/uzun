@@ -1,0 +1,540 @@
+{
+  "id": "VID_125",
+  "subject": "Banka ATM'si Para Yuttu veya Eksik Verdi! Kasa Sayımı, Kamera Kaydı ve İade Rehberi",
+  "objective": "Paranı hızla geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Banka",
+    "e-Devlet",
+    "BDDK",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "Banka",
+    "e-Devlet",
+    "BDDK",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "5 dakikada",
+    "3 ila 7 iş günü",
+    "15 ila 30 gün",
+    "7 iş",
+    "30 günde",
+    "3 ila 10 iş günü",
+    "10 iş",
+    "60 günde"
+  ],
+  "amounts": [],
+  "warnings": [
+    "asla"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "itiraz",
+    "iade",
+    "dilekçe"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "ATM’ye para yatırırken elektrik kesilmesi, sıkışma veya yazılım hatası yüzünden paranı makine yuttuysa ya da çektiğin tutar eksik çıktıysa paran kaybolmaz; her ATM’nin kamera kaydı ve günlük kasa sayım raporu vardır.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "type",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Paranı hızla geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "ATM başından cihaz kodunu fotoğraflamadan ayrılanların inceleme süresi haftalarca uzuyor; ilk 30 saniyede yapacağın iki çekim süreci hızlandırır.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "30 saniyede",
+          "sentence": 2
+        },
+        {
+          "kind": "count",
+          "text": "iki çekim",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, ATM başından ayrılmadan kritik bilgileri fotoğrafla.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Makinenin ekranındaki hata kodunu, saati ve ATM’nin üst köşesinde yazan 4-6 haneli ATM Cihaz Kodunu hemen telefonla fotoğrafla.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "4-6 haneli",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Eğer para eksik çıktıysa kamera görüş açısında elindeki banknotları tek tek sayarak göster.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, ilk 5 dakikada bankanın çağrı merkezini ara.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "5 dakikada",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "ATM kendi bankana aitse kendi bankanı, başka bankanın ortak ATM’siyse yine kendi kartının bankasını ara.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 8,
+      "text": "Tam saati, ATM kodunu ve sıkışan net tutarı vererek ATM Sıkışan Para veya Eksik Ödeme İtiraz Kaydı açtır ve takip numarasını not et.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open",
+        "note",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "ATM ekranı kapandığında güvenlik görevlisi veya şube sana birkaç gün bekle, para kendi kendine hesabına döner derse asla kayıt açtırmadan bekleme; ilk 5 dakikada çağrı merkezinden kayıt numaranı al.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open",
+        "call",
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 dakikada",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi kasa sayım gününü ve iade süresini nasıl takip edeceğine geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, kasa sayım gününü ve iade süresini takip et.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Banka görevlileri ATM kasetlerini saydığında kasada çıkan nakit fazlalığı senin başvurunla eşleştirilir; kendi bankanda genelde 3 ila 7 iş gününde, başka banka ATM’sinde ise en geç 15 ila 30 günde tutar hesabına aktarılır.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 7 iş günü",
+          "sentence": 12
+        },
+        {
+          "kind": "deadline",
+          "text": "15 ila 30 gün",
+          "sentence": 12
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 12
+        },
+        {
+          "kind": "deadline",
+          "text": "7 iş",
+          "sentence": 12
+        },
+        {
+          "kind": "count",
+          "text": "15 ila",
+          "sentence": 12
+        },
+        {
+          "kind": "deadline",
+          "text": "30 günde",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 13,
+      "text": "Senin de ATM’de paran yutulduğu veya çektiğin tutardan eksik nakit verildiği oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Banka kaç günde hesabına iade etti, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, banka 'kasada fazla çıkmadı' deyip reddederse kamera kaydı iste.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Bankaya yazılı itiraz dilekçesi verip işlem saatindeki ATM içi ve ön yüz güvenlik kamerası kayıtlarının ile kaset log dökümünün incelenmesini talep et.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "type",
+        "apply",
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "yüz güvenlik",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "itiraz"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "ATM acil müdahale ve TBB itiraz sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Kamera kaydı talebine rağmen banka haksız ret verirse hangi ücretsiz üst kuruma başvuracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, e-Devlet TBB Hakem Heyeti ve BDDK başvurusu.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "bddk",
+        "hakem"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Banka haksız ret verirse takip numaran, ATM fotoğrafın ve hesap özetinle e-Devlet’ten Türkiye Bankalar Birliği Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı kesin olarak geri alırsın.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem",
+        "bank"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi nettir: Bankalar ATM kasa sayımını genellikle 3 ila 10 iş gününde tamamlar; haksız ret gelirse kamera kaydı talebi ve TBB Hakem Heyeti ortalama 60 günde paranı geri aldırır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "hakem",
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 10 iş günü",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "60 günde",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 24,
+      "text": "ATM’nin yuttuğu veya eksik verdiği parayı cihaz kodu, kasa sayımı ve kamera kaydıyla geri almayı öğrendin; ATM dışında kredi kartından internet üzerinden haberin olmadan harcama çekilirse de 3D Secure kuralıyla paranı bankadan geri alabilirsin.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "3D secure",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda ters ibraz sürecini adım adım anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "30 saniyede",
+    "iki çekim",
+    "4-6 haneli",
+    "İkinci adım",
+    "5 dakikada",
+    "3 ila 7 iş günü",
+    "15 ila 30 gün",
+    "3 ila",
+    "7 iş",
+    "15 ila",
+    "30 günde",
+    "yüz güvenlik",
+    "Beşinci adım",
+    "3 ila 10 iş günü",
+    "10 iş",
+    "60 günde",
+    "3D secure"
+  ]
+}

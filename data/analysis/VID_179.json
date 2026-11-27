@@ -1,0 +1,430 @@
+{
+  "id": "VID_179",
+  "subject": "Çocuk Teslimi ve Kişisel İlişki Engellenirse Ne Yapılır? Ücretsiz ADM ve Disiplin Hapsi Rehberi",
+  "objective": "Çocukla kişisel ilişki hakkını ücretsiz ve çocuğu yıpratmadan kullanmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB",
+    "İcra Dairesi"
+  ],
+  "platforms": [
+    "GİB"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "3 ay",
+    "3 günden",
+    "10 güne",
+    "3-10 gün",
+    "3 ila 10 gün",
+    "10 gün",
+    "3 aya"
+  ],
+  "amounts": [],
+  "warnings": [
+    "çalışma",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "icra"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Eskiden velayet kendisinde olmayan anne veya baba çocuğunu göremediğinde icra dairesine gidip polis ve pedagog parası ödeyerek çocuğu adeta bir eşya gibi icrayla almak zorundaydı; bu uygulama tamamen kaldırıldı.",
+      "role": "hook",
+      "institutions": [
+        "gib",
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 1,
+      "text": "Çocukla kişisel ilişki hakkını ücretsiz ve çocuğu yıpratmadan kullanmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Eski pahalı ve yıpratıcı icra memuru dönemi tamamen bitti; artık devletin çocuk dostu merkezlerinde tek kuruş ödemeden uzman psikolog eşliğinde hakkını kullanabilirsin.",
+      "role": "statement",
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, Adli Destek ve Mağdur Hizmetleri Müdürlüğü’ne yani ADM’ye ücretsiz başvur.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Çocuğu görme gününde eski eşin teslimden kaçınıyorsa, mahkeme kararının yani boşanma veya velayet ilamının örneği ve kimliğinle bulunduğun adliyedeki Adli Destek ve Mağdur Hizmetleri Müdürlüğü’ne git; işlemde hiçbir harç ve masraf alınmaz, tüm giderleri devlet karşılar.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, çocuk teslim merkezi üzerinden psikolog eşliğinde görüşme.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Müdürlük eski eşe resmi bildirim gönderir ve görüşme gününde çocuk, özel olarak hazırlanmış çocuk dostu teslim merkezinde uzman psikolog veya sosyal çalışmacı eşliğinde sana teslim edilir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 7,
+      "text": "Eski eşin sana mahkeme gününde de olsa çocuğu göstermiyorum, gücün yetiyorsa icra memuru getirip al derse vereceğin net cevap şu: Artık icra harcı ödemeden Adli Destek ve Mağdur Hizmetleri Müdürlüğü’ne ücretsiz başvuruyorum, karar ihlalinde doğrudan disiplin hapsi doğar.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi teslim edilmeme tutanağı adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, eski eş çocuğu yine getirmezse tutanak tuttur.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Bildirime rağmen diğer ebeveyn haklı bir mazeret yani doktor raporu olmadan çocuğu teslim merkezine getirmezse görevliler aynı gün resmi Teslim Edilmeme Tutanağı düzenler.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Çocuk tesliminde pahalı ve yıpratıcı icra memuru döneminin kalkıp tamamen ücretsiz ADM sistemine geçildiğini daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, 3 ay içinde disiplin hapsi şikayeti.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ay",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Düzenlenen tutanakla Aile Mahkemesi’ne şikayette bulunduğunda, mahkeme kararını ihlal eden ebeveyn hakkında 3 günden 10 güne kadar disiplin hapsi cezası verilir.",
+      "role": "warning",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 günden",
+          "sentence": 14
+        },
+        {
+          "kind": "deadline",
+          "text": "10 güne",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Ücretsiz ADM başvurusu ve 3-10 gün disiplin hapsi kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3-10 gün",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 17,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Sürekli görüşme engellemesi tutanaklara geçtiğinde Aile Mahkemesi’nde hangi büyük davayı açma hakkın doğar?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, sürekli engellemede velayetin değiştirilmesi davası.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Çocuğun diğer ebeveynle görüşmesinin kasıtlı ve sürekli engellenmesi Yargıtay’a göre çocuğun üstün yararına aykırıdır; elindeki ADM tutanaklarıyla Aile Mahkemesi’nde Velayetin Değiştirilmesi davası açabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi etkilidir: ADM üzerinden yapılan ücretsiz teslimlerde eski eş çocuğu getirmezse 3 ay içinde şikayetle 3 ila 10 gün disiplin hapsi çıkar ve tekrarında velayet değiştirme davası açılır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 ila 10 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "3 ay",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "3 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "10 gün",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 22,
+      "text": "Çocuğunu görmeni engelleyen eski eşe karşı artık icra harcı ödemeden ücretsiz ADM ve disiplin hapsi yolunu öğrendin; eğer boşanma sonrası hükmedilen iştirak nafakası da aylardır ödenmiyorsa 3 aya kadar tazyik hapsi ve emekli maaşı haczi hakkın vardır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 aya",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda ödenmeyen nafaka tahsilatını anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "İkinci adım",
+    "3 ay",
+    "3 günden",
+    "10 güne",
+    "3-10 gün",
+    "altında net",
+    "Beşinci adım",
+    "3 ila 10 gün",
+    "3 ila",
+    "10 gün",
+    "3 aya"
+  ]
+}

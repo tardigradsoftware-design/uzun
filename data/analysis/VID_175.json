@@ -1,0 +1,487 @@
+{
+  "id": "VID_175",
+  "subject": "Dijital Oyun, Yazılım ve Online Eğitim İadesi Nasıl Alınır? Ayıplı Dijital İçerik Hakları",
+  "objective": "Dijital ürünlerde paranı geri almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Operatör",
+    "GİB",
+    "Banka",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "Operatör",
+    "GİB",
+    "Banka",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "14 günlük",
+    "2 ila 4 ay",
+    "30 ila 45 gün",
+    "4 ayda",
+    "45 günde"
+  ],
+  "amounts": [],
+  "warnings": [
+    "yapma",
+    "çalışma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "cayma hakkı",
+    "ayıplı",
+    "sözleşme",
+    "madde",
+    "iade",
+    "itiraz",
+    "tüketici"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Online eğitim kursları, yazılım abonelikleri, dijital oyunlar ve e-kitaplar satın alındığında firmalar her şikayete 'elektronik ortamda anında ifa edilen hizmette cayma hakkı yoktur' kalıp yanıtını veriyor.",
+      "role": "hook",
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "cayma hakkı"
+      ],
+      "visual": "ui-walkthrough:operator:mobile"
+    },
+    {
+      "i": 1,
+      "text": "Dijital ürünlerde paranı geri almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Firmaların ezbere gönderdiği 'dijital içerikte cayma yok' cevabı, ikinci adımda göreceğin ön bilgilendirme onayı eksikse veya ürün ayıplıysa tamamen geçersizdir.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımda",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "ayıplı"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, keyfi cayma ile ayıplı dijital ürün arasındaki dev farkı bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "ayıplı"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Mesafeli Sözleşmeler Yönetmeliği madde 15’e göre sorunsuz çalışan bir dijital içerik indirildiğinde keyfi 14 günlük cayma hakkı kullanılmaz; ancak yazılım çökmeleri, vaat edilen derslerin eksik çıkması, sunucu hatası veya reklamda gösterilen özelliklerin bulunmaması durumunda ürün Ayıplı Mal ve Hizmet sayılır ve kesin para iadesi hakkın doğar.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type",
+        "call",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "15’e göre",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "14 günlük",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [
+        "cayma hakkı",
+        "sözleşme",
+        "madde",
+        "ayıplı",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, ön bilgilendirme onayı alınmadıysa keyfi cayma bile geçerlidir.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Satıcı satın alma ekranında senden 'anında ifaya başlıyorum ve cayma hakkımdan feragat ediyorum' şeklinde açık bir onay kutucuğu almadıysa, dijital içerikte bile 14 günlük cayma hakkın aynen devam eder.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "14 günlük",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "cayma hakkı"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 7,
+      "text": "Dijital platform desteği sana dijital oyun, yazılım ve online kurslarda cayma hakkı yoktur, politikamız gereği iade yapamıyoruz derse vereceğin net cevap şu: Ürün vaat edildiği gibi çalışmadığı için ayıplı hizmet kapsamındadır, iade yapmazsanız TÜBİS ve bankamdan ters ibraz başlatacağım.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "gib",
+        "bank"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "cayma hakkı",
+        "ayıplı",
+        "iade"
+      ],
+      "visual": "ui-walkthrough:gib:web"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi teknik hatayı videoya alma adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, teknik hatayı ve eksik içeriği videoya al.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Programın hata ekranını, açılmayan ders modüllerini veya tanıtım sayfasında vaat edilen ama içerikte olmayan özellikleri tarih görünecek şekilde ekran kaydına al.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 11,
+      "text": "Senin de bozuk çıkan bir dijital oyun, yazılım aboneliği veya eksik içerikli online kursta iade reddi aldığın oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Hangi platformdu, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, yazılı iade talebi ve oyun platformları.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Steam, PlayStation, Xbox veya eğitim platformunun destek panelinden teknik ayıp veya vaat edilmeyen içerik gerekçesiyle yazılı iade aç ve ret gelirse ekran görüntüsü al.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type",
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Ayıplı dijital içerik ve chargeback sırasını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ayıplı"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Satıcı yurt dışındaysa ve destek ekibi iadeyi reddederse hangi banka hamlesiyle paranı kartına geri alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, e-Devlet TÜBİS ve banka chargeback.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Satıcı Türkiye’de yerleşikse faturan ve ekran kaydınla e-Devlet Tüketici Hakem Heyeti’ne, yurt dışı kaynaklı çalışmayan yazılımsa kart bankana Harcama İtirazı yani chargeback başvurusu yaparak paranı geri al.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem",
+        "bank"
+      ],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz",
+        "tüketici"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Yurt içi firmalarda e-Devlet TÜBİS ortalama 2 ila 4 ayda iade kararı verir; yurt dışı platformlarda ise banka harcama itirazı 30 ila 45 günde paranı kartına geri döndürür.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "30 ila 45 gün",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "30 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "45 günde",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "iade"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 22,
+      "text": "Bozuk dijital oyun, yazılım ve online eğitim paketlerinde 'dijital üründe iade olmaz' bahanesini ayıplı hizmet kuralıyla nasıl bozacağını öğrendin; dijital uygulamalar ve deneme üyelikleri kartından her ay gizlice para çekmeye devam ediyorsa tüm tekrarlayan çekimleri de kökten kapatman şart.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "type",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "ayıplı",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda gizli abonelik iptali ve iadesini anlattım, hemen kontrol et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "operator"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımda",
+    "15’e göre",
+    "14 günlük",
+    "İkinci adım",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "30 ila 45 gün",
+    "2 ila",
+    "4 ayda",
+    "30 ila",
+    "45 günde"
+  ]
+}

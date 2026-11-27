@@ -1,0 +1,410 @@
+{
+  "id": "VID_095",
+  "subject": "Hasta Hakları Nelerdir? e-Nabız Gizlilik Kilidi, Hekim Seçme ve Dosya Alma Rehberi",
+  "objective": "Hasta Hakları Yönetmeliği’nin sana verdiği güçlü yetkileri kullanmanın ve sağlık verilerini kilitlemenin beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Nabız",
+    "MHRS"
+  ],
+  "platforms": [
+    "e-Nabız",
+    "MHRS"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [],
+  "amounts": [],
+  "warnings": [
+    "risk"
+  ],
+  "ctas": [
+    "yorum",
+    "paylaş",
+    "kaydet",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Devlet ya da özel bir hastanede muayene veya tedavi görürken doktorun ya da sekreterin senin açık rızan olmadan sağlık bilgilerini ailene, eşine veya işverenine vermesi kesinlikle yasaktır.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Hasta Hakları Yönetmeliği’nin sana verdiği güçlü yetkileri kullanmanın ve sağlık verilerini kilitlemenin beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "İlk adımda açacağın tek bir e-Nabız ayarıyla, telefonuna gelen SMS kodunu söylemeden hiçbir hekimin geçmiş sağlık verilerini görmesini kalıcı olarak engelleyebilirsin.",
+      "role": "promise",
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:enabiz:mobile"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, e-Nabız gizlilik kilidini hemen aktif etmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Telefonundan e-Nabız’a gir, sağ üstten Profil Düzenle menüsüne tıkla ve Paylaşım Seçenekleri sekmesini aç.",
+      "role": "cta",
+      "step": 1,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [
+        "login",
+        "click",
+        "select",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:enabiz:mobile"
+    },
+    {
+      "i": 5,
+      "text": "Verilerimi Kimler Görebilir ayarını Tüm Hekimler yerine Hiçbir Hekim Görmesin veya Yalnızca SMS Doğrulama Koduyla Görsün konumuna getirip kaydet.",
+      "role": "cta",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 6,
+      "text": "Artık telefonuna gelen kodu söylemeden hiçbir doktor eski tanı, psikiyatri kaydı veya reçetelerini göremez.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, hekim seçme ve değiştirme hakkını kullanmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "select"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "Devlet hastanelerinde de MHRS üzerinden dilediğin uzman hekimi seçebilir; tedavi sırasında güven veya iletişim sorunu yaşarsan hastane başhekimliğine bildirerek hekimini değiştirme hakkını kullanabilirsin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "mhrs"
+      ],
+      "actions": [
+        "select",
+        "send"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:mhrs:mobile"
+    },
+    {
+      "i": 9,
+      "text": "Hastane bankosu sana başka doktora geçemezsin veya kendi tıbbi dosyanın kopyasını veremeyiz derse vereceğin net cevap şu: Hasta Hakları Yönetmeliği gereği hekim seçme ve tüm tıbbi kayıtlarımın örneğini ücretsiz alma hakkım vardır.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "select"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi tüm tıbbi dosyanın örneğini alma adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, tüm tıbbi dosyanın örneğini ücretsiz almak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Tahlil sonuçların, MR ve röntgen görüntülerin, ameliyat raporun ve epikrizin tamamen sana aittir; hastane arşivinden yazılı taleple tamamının kopyasını ücretsiz alma hakkın vardır.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 13,
+      "text": "Sen e-Nabız’daki gizlilik ayarlarından geçmiş sağlık verilerini SMS koduyla kilitleme özelliğini daha önce biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, aydınlatılmış onam ve tedaviyi reddetme hakkı.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Doktor yapılacak her işlemin risklerini ve alternatiflerini senin anlayacağın dilde anlatmak zorundadır; acil hayati durumlar dışında istemediğin bir tedaviyi yazılı olarak reddedebilirsin.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "e-Nabız gizlilik menü yolunu unutmamak için ekrandaki hasta hakları kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 19,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Hastanede mahremiyet ihlali veya kaba muamele yaşarsan aynı gün hangi iki yere kayıt açacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki yere",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, hak ihlalinde anında başvuru kanalı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "Mahremiyet ihlali, kaba tutum veya dosya verilmemesi durumunda her hastanede bulunan Hasta Hakları Birimi’ne tutanak tuttur ve 184 SABİM hattına kayıt aç.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "184 sabim",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 23,
+      "text": "Kontrol anlıktır: e-Nabız gizlilik kilidini açtığın saniye SMS kodunu paylaşmadığın hiçbir hekim geçmiş kayıtlarını göremez; ihlallerde ise 184 SABİM aynı gün kayıt açar.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "184 sabim",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:enabiz:mobile"
+    },
+    {
+      "i": 24,
+      "text": "e-Nabız gizlilik kilidini açıp hekim seçme ve tıbbi dosya alma haklarını öğrendin; özel hastanelerin acil servisine başvurduğunda senden muayene veya tahlil ücreti kesilmesinin de tamamen yasak olduğunu unutma.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "enabiz"
+      ],
+      "actions": [
+        "open",
+        "select",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:enabiz:mobile"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda acil servis faturanı nasıl geri alacağını gösteriyorum, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "İkinci adım",
+    "iki yere",
+    "Beşinci adım",
+    "184 sabim"
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "id": "VID_034",
+  "subject": "Site ve Apartman Aidatına Nasıl İtiraz Edilir? Kiracı - Ev Sahibi Gider Ayrımı Rehberi",
+  "objective": "Kat Mülkiyeti Kanunu’nun sana verdiği itiraz haklarını beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB"
+  ],
+  "platforms": [
+    "GİB"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "gün ile 1 ay",
+    "7 gün",
+    "1 ay",
+    "7 günlük",
+    "6 ay"
+  ],
+  "amounts": [
+    "binanın büyük",
+    "binaya kalıcı"
+  ],
+  "warnings": [
+    "zorunda değil",
+    "yapma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "itiraz",
+    "kanun",
+    "dilekçe",
+    "şerh"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Oturduğun sitede veya apartmanda aidatlar bir anda kirayla yarışır seviyeye çıktıysa ya da yönetim sana binanın büyük tadilat masrafını yansıttıysa bunu sorgusuz ödemek zorunda değilsin.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "binanın büyük",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 1,
+      "text": "Kat Mülkiyeti Kanunu’nun sana verdiği itiraz haklarını beş net adımda anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "kanun"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Üstelik sadece itiraz değil, üçüncü ve dördüncü adımdaki 7 gün ile 1 ay sürelerini kaçırmazsan yönetim bütçesini hukuken durdurabilirsin.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "gün ile 1 ay",
+          "sentence": 2
+        },
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 2
+        },
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, kiracı ve ev sahibi giderlerini kesin ayırmak.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Temizlik, güvenlik, bahçe bakımı, ortak elektrik-su ve asansör aylık rutin bakımı gibi kullanım giderlerini kiracı öder.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "Ancak dış cephe mantolama, çatı yenileme, asansör komple değişimi, hidrofor ve dış boya gibi binaya kalıcı değer katan tüm demirbaş giderlerini kesinlikle ev sahibi ödemek zorundadır.",
+      "role": "fact",
+      "step": 1,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "binaya kalıcı",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "stat"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, kiracı sorumluluk tavanını bilmek.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Kat Mülkiyeti Kanunu’na göre kiracının ortak giderlerden sorumluluğu ödediği aylık kira bedelini aşamaz.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 8,
+      "text": "Demirbaş giderini yönetim kiracıdan tahsil ederse faturayı alıp ev sahibinden isteyebilir veya yazılı bildirimle kiradan düşebilirsin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Site yöneticisi sana genel kurulda karar aldık, dış cephe mantolama ve asansör yenileme parasını kiracı olarak ödemek zorundasın derse vereceğin net cevap şu: Demirbaş ve yatırım giderleri ev sahibine aittir, işletme projesine 7 günlük yasal süremde yazılı itiraz ediyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 günlük",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi 7 gün itiraz adımına geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, işletme projesine 7 gün içinde itiraz etmek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Yönetimin hazırladığı yeni aidat bütçesi yani işletme projesi sana imzalı tebliğ edildikten sonra tam 7 gün içinde site yönetimine yazılı itiraz dilekçesi ver.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 12
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 13,
+      "text": "İtiraz edildiğinde proje kesinleşemez ve kat malikleri kurulu bütçeyi yeniden görüşmek üzere toplanmak zorundadır.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 14,
+      "text": "Senin oturduğun apartman veya sitede aidatlar bu yıl ne kadar arttı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 15,
+      "text": "Yönetim kiracıya demirbaş gideri yansıtmaya çalıştı mı, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 16,
+      "text": "Dördüncü adım, genel kurul kararına 1 ay içinde iptal davası açmak.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 17,
+      "text": "Usulsüz çağrıyla veya kanuna aykırı fahiş zamla alınan genel kurul kararına karşı, toplantıya katılıp ret oyu ve muhalefet şerhi veren kat maliki 1 ay içinde, katılmayan malik ise kararı öğrendikten itibaren 1 ay ve her halde 6 ay içinde Sulh Hukuk Mahkemesi’nde iptal davası açabilir.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 17
+        },
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [
+        "şerh",
+        "kanun"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "7 gün ve 1 ay itiraz sürelerini unutmamak için ekrandaki site aidatı özet kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 19
+        },
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Peki aidatların gerçekten nereye harcandığını ve usulsüzlük olup olmadığını nasıl denetleyeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, harcama faturalarını denetleme hakkı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "Yönetimden son bir yılın gelir-gider defterini ve faturalarını inceleme talebinde bulun; usulsüzlük varsa savcılığa güveni kötüye kullanma suç duyurusu yapılabilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi kesindir: İşletme projesine 7 gün içinde itiraz edilir, haksız genel kurul kararları ise 1 ay içinde Sulh Hukuk Mahkemesi’ne taşınarak iptal ettirilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "1 ay",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Fahiş site aidatına itiraz etmeyi ve demirbaş giderlerini ev sahibine yansıtmayı öğrendin; kira yenileme dönemin de yaklaşıyorsa ev sahibinin yasal TÜFE sınırının üstünde zam yapmasını nasıl engelleyeceğini bilmen şart.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda güvenli kira ödeme adımlarını gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "binanın büyük",
+    "beş net",
+    "gün ile 1 ay",
+    "7 gün",
+    "1 ay",
+    "binaya kalıcı",
+    "İkinci adım",
+    "7 günlük",
+    "6 ay",
+    "altında net",
+    "Beşinci adım"
+  ]
+}

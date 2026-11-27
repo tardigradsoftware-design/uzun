@@ -1,0 +1,496 @@
+{
+  "id": "VID_032",
+  "subject": "İbraname Nedir, Ne Zaman Geçersiz Sayılır? Borçlar Kanunu 420 ve İhtirazi Kayıt Rehberi",
+  "objective": "Geçersiz ibranameyi bozup alacaklarını almanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "GİB",
+    "Banka",
+    "SGK"
+  ],
+  "platforms": [
+    "GİB",
+    "Banka",
+    "SGK"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "420 işçiyi",
+    "5 yıllık"
+  ],
+  "amounts": [],
+  "warnings": [
+    "tuzak",
+    "asla"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "madde",
+    "tazminat",
+    "kıdem",
+    "ihbar",
+    "faiz",
+    "arabuluculuk",
+    "zamanaşımı"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "İşten ayrılırken insan kaynaklarının önüne koyduğu 'tüm haklarımı aldım, işvereni ibra ediyorum' belgesini yani ibranameyi baskı altında imzaladıysan tüm haklarının yandığını sanma.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında imzaladıysan",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Türk Borçlar Kanunu madde 420 işçiyi koruyan çok keskin geçerlilik şartları koymuştur.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "420 işçiyi",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 2,
+      "text": "Geçersiz ibranameyi bozup alacaklarını almanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Türk Borçlar Kanunu madde 420’deki üç şarttan tek biri bile eksikse, o imzaladığın kağıt hukuken sıfır hükmündedir.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "420’deki üç",
+          "sentence": 3
+        },
+        {
+          "kind": "count",
+          "text": "üç şarttan",
+          "sentence": 3
+        },
+        {
+          "kind": "count",
+          "text": "sıfır hükmündedir",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 4,
+      "text": "Birinci adım, bir aylık bekleme süresi kuralını kontrol etmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "check",
+        "upload",
+        "wait"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "Kanuna göre bir ibranamenin hukuken geçerli olması için işten ayrılış tarihinden en az bir ay geçtikten sonra düzenlenip imzalanmış olması şarttır.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "İşten çıkış gününde, son haftada veya işe girerken önceden imzalatılan tüm ibranameler kesin olarak geçersizdir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, alacak türleri ve kuruşu kuruşuna tutar şartına bakmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "İbranamede kıdem tazminatı, ihbar tazminatı, yıllık izin ve fazla mesai gibi her alacağın türü ve net rakamı tek tek açıkça yazmak zorundadır.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "kıdem",
+        "ihbar"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Tüm haklarımı aldım, hiçbir alacağım yoktur şeklindeki yuvarlak matbu metinler geçersiz sayılır.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "İnsan kaynakları sana bu ibranameyi hemen imzalamazsan maaşını ve tazminatını hesabına yatırmayız derse vereceğin net cevap şu: Türk Borçlar Kanunu madde 420’ye göre çıkış günü imzalanan ibraname zaten geçersizdir, ödememi banka hesabıma yatırın.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "420’ye göre",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "kanun",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Şimdi elden ödeme tuzağına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Üçüncü adım, banka ödeme şartını doğrulamak.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 13,
+      "text": "İbranamede yazan tüm tutarların eksiksiz şekilde banka hesabına yatırılması kanunen zorunludur; elden nakit ödendi yazan veya tutardan eksik yatırılan ödemelerde ibraname sadece ödenen kısım için makbuz sayılır, kalan alacağın devam eder.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 14,
+      "text": "Senden de işten ayrılırken tüm haklarımı aldım yazılı ibranameyi çıkış gününde imzalaman istendi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 15,
+      "text": "Ne yaptığını aşağıya yaz, çalışanlar bu baskıya hazır olsun.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 16,
+      "text": "Dördüncü adım, henüz imzalamadıysan altın savunma cümlesi.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altın savunma",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 17,
+      "text": "Çıkışta belge imzalaman istenirse imzanın hemen üzerine Fazlaya ilişkin tüm yasal haklarım saklıdır notunu düşerek ihtirazi kayıt koy ve belgenin fotoğrafını çek.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "TBK 420 şartlarını ve ihtirazi kayıt cümlesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "420 şartlarını",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Peki geçersiz bir ibranameye rağmen eksik kalan alacaklarını hangi yoldan faiziyle tahsil edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, eksik alacaklarını tahsil etmek.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "Geçersiz bir ibranameye rağmen eksik kalan tazminat, mesai ve izin alacakların için adliyedeki Arabuluculuk Bürosu’na ücretsiz başvurup iş mahkemesi yoluyla hakkını faiziyle alabilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat",
+        "faiz",
+        "arabuluculuk"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi şöyledir: Geçersiz ibraname haklarını asla kapatmaz; 5 yıllık zamanaşımı süresi içinde ücretsiz arabuluculuk ve dava yoluyla eksik kalan her kuruşu faiziyle tahsil edebilirsin.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 yıllık",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "faiz",
+        "zamanaşımı",
+        "arabuluculuk"
+      ],
+      "visual": "warning"
+    },
+    {
+      "i": 25,
+      "text": "Çıkış günü baskıyla imzalatılan ibranamenin neden geçersiz olduğunu öğrendin; işten ayrılırken kontrol etmen gereken bir diğer kritik belge ise işverenin SGK’ya bildirdiği çıkış kodudur.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [
+        "check",
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda yanlış çıkış kodunun tazminatını ve işsizlik maaşını yakmasını nasıl önleyeceğini gösteriyorum, hemen bak.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tazminat"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "altında imzaladıysan",
+    "420 işçiyi",
+    "beş net",
+    "420’deki üç",
+    "üç şarttan",
+    "sıfır hükmündedir",
+    "İkinci adım",
+    "420’ye göre",
+    "altın savunma",
+    "420 şartlarını",
+    "Beşinci adım",
+    "5 yıllık"
+  ]
+}

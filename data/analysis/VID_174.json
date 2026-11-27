@@ -1,0 +1,509 @@
+{
+  "id": "VID_174",
+  "subject": "Ayıplı Beyaz Eşya ve Mobilya İadesinde Nakliye, Sökme ve Montaj Masrafı Hakları (Madde 11)",
+  "objective": "6502 sayılı Tüketici Kanunu’ndaki kesin korumanı beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [
+    "6502"
+  ],
+  "deadlines": [
+    "2 ila 4 ay",
+    "4 ayda",
+    "10 iş",
+    "20 iş"
+  ],
+  "amounts": [],
+  "warnings": [],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "iade",
+    "kanun",
+    "tüketici",
+    "madde",
+    "ayıplı",
+    "kusur",
+    "faiz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Büyük hacimli beyaz eşya, klima, televizyon veya mobilya alışverişinde ürün kırık, çizik ya da arızalı çıktığında satıcılar iadeden caydırmak için yüksek kargo, nakliye, demontaj ve yeni montaj parası talep ediyor.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "6502 sayılı Tüketici Kanunu’ndaki kesin korumanı beş net adımda anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı Tüketici Kanunu",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "tüketici"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Satıcılar yüksek nakliye maliyetini tüketicinin üstüne yıkarak seni iadeden vazgeçirmeye çalışır; ilk adımdaki 6502 madde 11/6 hükmü bu bahaneyi tamamen çürütür.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "6502 madde",
+          "sentence": 2
+        },
+        {
+          "kind": "count",
+          "text": "11/6 hükmü",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "madde",
+        "tüketici",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, Tüketici Kanunu madde 11/6’daki kesin hükmü bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "11/6’daki kesin",
+          "sentence": 3
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde",
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Kanun açıkça şunu emreder: Ayıplı maldan dolayı seçimlik hakların kullanılmasıyla ortaya çıkan tüm masraflar yani kargo, nakliye, sökme, kurulum ve yeniden montaj bedelleri, tüketicinin seçtiği hakkı yerine getiren satıcı veya üretici tarafından karşılanır; tüketiciden tek kuruş istenemez.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "select"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kanun",
+        "tüketici",
+        "ayıplı"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, 'kapıya kadar bırakın, biz taşımayız' dayatmasını reddet.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Ağır beyaz eşya ve mobilyada satıcı ürünü evin içinden teslim alıp yenisini kurmakla yükümlüdür; ürünü kendi imkanınla kargoya taşımanı dayatamaz.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Mobilya veya beyaz eşya satıcısı sana iadeyi kabul ediyoruz ama ürünü kendi imkanınla söküp kargoyla depomuza getirmen lazım, nakliye sana ait derse vereceğin net cevap şu: 6502 sayılı kanun madde 11/6 gereği ayıplı malda sökme, taşıma ve yeniden kurulum dahil tüm masraflar satıcıya aittir.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı kanun",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 7
+        },
+        {
+          "kind": "count",
+          "text": "11/6 gereği",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "madde",
+        "ayıplı",
+        "iade"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi kusuru teslim anında belgeleme adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, kusuru teslim anında belgele ve yazılı bildir.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Kurulum sırasında yetkili servisin kutuyu açarken hasar veya arıza tespit etmesini sağla, servis tutanağına kusuru yazdır; kargoyla geldiyse fotoğraf ve videoyla satıcıya aynı gün yazılı bildirip ücretsiz nakliye ile değişim veya iade iste.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "kusur",
+        "iade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Senden de bozuk çıkan beyaz eşya veya kusurlu mobilya iadesinde nakliye, hamaliye ya da sökme ücreti istendi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur",
+        "iade"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Hangi markada yaşadığını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, mecbur kalıp nakliye ödediysen faturasını sakla.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Acil durum nedeniyle sökme veya taşıma ücreti ödemek zorunda bırakıldıysan resmi fatura ya da kargo makbuzunu al.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "6502 madde 11/6 ücretsiz nakliye kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "6502 madde",
+          "sentence": 16
+        },
+        {
+          "kind": "count",
+          "text": "11/6 ücretsiz",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Satıcı sökme ve taşıma masrafını üstlenmeyi reddederse tüm giderleri faiziyle hangi ücretsiz ekrandan tahsil edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, e-Devlet Tüketici Hakem Heyeti’nden tahsil et.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Satıcı masrafı üstlenmezse ürün faturan, kusur fotoğrafların ve varsa ödediğin nakliye makbuzuyla e-Devlet Tüketici Hakem Heyeti’ne başvurup hem ücretsiz değişimi hem de cebinden çıkan tüm taşıma-kurulum masraflarını faiziyle geri al.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "faiz",
+        "tüketici",
+        "kusur"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Satıcı nakliyeyi üstlenmezse faturalı taşıma yaptırıp e-Devlet TÜBİS üzerinden ortalama 2 ila 4 ayda hem ürün bedelini hem nakliye masrafını faiziyle geri alırsın.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 22,
+      "text": "Ayıplı beyaz eşya ve mobilyada nakliye, sökme ve yeniden kurulum parasının tamamen satıcıya ait olduğunu öğrendin; garanti kapsamındaki bu cihazlar yetkili servise gittiğinde tamir 10 iş gününü geçerse yedek cihaz, 20 iş gününü geçerse sıfır ürün hakkın da vardır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "sıfır ürün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "ayıplı"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda 20 iş günü kuralını anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "6502 sayılı Tüketici Kanunu",
+    "6502 sayılı",
+    "beş net",
+    "6502 madde",
+    "11/6 hükmü",
+    "11/6’daki kesin",
+    "İkinci adım",
+    "6502 sayılı kanun",
+    "11/6 gereği",
+    "11/6 ücretsiz",
+    "altında net",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ayda",
+    "10 iş",
+    "20 iş",
+    "sıfır ürün"
+  ]
+}

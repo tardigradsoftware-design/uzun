@@ -1,0 +1,399 @@
+{
+  "id": "VID_192",
+  "subject": "Eczane Hakları: İTS Mobil Fiyat Sorgulama, Eşdeğer İlaç Farkı ve Nöbetçi Eczane Şikayeti",
+  "objective": "Eczane alışverişinde kendini korumanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "SGK",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "SGK",
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "3 aylık"
+  ],
+  "amounts": [],
+  "warnings": [
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "madde"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Eczanelerde satılan tüm reçeteli ve reçetesiz beşeri ilaçların tavan fiyatları Sağlık Bakanlığı Türkiye İlaç ve Tıbbi Cihaz Kurumu yani TİTCK tarafından sabitlenir; hiçbir eczane ilaç fiyatını kafasına göre artıramaz.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beşeri ilaçların",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 1,
+      "text": "Eczane alışverişinde kendini korumanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "İlaç fiyatları devlet tarafından sabitlendiği için gece nöbetçi eczanede tek kuruş fark istenemez; ayrıca ilk adımdaki karekod taraması sahte ilacı saniyesinde yakalar.",
+      "role": "promise",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, İTS Mobil uygulamasıyla ilacın orijinalliğini ve resmi fiyatını sorgula.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Telefonuna Sağlık Bakanlığı’nın ücretsiz İTS Mobil uygulamasını indir ve ilaç kutusunun üstündeki karekodu okut; ilacın sahte olup olmadığını, son kullanma tarihini ve Sağlık Bakanlığı’nın belirlediği kesin TL fiyatını anında gör.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, nöbetçi eczanede ek ücret kesinlikle yasaktır.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Gece veya bayramda nöbetçi eczaneye gittiğinde ilaca gece tarifesi veya nöbet farkı adı altında tek kuruş eklenemez; gündüz neyse gece de aynı sabit fiyat uygulanır.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında tek",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "Gece nöbetçi eczanede senden reçetesiz veya reçeteli ilacın resmi fiyatının üstünde gece hizmet farkı istenirse vereceğin net cevap şu: İlaç fiyatları devletçe sabittir ve nöbetçi farkı kesinlikle yasaktır, İTS Mobil’den karekodu doğrulayıp resmi yazar kasa fişimi istiyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi eşdeğer ilaç farkını nasıl düşüreceğine geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, SGK eşdeğer ilaç farkını mutlaka sor.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Bazı marka ilaçlarda SGK’nın ödediği referans fiyatın üstünde yüksek fark çıkar; eczacıdan aynı etken maddeye sahip ve SGK’nın tam karşıladığı eşdeğer yani muadil ilacı isteme hakkın vardır.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Sen de eczanede ilacın karekodunu İTS Mobil uygulamasıyla okutup resmi tavan fiyatını kontrol ettin mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Aşağıya yaz, bu kontrolü herkes öğrensin.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, ilacını bulamıyorsan 184 ve TİTCK’ya bildir.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "184 ve",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Hayati önem taşıyan bir ilacı eczanelerde bulamıyorsan veya stokçuluk şüphesi varsa 184 SABİM hattına ve TİTCK’nın İlaç Bulamıyorum bildirim ekranına reçete numaranla kayıt aç.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "184 sabim",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "İTS Mobil karekod ve 184 SABİM adımlarını unutmamak için ekrandaki eczane hakları kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "184 sabim",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Sabit resmi fiyatın üstünde tahsilat yapan eczaneyi fişinle hangi resmi mercilere bildirip farkı geri alacaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, fazla fiyat alan eczaneyi fişle şikayet et.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Sabit ilaç fiyatının üstünde tahsilat yapan eczanenin detaylı fişini alıp hem İl Sağlık Müdürlüğü’ne hem de Bağlı Eczacı Odası’na ve e-Devlet HFA Mobil üzerinden bildir; fazla ödediğin farkı geri alırsın.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Resmi fiyatın üstünde tahsilat yapan eczane 184 SABİM ve TİTCK’ya fişle bildirildiğinde denetime girer ve fazla ödediğin fark hakem heyetinden kesin geri alınır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "hakem"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "184 sabim",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 22,
+      "text": "Eczanede İTS Mobil ile ilacın resmi fiyatını karekoddan doğrulamayı ve nöbetçi eczane fark yasağını öğrendin; kronik rahatsızlığın yüzünden düzenli ilaç kullanıyorsan eczanedeki yüzde 10-20 katılım payını tamamen sıfırlayıp 3 aylık ilacını tek seferde alabilirsin.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 10-20 katılım",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "3 aylık",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda SGK ilaç kullanım raporunu anlattım, hemen izle.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "sgk"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beşeri ilaçların",
+    "beş net",
+    "İkinci adım",
+    "altında tek",
+    "184 ve",
+    "184 sabim",
+    "Beşinci adım",
+    "yüzde 10-20 katılım",
+    "3 aylık"
+  ]
+}

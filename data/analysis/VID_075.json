@@ -1,0 +1,505 @@
+{
+  "id": "VID_075",
+  "subject": "PTT UETS (Ulusal Elektronik Tebligat) Nasıl Açılır? 5 Gün Kuralı ve SMS Bildirimi Rehberi",
+  "objective": "Tüm resmi devlet evraklarını anında cebine SMS olarak düşüren ücretsiz PTT UETS sistemini kurmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "İcra Dairesi",
+    "e-Devlet"
+  ],
+  "platforms": [
+    "e-Devlet"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "5 gün",
+    "beş gün",
+    "beşinci günün",
+    "7 günlük",
+    "15 günlük",
+    "2 dakikada",
+    "7 günde"
+  ],
+  "amounts": [],
+  "warnings": [
+    "yapma",
+    "ceza"
+  ],
+  "ctas": [
+    "yorum",
+    "kaydet",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "tebligat",
+    "itiraz",
+    "icra",
+    "sözleşme",
+    "kanun",
+    "dilekçe"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Evde olmadığın için kapına bırakılan, eski adresinde muhtara teslim edilen ya da hiç haberin olmayan bir mahkeme, icra veya vergi tebligatı yüzünden itiraz süreni kaçırıp bir sabah hesaplarına bloke geldiğini görebilirsin.",
+      "role": "hook",
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tebligat",
+        "itiraz",
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "Tüm resmi devlet evraklarını anında cebine SMS olarak düşüren ücretsiz PTT UETS sistemini kurmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Ancak sistemi açıp SMS bildirimini aktif etmezsen dördüncü adımdaki 5 gün kuralı aleyhine işler ve hiç okumadığın tebligat hukuken tebliğ edilmiş sayılır.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 gün",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "tebligat"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, e-Devlet’ten UETS başvuru ekranına girmek.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "e-Devlet’e giriş yap, arama çubuğuna PTT Ulusal Elektronik Tebligat Sistemi yaz, çıkan hizmette Uygulamaya Git butonuna bas.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "login",
+        "search",
+        "type",
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tebligat"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, ücretsiz bireysel elektronik tebligat adresi açmak.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [
+        "tebligat"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Açılan PTT UETS ekranında Bireysel Başvuru sekmesine tıkla, e-Devlet’ten çekilen kimlik ve adres bilgilerini doğrula, kullanıcı sözleşmesini onaylayıp kişisel UETS adresini tamamen ücretsiz oluştur.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "click",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "sözleşme"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 7,
+      "text": "Birçok kişi UETS sadece avukatlar ve şirketler içindir sanıp bu ücretsiz ekranı hiç açmıyor; oysa bireysel açmadığında muhtara bırakılan tek bir tebligat yüzünden haberin olmadan icra ve dava sürelerini kaçırabilirsin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "open",
+        "call",
+        "download"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tebligat",
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi en kritik adım olan SMS bildirimini açmaya geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, SMS ve e-posta bildirimlerini mutlaka aktif etmek.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "Sistemi kurup bırakmak yetmez; sağ üstten Hesap Ayarları ve Bildirim Tercihleri menüsüne gir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "login"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 11,
+      "text": "Cep telefonu numaranı ve aktif e-posta adresini tek kullanımlık kodla doğrula, ardından Yeni tebligat geldiğinde ücretsiz SMS ve e-posta gönder kutucuklarının ikisini de mutlaka açıp kaydet.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "open",
+        "note",
+        "send"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikisini de",
+          "sentence": 11
+        }
+      ],
+      "legalTerms": [
+        "tebligat"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 12,
+      "text": "Sen daha önce ücretsiz PTT UETS elektronik tebligat adresini açtın mı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tebligat"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 13,
+      "text": "Hiç haberin olmadan muhtara bırakılan bir tebligat yüzünden süre kaçırdığın oldu mu, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tebligat"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, hayati beş gün kuralını kesinlikle unutma.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "beş gün",
+          "sentence": 14
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Tebligat Kanunu’na göre UETS hesabına düşen bir resmi evrakı sen sisteme girip açmasan bile, hesabına ulaştığı günü izleyen beşinci günün sonunda hukuken okunmuş ve tebliğ edilmiş sayılır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "beşinci günün",
+          "sentence": 15
+        }
+      ],
+      "legalTerms": [
+        "tebligat",
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "UETS kurulumu ve 5 gün kuralını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 gün",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Cebine UETS SMS’i düştüğü gün itiraz sürelerini yakmamak için hemen ne yapmalısın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, SMS geldiği gün evrakı indir.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Telefonuna PTT UETS bildirimi geldiği gün e-Devlet’ten hesabına girip PDF evrakı indir ki 7 günlük icra veya 15 günlük ceza itiraz süreni tek gün kaybetmeden kullanabilesin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "icra"
+      ],
+      "actions": [
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 günlük",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "15 günlük",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "icra"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 22,
+      "text": "Kurulum 2 dakikada tamamlanır: SMS bildirimi aktif olduğu günden itibaren adına kesilen her resmi tebligat anında cebine düşer ve 5 gün kuralıyla hiçbir itiraz süresini kaçırmazsın.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "5 gün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "tebligat",
+        "itiraz"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Ücretsiz PTT UETS sistemiyle tüm resmi tebligatları anında SMS olarak almayı kurdun; peki bir gün cebine haksız bir icra ödeme emri SMS’i düşerse ilk 7 günde ne yapacağını şimdiden bilmen şart.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 günde",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "tebligat",
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda haksız icrayı tek dilekçeyle durdurma yolunu gösteriyorum, hemen oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "dilekçe",
+        "icra"
+      ],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "5 gün",
+    "İkinci adım",
+    "ikisini de",
+    "beş gün",
+    "beşinci günün",
+    "Beşinci adım",
+    "7 günlük",
+    "15 günlük",
+    "2 dakikada",
+    "7 günde"
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "id": "VID_066",
+  "subject": "Ev Haczinde Haczedilemeyen Eşyalar Nelerdir? Hakim Onayı ve 7 Gün Şikayet Rehberi",
+  "objective": "Güncel kanunla kapıya gelen icra memuru bile ilk adımda göreceğin o hakim kararını göstermeden evinin içine adım atamaz.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "İcra Dairesi",
+    "GİB",
+    "Banka"
+  ],
+  "platforms": [
+    "GİB",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "7 gün",
+    "7 günde"
+  ],
+  "amounts": [],
+  "warnings": [
+    "yapma",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "icra",
+    "kanun",
+    "madde",
+    "haciz",
+    "itiraz",
+    "şerh",
+    "dilekçe"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Borç yüzünden icra memurunun kapıya gelip evdeki tüm eşyaları toplayacağı korkusuyla panik yapmana gerek yok.",
+      "role": "hook",
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 1,
+      "text": "İcra İflas Kanunu madde 82’de yapılan güncel düzenlemeler aile bireylerinin temel yaşam eşyalarını çok güçlü koruma altına alır.",
+      "role": "fact",
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "82’de yapılan",
+          "sentence": 1
+        },
+        {
+          "kind": "count",
+          "text": "altına alır",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "icra",
+        "kanun",
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 2,
+      "text": "Ev haczinde bilmen gereken beş net kuralı anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 3,
+      "text": "Güncel kanunla kapıya gelen icra memuru bile ilk adımda göreceğin o hakim kararını göstermeden evinin içine adım atamaz.",
+      "role": "promise",
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "icra",
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 4,
+      "text": "Birinci adım, hakim onayı olmadan eve kesinlikle girilemez.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 5,
+      "text": "Güncel kanuna göre icra memuru, İcra Hukuk Mahkemesi hakiminin önceden verdiği yazılı onay kararı olmadan konut içine haciz için giremez.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "icra",
+        "haciz",
+        "kanun"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 6,
+      "text": "Kapıya gelindiğinde sakin şekilde önce hakim onaylı konut haczi kararını görmeyi iste.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, haczedilemeyen temel ev eşyalarını bil.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "Ailenin ortak kullanımı için lüzumlu olan tek adet buzdolabı, çamaşır makinesi, bulaşık makinesi, fırın, kombi, yatak, koltuk takımı, yemek masası ve televizyon kesinlikle haczedilemez.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Ancak aynı eşyadan evde iki adet varsa örneğin iki televizyon bulunuyorsa ikincisi veya nakit para, ziynet altını ve antika gibi lüks eşyalar haczedilebilir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "gib"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki adet",
+          "sentence": 9
+        },
+        {
+          "kind": "count",
+          "text": "iki televizyon",
+          "sentence": 9
+        },
+        {
+          "kind": "count",
+          "text": "altını ve",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 10,
+      "text": "Kapıya gelen alacaklı vekili sana borcunu hemen ödemezsen evdeki buzdolabından çocuğunun bilgisayarına kadar hepsini yazar kaldırırız derse vereceğin net cevap şu: Konut haczinde hakim onayı zorunludur ve temel yaşam ile meslek eşyalarına dokunulamaz, itirazımı tutanağa geçin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Şimdi meslek eşyalarının dokunulmazlığına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 12,
+      "text": "Üçüncü adım, meslek eşyan dokunulmazdır.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 13,
+      "text": "Geçimini sağladığın tek bilgisayarın, iş telefonun, fotoğraf makinen veya mesleki el aletlerin de İİK madde 82 gereği haczedilemez kapsamındadır.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "82 gereği",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [
+        "madde"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 14,
+      "text": "Senin veya bir yakınının evine daha önce icra haciz tehdidi geldi mi?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "icra",
+        "haciz"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 15,
+      "text": "Hakim onayı şartını daha önce biliyor muydun, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 16,
+      "text": "Dördüncü adım, hukuksuz yazılan eşya için tutanağa şerh düş.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "şerh"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 17,
+      "text": "İcra memuru itirazına rağmen temel bir ev veya meslek eşyanı zapta geçirirse, haciz tutanağını imzalamadan önce Bu eşya ailenin temel yaşam veya meslek eşyasıdır, haczedilemezlik itirazım vardır notunu mutlaka yazdır.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "sign"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz",
+        "icra",
+        "haciz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "Hakim onayı ve 7 gün şikayet kuralını unutmamak için ekrandaki ev haczi koruma kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "Hukuksuz haczi kaldırtıp eşyanı kurtarmak için kaç gün içinde hangi mahkemeye başvuracaksın?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, 7 gün içinde İcra Hukuk Mahkemesi’ne şikayet.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "Haciz tarihinden itibaren tam 7 gün içinde İcra Hukuk Mahkemesi’ne Haczedilemezlik Şikayeti dilekçesi vererek haksız haczi kaldırt ve eşyanı geri al.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "dilekçe",
+        "icra",
+        "haciz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi kesindir: Hukuka aykırı yazılan her eşya için tutanağa şerh düştükten sonra 7 gün içinde İcra Hukuk Mahkemesi’ne şikayet açtığında haciz derhal kaldırılır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "icra"
+      ],
+      "actions": [
+        "type",
+        "open",
+        "download"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 gün",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "şerh",
+        "icra",
+        "haciz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 25,
+      "text": "Ev haczinde hakim onayı şartını ve dokunulamayacak temel yaşam eşyalarını öğrendin; icra baskısı banka hesaplarına ve maaşına ulaştığında da maaşının dörtte birinden fazlasına ve emekli aylığına rızasız dokunulamaz.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "bank",
+        "icra"
+      ],
+      "actions": [
+        "click"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "dörtte birinden",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "icra"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda yasa dışı banka blokesini 7 günde kaldırmayı gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "7 günde",
+          "sentence": 26
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "82’de yapılan",
+    "altına alır",
+    "beş net",
+    "İkinci adım",
+    "iki adet",
+    "iki televizyon",
+    "altını ve",
+    "82 gereği",
+    "7 gün",
+    "Beşinci adım",
+    "dörtte birinden",
+    "7 günde"
+  ]
+}

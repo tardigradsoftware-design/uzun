@@ -1,0 +1,615 @@
+{
+  "id": "VID_193",
+  "subject": "Kentsel Dönüşüm Kira ve Taşınma Yardımı Nasıl Alınır? e-Devlet Riskli Yapı Başvuru Rehberi",
+  "objective": "Hiçbir detayı atlamadan başvurmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Banka"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Banka"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "1 yıllık",
+    "3 aylık",
+    "18 aya",
+    "2 aylık",
+    "1 yıl",
+    "2 dakikada",
+    "18 ay",
+    "2 ay",
+    "1 ila 2 ay",
+    "20 iş"
+  ],
+  "amounts": [
+    "bina riskli",
+    "binada oturan",
+    "Binada ikamet",
+    "bina yıkılmadan"
+  ],
+  "warnings": [
+    "risk",
+    "yapma",
+    "hak kaybı"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kanun",
+    "vade",
+    "faiz",
+    "tebligat"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Kanunu kapsamında oturduğun bina riskli yapı tespit edilip tahliye edildiğinde, hem maliklerin hem kiracıların devlet destekli kira ve taşınma yardımı alma hakkı vardır.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "6306 sayılı",
+          "sentence": 0
+        },
+        {
+          "kind": "amount",
+          "text": "bina riskli",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "kanun"
+      ],
+      "visual": "stat"
+    },
+    {
+      "i": 1,
+      "text": "Hiçbir detayı atlamadan başvurmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 2,
+      "text": "Birçok kiracı dönüşüm yardımının sadece tapu sahiplerine verildiğini sanıp başvurmuyor; ayrıca ikinci adımdaki 1 yıllık süre ve 3 aylık fatura şartı kritik.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımdaki",
+          "sentence": 2
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıllık",
+          "sentence": 2
+        },
+        {
+          "kind": "deadline",
+          "text": "3 aylık",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, ev sahibi ve kiracı destek farkını bil.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Riskli binada oturan ev sahiplerine il bazlı belirlenen tutarda 18 aya kadar her ay düzenli kira yardımı ödenir.",
+      "role": "warning",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "binada oturan",
+          "sentence": 4
+        },
+        {
+          "kind": "deadline",
+          "text": "18 aya",
+          "sentence": 4
+        }
+      ],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 5,
+      "text": "Binada ikamet eden kiracılara ise bir defaya mahsus olmak üzere 2 aylık kira yardımı tutarında karşılıksız taşınma desteği nakit verilir.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "amount",
+          "text": "Binada ikamet",
+          "sentence": 5
+        },
+        {
+          "kind": "deadline",
+          "text": "2 aylık",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 6,
+      "text": "İkinci adım, 1 yıllık kesin başvuru süresini kaçırma.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 6
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıllık",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 7,
+      "text": "Destek hakkından yararlanabilmek için riskli yapının tahliye edildiği tarihten itibaren en geç 1 yıl içinde veya bina yıkılmadan önce başvuru yapman şarttır; riskli yapıda en az tespit tarihinden önce ikamet ettiğini e-Devlet adres kaydı ve adınıza kayıtlı son 3 aylık elektrik-su-doğalgaz faturasıyla belgelemen gerekir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 7
+        },
+        {
+          "kind": "amount",
+          "text": "bina yıkılmadan",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "3 aylık",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 8,
+      "text": "Müteahhit veya ev sahibi sana dönüşüm kira yardımı sadece tapu sahiplerine çıkar, kiracı olarak hiçbir hakkın yok derse vereceğin net cevap şu: Riskli yapı tahliyesinde kiracıya da 2 aylık nakit taşınma yardımı vardır, 1 yıllık sürem dolmadan e-Devlet’ten online başvuruyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 aylık",
+          "sentence": 8
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıllık",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi 2 dakikada e-Devlet başvuru adımına geçiyoruz.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, e-Devlet’ten 2 dakikada online başvur.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "e-Devlet arama çubuğuna Riskli Yapı Kira Yardımı Başvurusu yaz ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığı hizmetini aç.",
+      "role": "statement",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "search",
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 12,
+      "text": "Yeni Başvuru butonundan riskli yapı kodunu seçip ikamet ve fatura bilgilerini onayla.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "select",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 13,
+      "text": "Kentsel dönüşümde ev sahiplerine 18 ay kira, kiracılara ise 2 aylık nakit taşınma yardımı verildiğini biliyor muydun?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "18 ay",
+          "sentence": 13
+        },
+        {
+          "kind": "deadline",
+          "text": "2 aylık",
+          "sentence": 13
+        }
+      ],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 14,
+      "text": "Başvurun kaç günde onaylandı, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 15,
+      "text": "Dördüncü adım, Ziraat Bankası vadesiz hesap şartı.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "vade"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 16,
+      "text": "Kira ve taşınma yardımları Ziraat Bankası üzerinden yatırılır; kendi adına aktif bir Ziraat Bankası vadesiz TL IBAN’ını başvuru ekranına eksiksiz gir.",
+      "role": "instruction",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "login",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "vade"
+      ],
+      "visual": "ui-walkthrough:bank:mobile"
+    },
+    {
+      "i": 17,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 18,
+      "text": "18 ay kira, 2 ay taşınma ve 1 yıl başvuru kuralını unutmamak için ekrandaki dönüşüm kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "18 ay",
+          "sentence": 18
+        },
+        {
+          "kind": "deadline",
+          "text": "2 ay",
+          "sentence": 18
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 18
+        }
+      ],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 19,
+      "text": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 20,
+      "text": "Kira ve taşınma yardımları hangi banka hesabına yatırılır ve ek dönüşüm kredilerini nereden takip edersin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 21,
+      "text": "Beşinci adım, ev sahipleri için ayrıca Yarısı Bizden ve faiz destekli kredi hakları.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 22,
+      "text": "İstanbul ve belirlenen dönüşüm alanlarındaki ek hibe ve düşük faizli dönüşüm kredisi çağrılarını aynı bakanlık e-Devlet sekmesinden takip et.",
+      "role": "statement",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "faiz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 23,
+      "text": "Süreç takvimi düzenlidir: Tahliye sonrası 1 yıl içinde e-Devlet’ten yapılan başvuru genellikle 1 ila 2 ay içinde onaylanır ve destek ödemeleri doğrudan Ziraat Bankası vadesiz hesabına yatırılır.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 ila 2 ay",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "1 yıl",
+          "sentence": 23
+        },
+        {
+          "kind": "count",
+          "text": "1 ila",
+          "sentence": 23
+        },
+        {
+          "kind": "deadline",
+          "text": "2 ay",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "vade"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Kentsel dönüşümde ev sahiplerine 18 ay kira, kiracılara ise 2 aylık nakit taşınma yardımını e-Devlet’ten 2 dakikada almayı öğrendin; yeni eve taşındığın hafta eski adresinde tebligat kaçırmamak için e-Devlet’ten ikametgahını 20 iş günü içinde taşımayı da unutma.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "18 ay",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "2 aylık",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "2 dakikada",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "20 iş",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "tebligat"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Ekrandaki videoda adres değişikliği ve hayalet kiracı kontrolünü gösteriyorum, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "6306 sayılı",
+    "bina riskli",
+    "beş net",
+    "ikinci adımdaki",
+    "1 yıllık",
+    "3 aylık",
+    "binada oturan",
+    "18 aya",
+    "Binada ikamet",
+    "2 aylık",
+    "İkinci adım",
+    "1 yıl",
+    "bina yıkılmadan",
+    "2 dakikada",
+    "18 ay",
+    "2 ay",
+    "Beşinci adım",
+    "1 ila 2 ay",
+    "1 ila",
+    "20 iş"
+  ]
+}

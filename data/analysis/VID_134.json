@@ -1,0 +1,586 @@
+{
+  "id": "VID_134",
+  "subject": "Kaza Tespit Tutanağı Kusur Oranına Nasıl İtiraz Edilir? e-Devlet SBM ve Tahkim Rehberi",
+  "objective": "Bu hatalı kusur oranını bozmanın beş net adımını anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "Sigorta şirketi",
+    "Sigorta Bilgi ve Gözetim Merkezi",
+    "e-Devlet",
+    "Sigorta Tahkim Komisyonu"
+  ],
+  "platforms": [
+    "Sigorta şirketi",
+    "e-Devlet",
+    "Sigorta Tahkim Komisyonu"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "5 iş",
+    "SMS ile bildirildiği gün",
+    "3 iş",
+    "5 ila 10 iş günü",
+    "10 iş"
+  ],
+  "amounts": [],
+  "warnings": [],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "kusur",
+    "itiraz",
+    "tahkim",
+    "tazminat"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Trafik kazası sonrası doldurulan Kaza Tespit Tutanağı’nda sigorta şirketleri bazen hatalı çizim veya eksik fotoğraf yüzünden haklı sürücüye yüzde 50 ya da yüzde 100 kusur yazabiliyor.",
+      "role": "hook",
+      "institutions": [
+        "insurer"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 50 ya",
+          "sentence": 0
+        },
+        {
+          "kind": "percent",
+          "text": "yüzde 100 kusur",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "stat"
+    },
+    {
+      "i": 1,
+      "text": "Bu hatalı kusur oranını bozmanın beş net adımını anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "SBM karar SMS’i geldikten sonra tam 5 iş günü süren var; ancak üçüncü adımda yeni delil yüklemeden sadece 'ben haklıyım' yazanların itirazı reddediliyor.",
+      "role": "fact",
+      "institutions": [
+        "sbm"
+      ],
+      "actions": [
+        "upload"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 2
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "comparison"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, e-Devlet’ten kusur oranını anlık takip et.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "Kazadan sonra e-Devlet arama çubuğuna Kaza Tespit Tutanağı Sorgulama ve İtiraz yaz ve Sigorta Bilgi ve Gözetim Merkezi yani SBM hizmetini aç.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [
+        "edevlet",
+        "sbm"
+      ],
+      "actions": [
+        "search",
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 5,
+      "text": "Plakanı ve T.C.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 6,
+      "text": "kimlik numaranı girerek kusur dağılımının açıklanıp açıklanmadığını gör.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 7,
+      "text": "İkinci adım, 5 iş günü itiraz süresini kaçırma.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 7
+        },
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 8,
+      "text": "Kusur oranı SBM sisteminde kesinleşip sana SMS ile bildirildiği günden itibaren tam 5 iş günü içinde itiraz etme hakkın vardır.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [
+        "sbm"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "SMS ile bildirildiği gün",
+          "sentence": 8
+        },
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "kusur"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 9,
+      "text": "Karşı tarafın sigortası sana SBM komisyonu yüzde 100 kusuru sana verdi, karar kesinleşti, itiraz etsen de değişmez derse vereceğin net cevap şu: Karar SMS’inden itibaren 5 iş günü içinde yeni kamera ve yol delillerimle e-Devlet SBM üzerinden resmi itiraz hakkımı kullanıyorum.",
+      "role": "cta",
+      "step": 2,
+      "institutions": [
+        "edevlet",
+        "sbm"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "percent",
+          "text": "yüzde 100 kusuru",
+          "sentence": 9
+        },
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "kusur"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 10,
+      "text": "Şimdi itirazı kazandıran yeni delil adımına geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 11,
+      "text": "Üçüncü adım, itiraz için yeni ve güçlü delil ekle.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 12,
+      "text": "Aynı e-Devlet ekranındaki İtiraz Et butonuna bas.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 13,
+      "text": "İtirazın kabul edilmesi için sadece haklıyım yazmak yetmez; varsa araç içi kamera videosunu, çevredeki işyeri güvenlik kamerası kaydını, yolun levha ve şerit düzenini gösteren geniş açılı fotoğrafları ve detaylı açıklamanı mutlaka yükle.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "search",
+        "call",
+        "upload"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 14,
+      "text": "Senin de haklı olduğun bir trafik kazasında SBM tutanak değerlendirmesinde haksız kusur oranı verildiği oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "sbm"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 15,
+      "text": "İtirazla değiştirebildin mi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "cta"
+    },
+    {
+      "i": 16,
+      "text": "Dördüncü adım, Tutanak Değerlendirme Komisyonu incelemesi.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 17,
+      "text": "İtiraz ettiğinde dosya sigorta şirketlerinden alınıp bağımsız Tutanak Değerlendirme Komisyonu’na gider ve 3 iş günü içinde yeniden kusur değerlendirmesi yapılır.",
+      "role": "fact",
+      "step": 4,
+      "institutions": [
+        "insurer"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "3 iş",
+          "sentence": 17
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "kusur"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 19,
+      "text": "e-Devlet SBM 5 iş günü kuralını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [
+        "edevlet",
+        "sbm"
+      ],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 20,
+      "text": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altında net",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 21,
+      "text": "5 iş günü geçtiğinde bağımsız trafik bilirkişisiyle gerçek kusuru nereden tespit ettireceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [
+        "kusur"
+      ],
+      "visual": "question"
+    },
+    {
+      "i": 22,
+      "text": "Beşinci adım, komisyon reddederse veya 5 iş günü geçtiyse B planı.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 22
+        },
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 23,
+      "text": "5 iş gününü kaçırdıysan ya da komisyon kusuru değiştirmediyse, kamera kayıtları ve tanıklarınla Sigorta Tahkim Komisyonu’na veya Sulh Hukuk Mahkemesi’ne başvurarak bağımsız trafik bilirkişisi raporuyla gerçek kusur oranını tespit ettirebilirsin.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "tahkim"
+      ],
+      "actions": [
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "tahkim",
+        "kusur"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 24,
+      "text": "Süreç takvimi hızlıdır: 5 iş günü içinde yapılan SBM itirazı genellikle 5 ila 10 iş günü içinde yeniden karara bağlanır; ret gelirse bağımsız trafik bilirkişisiyle Sigorta Tahkim’den düzeltilir.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "sbm",
+        "tahkim"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 ila 10 iş günü",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 24
+        },
+        {
+          "kind": "count",
+          "text": "5 ila",
+          "sentence": 24
+        },
+        {
+          "kind": "deadline",
+          "text": "10 iş",
+          "sentence": 24
+        }
+      ],
+      "legalTerms": [
+        "itiraz",
+        "tahkim"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 25,
+      "text": "Kaza tespit tutanağındaki haksız kusur oranına e-Devlet SBM üzerinden 5 iş gününde itiraz etmeyi öğrendin; kusur oranı lehine döndüğü an tamir masrafının yanında aracının düşen ikinci el değeri için nakit değer kaybı tazminatı hakkın da doğar.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sbm"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "5 iş",
+          "sentence": 25
+        },
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 25
+        }
+      ],
+      "legalTerms": [
+        "tazminat",
+        "itiraz",
+        "kusur"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 26,
+      "text": "Ekrandaki videoda komisyonsuz değer kaybı başvurusunu anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "document-or-form"
+    }
+  ],
+  "allowedFacts": [
+    "yüzde 50 ya",
+    "yüzde 100 kusur",
+    "beş net",
+    "5 iş",
+    "İkinci adım",
+    "SMS ile bildirildiği gün",
+    "yüzde 100 kusuru",
+    "3 iş",
+    "altında net",
+    "Beşinci adım",
+    "5 ila 10 iş günü",
+    "5 ila",
+    "10 iş",
+    "ikinci el"
+  ]
+}

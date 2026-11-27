@@ -1,0 +1,438 @@
+{
+  "id": "VID_145",
+  "subject": "e-Devlet'ten Adıma Kayıtlı Banka Hesapları Nasıl Sorgulanır? Gizli ve Unutulan Hesap Kontrolü",
+  "objective": "Beş net adımı anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Banka",
+    "BDDK",
+    "SGK",
+    "BES"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Banka",
+    "BDDK",
+    "SGK"
+  ],
+  "urls": [],
+  "laws": [],
+  "deadlines": [
+    "iki dakikada",
+    "1 dakikada",
+    "10 yıldır"
+  ],
+  "amounts": [],
+  "warnings": [
+    "risk",
+    "çalışma"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "vade",
+    "zamanaşımı"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Eski işyerlerinin maaş için açtırdığı, öğrencilik yıllarından kalan veya güvenlik riski oluşturabilecek açık banka hesaplarını tek tek bankaları aramadan e-Devlet’ten iki dakikada tespit edip temizleyebilirsin.",
+      "role": "hook",
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "iki dakikada",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 1,
+      "text": "Beş net adımı anlatıyorum.",
+      "role": "cta",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beş net",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 2,
+      "text": "Eski maaş hesaplarını kapatmadan bırakmak hem unutulan bakiyeler hem de habersiz tanımlanan KMH limitleri açısından sessiz bir risktir.",
+      "role": "warning",
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 3,
+      "text": "Birinci adım, e-Devlet’te tüm bankaları tek seferde tara.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 4,
+      "text": "e-Devlet’e giriş yap, arama çubuğuna Mevduat Katılım Fonu Hesabı Bulunan Banka Sorgulama yaz ve Türkiye Bankalar Birliği hizmetine tıkla.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "login",
+        "search",
+        "type",
+        "click"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, adına hesap bulunan tüm bankaları incele.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [
+        "check"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Açılan ekranda T.C.",
+      "role": "statement",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 7,
+      "text": "kimlik numarana kayıtlı vadesiz, vadeli, altın veya döviz hesabı bulunan Türkiye’deki tüm özel, kamu ve katılım bankaları liste halinde çıkar.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "altın veya",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [
+        "vade"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 8,
+      "text": "Çoğu kişi eski işyerinden kalan maaş hesabını içinde para yok diye kapatmadan bırakıyor; oysa yıllar sonra o açık hesapta haberin olmadan tanımlanan KMH veya unutulan küçük bakiye riski doğabilir.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Şimdi tanımadığın bir banka çıkarsa yapacağın acil hamleye geçiyoruz.",
+      "role": "transition",
+      "step": 2,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 10,
+      "text": "Üçüncü adım, tanımadığın bir banka çıkarsa hemen harekete geç.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 11,
+      "text": "Hiç çalışmadığın bir banka listede görünüyorsa hemen o bankanın çağrı merkezini ara veya kimliğinle şubesine gidip hesabın ne zaman ve hangi imzayla açıldığını sorgulat; bilgin dışında açıldıysa derhal kapattırıp savcılığa ve BDDK’ya bildir.",
+      "role": "instruction",
+      "step": 3,
+      "institutions": [
+        "bddk",
+        "bank"
+      ],
+      "actions": [
+        "search",
+        "call"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:bddk:web"
+    },
+    {
+      "i": 12,
+      "text": "Sen e-Devlet’ten tüm bankalardaki açık hesaplarını sorguladığında unuttuğun kaç eski banka hesabı çıktı?",
+      "role": "question",
+      "step": 3,
+      "institutions": [
+        "edevlet",
+        "bank"
+      ],
+      "actions": [
+        "search"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 13,
+      "text": "Kontrol edip sayısını aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 14,
+      "text": "Dördüncü adım, kullanmadığın eski maaş hesaplarını kapat.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 15,
+      "text": "Eski hesaplarda unutulmuş küçük bakiyeler, otomatik kart yenilemeleri veya habersiz KMH limitleri bulunabilir; ilgili bankanın mobil uygulamasından veya şubesinden bakiyeni çekip hesabı tamamen kapattır.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [
+        "bank"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 17,
+      "text": "TBB hesap sorgulama ve temizlik sırasını unutmamak için ekrandaki güvenlik kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "search",
+        "note"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 18,
+      "text": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 19,
+      "text": "Hesapların yanında adına açık tüm kredi kartlarını ve kredi limitlerini aynı gün hangi ücretsiz e-Devlet ekranından göreceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 20,
+      "text": "Beşinci adım, Risk Merkezi raporuyla kredi ve kartları da eşleştir.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 20
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 21,
+      "text": "Aynı gün e-Devlet Risk Merkezi Raporu ekranından da adına açık tüm kredi kartlarını ve kredi limitlerini kontrol ederek finansal temizliğini tamamla.",
+      "role": "warning",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "warning"
+    },
+    {
+      "i": 22,
+      "text": "Sorgulama 1 dakikada biter: Adına habersiz açılmış bir hesap varsa aynı gün şubeden yazılı kapattırıp savcılığa bildirebilir, eski maaş hesaplarını temizleyerek finansal güvenliğini kapatırsın.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "search",
+        "type"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "1 dakikada",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 23,
+      "text": "e-Devlet’ten Türkiye’deki tüm bankalarda adına açık hesapları tek ekranda taramayı öğrendin; açık hesaplarını temizlerken eski işyerlerinden kalan otomatik BES birikimleri, SGK şahıs ödemeleri ve 10 yıldır bekleyen zamanaşımı hesaplarını da kontrol etmeyi unutma.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "sgk",
+        "bes",
+        "bank"
+      ],
+      "actions": [
+        "check",
+        "upload",
+        "wait"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "10 yıldır",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [
+        "zamanaşımı"
+      ],
+      "visual": "definition-or-editorial"
+    },
+    {
+      "i": 24,
+      "text": "Ekrandaki videoda unutulan tüm paralarını hesabına çekmeyi gösteriyorum, hemen bak.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [
+        "check"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "iki dakikada",
+    "Beş net",
+    "İkinci adım",
+    "altın veya",
+    "Beşinci adım",
+    "1 dakikada",
+    "10 yıldır"
+  ]
+}

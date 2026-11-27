@@ -13,6 +13,7 @@ import { ThreeDScene } from './ThreeDScene';
 import { ImageScene } from './ImageScene';
 import { ConclusionScene } from './ConclusionScene';
 import { ChapterScene, SummaryCardScene, EndScreenScene } from './StructureScenes';
+import { WalkthroughScene, DocumentScene, DecisionScene, TableScene, WarningScene, CalculationScene, NotificationScene } from './LegalScenes';
 
 export const SCENE_REGISTRY: Record<string, React.FC<SceneProps<any>>> = {
   title: TitleScene,
@@ -37,4 +38,11 @@ export const SCENE_REGISTRY: Record<string, React.FC<SceneProps<any>>> = {
   chapter: ChapterScene,
   summaryCard: SummaryCardScene,
   endScreen: EndScreenScene,
+  walkthrough: WalkthroughScene,
+  document: DocumentScene,
+  decision: DecisionScene,
+  table: TableScene,
+  warning: WarningScene,
+  calculation: CalculationScene,
+  notification: NotificationScene,
 };

@@ -13,6 +13,7 @@ describe('number extraction', () => {
 });
 
 describe('segmentation', () => {
+  it('keeps T.C. abbreviation', () => { expect(splitSentences('Metne T.C. kimlik numaranı yaz. Gönder.')).toHaveLength(2); });
   it('keeps abbreviations and decimals', () => { expect(splitSentences('Dr. Ayşe geldi. Oran 3.5 oldu! Neden?')).toEqual(['Dr. Ayşe geldi.', 'Oran 3.5 oldu!', 'Neden?']); });
 });
 

@@ -1,0 +1,464 @@
+{
+  "id": "VID_127",
+  "subject": "Özel Oto Servis ve Sanayi Tamir Hakları: Onaysız Fatura, Ayıplı İşçilik ve İade Rehberi",
+  "objective": "Otomobilini özel servise veya oto sanayiye bıraktığında onayın olmadan değiştirilen parçalar, fahiş sürpriz fatura veya tamir edilmesine rağmen çözülmeyen motor-şanzıman arızaları karşısında yasal haklarını beş net adımda anlatıyorum.",
+  "audience": "Türkiye’de yaşayan, hakkını öğrenmek isteyen genel izleyici (tüketici / vatandaş)",
+  "stepCount": 5,
+  "institutions": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "platforms": [
+    "e-Devlet",
+    "Tüketici Hakem Heyeti"
+  ],
+  "urls": [],
+  "laws": [
+    "6502"
+  ],
+  "deadlines": [
+    "6 ay",
+    "2 ila 4 ay",
+    "4 ayda"
+  ],
+  "amounts": [],
+  "warnings": [
+    "tuzak"
+  ],
+  "ctas": [
+    "yorum",
+    "aşağıya yaz",
+    "ekran görüntüsü",
+    "abone ol",
+    "ekrandaki videoda"
+  ],
+  "legalTerms": [
+    "ihbar",
+    "kanun",
+    "ayıplı",
+    "iade",
+    "arabuluculuk",
+    "tüketici",
+    "itiraz"
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "text": "Otomobilini özel servise veya oto sanayiye bıraktığında onayın olmadan değiştirilen parçalar, fahiş sürpriz fatura veya tamir edilmesine rağmen çözülmeyen motor-şanzıman arızaları karşısında yasal haklarını beş net adımda anlatıyorum.",
+      "role": "hook",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "beş net",
+          "sentence": 0
+        }
+      ],
+      "legalTerms": [],
+      "visual": "comparison"
+    },
+    {
+      "i": 1,
+      "text": "Birçok sürücü sanayide fiş almadan nakit ödediği için ertesi gün aynı arıza tekrarladığında hakkını ispatlayamıyor; ikinci adımdaki fatura ve eski parça kuralı seni korur.",
+      "role": "fact",
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci adımdaki",
+          "sentence": 1
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 2,
+      "text": "Birinci adım, aracı bırakırken yazılı onay kuralını uygula.",
+      "role": "step-header",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 3,
+      "text": "Servise girerken şikayetini ve tahmini tamir ücretini WhatsApp’tan ya da iş emri kağıdına yazdırıp onay al.",
+      "role": "statement",
+      "step": 1,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 4,
+      "text": "Servis arıza tespitinde ek masraf çıkarsa senden yazılı veya mesajla açık onay almadan parça değiştiremez; onaysız yaptığı ekstra işlemin parasını talep edemez.",
+      "role": "instruction",
+      "step": 1,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 5,
+      "text": "İkinci adım, eski parçaları görme ve fatura alma hakkı.",
+      "role": "step-header",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "İkinci adım",
+          "sentence": 5
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 6,
+      "text": "Tamir bitince değiştirildiği söylenen eski arızalı parçaları görmek iste ve mutlaka yapılan işçilik ile takılan parça markalarının tek tek yazdığı resmi fatura ya da yazar kasa fişi talep et; fatura kesmekten kaçınırsa 189 VİMER’e ihbar edebilirsin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "open",
+        "apply"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "189 vimere",
+          "sentence": 6
+        }
+      ],
+      "legalTerms": [
+        "ihbar"
+      ],
+      "visual": "document-or-form"
+    },
+    {
+      "i": 7,
+      "text": "Oto servis veya sanayi ustası sana açmışken bu parçaları da değiştirdik, faturan iki katına çıktı, ödemeden arabanı vermem derse vereceğin net cevap şu: Yazılı onayım olmadan değişen parçaların bedelini talep edemezsiniz, eski parçalarımı ve detaylı faturamı teslim edin.",
+      "role": "instruction",
+      "step": 2,
+      "institutions": [],
+      "actions": [
+        "type",
+        "open"
+      ],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "iki katına",
+          "sentence": 7
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 8,
+      "text": "Şimdi 6 ay işçilik ve parça garantisine geçiyoruz.",
+      "role": "fact",
+      "step": 2,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 8
+        }
+      ],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 9,
+      "text": "Üçüncü adım, 6 ay işçilik ve parça garantisi.",
+      "role": "step-header",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 9
+        }
+      ],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 10,
+      "text": "6502 sayılı kanuna göre ayıplı hizmet kapsamında tamir edilen aynı arıza kısa sürede tekrar ederse, servis senden tekrar işçilik veya parça parası almadan ücretsiz yeniden onarmak ya da ödediğin parayı iade etmek zorundadır.",
+      "role": "fact",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "law",
+          "text": "6502 sayılı kanuna",
+          "sentence": 10
+        },
+        {
+          "kind": "count",
+          "text": "6502 sayılı",
+          "sentence": 10
+        }
+      ],
+      "legalTerms": [
+        "kanun",
+        "ayıplı",
+        "iade"
+      ],
+      "visual": "legal-reference"
+    },
+    {
+      "i": 11,
+      "text": "Senin de oto serviste veya sanayide haberin olmadan ekstra parça değiştirilip sürpriz fatura çıkarıldığı oldu mu?",
+      "role": "question",
+      "step": 3,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 12,
+      "text": "Eski parçalarını istedin mi, aşağıya yaz.",
+      "role": "cta",
+      "step": 3,
+      "institutions": [],
+      "actions": [
+        "type"
+      ],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 13,
+      "text": "Dördüncü adım, aracına tamir sırasında zarar verildiyse tespit yaptır.",
+      "role": "step-header",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 14,
+      "text": "Yanlış montaj yüzünden motor yandıysa veya kaporta çizildiyse aracı teslim almadan fotoğraf-video çek ve başka yetkili servisten teknik arıza raporu al.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 15,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "role": "statement",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "kinetic-statement"
+    },
+    {
+      "i": 16,
+      "text": "Oto servis 6 ay garanti ve fatura kurallarını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [
+        "note"
+      ],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 16
+        }
+      ],
+      "legalTerms": [],
+      "visual": "summary-card"
+    },
+    {
+      "i": 17,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "role": "cta",
+      "step": 4,
+      "institutions": [],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "cta"
+    },
+    {
+      "i": 18,
+      "text": "Servis faturanı ve yeni arıza tespitini hazırladığında paranı hangi ücretsiz e-Devlet kanalından tahsil edeceksin?",
+      "role": "question",
+      "step": 4,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [],
+      "legalTerms": [],
+      "visual": "question"
+    },
+    {
+      "i": 19,
+      "text": "Beşinci adım, e-Devlet TÜBİS veya arabuluculuk.",
+      "role": "step-header",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "Beşinci adım",
+          "sentence": 19
+        }
+      ],
+      "legalTerms": [
+        "arabuluculuk"
+      ],
+      "visual": "chapter-card"
+    },
+    {
+      "i": 20,
+      "text": "Faturan, ödeme dekontun, WhatsApp fiyat yazışmaların ve yeni arıza tespitinle e-Devlet Tüketici Hakem Heyeti’ne veya arabuluculuğa başvurup hem ödediğin ücreti hem de oluşan ek tamir zararını tahsil et.",
+      "role": "instruction",
+      "step": 5,
+      "institutions": [
+        "edevlet",
+        "hakem"
+      ],
+      "actions": [
+        "type",
+        "apply"
+      ],
+      "facts": [],
+      "legalTerms": [
+        "tüketici"
+      ],
+      "visual": "ui-walkthrough:edevlet:portal"
+    },
+    {
+      "i": 21,
+      "text": "Süreç takvimi nettir: Detaylı servis faturanla 6 ay içinde tekrarlayan arızada ücretsiz onarım istersin; ret veya zarar durumunda e-Devlet TÜBİS ortalama 2 ila 4 ayda paranı geri aldırır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [
+        "edevlet"
+      ],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "2 ila 4 ay",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 21
+        },
+        {
+          "kind": "count",
+          "text": "2 ila",
+          "sentence": 21
+        },
+        {
+          "kind": "deadline",
+          "text": "4 ayda",
+          "sentence": 21
+        }
+      ],
+      "legalTerms": [],
+      "visual": "timeline"
+    },
+    {
+      "i": 22,
+      "text": "Özel oto servis ve sanayide onaysız parça faturasına itirazı ve 6 ay işçilik garantisini öğrendin; eğer aracını yeni ikinci el aldıysan ve bu ağır motor-şanzıman arızası satıştan önce gizlendiyse masrafı satıcı ve hatalı eksper ödemek zorundadır.",
+      "role": "fact",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "deadline",
+          "text": "6 ay",
+          "sentence": 22
+        },
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 22
+        }
+      ],
+      "legalTerms": [
+        "itiraz"
+      ],
+      "visual": "timeline"
+    },
+    {
+      "i": 23,
+      "text": "Ekrandaki videoda ikinci el gizli ayıp haklarını anlattım, oradan devam et.",
+      "role": "cta",
+      "step": 5,
+      "institutions": [],
+      "actions": [],
+      "facts": [
+        {
+          "kind": "count",
+          "text": "ikinci el",
+          "sentence": 23
+        }
+      ],
+      "legalTerms": [],
+      "visual": "end-screen"
+    }
+  ],
+  "allowedFacts": [
+    "beş net",
+    "ikinci adımdaki",
+    "İkinci adım",
+    "189 vimere",
+    "iki katına",
+    "6 ay",
+    "6502 sayılı kanuna",
+    "6502 sayılı",
+    "Beşinci adım",
+    "2 ila 4 ay",
+    "2 ila",
+    "4 ayda",
+    "ikinci el"
+  ]
+}

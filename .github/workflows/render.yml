@@ -7,42 +7,71 @@ on:
         description: Project slug (projects/<slug>)
         default: vid-003
       preset:
-        description: Render preset (draft = 960x540 fast test, 1080p30 = master)
+        description: Video preset (draft = 960x540 fast test, 1080p30 = master)
         default: draft
+      mode:
+        description: preview (scene stills) | render (video) | both
+        default: both
   push:
     branches: [ccr-07cd5752-o4r3nk]
-    paths: ['.github/workflows/render.yml', 'projects/*/work/storyboard.json']
-
-concurrency:
-  group: render-${{ github.ref }}
-  cancel-in-progress: true
+    paths: ['.github/workflows/render.yml', 'projects/*/work/storyboard.json', 'src/**']
 
 permissions:
   contents: write
 
+env:
+  SLUG: ${{ inputs.slug || 'vid-003' }}
+  PRESET: ${{ inputs.preset || 'draft' }}
+  MODE: ${{ inputs.mode || 'both' }}
+
 jobs:
-  render:
+  preview:
+    if: ${{ (inputs.mode || 'both') != 'render' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    env:
-      SLUG: ${{ inputs.slug || 'vid-003' }}
-      PRESET: ${{ inputs.preset || 'draft' }}
+    timeout-minutes: 30
+    concurrency: { group: preview-${{ github.ref }}, cancel-in-progress: true }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
-      - name: System packages
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
-      - name: Install
-        run: npm ci --no-audit --no-fund
-      - name: Fonts
-        run: npx tsx scripts/sync-fonts.ts
-      - name: Chromium for Remotion
-        run: npx remotion browser ensure
-      - name: Validate storyboard
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm ci --no-audit --no-fund
+      - run: npx tsx scripts/sync-fonts.ts
+      - run: npx remotion browser ensure
+      - name: Plan QC
+        run: npx tsx pipeline/cli.ts validate "$SLUG"
+      - name: Scene stills (one per scene) + contact sheet
+        run: npx tsx pipeline/cli.ts stills "$SLUG" --scale 0.5
+      - name: Commit previews/<slug>/
+        run: |
+          D="previews/$SLUG"; rm -rf "$D"; mkdir -p "$D/stills"
+          cp projects/$SLUG/out/storyboard-contact.png "$D/contact.png"
+          cp projects/$SLUG/out/stills/*.png "$D/stills/"
+          cp projects/$SLUG/out/plan-qc.md "$D/plan-qc.md" || true
+          git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add "$D" && git commit -m "preview: $SLUG [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+
+  render:
+    if: ${{ (inputs.mode || 'both') != 'preview' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    concurrency: { group: render-${{ github.ref }}, cancel-in-progress: true }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm ci --no-audit --no-fund
+      - run: npx tsx scripts/sync-fonts.ts
+      - run: npx remotion browser ensure
+      - name: Plan QC
         run: npx tsx pipeline/cli.ts validate "$SLUG"
       - name: Render
         run: npx tsx pipeline/cli.ts render "$SLUG" --preset "$PRESET" --out "$SLUG-$PRESET.mp4"
+      - name: Video QC (sync, black/empty frames, freezes, loudness)
+        run: |
+          npx tsx pipeline/cli.ts qc "$SLUG" --file "out/$SLUG-$PRESET.mp4" --no-resolution || true
       - name: Save to videos/<kisa|uzun>/<ID> - <Başlık>.mp4
         run: |
           node -e '
@@ -58,10 +87,9 @@ jobs:
             fs.appendFileSync(process.env.GITHUB_ENV, `DEST=${dest}\n`);
             console.log(dest);
           '
-      - name: Commit video
+      - name: Commit video + QC report
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add "$DEST"
-          git commit -m "video: $DEST [skip ci]"
+          mkdir -p "previews/$SLUG"; cp projects/$SLUG/out/*.qc.md "previews/$SLUG/" 2>/dev/null || true
+          git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add "$DEST" "previews/$SLUG" && git commit -m "video: $DEST [skip ci]"
           for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
