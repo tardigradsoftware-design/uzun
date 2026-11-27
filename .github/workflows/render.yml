@@ -51,8 +51,8 @@ jobs:
           cp projects/$SLUG/out/stills/*.png "$D/stills/"
           cp projects/$SLUG/out/plan-qc.md "$D/plan-qc.md" || true
           git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add "$D" && git commit -m "preview: $SLUG [skip ci]" || exit 0
-          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+          git add "$D"; git diff --cached --quiet && exit 0; git commit -m "preview: $SLUG [skip ci]"
+          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; sleep $((i*4)); done; [ "$ok" = 1 ] || { echo "push failed"; exit 1; }
 
   render:
     if: ${{ (inputs.mode || 'both') != 'preview' }}
@@ -96,4 +96,4 @@ jobs:
           mkdir -p "previews/$SLUG"; cp projects/$SLUG/out/*.qc.md "previews/$SLUG/" 2>/dev/null || true
           git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
           git add "$DEST" "previews/$SLUG" && git commit -m "video: $DEST [skip ci]"
-          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; sleep $((i*4)); done; [ "$ok" = 1 ] || { echo "push failed"; exit 1; }
