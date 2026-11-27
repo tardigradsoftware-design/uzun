@@ -30,14 +30,14 @@ export const WalkthroughScene: React.FC<SceneProps<{ device?: 'browser' | 'phone
   for (let i = 1; i < steps.length; i++) if (steps[i].at <= steps[i - 1].at) steps[i].at = steps[i - 1].at + t.f(8);
   const device = props.device ?? 'browser';
   const hasSide = !!props.side && !t.vertical;
-  const devW = device === 'phone' ? Math.min(width * (t.vertical ? 0.62 : 0.24), (height - t.u(160)) / 2.1) : width * (hasSide ? 0.62 : 0.8);
+  const devW = device === 'phone' ? Math.min(width * (t.vertical ? 0.62 : 0.26), (height * 0.8) / 2.1) : Math.min(width * (hasSide ? 0.6 : 0.8), (height * 0.78) / (800 / 1400) * (1 - 0.075));
   const enter = springStep((frame - sceneIn + t.f(6)) / fps, t.motion.spring);
   const side = props.side;
   const pts = (side?.points ?? []).map((p, i) => ({ ...p, f: at(p.cue, steps[Math.min(i, steps.length - 1)]?.at ?? sceneIn) }));
   const activePt = pts.filter((p) => frame >= p.f).length - 1;
   return (
     <SceneShell drift={0.01}>
-      <AbsoluteFill style={{ display: 'flex', flexDirection: t.vertical ? 'column' : 'row', alignItems: 'center', justifyContent: 'center', gap: t.u(70), padding: t.u(80), paddingBottom: t.vertical ? t.height * 0.24 : t.u(110) }}>
+      <AbsoluteFill style={{ display: 'flex', flexDirection: t.vertical ? 'column' : 'row', alignItems: 'center', justifyContent: 'center', gap: t.u(70), padding: t.u(80), paddingTop: t.height * 0.15, paddingBottom: t.vertical ? t.height * 0.12 : t.u(60) }}>
         <div style={{ transform: `translateY(${(1 - enter) * t.u(80)}px) scale(${0.94 + 0.06 * enter})`, opacity: clamp(enter * 2), flex: 'none' }}>
           <Walkthrough device={device} skinKey={props.skin} url={props.url} steps={steps} width={devW} homeTitle={props.homeTitle} tiles={props.tiles} badge={props.badge === undefined ? 'Temsilî arayüz' : props.badge} />
         </div>
@@ -68,7 +68,7 @@ export const DocumentScene: React.FC<SceneProps<{ docTitle: string; to?: string;
   const frame = useCurrentFrame();
   const { fps, height, width } = useVideoConfig();
   const { sceneIn, sceneOut, at } = useSceneTiming();
-  const docH = Math.min(height * 0.82, t.u(940)), docW = docH * 0.74;
+  const docH = Math.min(height * 0.78, t.u(900)), docW = docH * 0.74;
   const n = props.lines.length;
   const span = Math.max(t.f(20), sceneOut - sceneIn - t.f(30));
   const cues = props.lines.map((l, i) => at(l.cue, sceneIn + t.f(14) + (i * span) / n));
@@ -81,7 +81,7 @@ export const DocumentScene: React.FC<SceneProps<{ docTitle: string; to?: string;
   const sideE = useEnter(sceneIn + t.f(6), { x: 40, y: 0 });
   return (
     <SceneShell drift={0.015}>
-      <AbsoluteFill style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: t.u(90), paddingBottom: t.vertical ? t.height * 0.2 : 0 }}>
+      <AbsoluteFill style={{ display: 'flex', flexDirection: t.vertical ? 'column' : 'row', alignItems: 'center', justifyContent: 'center', gap: t.u(90), paddingBottom: t.vertical ? t.height * 0.2 : t.height * 0.06 }}>
         <div style={{ position: 'relative', width: docW, height: docH, background: '#FFFFFF', borderRadius: t.u(8), boxShadow: `0 ${t.u(30)}px ${t.u(80)}px ${alpha('#0B1530', 0.16)}, 0 0 0 1px ${alpha('#0B1530', 0.06)}`, transform: `perspective(1800px) rotateY(${tilt}deg) translateY(${(1 - enter) * t.u(60)}px)`, opacity: clamp(enter * 2), padding: docW * 0.09, fontFamily: `'${t.type.serif}'`, color: '#1D2330' }}>
           <div style={{ fontFamily: `'${t.type.mono}'`, fontSize: docW * 0.022, color: '#8A8F99', display: 'flex', justifyContent: 'space-between' }}><span>{props.from ?? 'Ad Soyad'}</span><span>../../20..</span></div>
           {props.to && <div style={{ marginTop: docH * 0.05, fontSize: docW * 0.032, fontWeight: 600 }}>{props.to}</div>}
@@ -136,7 +136,7 @@ export const DecisionScene: React.FC<SceneProps<{ title?: string; root: DNode; p
   place(props.root, 0, 0, W, undefined, undefined, []);
   const onPath = (p: Placed) => !!props.path && p.idxPath.every((v, i) => props.path![i] === v);
   const title = useEnter(sceneIn, { y: 20 });
-  const nodeW = Math.min(t.u(440), W / 4.4);
+  const nodeW = Math.min(t.u(480), W / 4);
   return (
     <SceneShell>
       {props.title && <div style={{ ...headlineStyle(t, 54), marginBottom: t.u(24), ...title }}>{props.title}</div>}
@@ -163,7 +163,7 @@ export const DecisionScene: React.FC<SceneProps<{ title?: string; root: DNode; p
           const isQ = !!p.n.children?.length;
           return (
             <div key={i} style={{ position: 'absolute', left: p.x - nodeW / 2, top: p.y - t.u(42), width: nodeW, minHeight: t.u(84), borderRadius: isQ ? t.u(18) : t.u(42), background: hot && !isQ ? alpha(tone, 0.1) : t.palette.surface, border: `2px solid ${hot ? (isQ ? t.palette.accent : tone) : alpha(t.palette.ink, 0.12)}`, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: t.u(10), textAlign: 'center', padding: `${t.u(14)}px ${t.u(20)}px`,
-              ...headlineStyle(t, p.depth === 0 ? 32 : 27), fontWeight: 650, color: isQ ? t.palette.ink : tone, boxShadow: `0 ${t.u(10)}px ${t.u(30)}px ${alpha('#0B1530', 0.08)}`, transform: `scale(${0.85 + 0.15 * s})`, opacity: clamp(s * 2) }}>
+              ...headlineStyle(t, p.depth === 0 ? 36 : 31), fontWeight: 650, color: isQ ? t.palette.ink : tone, boxShadow: `0 ${t.u(10)}px ${t.u(30)}px ${alpha('#0B1530', 0.08)}`, transform: `scale(${0.85 + 0.15 * s})`, opacity: clamp(s * 2) }}>
               {!isQ && <DrawIcon name={p.n.tone === 'negative' ? 'CircleX' : p.n.tone === 'positive' ? 'CircleCheck' : 'Circle'} size={t.u(30)} color={tone} mode="none" strokeWidth={2} />}
               {p.n.text}
             </div>
@@ -218,18 +218,18 @@ export const WarningScene: React.FC<SceneProps<{ kicker?: string; title: string;
   const { sceneIn, at } = useSceneTiming();
   const col = props.tone === 'caution' ? '#D08A1E' : t.palette.negative;
   const hit = at(props.cue, sceneIn + t.f(4));
-  const p = springStep((frame - hit) / fps, SPRINGS.snappy);
+  const p = springStep((frame - sceneIn - t.f(2)) / fps, SPRINGS.snappy);
   const pulse = 1 + 0.03 * Math.max(0, Math.sin((frame - hit) / fps * Math.PI * 1.6)) * Math.exp(-Math.max(0, frame - hit) / (fps * 1.5));
   const strikeAt = props.claim ? at(props.claim.strikeCue, -1) : -1;
   const strike = strikeAt >= 0 ? progress(frame, strikeAt, t.f(12), 'quintOut') : 0;
-  const title = useEnter(hit + t.f(6), { y: 24 });
-  const body = useEnter(hit + t.f(14), { y: 16 });
+  const title = useEnter(sceneIn + t.f(6), { y: 24 });
+  const body = useEnter(sceneIn + t.f(14), { y: 16 });
   const claim = useEnter(sceneIn + t.f(10), { y: 16 });
   return (
     <SceneShell background={<AbsoluteFill style={{ background: t.palette.bg }}><AbsoluteFill style={{ background: `repeating-linear-gradient(-45deg, ${alpha(col, 0.05)} 0 26px, transparent 26px 52px)` }} /></AbsoluteFill>}>
       <div style={{ display: 'flex', alignItems: 'center', gap: t.u(80), flexDirection: t.vertical ? 'column' : 'row' }}>
         <div style={{ flex: 'none', width: t.u(300), height: t.u(300), borderRadius: '50%', background: alpha(col, 0.1), display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${p * pulse})` }}>
-          <DrawIcon name="TriangleAlert" size={t.u(170)} color={col} start={hit} duration={t.f(16)} strokeWidth={1.6} />
+          <DrawIcon name="TriangleAlert" size={t.u(170)} color={col} start={sceneIn + t.f(4)} duration={t.f(16)} strokeWidth={1.6} />
         </div>
         <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: t.u(22) }}>
           {props.kicker && <Kicker text={props.kicker} at={sceneIn} color={col} />}
@@ -261,9 +261,11 @@ export const CalculationScene: React.FC<SceneProps<{ title?: string; kicker?: st
   const title = useEnter(sceneIn, { y: 20 });
   const note = useEnter(cues[cues.length - 1] + t.f(14), { y: 12 });
   const chip = (x: { label: string; sub?: string }, i: number, isResult = false) => {
-    const s = springStep((frame - cues[i]) / fps, SPRINGS.snappy);
+    const pre = springStep((frame - sceneIn - t.f(4) - i * t.f(4)) / fps, t.motion.spring);
+    const lit = frame >= cues[i];
+    const s = lit ? springStep((frame - cues[i]) / fps, SPRINGS.snappy) : 0;
     return (
-      <div key={`c${i}`} style={{ padding: `${t.u(26)}px ${t.u(34)}px`, borderRadius: t.u(22), background: isResult ? t.palette.accent : t.palette.surface, color: isResult ? '#fff' : t.palette.ink, border: `2px solid ${isResult ? t.palette.accent : alpha(t.palette.ink, 0.12)}`, boxShadow: `0 ${t.u(14)}px ${t.u(40)}px ${alpha(isResult ? t.palette.accent : '#0B1530', isResult ? 0.3 : 0.08)}`, transform: `translateY(${(1 - s) * t.u(40)}px) scale(${0.9 + 0.1 * s})`, opacity: clamp(s * 2), textAlign: 'center' }}>
+      <div key={`c${i}`} style={{ filter: lit ? undefined : 'grayscale(1)', padding: `${t.u(26)}px ${t.u(34)}px`, borderRadius: t.u(22), background: isResult ? t.palette.accent : t.palette.surface, color: isResult ? '#fff' : t.palette.ink, border: `2px solid ${isResult ? t.palette.accent : alpha(t.palette.ink, 0.12)}`, boxShadow: `0 ${t.u(14)}px ${t.u(40)}px ${alpha(isResult ? t.palette.accent : '#0B1530', isResult ? 0.3 : 0.08)}`, transform: `translateY(${(1 - pre) * t.u(40)}px) scale(${lit ? 0.96 + 0.04 * s + 0.04 * Math.max(0, 1 - (frame - cues[i]) / t.f(10)) : 0.96})`, opacity: clamp(pre * 2) * (lit ? 1 : 0.3), textAlign: 'center' }}>
         <div style={{ ...headlineStyle(t, 40), fontWeight: 700, color: 'inherit' }}>{x.label}</div>
         {x.sub && <div style={{ fontFamily: `'${t.type.mono}'`, fontSize: t.u(20), marginTop: t.u(6), opacity: 0.75 }}>{x.sub}</div>}
       </div>
@@ -277,7 +279,7 @@ export const CalculationScene: React.FC<SceneProps<{ title?: string; kicker?: st
         {props.terms.map((x, i) => (
           <React.Fragment key={i}>
             {chip(x, i)}
-            <span style={{ ...displayStyle(t, 80), color: t.palette.muted, opacity: progress(frame, cues[i + 1] - t.f(4), t.f(8)) }}>{i < props.terms.length - 1 ? props.ops[i] ?? '×' : '='}</span>
+            <span style={{ ...displayStyle(t, 80), color: t.palette.muted, opacity: 0.3 + 0.7 * progress(frame, cues[i + 1] - t.f(4), t.f(8)) }}>{i < props.terms.length - 1 ? props.ops[i] ?? '×' : '='}</span>
           </React.Fragment>
         ))}
         {chip(props.result, all.length - 1, true)}
