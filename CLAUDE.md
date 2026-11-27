@@ -13,6 +13,7 @@ You are the creative director + engineer for this repo. The user supplies only: 
 5. `render` → `qc`. Never deliver with a QC ❌. Inspect the QC contact sheet yourself.
 
 ## Rules
+- **NEVER render locally (no `vid render`, no `vid stills`, no lab/format stills).** All rendering runs on GitHub Actions (`.github/workflows/render.yml`): commit/push the storyboard → CI renders → saves to `videos/uzun|kisa/<ID> - <Başlık>.mp4`.
 - Never alter the supplied audio. Never generate narration unless asked.
 - Frame-pure code only: no Math.random, timers or CSS transitions in compositions.
 - New scene type: add a component in src/scenes, register it in registry.ts, add the type to SCENE_TYPES in src/engine/schema.ts and document it in docs/MOTION_LIBRARY.md.
