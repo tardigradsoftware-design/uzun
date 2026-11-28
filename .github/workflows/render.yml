@@ -39,7 +39,7 @@ jobs:
       - id: p
         run: |
           want="${{ inputs.ids || 'pending' }}"
-          all=$(grep -o "id: 'VID_[0-9]*'" src/registry.ts | grep -o 'VID_[0-9]*' | sort -u)
+          all=$(for d in src/compositions/VID_*/; do v=$(basename "$d"); grep -q "compositions/$v'" src/registry.ts && [ -f "videos/$v/alignment.json" ] && echo "$v"; done | sort -u)
           if [ "$want" = pending ]; then list=""; for v in $all; do if [ "$FORCE" = true ] || [ ! -f "logs/$v/render-$PRESET.json" ]; then list="$list $v"; fi; done
           else list=$(echo "$want" | tr ',' ' '); fi
           json=$(printf '%s\n' $list | grep . | jq -R . | jq -cs .); echo "ids=${json:-[]}" >> $GITHUB_OUTPUT; echo "plan: $json"
