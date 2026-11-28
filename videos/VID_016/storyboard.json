@@ -1,0 +1,337 @@
+{
+  "id": "VID_016",
+  "title": "e-Devlet'ten Gizli Borç, Dava ve İcra Nasıl Sorgulanır? Aylık Güvenlik Rutini",
+  "category": "Hukuk / e-Devlet",
+  "durationSec": 169.8551048951049,
+  "steps": [
+    "Dava dosyaları",
+    "İcra dosyaları",
+    "Vergi · radar · KYK",
+    "Adres kontrolü",
+    "UETS uyarısı"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Bloke",
+      "startSec": 0,
+      "endSec": 11.615,
+      "transition": "fade",
+      "step": null,
+      "narration": "Haberin olmadan hakkında açılmış bir dava, kesinleşmiş bir icra dosyası veya gecikmeye düşmüş bir vergi cezasını ancak maaş hesabına bloke gelince öğrenmek istemiyorsan, e-Devlet’te ayda bir yapman gereken beş kontrolü eksiksiz anlatıyorum.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Muhtar",
+      "startSec": 11.615,
+      "endSec": 19.687,
+      "transition": "mask",
+      "step": null,
+      "narration": "Çünkü tebligat eski adresinde muhtara bırakıldığı gün sen görmesen bile itiraz süren başlar; beşinci adımda bunu kökten bitiren ücretsiz SMS sistemini göstereceğim.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "ADIM 1",
+      "startSec": 19.687,
+      "endSec": 22.486,
+      "transition": "flash",
+      "step": 0,
+      "narration": "Birinci adım, UYAP dava dosyalarını taramak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Dava",
+      "startSec": 22.486,
+      "endSec": 27.841,
+      "transition": "wipe",
+      "step": 0,
+      "narration": "e-Devlet’e gir, arama çubuğuna Dava Dosyası Sorgulama yaz ve Adalet Bakanlığı hizmetini aç.",
+      "purpose": "",
+      "visual": "Search",
+      "components": [
+        "Search"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Dosyalar",
+      "startSec": 27.841,
+      "endSec": 38.236,
+      "transition": "fade",
+      "step": 0,
+      "narration": "Tarafı olduğun açık veya kapalı herhangi bir hukuk ya da ceza dosyası varsa dosya numarasını ve mahkemesini not et; detaya girmek için aynı sayfadan UYAP Vatandaş’a geçip evrakları indir.",
+      "purpose": "",
+      "visual": "Table",
+      "components": [
+        "Table"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "ADIM 2",
+      "startSec": 38.236,
+      "endSec": 40.931,
+      "transition": "flash",
+      "step": 1,
+      "narration": "İkinci adım, icra dosyalarını kontrol etmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "İcra",
+      "startSec": 40.931,
+      "endSec": 43.459,
+      "transition": "fade",
+      "step": 1,
+      "narration": "Arama çubuğuna İcra Dosyası Sorgulama yaz.",
+      "purpose": "",
+      "visual": "Search",
+      "components": [
+        "Search"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "7 gün",
+      "startSec": 43.459,
+      "endSec": 51.286,
+      "transition": "zoomThrough",
+      "step": 1,
+      "narration": "Adına yeni açılmış bir icra takibi görürsen tebligatın eline ulaşmasını beklemeden dosya içeriğine bak ki 7 günlük itiraz süresini kaçırma.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Yanılgı",
+      "startSec": 51.286,
+      "endSec": 61.831,
+      "transition": "flash",
+      "step": 1,
+      "narration": "Birçok kişi bana hiçbir icra veya dava kağıdı gelmedi, demek ki tertemizim diye düşünüyor; oysa eski adresinde muhtara bırakılan tek bir zarf sen görmesen bile 7 günlük itiraz süreni yakar.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Geçiş",
+      "startSec": 61.831,
+      "endSec": 66.427,
+      "transition": "flash",
+      "step": 1,
+      "narration": "Şimdi en çok gözden kaçan gizli vergi, radar ve KYK ekranına geçiyoruz.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "ADIM 3",
+      "startSec": 66.427,
+      "endSec": 70.281,
+      "transition": "zoomThrough",
+      "step": 2,
+      "narration": "Üçüncü adım, gizli vergi, radar ve KYK borçlarına bakmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Vergi",
+      "startSec": 70.281,
+      "endSec": 74.613,
+      "transition": "wipe",
+      "step": 2,
+      "narration": "Arama çubuğuna Vergi Borcu Sorgulama yazıp Gelir İdaresi Başkanlığı ekranını aç.",
+      "purpose": "",
+      "visual": "Search",
+      "components": [
+        "Search"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Borçlar",
+      "startSec": 74.613,
+      "endSec": 81.713,
+      "transition": "slide",
+      "step": 2,
+      "narration": "Ödemeyi unuttuğun MTV, trafik cezası, köprü geçişi veya vergi harçları e-haciz gelmeden önce burada görünür.",
+      "purpose": "",
+      "visual": "Table",
+      "components": [
+        "Table"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Yorum",
+      "startSec": 81.713,
+      "endSec": 86.741,
+      "transition": "flash",
+      "step": 2,
+      "narration": "Sen e-Devlet’ten bu üç ekranı en son ne zaman kontrol ettin? Hiç haberin olmadan biriken vergi, radar veya icra borcuyla karşılaştın mı, aşağıya yaz.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "ADIM 4",
+      "startSec": 86.741,
+      "endSec": 94.618,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Dördüncü adım, yerleşim yeri adresini doğrulamak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Adres",
+      "startSec": 94.618,
+      "endSec": 105.059,
+      "transition": "mask",
+      "step": 3,
+      "narration": "Yerleşim Yeri Bilgileri Sorgulama ekranından ikametgahının güncel olduğundan emin ol; eski adresinde muhtara bırakılan tebligat kanunen eline ulaşmış sayılır ve itiraz hakkın yanar.",
+      "purpose": "",
+      "visual": "Warn",
+      "components": [
+        "Warn"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Kontrol listesi",
+      "startSec": 105.059,
+      "endSec": 117.05,
+      "transition": "mask",
+      "step": 3,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Aylık güvenlik rutinini unutmamak için ekrandaki üç sorgulama kontrol listesinin ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Abone",
+      "startSec": 117.05,
+      "endSec": 121.841,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "Otomatik",
+      "startSec": 121.841,
+      "endSec": 129.327,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Peki her ay tek tek ekran gezmek yerine adına bir evrak açıldığı saniye telefonuna ücretsiz SMS gelmesini nasıl sağlarsın?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "ADIM 5",
+      "startSec": 129.327,
+      "endSec": 132.841,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Beşinci adım, UETS ile otomatik uyarı kurmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "UETS",
+      "startSec": 132.841,
+      "endSec": 143.422,
+      "transition": "wipe",
+      "step": 4,
+      "narration": "e-Devlet’te PTT Ulusal Elektronik Tebligat Sistemi’ne ücretsiz kayıt olup SMS bildirimini aç ki bundan sonra adına açılan her resmi tebligat anında cebine mesaj olarak düşsün.",
+      "purpose": "",
+      "visual": "Form",
+      "components": [
+        "Form"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "3 dakika",
+      "startSec": 143.422,
+      "endSec": 152.863,
+      "transition": "mask",
+      "step": 4,
+      "narration": "Bu üç kontrol toplam 3 dakika sürer; son adımda UETS’yi açtığın günden itibaren adına kesilen her resmi evrak aynı saniye cebine SMS olarak düşer.",
+      "purpose": "",
+      "visual": "Sms",
+      "components": [
+        "Sms"
+      ]
+    },
+    {
+      "id": "S23",
+      "title": "Sıradaki",
+      "startSec": 152.863,
+      "endSec": 170.655,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Adına açılmış gizli dava, icra ve vergi borçlarını nasıl tarayacağını öğrendin; yeni bir borç sürprizinin en ağır kaynağı ise haberin olmadan adına açılan paravan şirketlerdir. Ekrandaki videoda e-Devlet MERSİS kilidiyle bunu 1 dakikada nasıl engelleyeceğini gösteriyorum, hemen oradan devam et.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    }
+  ]
+}
