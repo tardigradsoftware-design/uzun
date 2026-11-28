@@ -37,7 +37,7 @@ export const LongVideo: React.FC<LongVideoProps> = ({ id, alignment, scenes, ste
   const teaserTicks = useMemo(() => { if (!teaser) return null; const a = findPhrase(alignment.words, teaser.from), b = findPhrase(alignment.words, teaser.unlock); if (a < 0 || b < 0) throw new Error('teaser ifadesi yok'); return [alignment.words[a].start * TICK, alignment.words[b].start * TICK] as [number, number]; }, [alignment, teaser]);
   const half = Math.round((T_TICKS / 2) * fps / TICK);
   return (
-    <AbsoluteFill style={{ background: C.bg, fontFamily: F.ui }}>
+    <AbsoluteFill lang="tr" style={{ background: C.bg, fontFamily: F.ui }}>
       <Backdrop />
       {timed.map((s, k) => {
         const def = scenes[k]; const Comp = def.C;

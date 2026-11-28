@@ -132,13 +132,14 @@ export const Step: React.FC<StepProps> = ({ n, total, title, icon, color, org, v
   const variant = v0 ?? (n % 2 ? 'poster' : 'orb');
   if (variant === 'poster') {
     const blk: BlockName = (['coral', 'blue', 'black', 'lime', 'coral'] as BlockName[])[(n - 1) % 5]; const k = BLOCKS[blk];
+    let nd = 1; while (nd < words.length && words.slice(0, nd + 1).join(' ').length <= 16) nd++;
     return (
       <AbsoluteFill>
         <BlockBg name={blk} />
         <div style={{ position: 'absolute', right: 70, top: 40, fontFamily: F.display, fontWeight: 900, fontStretch: '125%', fontSize: 640, lineHeight: 1, color: alpha(k.ink, 0.12), transform: `translateX(${(1 - EASE.expoOut(clamp(t / 12))) * 200}px)` }}>{String(n).padStart(2, '0')}</div>
         <div style={{ position: 'absolute', left: 150, top: 300, fontFamily: F.mono, fontSize: 24, letterSpacing: '0.24em', color: alpha(k.ink, 0.75), opacity: fadeIn(t, 0, 4) }}>ADIM {String(n).padStart(2, '0')} / {String(total).padStart(2, '0')}</div>
-        <div style={{ position: 'absolute', left: 150, top: 360, width: 1600 }}><DisplayType text={title.split(' ').slice(0, 3).join(' ')} at={2} size={150} color={k.ink} align="left" dot={k.accent} maxWidth={1500} /></div>
-        {words.length > 3 && <div style={{ position: 'absolute', left: 150, top: 540, width: 1600 }}><SerifLine text={words.slice(3).join(' ')} at={8} size={78} color={k.ink} align="left" /></div>}
+        <div style={{ position: 'absolute', left: 150, top: 360, width: 1600 }}><DisplayType text={words.slice(0, nd).join(' ')} at={2} size={150} color={k.ink} align="left" dot={k.accent} maxWidth={1500} /></div>
+        {words.length > nd && <div style={{ position: 'absolute', left: 150, top: 540, width: 1600 }}><SerifLine text={words.slice(nd).join(' ')} at={8} size={78} color={k.ink} align="left" /></div>}
         {org && <div style={{ position: 'absolute', left: 150, top: 680, fontFamily: F.mono, fontSize: 22, letterSpacing: '0.16em', color: alpha(k.ink, 0.7), textTransform: 'uppercase', opacity: fadeIn(t, 12) }}>{org}</div>}
         <Sfx at={2} name="impact" volume={0.38} /><Sfx at={8} name="swish" volume={0.2} />
       </AbsoluteFill>

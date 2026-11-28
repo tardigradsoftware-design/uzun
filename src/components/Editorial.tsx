@@ -24,9 +24,9 @@ export type BlockName = keyof typeof BLOCKS;
 export const DisplayType: React.FC<{ text: string; at: number; size?: number; color: string; dot?: string; align?: 'left' | 'center'; dir?: 1 | -1; maxWidth?: number }> = ({ text, at, size = 220, color, dot, align = 'center', dir = 1, maxWidth = 1700 }) => {
   const t = useTick(); const p = springStep((t - at) / TICK, SPRING.pop); const e = EASE.expoOut(clamp((t - at) / 9));
   if (t < at - 1) return null;
-  const fit = Math.min(size, (maxWidth / Math.max(4, text.length)) * 1.55);
+  const fit = Math.min(size, maxWidth / (Math.max(4, text.length) * 0.82));
   return (
-    <div style={{ fontFamily: F.display, fontWeight: 900, fontStretch: '125%', fontSize: fit, lineHeight: 0.92, letterSpacing: '-0.02em', textTransform: 'uppercase', color, textAlign: align, whiteSpace: 'nowrap',
+    <div lang="tr" style={{ fontFamily: F.display, fontWeight: 900, fontStretch: '125%', fontSize: fit, lineHeight: 0.92, letterSpacing: '-0.02em', textTransform: 'uppercase', color, textAlign: align, whiteSpace: 'nowrap',
       transform: `translateX(${(1 - e) * 260 * dir}px) scaleX(${1 + (1 - e) * 0.35})`, filter: `blur(${(1 - e) * 18}px)`, opacity: clamp((t - at + 1) / 3) }}>
       {text}{dot && <span style={{ color: dot, display: 'inline-block', transform: `scale(${p})` }}>.</span>}
     </div>
