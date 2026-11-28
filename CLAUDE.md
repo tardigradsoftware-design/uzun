@@ -30,4 +30,4 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - `npx tsx pipeline/sync/align.ts <ID>` — Whisper kelime hizalama → videos/<ID>/alignment.json
 - `npx tsx pipeline/cli.ts check <ID>` — sahne çapaları + at()/end() ifadeleri seslendirmede var mı
 - `npx tsx pipeline/cli.ts export <ID>` — storyboard.json/md, SRT/VTT
-- CI: `.github/workflows/render.yml` (push → VID_001; elle: id/preset/mode)
+- CI: `.github/workflows/render.yml` yalnızca elle/MCP ile tetiklenir (ids=pending|VID_x,..; paralel matris; MP4 → Release `uzun-videolar`). Push render başlatmaz.

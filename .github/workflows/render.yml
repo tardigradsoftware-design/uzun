@@ -17,9 +17,6 @@ on:
       force:
         description: Bitmiş videoyu yeniden render et (true/false)
         default: 'false'
-  push:
-    branches: [ccr-07cd5752-o4r3nk]
-    paths: ['src/**', 'videos/*/alignment.json', '.github/workflows/render.yml']
 
 permissions:
   contents: write
@@ -56,7 +53,7 @@ jobs:
         vid: ${{ fromJSON(needs.plan.outputs.ids) }}
     concurrency:
       group: video-${{ matrix.vid }}-${{ github.ref }}
-      cancel-in-progress: true
+      cancel-in-progress: false
     env:
       VID: ${{ matrix.vid }}
       MODE: ${{ inputs.mode || 'both' }}
