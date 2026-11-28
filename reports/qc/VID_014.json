@@ -53,7 +53,7 @@
       "status": "pass",
       "detail": "content on screen throughout (min ink 2.06%)",
       "data": {
-        "inkMean": 0.11310508578431383
+        "inkMean": 0.11217830882352946
       }
     },
     {
@@ -83,7 +83,7 @@
     {
       "name": "file-size",
       "status": "pass",
-      "detail": "38.3 MB, 1.6 Mbit/s average"
+      "detail": "37.6 MB, 1.5 Mbit/s average"
     }
   ],
   "ok": true
