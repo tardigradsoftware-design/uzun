@@ -1,0 +1,323 @@
+{
+  "id": "VID_007",
+  "title": "İstifa Eden İşçi Kıdem Tazminatı Nasıl Alır? Haklı Fesih ve Noter İhtarname Rehberi",
+  "category": "İş hukuku",
+  "durationSec": 193.49104895104892,
+  "steps": [
+    "Haklı fesih şartı",
+    "Delil topla",
+    "İmza tuzağı",
+    "Noter ihtarı",
+    "Arabulucu / dava"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Yanlış inanç",
+      "startSec": 0,
+      "endSec": 4.146,
+      "transition": "fade",
+      "step": null,
+      "narration": "İstifa eden işçi asla kıdem tazminatı alamaz düşüncesi tamamen yanlıştır.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Madde 24",
+      "startSec": 4.146,
+      "endSec": 14.419,
+      "transition": "whip",
+      "step": null,
+      "narration": "İşveren yasal yükümlülüklerini ihlal ediyorsa İş Kanunu madde 24 kapsamında haklı fesih yaparak kendi çıkışını verip kıdem tazminatını alabilirsin. Hiçbir hataya düşmeden süreci yönetmenin beş net adımını anlatıyorum.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "İmza tuzağı",
+      "startSec": 14.419,
+      "endSec": 21.933,
+      "transition": "flash",
+      "step": null,
+      "narration": "Ancak tek bir yanlış imzayla yılların tazminatını saniyeler içinde yakma riski var; üçüncü adımda önüne konulacak o tehlikeli kağıdı net şekilde göstereceğim.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "ADIM 1",
+      "startSec": 21.933,
+      "endSec": 24.742,
+      "transition": "zoomThrough",
+      "step": 0,
+      "narration": "Birinci adım, haklı fesih şartlarını doğrulamak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Şartlar",
+      "startSec": 24.742,
+      "endSec": 40.897,
+      "transition": "whip",
+      "step": 0,
+      "narration": "Maaşın sözleşmedeki günden 20 gün veya düzenli şekilde geç yatıyorsa, maaşının bir kısmı elden ödenip sigortan düşük gösteriliyorsa, fazla mesailerin ya da resmi tatil ücretlerin ödenmiyorsa, yıllık izinlerin kullandırılmıyorsa veya sistematik mobbing varsa haklı fesih hakkın vardır.",
+      "purpose": "",
+      "visual": "Cards",
+      "components": [
+        "Cards"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "ADIM 2",
+      "startSec": 40.897,
+      "endSec": 44.819,
+      "transition": "zoomThrough",
+      "step": 1,
+      "narration": "İkinci adım, işten ayrılmadan önce eksiksiz delil toplamak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Hizmet dökümü",
+      "startSec": 44.819,
+      "endSec": 47.878,
+      "transition": "slide",
+      "step": 1,
+      "narration": "e-Devlet’ten barkodlu SGK Tescil ve Hizmet Dökümü’nü indir.",
+      "purpose": "",
+      "visual": "Search",
+      "components": [
+        "Search"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Yedekle",
+      "startSec": 47.878,
+      "endSec": 58.097,
+      "transition": "zoomThrough",
+      "step": 1,
+      "narration": "Banka maaş dekontlarını, maaş bordrolarını, vardiya çizelgelerini, iş e-postalarını ve elden ödeme ya da mesai yazışmalarını mutlaka kendi kişisel telefonuna veya diskine yedekle.",
+      "purpose": "",
+      "visual": "Cards",
+      "components": [
+        "Cards"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Net cevap",
+      "startSec": 58.097,
+      "endSec": 70.66,
+      "transition": "whip",
+      "step": 1,
+      "narration": "İnsan kaynakları sana istifa dilekçeni ver, tazminatını sonra aramızda hallederiz derse vereceğin net cevap şu: Haklı fesih gerekçelerim mevcut, noter ihtarnamem dışında hiçbir standart istifa belgesi imzalamıyorum.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Geçiş",
+      "startSec": 70.66,
+      "endSec": 74.142,
+      "transition": "whip",
+      "step": 1,
+      "narration": "Şimdi tüm tazminatı yakabilecek en büyük tuzağa geçiyoruz.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "ADIM 3",
+      "startSec": 74.142,
+      "endSec": 77.165,
+      "transition": "zoomThrough",
+      "step": 2,
+      "narration": "Üçüncü adım, en büyük tuzağa sakın düşmemek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "O kağıt",
+      "startSec": 77.165,
+      "endSec": 88.356,
+      "transition": "whip",
+      "step": 2,
+      "narration": "İnsan kaynaklarının önüne koyduğu Kendi isteğimle istifa ediyorum, hiçbir alacağım yoktur yazılı standart istifa dilekçesini kesinlikle imzalama; o imzayı atarsan tüm tazminat hakkını yakarsın.",
+      "purpose": "",
+      "visual": "Doc",
+      "components": [
+        "Doc"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Yorum",
+      "startSec": 88.356,
+      "endSec": 98.792,
+      "transition": "flash",
+      "step": 2,
+      "narration": "Senin işyerinde de maaş gecikmesi, eksik sigorta veya fazla mesai yüzünden ayrılmak zorunda kalan oldu mu? Nasıl bir baskı kurduklarını aşağıya yaz, çalışanlar bu oyunlara karşı uyanık olsun.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "ADIM 4",
+      "startSec": 98.792,
+      "endSec": 102.524,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Dördüncü adım, noterden haklı fesih ihtarnamesi göndermek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "İhtarname",
+      "startSec": 102.524,
+      "endSec": 118.937,
+      "transition": "mask",
+      "step": 3,
+      "narration": "İşe gitmeyi bırakmadan hemen önce bir notere git. İhtarnamede İş Kanunu madde 24/2 gereği sözleşmeni haklı nedenle feshettiğini, somut gerekçelerini tek tek sayarak yaz ve kıdem tazminatı ile ödenmeyen mesai ve izin alacaklarının 3 iş günü içinde IBAN numarana ödenmesini talep et.",
+      "purpose": "",
+      "visual": "Doc",
+      "components": [
+        "Doc"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Özet kart",
+      "startSec": 118.937,
+      "endSec": 130.56,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Haklı fesih sırasını eksiksiz uygulamak için ekrandaki adım özet kartının ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Abone",
+      "startSec": 130.56,
+      "endSec": 135.71,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Ödemezse",
+      "startSec": 135.71,
+      "endSec": 142.847,
+      "transition": "mask",
+      "step": 3,
+      "narration": "Peki noter ihtarnamesine rağmen işveren ödemeyi yapmazsa paranı en yüksek mevduat faiziyle nasıl tahsil edeceksin?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "ADIM 5",
+      "startSec": 142.847,
+      "endSec": 145.674,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Beşinci adım, arabuluculuk ve iş mahkemesi.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Yol",
+      "startSec": 145.674,
+      "endSec": 162.733,
+      "transition": "whip",
+      "step": 4,
+      "narration": "İşveren ödeme yapmazsa ikametgahındaki veya işyerinin bulunduğu adliyedeki Arabuluculuk Bürosu’na kimliğin ve ihtarnamenle ücretsiz başvur. Anlaşma sağlanmazsa anlaşmama tutanağıyla iş mahkemesinde dava açıp tazminatını en yüksek banka mevduat faiziyle tahsil edersin.",
+      "purpose": "",
+      "visual": "Flow",
+      "components": [
+        "Flow"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Takvim",
+      "startSec": 162.733,
+      "endSec": 174.478,
+      "transition": "mask",
+      "step": 4,
+      "narration": "Süreç takvimi şöyledir: Noter ihtarı sonrası zorunlu arabuluculuk en fazla 3 ila 4 hafta içinde sonuçlanır; anlaşma olmazsa iş mahkemesi kıdem tazminatına en yüksek mevduat faizini işletir.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Sıradaki",
+      "startSec": 174.478,
+      "endSec": 194.291,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Haklı fesihle kıdem tazminatını koruma altına aldın; işten ayrılmadan veya ayrıldıktan hemen sonra eski şirketlerinin senin adına kesip unuttuğu otomatik BES birikimlerini ve SGK şahıs ödemelerini de mutlaka taramalısın. Ekrandaki videoda e-Devlet’ten bu paraları nasıl hesabına çekeceğini gösteriyorum, oradan devam et.",
+      "purpose": "",
+      "visual": "Bank",
+      "components": [
+        "Bank"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "id": "VID_006",
+  "title": "Kredi Kartı Aidatı Nasıl Geri Alınır? 10 Yıla Kadar Geriye Dönük e-Devlet İade Rehberi",
+  "category": "Bankacılık / Tüketici hakları",
+  "durationSec": 179.62181818181816,
+  "steps": [
+    "Kesintiyi belgele",
+    "Yazılı talep",
+    "Hakem heyeti",
+    "Açıklama + belge",
+    "10 yıl geriye"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Aidat",
+      "startSec": 0,
+      "endSec": 3.904,
+      "transition": "fade",
+      "step": null,
+      "narration": "Kredi kartından her yıl kesilen yüksek üyelik ücretini bankaya bırakmak zorunda değilsin.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Puan değil",
+      "startSec": 3.904,
+      "endSec": 10.238,
+      "transition": "zoomThrough",
+      "step": null,
+      "narration": "Müşteri hizmetlerinin puan veya harcama sözü tekliflerini kabul etmeden, paranı nakit olarak geri almanın beş net adımını eksiksiz anlatıyorum.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "10 yıl",
+      "startSec": 10.238,
+      "endSec": 17.211,
+      "transition": "zoomThrough",
+      "step": null,
+      "narration": "Üstelik sadece bu yıl kesilen aidatı değil, beşinci adımda anlatacağım kuralla geriye dönük 10 yıllık tüm kart aidatlarını nakit olarak geri alabilirsin.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "ADIM 1",
+      "startSec": 17.211,
+      "endSec": 19.414,
+      "transition": "zoomThrough",
+      "step": 0,
+      "narration": "Birinci adım, kesintiyi belgelemek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Ekstre",
+      "startSec": 19.414,
+      "endSec": 27.686,
+      "transition": "wipe",
+      "step": 0,
+      "narration": "Mobil bankacılık veya internet şubesine gir, Kartlarım ve Ekstrelerim menüsünden yıllık üyelik ücretinin kesildiği ayın dönem ekstresini PDF olarak indir.",
+      "purpose": "",
+      "visual": "Phone",
+      "components": [
+        "Phone"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "ADIM 2",
+      "startSec": 27.686,
+      "endSec": 30.918,
+      "transition": "zoomThrough",
+      "step": 1,
+      "narration": "İkinci adım, bankaya yazılı nakit iade talebi açmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Destek formu",
+      "startSec": 30.918,
+      "endSec": 48.218,
+      "transition": "wipe",
+      "step": 1,
+      "narration": "Telefonla aramak yerine bankanın uygulamasındaki İletişim veya Destek Formu’ndan yazılı kayıt aç. Metne 6502 sayılı kanun kapsamında sana eşdeğer özellikte aidatsız kart seçeneği sunulmadığını, kesilen kart aidatının puan veya harcama taahhüdü olmadan nakit olarak kartına iadesini talep ettiğini yaz.",
+      "purpose": "",
+      "visual": "Form",
+      "components": [
+        "Form"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Kayıt al",
+      "startSec": 48.218,
+      "endSec": 53.1,
+      "transition": "mask",
+      "step": 1,
+      "narration": "Banka reddederse veya puan dayatırsa gelen yazılı yanıtın ekran görüntüsünü kaydet.",
+      "purpose": "",
+      "visual": "Warn",
+      "components": [
+        "Warn"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Net cevap",
+      "startSec": 53.1,
+      "endSec": 66.727,
+      "transition": "flash",
+      "step": 1,
+      "narration": "Banka temsilcisi sana kart aidatını nakit iade edemeyiz ama yarısını puan olarak verelim derse vereceğin net cevap şu: Puan veya harcama sözü kabul etmiyorum, kesilen tutarın tamamını nakit olarak ekstreme iade edin.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Geçiş",
+      "startSec": 66.727,
+      "endSec": 69.518,
+      "transition": "whip",
+      "step": 1,
+      "narration": "Şimdi ücretsiz hakem heyeti adımına geçiyoruz.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "ADIM 3",
+      "startSec": 69.518,
+      "endSec": 72.927,
+      "transition": "flash",
+      "step": 2,
+      "narration": "Üçüncü adım, e-Devlet üzerinden Tüketici Hakem Heyeti’ne girmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Arama",
+      "startSec": 72.927,
+      "endSec": 81.45,
+      "transition": "wipe",
+      "step": 2,
+      "narration": "e-Devlet arama çubuğuna Tüketici Hakem Heyetlerine Başvuru yaz ve Uygulamaya Git butonuna bas. Tüketici Başvuruları menüsünden Yeni Başvuru’ya tıkla.",
+      "purpose": "",
+      "visual": "Search",
+      "components": [
+        "Search"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Başvuru",
+      "startSec": 81.45,
+      "endSec": 93.673,
+      "transition": "slide",
+      "step": 2,
+      "narration": "Şikayet Edilen Firma bölümüne bankanın ekstrende yazan vergi numarasını girerek bankayı seç, uyuşmazlık türüne Finansal Hizmetler, talep türüne Bedel İadesi ve tutar kutusuna kesilen aidat miktarını yaz.",
+      "purpose": "",
+      "visual": "Form",
+      "components": [
+        "Form"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Yorum",
+      "startSec": 93.673,
+      "endSec": 102.405,
+      "transition": "zoomThrough",
+      "step": 2,
+      "narration": "Senin bankan da kart aidatı iadesi istediğinde puan verip kapatmaya çalıştı mı? Hangi bankadan tam iade aldığını aşağıya yaz, izleyenler de yararlansın.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "ADIM 4",
+      "startSec": 102.405,
+      "endSec": 105.777,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Dördüncü adım, açıklama metnini yazıp belgeleri yüklemek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Açıklama",
+      "startSec": 105.777,
+      "endSec": 119.391,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Açıklama alanına kesinti tarihini, kartın son dört hanesini, bankanın iadeyi reddettiğini ve haksız kart aidatının iadesini talep ettiğini yaz. Ekstre PDF’ini ve banka ret görüntüsünü sisteme yükleyip başvuruyu onayla.",
+      "purpose": "",
+      "visual": "Doc",
+      "components": [
+        "Doc"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Özet kart",
+      "startSec": 119.391,
+      "endSec": 131.445,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Başvuru alanlarını karıştırmamak için ekranda gördüğün kart aidatı iade özet kartının ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Abone",
+      "startSec": 131.445,
+      "endSec": 135.968,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "Geçmiş yıllar",
+      "startSec": 135.968,
+      "endSec": 141.277,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Sadece son yılla yetinmene gerek yok; geçmiş yıllardaki kesintileri tek hamlede nasıl geri alacaksın?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "ADIM 5",
+      "startSec": 141.277,
+      "endSec": 144.568,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Beşinci adım, geçmiş 10 yıllık aidatlarını unutma.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "10 yıl",
+      "startSec": 144.568,
+      "endSec": 153.85,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Sadece bu yıl değil, son 10 yılda kesilen tüm kart aidatlarının ekstrelerini bankadan isteyip tamamı için tek başvuruda ücretsiz nakit iade kararı çıkartabilirsin.",
+      "purpose": "",
+      "visual": "Chart",
+      "components": [
+        "Chart"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Takvim",
+      "startSec": 153.85,
+      "endSec": 164.259,
+      "transition": "flash",
+      "step": 4,
+      "narration": "Süreç takvimi şöyledir: Banka yazılı talebe genellikle 7 ila 15 iş günü içinde döner; hakem heyeti başvurusu ise ortalama 2 ila 4 ay içinde kesin nakit iade kararıyla sonuçlanır.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S23",
+      "title": "Sıradaki",
+      "startSec": 164.259,
+      "endSec": 180.422,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Kredi kartı aidatını bankaya bırakmadın; eğer son yıllarda ihtiyaç, taşıt veya konut kredisi kullandıysan bankada çok daha yüksek bir hayat sigortası iaden de bekliyor olabilir. Ekrandaki videoda kredi hayat sigortası parasını kesintisiz geri alma yolunu gösteriyorum, oradan devam et.",
+      "purpose": "",
+      "visual": "Bank",
+      "components": [
+        "Bank"
+      ]
+    }
+  ]
+}

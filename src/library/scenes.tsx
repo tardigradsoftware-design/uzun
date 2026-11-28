@@ -55,7 +55,7 @@ export const Hook: React.FC<HookProps> = ({ mode, beats, reveal, items = [], cou
       <AbsoluteFill style={{ transform: `translate(${s.x}px, ${s.y}px) rotate(${s.r}deg) scale(${z})` }}>
         {/* beat lines: each beat replaces the previous one */}
         <div key={cur} style={{ position: 'absolute', left: 0, right: 0, top: center ? (t >= rAt ? 150 : 330) : 110, textAlign: 'center', transition: 'none' }}>
-          <SlamText size={beat.size ?? (center && t < rAt ? 120 : 84)} words={words.map((w, i) => ({ text: w, at: beat.t0 + i * 2.2, color: beat.color && i === words.length - 1 ? beat.color : undefined, glow: !!beat.color && i === words.length - 1 }))} maxWidth={1650} style={{ margin: '0 auto' }} />
+          <SlamText size={beat.size ?? (center && t < rAt ? (its.length && mode !== 'countdown' ? 100 : 120) : 84)} words={words.map((w, i) => ({ text: w, at: beat.t0 + i * 2.2, color: beat.color && i === words.length - 1 ? beat.color : undefined, glow: !!beat.color && i === words.length - 1 }))} maxWidth={its.length && (mode === 'reveal' || mode === 'alarm') ? 1250 : 1650} style={{ margin: '0 auto' }} />
         </div>
         {mode === 'alarm' && (() => { const pulse = 1 + 0.06 * Math.sin(t / 3); return (
           <div style={{ position: 'absolute', left: 960 - 150, top: t >= rAt ? 640 : 120, width: 300, height: 300, borderRadius: 999, background: 'radial-gradient(circle, rgba(248,113,113,0.5), rgba(127,29,29,0.1) 70%)', display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${pulse * (t >= rAt ? 0.7 : 1)})`, opacity: t >= rAt ? 0.9 : 1, filter: 'drop-shadow(0 0 40px #EF4444)' }}><Icon name="alert" size={170} color="#FEE2E2" stroke={1.8} /></div>); })()}
@@ -74,7 +74,7 @@ export const Hook: React.FC<HookProps> = ({ mode, beats, reveal, items = [], cou
               </Glass>
             </div>); })}
         </div>}
-        {(mode === 'reveal' || mode === 'alarm' || mode === 'countdown') && its.map((x, i) => { const pos = [[170, 300], [1460, 260], [1480, 680], [190, 700]][i % 4]; const col = x.color ?? acc.a; return (
+        {(mode === 'reveal' || mode === 'alarm' || mode === 'countdown') && its.map((x, i) => { const pos = [[110, 560], [1530, 520], [1520, 770], [120, 790]][i % 4]; const col = x.color ?? acc.a; return (
           <div key={i} style={{ position: 'absolute', left: pos[0], top: pos[1] }}><TiltCard at={x.t0} depth={0.8 + i * 0.6}>
             <Glass tint={col} style={{ width: 280, padding: '24px 26px', display: 'flex', alignItems: 'center', gap: 16 }}>
               {x.icon && <div style={{ width: 64, height: 64, borderRadius: 18, background: alpha(col, 0.22), display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Icon name={x.icon} size={38} color={col} /></div>}
@@ -355,13 +355,13 @@ export const Doc: React.FC<DocProps> = ({ title, subtitle, body, highlight, stam
   const parts = body.split('**');
   return (
     <Energy hits={sa !== undefined ? [sa] : []} particles={'doc' + title}>
-      <div style={{ position: 'absolute', left: side.length ? 160 : 460, top: 120, transformOrigin: '0 0', transform: 'scale(0.78)' }}>
-        <LegalDocument width={1000} height={980} title={title} subtitle={subtitle} at={a0} stampAt={sa} stamp={stamp?.text} signature={signature} badge="Temsilî örnek belge">
+      <div style={{ position: 'absolute', left: side.length ? 150 : 460, top: 125 }}>
+        <LegalDocument width={side.length ? 860 : 1000} height={790} title={title} subtitle={subtitle} at={a0} stampAt={sa} stamp={stamp?.text} signature={signature} badge="Temsilî örnek belge" fontSize={32}>
           {parts.map((p, i) => (i % 2 ? <DocumentHighlight key={i} at={ha + (i - 1) * 6}>{p}</DocumentHighlight> : <span key={i}>{p}</span>))}
         </LegalDocument>
       </div>
-      {side.length > 0 && <div style={{ position: 'absolute', left: 1020, top: 220, display: 'flex', flexDirection: 'column', gap: 26 }}>
-        {side.map((x, i) => <InfoCard key={i} icon={x.icon} color={x.color ?? acc.a} title={x.title} sub={x.sub} at={T(x.at)} width={740} style={{ padding: 26 }} />)}
+      {side.length > 0 && <div style={{ position: 'absolute', left: 1080, top: 200, display: 'flex', flexDirection: 'column', gap: 26 }}>
+        {side.map((x, i) => <InfoCard key={i} icon={x.icon} color={x.color ?? acc.a} title={x.title} sub={x.sub} at={T(x.at)} width={700} style={{ padding: 26 }} />)}
       </div>}
       <Sfx at={a0} name="paper" volume={0.22} />{sa !== undefined && <Sfx at={sa} name="stamp" volume={0.35} />}
     </Energy>

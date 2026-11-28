@@ -47,13 +47,13 @@ export const DocumentHighlight: React.FC<{ at: number; mode?: 'marker' | 'underl
 };
 
 /** Paper document (dilekçe, form, sözleşme) with header, body slot, optional stamp/signature. */
-export const LegalDocument: React.FC<{ width: number; height: number; title: string; subtitle?: string; children: React.ReactNode; at?: number; stampAt?: number; stamp?: string; signature?: boolean; badge?: string | null }> = ({ width, height, title, subtitle, children, at = 0, stampAt, stamp = 'TESLİM ALINDI', signature, badge = 'Temsili örnek belge' }) => {
+export const LegalDocument: React.FC<{ width: number; height: number; title: string; subtitle?: string; children: React.ReactNode; at?: number; stampAt?: number; stamp?: string; signature?: boolean; badge?: string | null; fontSize?: number }> = ({ width, height, title, subtitle, children, at = 0, stampAt, stamp = 'TESLİM ALINDI', signature, badge = 'Temsili örnek belge', fontSize = 23 }) => {
   const f = useTick(); const p = useP(at, SPRING.soft); const sp = useP(stampAt ?? 1e9, SPRING.pop);
   return (
     <div style={{ position: 'relative', width, height, background: C.white, borderRadius: 6, boxShadow: '0 30px 60px -20px rgba(15,23,42,0.35), 0 2px 6px rgba(15,23,42,0.08)', padding: '64px 72px', fontFamily: F.doc, color: C.ink, opacity: fade(f, at), transform: `translateY(${(1 - p) * 40}px) rotate(${(1 - p) * -1.5}deg)` }}>
-      <div style={{ textAlign: 'center', fontWeight: 700, fontSize: 30, letterSpacing: '0.02em' }}>{title}</div>
+      <div style={{ textAlign: 'center', fontWeight: 700, fontSize: Math.max(30, fontSize * 1.2), letterSpacing: '0.02em' }}>{title}</div>
       {subtitle && <div style={{ textAlign: 'center', fontSize: 20, color: C.muted, marginTop: 8 }}>{subtitle}</div>}
-      <div style={{ marginTop: 40, fontSize: 23, lineHeight: 1.75, whiteSpace: 'pre-line' }}>{children}</div>
+      <div style={{ marginTop: 40, fontSize, lineHeight: 1.6, whiteSpace: 'pre-line' }}>{children}</div>
       {signature && <svg width="220" height="80" viewBox="0 0 220 80" style={{ position: 'absolute', right: 80, bottom: 70 }}><path d="M10 55 C 40 10, 60 70, 85 35 S 130 20, 140 50 S 190 30, 210 40" fill="none" stroke={C.ink2} strokeWidth="3" pathLength={1} strokeDasharray="1" strokeDashoffset={1 - clamp((f - (stampAt ?? at + 60) + 30) / 20)} /></svg>}
       {stampAt !== undefined && f >= stampAt && (
         <div style={{ position: 'absolute', right: 90, top: height * 0.55, padding: '12px 26px', border: `5px solid ${C.green}`, borderRadius: 12, color: C.green, fontFamily: F.head, fontWeight: 900, fontSize: 30, letterSpacing: '0.08em', transform: `rotate(-12deg) scale(${1.6 - sp * 0.6})`, opacity: clamp(sp * 1.5) }}>{stamp}</div>
