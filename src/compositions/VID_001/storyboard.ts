@@ -6,10 +6,15 @@ import type { Anchor } from '../../sync/timeline';
 export type Board = Anchor & { visual: string; purpose: string; components: string[] };
 
 export const META = {
-  id: 'VID_001', title: "e-Devlet'te Unutulmuş Alacakları 5 Adımda Bulma", category: 'Dijital hizmetler / Sosyal güvenlik',
+  id: 'VID_001', title: "e-Devlet'te Adına Biriken Unutulmuş Paralar Nasıl Sorgulanır ve Hesaba Çekilir? (Adım Adım)", category: 'Dijital hizmetler / Sosyal güvenlik',
   steps: ['SGK ödemeleri', 'BES birikimleri', 'Zamanaşımı', 'IBAN tanımlama', 'B planı'],
   /** giriş hook'u 1.3x, sonrası 1.1x */
   speed: { hookEnd: 'göstereceğim', hook: 1.3, body: 1.1 },
+  /** kilitli sır kartı: hook'ta görünür, 5. adımda açılır */
+  teaser: { text: 'B planı: Ödeme PTT’ye gittiyse?', from: 'birazdan', unlock: 'beşinci adım' },
+  nextTitle: 'e-Devlet MERSİS Güvenlik Kilidi Nasıl Açılır?',
+  darkScenes: ['S01', 'S02', 'S03', 'S04', 'S05'],
+  thumb: { kicker: 'e-DEVLET', lines: [{ text: 'ADINA' }, { text: 'BEKLEYEN', color: '#FACC15' }, { text: 'PARA VAR MI?' }], big: '₺?', badge: '5 ADIM' },
 };
 
 export const BOARD: Board[] = [

@@ -46,7 +46,7 @@ jobs:
       - name: Senkron kontrolü
         run: npx tsx pipeline/cli.ts check "$VID"
       - name: Sahne kareleri + kontak tabaka
-        run: npx tsx pipeline/cli.ts stills "$VID" --scale 0.5
+        run: npx tsx pipeline/cli.ts stills "$VID" --scale 0.5 && npx tsx pipeline/cli.ts thumb "$VID"
       - name: Commit previews/<ID>/
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"

@@ -8,7 +8,8 @@ import { loadBrandFonts } from '../themes/fonts';
 import { C, F } from '../themes/brand';
 import { TICK, useTick } from '../animations/motion';
 import { clamp } from '../core/timing';
-import { Alignment, Anchor, timeScenes } from '../sync/timeline';
+import { Alignment, Anchor, OUTRO_SEC, TAIL_SEC, findPhrase, timeScenes } from '../sync/timeline';
+import { AchievementToast, Outro, TeaserLock, TopProgress } from '../components/Retention';
 import { buildCues } from '../sync/captions';
 import { SceneProvider } from '../sync/scene';
 import { Backdrop, Sfx, SubtitleSystem, TransitionIn, T_TICKS } from '../components/System';
@@ -17,20 +18,22 @@ import { StepProgress } from '../components/Document';
 loadBrandFonts();
 
 export type SceneDef = Anchor & { C: React.FC; subtitle?: 'bottom' | 'top' | 'off'; sfx?: boolean };
-export type LongVideoProps = { id: string; title: string; alignment: Alignment; scenes: SceneDef[]; steps: string[]; keywords?: Record<string, string>; voice: string };
+export type Teaser = { text: string; from: string; unlock: string };
+export type LongVideoProps = { id: string; title: string; alignment: Alignment; scenes: SceneDef[]; steps: string[]; keywords?: Record<string, string>; voice: string; teaser?: Teaser; nextTitle?: string; darkScenes?: string[] };
 
 const StepHeader: React.FC<{ steps: string[]; current: number }> = ({ steps, current }) => {
   const t = useTick(); const o = clamp(t / 10);
   return <div style={{ position: 'absolute', top: 34, left: 48, zIndex: 80, opacity: o }}><StepProgress steps={steps} current={current} /></div>;
 };
 
-export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, keywords, voice }) => {
+export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, keywords, voice, teaser, nextTitle, darkScenes = [] }) => {
   const { fps } = useVideoConfig();
   const timed = useMemo(() => timeScenes(alignment, scenes), [alignment, scenes]);
   const cues = useMemo(() => buildCues(alignment.words), [alignment]);
   const t = useCurrentFrame() / fps;
   const cur = timed.findIndex((s) => t >= s.startSec && t < s.endSec);
   const subPos = scenes[cur]?.subtitle ?? 'bottom';
+  const teaserTicks = useMemo(() => { if (!teaser) return null; const a = findPhrase(alignment.words, teaser.from), b = findPhrase(alignment.words, teaser.unlock); if (a < 0 || b < 0) throw new Error('teaser ifadesi yok'); return [alignment.words[a].start * TICK, alignment.words[b].start * TICK] as [number, number]; }, [alignment, teaser]);
   const half = Math.round((T_TICKS / 2) * fps / TICK);
   return (
     <AbsoluteFill style={{ background: C.bg, fontFamily: F.ui }}>

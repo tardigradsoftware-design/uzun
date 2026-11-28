@@ -4,12 +4,13 @@
  *   check  <ID>                     storyboard çapaları + sahne içi at()/end() ifadeleri seslendirmede var mı (statik)
  *   prepare <ID>                    seslendirmeyi hız eğrisiyle public/voice/'a hazırla (orijinal değişmez)
  *   export <ID>                     storyboard.json/md, sahne zaman çizelgesi, SRT/VTT, kaynak listesi
+ *   thumb  <ID>                     YouTube küçük resmi 1280×720 → previews/<ID>/thumbnail.png  (yalnızca CI)
  *   stills <ID> [--scale 0.5]       sahne başına bir kare (+ kontak tabaka) → previews/<ID>/   (yalnızca CI)
  *   render <ID> [--preset 1080p30]  outputs/uzun/"ID - Başlık.mp4"                              (yalnızca CI)
  *   qc     <ID> --file <mp4>        teknik kalite kontrol → reports/qc/<ID>.md
  *   done   <ID> [--preset …]        bu video bu preset ile zaten bitmiş mi (CI devam/atla)
  */
-import { copyFileSync, existsSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { copyFileSync, existsSync, readFileSync, writeFileSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, ensureDir, videoPaths } from './lib/paths';
 import { log } from './lib/exec';
@@ -17,7 +18,7 @@ import { renderStills, renderVideo } from './render/render';
 import { contactSheetFromImages } from './render/contactSheet';
 import { PRESETS } from './render/presets';
 import { qcVideo, writeQcReport } from './qc/qc';
-import { timeScenes, findPhrase, type Alignment } from '../src/sync/timeline';
+import { timeScenes, findPhrase, totalSec, type Alignment } from '../src/sync/timeline';
 import { buildCues, toSrt, toVtt } from '../src/sync/captions';
 import { applySpeed, speedMap, type SpeedPlan } from '../src/sync/speed';
 import { run } from './lib/exec';
@@ -61,12 +62,18 @@ async function check(id: string) {
 
 async function exportAll(id: string) {
   const { p, al, timed, meta, board } = await load(id);
-  const scenes = timed.map((s, k) => ({ id: s.id, title: s.title, startSec: +s.startSec.toFixed(3), endSec: +Math.min(s.endSec, al.durationSec + 1.5).toFixed(3), transition: k ? s.transition ?? 'slide' : 'fade', step: s.step ?? null, narration: s.text, purpose: board[k].purpose, visual: board[k].visual, components: board[k].components }));
+  const scenes = timed.map((s, k) => ({ id: s.id, title: s.title, startSec: +s.startSec.toFixed(3), endSec: +s.endSec.toFixed(3), transition: k ? s.transition ?? 'slide' : 'fade', step: s.step ?? null, narration: s.text, purpose: board[k].purpose, visual: board[k].visual, components: board[k].components }));
   writeJSON(p.storyboard, { id, title: meta.title, category: meta.category, durationSec: al.durationSec, steps: meta.steps, scenes });
   const fmt = (x: number) => `${Math.floor(x / 60)}:${(x % 60).toFixed(1).padStart(4, '0')}`;
   const md = [`# ${id} — ${meta.title}`, '', `Kategori: ${meta.category} · Süre: ${fmt(al.durationSec)} · ${scenes.length} sahne`, '', '| # | Zaman | Sahne | Seslendirme | Görsel | Bileşenler | Geçiş |', '|---|---|---|---|---|---|---|',
     ...scenes.map((s) => `| ${s.id} | ${fmt(s.startSec)}–${fmt(s.endSec)} | ${s.title} | ${s.narration.replace(/\|/g, '/')} | ${s.visual} | ${s.components.join(', ')} | ${s.transition} |`)].join('\n');
   ensureDir(join(p.storyboardMd, '..')); writeFileSync(p.storyboardMd, md + '\n');
+  // YouTube bölümleri: hook + her adımın başlangıcı (+ kapanış)
+  const mmss = (x: number) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, '0')}`;
+  const ch: string[] = ['0:00 Giriş'];
+  timed.forEach((s, k) => { if (s.step !== undefined && (k === 0 || timed[k - 1].step !== s.step)) ch.push(`${mmss(s.startSec)} Adım ${s.step + 1}: ${meta.steps[s.step]}`); });
+  ch.push(`${mmss(al.durationSec)} Özet ve sıradaki rehber`);
+  writeFileSync(join(ROOT, 'storyboards', `${id}.chapters.txt`), ch.join('\n') + '\n');
   const cues = buildCues(al.words);
   ensureDir(join(p.subtitlesSrt, '..')); writeFileSync(p.subtitlesSrt, toSrt(cues)); writeFileSync(p.subtitlesVtt, toVtt(cues));
   log(`${id}: storyboard.json, ${p.storyboardMd.replace(ROOT + '/', '')}, ${cues.length} altyazı kümesi (SRT/VTT)`);
@@ -93,6 +100,13 @@ async function stills(id: string) {
   log(`${files.length} kare → ${p.previewDir.replace(ROOT + '/', '')}`);
 }
 
+async function thumb(id: string) {
+  const { p } = await load(id);
+  const { files } = await renderStills({ compositionId: `${id.replace(/_/g, '-')}-thumb`, frames: [0], outDir: p.previewDir, scale: 2 / 3, prefix: 'thumb-' });
+  const out = join(p.previewDir, 'thumbnail.png'); copyFileSync(files[0], out); rmSync(files[0]);
+  log(`küçük resim → ${out.replace(ROOT + '/', '')}`);
+}
+
 async function render(id: string) {
   const { meta } = await load(id); await ensureVoice(id);
   const preset = PRESETS[flags.preset ?? '1080p30'];
@@ -108,7 +122,7 @@ async function qc(id: string) {
   const file = flags.file; if (!file) throw new Error('--file gerekli');
   const preset = PRESETS[flags.preset ?? '1080p30'];
   const scale = preset.scale ?? 1;
-  const spec = { durationSec: al.durationSec + 1.5, width: 1920 * scale, height: 1080 * scale, fps: preset.fps, scenes: timed.map((s) => ({ id: s.id, startSec: s.startSec, endSec: Math.min(s.endSec, al.durationSec + 1.5) })), words: al.words };
+  const spec = { durationSec: totalSec(al), width: 1920 * scale, height: 1080 * scale, fps: preset.fps, scenes: timed.map((s) => ({ id: s.id, startSec: s.startSec, endSec: s.endSec })), words: al.words };
   if (!existsSync(p.publicVoice)) await prepare(id);
   const res = qcVideo({ video: file, spec, sourceAudio: p.publicVoice, framesDir: join(p.work, 'qc-frames') });
   ensureDir(join(p.qcReport, '..'));
@@ -123,6 +137,6 @@ async function done(id: string) {
   console.log(existsSync(out) && existsSync(join(ROOT, 'logs', id, `render-${preset.name}.json`)) ? 'yes' : 'no');
 }
 
-const cmds: Record<string, (id: string) => Promise<void>> = { check, prepare, export: exportAll, stills, render, qc, done };
+const cmds: Record<string, (id: string) => Promise<void>> = { check, prepare, export: exportAll, thumb, stills, render, qc, done };
 if (!cmds[cmd] || !id) { console.log(readFileSync(__filename, 'utf8').split('*/')[0]); process.exit(cmd ? 1 : 0); }
 cmds[cmd](id).catch((e) => { console.error(e); process.exit(1); });

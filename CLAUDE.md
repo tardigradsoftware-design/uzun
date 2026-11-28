@@ -14,6 +14,12 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Panel (e-Devlet/portal) sahneleri okunaklı; panel dışı her şey yüksek tempo (Energy katmanı, whip/flash/zoomThrough geçişleri).
 - Para kazanma: her videonun senaryosu kendine özel; kalıplar yalnızca yapı taşı; aynı giriş/akış tekrarlanmaz; telifli öğe yok.
 
+## İzleyici tutma katmanı (şablonda otomatik)
+- Kilitli sır kartı (META.teaser: hook'ta görünür, ilgili adımda açılır), adım başarı rozetleri + konfeti, üstte bölüm ilerleme çubuğu, 10 sn kapanış (🏆 tamamlandı + sıradaki rehber + abone).
+- Müzik yok. Sahte kazanç vaadi yok (temsilî tutar etiketli).
+- Çıktılar: `storyboards/<ID>.chapters.txt` (YouTube bölümleri), `previews/<ID>/thumbnail.png` (META.thumb).
+- Dosya adı Excel'deki uzun video başlığıdır.
+
 ## Kurallar
 - Excel (`input/uzun_tts.xlsx`) salt okunur.
 - Her video: `videos/<ID>/` (analysis.json, alignment.json, storyboard.json) + `src/compositions/<ID>/` (storyboard.ts + sahneler), ayrı composition.
