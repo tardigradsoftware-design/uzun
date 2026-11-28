@@ -6,7 +6,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Görevim **yalnızca video kurgusu**. TTS metni ve seslendirmeler **asla** değiştirilmez, yeniden üretilmez; içerik hakkında kullanıcı uyarılmaz.
 - Görseller seslendirmede söyleneni birebir gösterir (ekranda seslendirmeyle çelişen "doğrulama" uyarısı yok).
 - Render yalnızca GitHub Actions'ta. Bu ortamda render / still alınmaz. Kullanıcıya sadece GitHub linki verilir.
-- Kısa ve öz yaz.
+- Kullanıcıya her zaman kısa özet halinde yaz (madde madde, sadece önemli olanlar).
 
 ## Kurallar
 - Excel (`input/uzun_tts.xlsx`) salt okunur.
