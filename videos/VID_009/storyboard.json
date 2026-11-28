@@ -1,0 +1,323 @@
+{
+  "id": "VID_009",
+  "title": "Yasal Kira Artış Oranı Nasıl Hesaplanır? Ev Sahibi Yüksek Zam İsterse Kiracı Ne Yapmalı?",
+  "category": "Kira hukuku",
+  "durationSec": 180.62363636363634,
+  "steps": [
+    "Yasal tavan",
+    "5 yıl kuralı",
+    "Açıklamalı EFT",
+    "Tahliye tuzağı",
+    "Yazılı iletişim"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Baskı",
+      "startSec": 0,
+      "endSec": 7.288,
+      "transition": "fade",
+      "step": null,
+      "narration": "Kira sözleşmesi yenileme döneminde ev sahibin çevredeki yüksek ilanları gösterip yasal oranın üstünde zam istiyorsa bu baskıya boyun eğmek zorunda değilsin.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Madde 344",
+      "startSec": 7.288,
+      "endSec": 12.308,
+      "transition": "mask",
+      "step": null,
+      "narration": "Türk Borçlar Kanunu madde 344 kapsamında kendini tam güvenceye almanın beş net adımını anlatıyorum.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Tahliye tuzağı",
+      "startSec": 12.308,
+      "endSec": 19.262,
+      "transition": "flash",
+      "step": null,
+      "narration": "Fakat ev sahibi yeni kirayı reddedip seni temerrüde düşürmek için hesabını kapatabilir; dördüncü adımda bu tahliye tuzağını nasıl bozacağını göstereceğim.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "ADIM 1",
+      "startSec": 19.262,
+      "endSec": 22.618,
+      "transition": "flash",
+      "step": 0,
+      "narration": "Birinci adım, kesin yasal tavanı doğru yerden hesaplamak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "TÜFE",
+      "startSec": 22.618,
+      "endSec": 35.314,
+      "transition": "zoomThrough",
+      "step": 0,
+      "narration": "Sözleşme yenileme ayının başında TÜİK’in açıkladığı 12 aylık TÜFE ortalamasına bak. Kira sözleşmende sabit yüksek bir oran yazsa bile konut kiralarında yasal tavan bu 12 aylık TÜFE ortalamasıdır ve tek kuruş üstüne çıkılamaz.",
+      "purpose": "",
+      "visual": "Calc",
+      "components": [
+        "Calc"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "ADIM 2",
+      "startSec": 35.314,
+      "endSec": 39.814,
+      "transition": "flash",
+      "step": 1,
+      "narration": "İkinci adım, beş yıl dolmadan tahliye ve tespit davası açılamayacağını bilmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "5 yıl",
+      "startSec": 39.814,
+      "endSec": 49.214,
+      "transition": "whip",
+      "step": 1,
+      "narration": "Aynı evde beşinci kira yılını doldurmadığın sürece ev sahibi emsal kira tespit davası açamaz ve yasal TÜFE zammını düzenli ödediğin için seni asla tahliye edemez.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Net cevap",
+      "startSec": 49.214,
+      "endSec": 62.623,
+      "transition": "flash",
+      "step": 1,
+      "narration": "Ev sahibin sana çevrede kiralar iki katına çıktı, yasal zammı kabul etmiyorum, ya bu rakamı öde ya çık derse vereceğin net cevap şu: Türk Borçlar Kanunu kapsamındaki yasal TÜFE tavanını gününde banka hesabına yatırıyorum.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Geçiş",
+      "startSec": 62.623,
+      "endSec": 67.077,
+      "transition": "flash",
+      "step": 1,
+      "narration": "Şimdi mahkemede seni tamamen koruyacak EFT açıklamasına geçiyoruz.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "ADIM 3",
+      "startSec": 67.077,
+      "endSec": 70.659,
+      "transition": "flash",
+      "step": 2,
+      "narration": "Üçüncü adım, kirayı zamanında ve açıklamalı yatırmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "EFT",
+      "startSec": 70.659,
+      "endSec": 88.773,
+      "transition": "wipe",
+      "step": 2,
+      "narration": "Ev sahibi telefonda bu rakamı kabul etmiyorum dese bile sen eski kiranı yasal TÜFE oranıyla çarpıp çıkan net tutarı tam gününde ev sahibinin banka hesabına gönder. EFT veya FAST açıklama kısmına mutlaka şu ifadeyi yaz: 2026 yılı Kasım ayı yasal 12 aylık TÜFE artışlı kira bedeli.",
+      "purpose": "",
+      "visual": "Form",
+      "components": [
+        "Form"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Yorum",
+      "startSec": 88.773,
+      "endSec": 98.332,
+      "transition": "whip",
+      "step": 2,
+      "narration": "Senin ev sahibin de yasal 12 aylık TÜFE sınırının üstünde kira zammı dayattı mı? Nasıl bir çözüm bulduğunu aşağıya yaz, benzer durumdaki kiracılar da tecrübenden faydalansın.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "ADIM 4",
+      "startSec": 98.332,
+      "endSec": 101.886,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Dördüncü adım, ev sahibi hesabı kapatırsa B planı.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Bekleme",
+      "startSec": 101.886,
+      "endSec": 109.445,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Ev sahibi seni temerrüde düşürüp icra çekebilmek için banka hesabını kapatır veya parayı geri gönderirse asla ödemeden bekleme.",
+      "purpose": "",
+      "visual": "Warn",
+      "components": [
+        "Warn"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "İki yol",
+      "startSec": 109.445,
+      "endSec": 120.736,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Hemen PTT şubesine gidip ev sahibinin adresine Konutta Ödemeli olarak gönder ya da Sulh Hukuk Mahkemesi’ne başvurup Tevdi Mahalli yani resmi ödeme yeri tayini isteyerek parayı mahkeme hesabına yatır.",
+      "purpose": "",
+      "visual": "Flow",
+      "components": [
+        "Flow"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Koruma kartı",
+      "startSec": 120.736,
+      "endSec": 134.082,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Yasal kira ödemesi ve PTT B planını unutmamak için ekrandaki kiracı koruma kartının ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Abone",
+      "startSec": 134.082,
+      "endSec": 139.355,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Zırh",
+      "startSec": 139.355,
+      "endSec": 144.1,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Süreci hukuken tamamen zırhlamak için iletişimde hangi kurala uymalısın?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "ADIM 5",
+      "startSec": 144.1,
+      "endSec": 146.659,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Beşinci adım, yazılı iletişim kuralı.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Yazılı",
+      "startSec": 146.659,
+      "endSec": 153.323,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Ev sahibiyle zam konuşmalarını telefon yerine yazılı mesajla yapıp yasal oranda ödeme iradeni belge altında tut.",
+      "purpose": "",
+      "visual": "Sms",
+      "components": [
+        "Sms"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Takvim",
+      "startSec": 153.323,
+      "endSec": 164.2,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Süreç takvimi açıktır: Yasal TÜFE artışlı kira her ay gününde ve doğru açıklamayla yattığı sürece ev sahibi 5 yıl dolmadan hiçbir zam veya tahliye davasından sonuç alamaz.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Sıradaki",
+      "startSec": 164.2,
+      "endSec": 181.424,
+      "transition": "mask",
+      "step": 4,
+      "narration": "Kira artışında yasal tavanı korudun; evdeki sabit giderlerden gereksiz ödeme yapmamak için taahhüt bitmeden internet veya telefon aboneliğini cezasız kapatma hakkını da bilmelisin. Ekrandaki videoda e-Devlet’ten cayma bedeli ödemeden iptal yolunu adım adım gösteriyorum, oradan devam et.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    }
+  ]
+}
