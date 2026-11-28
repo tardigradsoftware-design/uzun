@@ -76,7 +76,7 @@ async function stills(id: string) {
   const { p, timed } = await load(id); ensureVoice(id);
   const fps = 30; const dir = join(p.previewDir, 'stills');
   const frames = timed.map((s) => Math.round(((s.startSec + Math.min(s.endSec, s.startSec + 8)) / 2 + 1.2) * fps));
-  const { files } = await renderStills({ compositionId: id, inputProps: { fps }, frames, outDir: dir, scale: Number(flags.scale ?? 0.5), prefix: 'f' });
+  const { files } = await renderStills({ compositionId: id.replace(/_/g, '-'), inputProps: { fps }, frames, outDir: dir, scale: Number(flags.scale ?? 0.5), prefix: 'f' });
   contactSheetFromImages(files, join(p.previewDir, 'contact.png'), 4, 480);
   log(`${files.length} kare → ${p.previewDir.replace(ROOT + '/', '')}`);
 }
@@ -86,7 +86,7 @@ async function render(id: string) {
   const preset = PRESETS[flags.preset ?? '1080p30'];
   if (!preset) throw new Error(`preset yok: ${flags.preset}`);
   const out = join(ROOT, 'outputs', preset.name === 'draft' ? 'test' : 'uzun', outName(meta));
-  const r = await renderVideo({ compositionId: id, inputProps: { fps: preset.fps }, outFile: out, preset });
+  const r = await renderVideo({ compositionId: id.replace(/_/g, '-'), inputProps: { fps: preset.fps }, outFile: out, preset });
   writeJSON(join(ROOT, 'logs', id, `render-${preset.name}.json`), { ...r, file: out.replace(ROOT + '/', ''), at: new Date().toISOString() });
   console.log(out);
 }
