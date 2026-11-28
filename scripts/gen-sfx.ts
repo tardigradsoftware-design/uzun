@@ -1,0 +1,40 @@
+/**
+ * Özgün, kodla sentezlenen ses efektleri (lisans gerektirmez): 48 kHz / 16-bit mono WAV.
+ * Yumuşak ve kısa tutulur; seslendirmenin önüne geçmez. Çıktı: public/sfx/*.wav + assets/sfx/LICENSE.md
+ */
+import { writeFileSync, mkdirSync } from 'node:fs';
+import { join } from 'node:path';
+const SR = 48000; const OUT = join(__dirname, '..', 'public', 'sfx'); mkdirSync(OUT, { recursive: true });
+let seed = 7; const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296) * 2 - 1;
+function wav(name: string, s: Float32Array) {
+  let peak = 0; for (const v of s) peak = Math.max(peak, Math.abs(v));
+  const g = peak > 0 ? 0.7 / peak : 1; const b = Buffer.alloc(44 + s.length * 2);
+  b.write('RIFF', 0); b.writeUInt32LE(36 + s.length * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22);
+  b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 2, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(s.length * 2, 40);
+  s.forEach((v, i) => b.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(v * g * 32767))), 44 + i * 2));
+  writeFileSync(join(OUT, `${name}.wav`), b);
+}
+const make = (sec: number, fn: (t: number, i: number) => number) => { const n = Math.round(sec * SR); const a = new Float32Array(n); for (let i = 0; i < n; i++) a[i] = fn(i / SR, i); return a; };
+const onepole = (a: Float32Array, k: number) => { let y = 0; for (let i = 0; i < a.length; i++) { y += k * (a[i] - y); a[i] = y; } return a; };
+const hp = (a: Float32Array, k: number) => { const l = onepole(Float32Array.from(a), k); return a.map((v, i) => v - l[i]); };
+
+// click: mouse click — short filtered tick + tiny body
+wav('click', make(0.06, (t) => (rnd() * Math.exp(-t * 900) * 0.6 + Math.sin(2 * Math.PI * 1800 * t) * Math.exp(-t * 160) * 0.5)));
+// key: keyboard tick (very short)
+wav('key', hp(make(0.03, (t) => rnd() * Math.exp(-t * 1400)), 0.25));
+// whoosh: band-limited noise swell for transitions
+{ const d = 0.42; const a = make(d, (t) => rnd() * Math.sin(Math.PI * Math.min(1, t / d)) ** 2); const lo = onepole(a, 0.08); wav('whoosh', hp(lo, 0.01)); }
+// pop: element appear
+wav('pop', make(0.12, (t) => Math.sin(2 * Math.PI * (520 * t + 1400 * t * t)) * Math.exp(-t * 38)));
+// success: two soft bell tones (E5 → B5)
+wav('success', make(0.75, (t) => { const n = (f: number, t0: number) => (t < t0 ? 0 : (Math.sin(2 * Math.PI * f * (t - t0)) + 0.3 * Math.sin(2 * Math.PI * f * 2 * (t - t0))) * Math.exp(-(t - t0) * 6)); return n(659.25, 0) + n(987.77, 0.11); }));
+// notify: incoming transfer (G5, C6)
+wav('notify', make(0.6, (t) => { const n = (f: number, t0: number) => (t < t0 ? 0 : Math.sin(2 * Math.PI * f * (t - t0)) * Math.exp(-(t - t0) * 7)); return n(783.99, 0) + n(1046.5, 0.09); }));
+// alert: soft low double tone for warnings (not alarming)
+wav('alert', make(0.5, (t) => { const n = (f: number, t0: number) => (t < t0 ? 0 : Math.sin(2 * Math.PI * f * (t - t0)) * Math.exp(-(t - t0) * 9)); return n(392, 0) + n(349.23, 0.14); }));
+// stamp: paper stamp thud
+wav('stamp', make(0.2, (t) => (Math.sin(2 * Math.PI * 110 * t) * 0.9 + rnd() * 0.4) * Math.exp(-t * 30)));
+// paper: page slide
+{ const a = make(0.35, (t) => rnd() * Math.sin(Math.PI * t / 0.35)); wav('paper', hp(onepole(a, 0.3), 0.05)); }
+writeFileSync(join(__dirname, '..', 'assets', 'sfx', 'LICENSE.md'), '# Ses efektleri\n\nTümü `scripts/gen-sfx.ts` ile kodla sentezlenmiştir (özgün). Üçüncü taraf ses içermez; lisans gerektirmez.\n\n| Dosya | Kullanım |\n|---|---|\n| click.wav | imleç tıklaması |\n| key.wav | klavye |\n| whoosh.wav | sahne geçişi |\n| pop.wav | öğe girişi |\n| success.wav | işlem tamam |\n| notify.wav | gelen ödeme |\n| alert.wav | uyarı |\n| stamp.wav | belge mühürü |\n| paper.wav | belge |\n');
+console.log('sfx ok');

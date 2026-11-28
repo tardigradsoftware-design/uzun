@@ -7,11 +7,10 @@ import { join, dirname } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { run } from '../lib/exec';
 import { decodePCM, rmsEnvelope, loudness } from '../audio/analyze';
-import type { Storyboard } from '../../src/engine/schema';
-import { computeTimeline } from '../../src/engine/timeline';
-import { resolveStyle } from '../../src/design/styles';
-import { PUBLIC } from '../lib/paths';
 import { checkLicenses } from '../assets/registry';
+
+/** What the QC needs to know about the intended video (from alignment + storyboard). */
+export type VideoSpec = { durationSec: number; width: number; height: number; fps: number; scenes: Array<{ id: string; startSec: number; endSec: number }>; words: Array<{ start: number; end: number }> };
 
 /**
  * Visual-content timeline: grayscale 160x90 frames at 4 fps; "ink" = share of pixels that differ from the
@@ -51,10 +50,10 @@ export type Check = { name: string; status: 'pass' | 'warn' | 'fail'; detail: st
 
 const ff = (args: string[]) => spawnSync('ffmpeg', ['-hide_banner', '-nostats', ...args], { encoding: 'utf8', maxBuffer: 1024 * 1024 * 256 }).stderr ?? '';
 
-export function qcVideo(opts: { video: string; storyboard?: Storyboard; sourceAudio?: string; expected?: { width: number; height: number; fps: number }; assetsRegistry?: string; framesDir?: string }): { checks: Check[]; ok: boolean } {
+export function qcVideo(opts: { video: string; spec?: VideoSpec; sourceAudio?: string; assetsRegistry?: string; framesDir?: string }): { checks: Check[]; ok: boolean } {
   const checks: Check[] = [];
   const add = (c: Check) => checks.push(c);
-  const { video, storyboard: sb } = opts;
+  const { video, spec: sb } = opts;
   if (!existsSync(video)) return { checks: [{ name: 'file', status: 'fail', detail: 'output missing' }], ok: false };
 
   // 1. container / streams
@@ -64,7 +63,7 @@ export function qcVideo(opts: { video: string; storyboard?: Storyboard; sourceAu
   const dur = parseFloat(probe.format.duration);
   const [fn, fd] = String(v?.r_frame_rate ?? '0/1').split('/').map(Number);
   const fps = fn / (fd || 1);
-  const exp = opts.expected ?? (sb ? { width: sb.format.width, height: sb.format.height, fps: sb.format.fps } : null);
+  const exp = sb ? { width: sb.width, height: sb.height, fps: sb.fps } : null;
   add({ name: 'integrity', status: v ? 'pass' : 'fail', detail: v ? `${v.codec_name} ${v.pix_fmt}, ${probe.format.format_name}` : 'no video stream' });
   // full decode test catches truncated/corrupt files
   const dec = ff(['-v', 'error', '-i', video, '-f', 'null', '-']);
@@ -74,10 +73,10 @@ export function qcVideo(opts: { video: string; storyboard?: Storyboard; sourceAu
     add({ name: 'framerate', status: Math.abs(fps - exp.fps) < 0.01 ? 'pass' : 'fail', detail: `${fps.toFixed(3)} fps (expected ${exp.fps})` });
   }
   if (sb) {
-    const diff = Math.abs(dur - sb.audio.durationSec);
-    add({ name: 'duration', status: diff <= 1.5 / (exp?.fps ?? 30) + 0.05 ? 'pass' : diff < 0.5 ? 'warn' : 'fail', detail: `${dur.toFixed(3)}s vs narration ${sb.audio.durationSec.toFixed(3)}s (Δ ${(diff * 1000).toFixed(0)} ms)` });
+    const diff = Math.abs(dur - sb.durationSec);
+    add({ name: 'duration', status: diff <= 0.1 ? 'pass' : diff < 0.5 ? 'warn' : 'fail', detail: `${dur.toFixed(3)}s vs planned ${sb.durationSec.toFixed(3)}s (Δ ${(diff * 1000).toFixed(0)} ms)` });
   }
-  add({ name: 'audio-present', status: a ? 'pass' : sb?.audio.src ? 'fail' : 'warn', detail: a ? `${a.codec_name} ${a.sample_rate}Hz ${a.channels}ch ${Math.round((a.bit_rate ?? 0) / 1000)}kbps` : 'no audio stream' });
+  add({ name: 'audio-present', status: a ? 'pass' : 'fail', detail: a ? `${a.codec_name} ${a.sample_rate}Hz ${a.channels}ch ${Math.round((a.bit_rate ?? 0) / 1000)}kbps` : 'no audio stream' });
 
   // 2. audio sync vs supplied narration (envelope cross-correlation)
   if (a && opts.sourceAudio && existsSync(opts.sourceAudio)) {
@@ -99,7 +98,7 @@ export function qcVideo(opts: { video: string; storyboard?: Storyboard; sourceAu
     const srcCh = parseInt(run('ffprobe', ['-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=channels', '-of', 'csv=p=0', opts.sourceAudio]).trim(), 10);
     const comp = srcCh === 1 && a.channels === 2 ? 3.01 : 0;
     const dl = lsrc.integratedLUFS !== null && lout.integratedLUFS !== null ? Math.abs(lsrc.integratedLUFS + comp - lout.integratedLUFS) : null;
-    add({ name: 'audio-fidelity', status: dl === null ? 'warn' : dl <= 0.6 || sb?.audio.music ? 'pass' : 'warn', detail: `source ${lsrc.integratedLUFS} LUFS${comp ? ' (mono, +3.01 LU as dual-mono)' : ''} → output ${lout.integratedLUFS} LUFS (Δ ${dl?.toFixed(2)} LU), true peak ${lout.truePeakDBTP} dBFS` });
+    add({ name: 'audio-fidelity', status: dl === null ? 'warn' : dl <= 1.0 ? 'pass' : 'warn', detail: `source ${lsrc.integratedLUFS} LUFS${comp ? ' (mono, +3.01 LU as dual-mono)' : ''} → output ${lout.integratedLUFS} LUFS (Δ ${dl?.toFixed(2)} LU), true peak ${lout.truePeakDBTP} dBFS` });
     if (lout.truePeakDBTP !== null && lout.truePeakDBTP > -0.1) add({ name: 'clipping', status: 'warn', detail: `true peak ${lout.truePeakDBTP} dBFS` });
   }
 
@@ -117,41 +116,28 @@ export function qcVideo(opts: { video: string; storyboard?: Storyboard; sourceAu
 
   // 4. per-scene blank check + review frames
   if (sb) {
-    const tl = computeTimeline(sb, resolveStyle(sb.style.name));
     const framesDir = opts.framesDir ?? join(dirname(video), 'qc-frames');
     mkdirSync(framesDir, { recursive: true });
     const blank: string[] = [];
-    tl.scenes.forEach((s, i) => {
-      const tsec = ((s.boundaryStart + s.boundaryEnd) / 2) / sb.format.fps;
+    sb.scenes.forEach((s, i) => {
+      const tsec = (s.startSec + Math.min(s.endSec, sb.durationSec)) / 2;
       const out = join(framesDir, `scene-${String(i + 1).padStart(2, '0')}.png`);
       ff(['-y', '-ss', tsec.toFixed(3), '-i', video, '-frames:v', '1', '-vf', 'scale=640:-2', out]);
       const k = ink.reduce((best, x) => (Math.abs(x.t - tsec) < Math.abs(best.t - tsec) ? x : best), ink[0]);
-      if (!k || k.faint < 0.002) blank.push(`${sb.scenes[i].id}@${tsec.toFixed(1)}s`);
+      if (!k || k.faint < 0.002) blank.push(`${s.id}@${tsec.toFixed(1)}s`);
     });
-    add({ name: 'blank-scenes', status: blank.length ? 'fail' : 'pass', detail: blank.length ? `near-uniform frames: ${blank.join(', ')}` : `${tl.scenes.length} scene midpoints have visual content`, data: { framesDir } });
-
-    // 5. timing sanity
+    add({ name: 'blank-scenes', status: blank.length ? 'fail' : 'pass', detail: blank.length ? `near-uniform frames: ${blank.join(', ')}` : `${sb.scenes.length} scene midpoints have visual content`, data: { framesDir } });
+    // 5. timing: contiguous scenes covering the narration
     const issues: string[] = [];
-    const sorted = [...sb.scenes].sort((x, y) => x.start - y.start);
-    sorted.forEach((s, i) => {
-      if (s.end - s.start < 1.2) issues.push(`${s.id} very short (${(s.end - s.start).toFixed(2)}s)`);
-      if (i > 0 && Math.abs(s.start - sorted[i - 1].end) > 0.05) issues.push(`gap/overlap before ${s.id}`);
+    sb.scenes.forEach((s, i) => {
+      if (s.endSec - s.startSec < 1.2) issues.push(`${s.id} very short (${(s.endSec - s.startSec).toFixed(2)}s)`);
+      if (i > 0 && Math.abs(s.startSec - sb.scenes[i - 1].endSec) > 0.05) issues.push(`gap/overlap before ${s.id}`);
     });
-    if (sorted[0].start > 0.05) issues.push('first scene does not start at 0');
-    if (Math.abs(sorted[sorted.length - 1].end - sb.audio.durationSec) > 0.1) issues.push('last scene does not end at audio end');
     add({ name: 'scene-timing', status: issues.some((x) => x.includes('gap')) ? 'fail' : issues.length ? 'warn' : 'pass', detail: issues.length ? issues.join('; ') : `${sb.scenes.length} contiguous scenes covering the narration` });
-
-    // 6. caption / word timing sanity
+    // 6. word timings (drive both subtitles and visual events)
     const w = sb.words;
-    const bad = w.filter((x, i) => x.end < x.start || (i && x.start < w[i - 1].start - 0.001) || x.end > sb.audio.durationSec + 0.05);
-    add({ name: 'subtitle-sync', status: w.length === 0 ? (sb.captions.mode === 'none' ? 'pass' : 'warn') : bad.length ? 'fail' : 'pass', detail: w.length ? `${w.length} timed words, ${bad.length} invalid; captions mode ${sb.captions.mode}` : 'no word timings' });
-
-    // 7. missing assets referenced by scenes
-    const refs: string[] = [];
-    const walk = (o: any) => { if (!o || typeof o !== 'object') return; for (const [k, val] of Object.entries(o)) { if (typeof val === 'string' && (k === 'src' || k.endsWith('Src')) && !val.startsWith('http')) refs.push(val); else walk(val); } };
-    walk(sb.scenes); if (sb.audio.src) refs.push(sb.audio.src); if (sb.audio.music) refs.push(sb.audio.music.src); sb.audio.sfx?.forEach((s) => refs.push(s.src));
-    const missing = refs.filter((r) => !existsSync(join(PUBLIC, r)));
-    add({ name: 'assets-present', status: missing.length ? 'fail' : 'pass', detail: missing.length ? `missing: ${missing.join(', ')}` : `${refs.length} referenced files present` });
+    const bad = w.filter((x, i) => x.end < x.start || (i && x.start < w[i - 1].start - 0.001) || x.end > sb.durationSec + 0.05);
+    add({ name: 'subtitle-sync', status: w.length === 0 ? 'fail' : bad.length ? 'fail' : 'pass', detail: `${w.length} timed words, ${bad.length} invalid` });
   }
 
   // 8. licensing

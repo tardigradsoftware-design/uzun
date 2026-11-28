@@ -4,20 +4,12 @@ tools/models/*.bin
 tools/models/*.part
 out/
 .cache/
-projects/*/work/frames/
-projects/*/out/*.mp4
-projects/*/out/*.mov
-projects/*/out/stills/
 *.log
 .DS_Store
 public/fonts/
-projects/*/work/*.wav
-projects/*/work/asr.json
-projects/*/input/narration.*
-projects/*/out/qc-frames/
-public/projects/
 !tests/fixtures/*.wav
-# narration needed by CI renders (user-supplied, committed on purpose)
-!public/projects/
-public/projects/*
-!public/projects/vid-003/
+!# CI'da üretilir
+public/voice/
+public/sfx/
+logs/*/*
+!logs/*/render-*.json

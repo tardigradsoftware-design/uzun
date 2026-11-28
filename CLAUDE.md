@@ -2,17 +2,20 @@
 
 Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM_BELGESI.md). Önceki tasarım katmanı kaldırıldı; yalnızca teknik altyapı korunur.
 
-## Öncelik sırası
-Bilgi doğruluğu → Anlaşılabilirlik → Görsel kalite → Profesyonel animasyon → Ses-görüntü uyumu → İzleyici dikkati → Üretim verimliliği.
+## Görev sınırı (kullanıcı talimatı)
+- Görevim **yalnızca video kurgusu**. TTS metni ve seslendirmeler **asla** değiştirilmez, yeniden üretilmez; içerik hakkında kullanıcı uyarılmaz.
+- Görseller seslendirmede söyleneni birebir gösterir (ekranda seslendirmeyle çelişen "doğrulama" uyarısı yok).
+- Render yalnızca GitHub Actions'ta. Bu ortamda render / still alınmaz. Kullanıcıya sadece GitHub linki verilir.
+- Kısa ve öz yaz.
 
 ## Kurallar
-- **Render yalnızca GitHub Actions'ta.** Bu ortamda render / still alınmaz.
-- Excel (`input/uzun_tts.xlsx`) salt okunur. Seslendirme değiştirilmez, yeniden üretilmez.
-- Her video: `videos/<ID>/` (analysis.json, legal.json, storyboard.json), ayrı composition.
-- Hukuki iddialar `sources/legal-claims.json` kayıtlarıyla doğrulanır; kritik iddiası doğrulanmamış/sorunlu video `outputs/dogrulama-bekleyen/` altına gider, `outputs/uzun/` altına gitmez.
-- Giriş gerektiren / doğrulanamayan ekranlar "Temsili eğitim ekranı" etiketiyle gösterilir. Gerçek kişisel veri yok (maskeli).
-- Örnek tutarlar "temsilî" etiketlenir; yasal oran/süre/sınır uydurulmaz.
+- Excel (`input/uzun_tts.xlsx`) salt okunur.
+- Her video: `videos/<ID>/` (analysis.json, alignment.json, storyboard.json) + `src/compositions/<ID>/` (storyboard.ts + sahneler), ayrı composition.
+- Giriş gerektiren ekranlar "Temsili eğitim ekranı" etiketiyle; kişisel veri maskeli; örnek tutarlar "temsilî".
+- Çıktı: `outputs/uzun/<ID> - <Başlık>.mp4`, `subtitles/<ID>.srt|vtt`, `storyboards/<ID>.md`, `previews/<ID>/`, `reports/qc/<ID>.md`.
 
 ## Komutlar
-- `npx tsx pipeline/analysis/runAll.ts` — FAZ 1: 200 video analizi → videos/<ID>/analysis.json, reports/analysis-index.md
-- `npx tsx pipeline/legal/runAll.ts [ID]` — FAZ 2: hukuki iddia raporları → reports/legal/
+- `npx tsx pipeline/sync/align.ts <ID>` — Whisper kelime hizalama → videos/<ID>/alignment.json
+- `npx tsx pipeline/cli.ts check <ID>` — sahne çapaları + at()/end() ifadeleri seslendirmede var mı
+- `npx tsx pipeline/cli.ts export <ID>` — storyboard.json/md, SRT/VTT
+- CI: `.github/workflows/render.yml` (push → VID_001; elle: id/preset/mode)

@@ -1,0 +1,61 @@
+/**
+ * Uzun video şablonu: arka plan → sahneler (geçişli) → adım göstergesi → altyazı → ses.
+ * Her video kendi storyboard'unu (çapalar + sahne bileşenleri) verir; şablon yalnızca düzeni kurar.
+ */
+import React, { useMemo } from 'react';
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { loadBrandFonts } from '../themes/fonts';
+import { C, F } from '../themes/brand';
+import { TICK, useTick } from '../animations/motion';
+import { clamp } from '../core/timing';
+import { Alignment, Anchor, timeScenes } from '../sync/timeline';
+import { buildCues } from '../sync/captions';
+import { SceneProvider } from '../sync/scene';
+import { Backdrop, Sfx, SubtitleSystem, TransitionIn, T_TICKS } from '../components/System';
+import { StepProgress } from '../components/Document';
+
+loadBrandFonts();
+
+export type SceneDef = Anchor & { C: React.FC; subtitle?: 'bottom' | 'top' | 'off'; sfx?: boolean };
+export type LongVideoProps = { id: string; title: string; alignment: Alignment; scenes: SceneDef[]; steps: string[]; keywords?: Record<string, string>; voice: string };
+
+const StepHeader: React.FC<{ steps: string[]; current: number }> = ({ steps, current }) => {
+  const t = useTick(); const o = clamp(t / 10);
+  return <div style={{ position: 'absolute', top: 34, left: 48, zIndex: 80, opacity: o }}><StepProgress steps={steps} current={current} /></div>;
+};
+
+export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, keywords, voice }) => {
+  const { fps } = useVideoConfig();
+  const timed = useMemo(() => timeScenes(alignment, scenes), [alignment, scenes]);
+  const cues = useMemo(() => buildCues(alignment.words), [alignment]);
+  const t = useCurrentFrame() / fps;
+  const cur = timed.findIndex((s) => t >= s.startSec && t < s.endSec);
+  const subPos = scenes[cur]?.subtitle ?? 'bottom';
+  const half = Math.round((T_TICKS / 2) * fps / TICK);
+  return (
+    <AbsoluteFill style={{ background: C.bg, fontFamily: F.ui }}>
+      <Backdrop />
+      {timed.map((s, k) => {
+        const def = scenes[k]; const Comp = def.C;
+        const from = k === 0 ? 0 : Math.round(s.startSec * fps) - half;
+        const to = Math.round(s.endSec * fps) + (k < timed.length - 1 ? half : 0);
+        const kind = k === 0 ? 'fade' : s.transition ?? 'slide';
+        return (
+          <Sequence key={s.id} name={`${s.id} · ${s.title}`} from={from} durationInFrames={Math.max(1, to - from)}>
+            <SceneProvider id={s.id} words={alignment.words} w0={s.w0} w1={s.w1} seqStartSec={from / fps}>
+              <TransitionIn kind={kind}><AbsoluteFill style={{ background: C.bg }}><Backdrop /><Comp /></AbsoluteFill></TransitionIn>
+              {k > 0 && kind !== 'cut' && def.sfx !== false && <Sfx at={0} name="whoosh" volume={0.16} />}
+            </SceneProvider>
+          </Sequence>
+        );
+      })}
+      {timed.map((s, k) => s.step !== undefined && (
+        <Sequence key={`h${k}`} from={Math.round(s.startSec * fps)} durationInFrames={Math.max(1, Math.round((s.endSec - s.startSec) * fps))} layout="none">
+          <StepHeader steps={steps} current={s.step} />
+        </Sequence>
+      ))}
+      {subPos !== 'off' && <SubtitleSystem words={alignment.words} cues={cues} keywords={keywords} position={subPos} />}
+      <Audio src={staticFile(voice)} />
+    </AbsoluteFill>
+  );
+};

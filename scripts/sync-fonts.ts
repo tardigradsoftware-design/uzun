@@ -9,38 +9,12 @@ import { dirname, join } from 'node:path';
 type Spec = { pkg: string; css: string[]; role: string; license: string };
 // css: which fontsource css entry files to harvest (variable packages: wght / wght-italic)
 const SPECS: Spec[] = [
-  { pkg: '@fontsource-variable/inter', css: ['wght.css', 'wght-italic.css'], role: 'sans / UI / body', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/inter-tight', css: ['wght.css'], role: 'tight display sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/manrope', css: ['wght.css'], role: 'geometric sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/sora', css: ['wght.css'], role: 'tech sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/space-grotesk', css: ['wght.css'], role: 'grotesk / technical', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/syne', css: ['wght.css'], role: 'experimental display', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/unbounded', css: ['wght.css'], role: 'wide display', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/oswald', css: ['wght.css'], role: 'condensed display', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/fraunces', css: ['wght.css', 'wght-italic.css'], role: 'editorial serif', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/playfair-display', css: ['wght.css', 'wght-italic.css'], role: 'high-contrast serif', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/cormorant-garamond', css: ['wght.css', 'wght-italic.css'], role: 'classical serif', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/jetbrains-mono', css: ['wght.css'], role: 'mono / code / data', license: 'OFL-1.1' },
-  { pkg: '@fontsource/ibm-plex-mono', css: ['400.css', '500.css', '700.css'], role: 'mono labels', license: 'OFL-1.1' },
-  { pkg: '@fontsource/archivo-black', css: ['400.css'], role: 'heavy poster display', license: 'OFL-1.1' },
-  { pkg: '@fontsource/bebas-neue', css: ['400.css'], role: 'condensed caps display', license: 'OFL-1.1' },
-  { pkg: '@fontsource/instrument-serif', css: ['400.css', '400-italic.css'], role: 'elegant display serif', license: 'OFL-1.1' },
-  { pkg: '@fontsource/dm-serif-display', css: ['400.css', '400-italic.css'], role: 'display serif', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/newsreader', css: ['wght.css', 'wght-italic.css'], role: 'news serif', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/bricolage-grotesque', css: ['wght.css'], role: 'expressive grotesque', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/schibsted-grotesk', css: ['wght.css'], role: 'editorial grotesk', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/literata', css: ['wght.css', 'wght-italic.css'], role: 'book serif', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/source-serif-4', css: ['wght.css', 'wght-italic.css'], role: 'text serif', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/dm-sans', css: ['wght.css'], role: 'geometric sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/plus-jakarta-sans', css: ['wght.css'], role: 'modern sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/figtree', css: ['wght.css'], role: 'friendly sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/onest', css: ['wght.css'], role: 'civic sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/ibm-plex-sans', css: ['wght.css', 'wght-italic.css'], role: 'institutional sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/work-sans', css: ['wght.css'], role: 'workhorse sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/epilogue', css: ['wght.css'], role: 'display grotesk', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/instrument-sans', css: ['wght.css'], role: 'refined sans', license: 'OFL-1.1' },
-  { pkg: '@fontsource-variable/hanken-grotesk', css: ['wght.css'], role: 'neutral grotesk', license: 'OFL-1.1' },
-  { pkg: '@fontsource/young-serif', css: ['400.css'], role: 'soft display serif', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/inter', css: ['wght.css', 'wght-italic.css'], role: 'arayüz / gövde', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/manrope', css: ['wght.css'], role: 'başlık', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/ibm-plex-sans', css: ['wght.css', 'wght-italic.css'], role: 'belge metni', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/source-sans-3', css: ['wght.css', 'wght-italic.css'], role: 'altyazı', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/jetbrains-mono', css: ['wght.css'], role: 'sayılar / IBAN / kod', license: 'OFL-1.1' },
+  { pkg: '@fontsource/ibm-plex-mono', css: ['400.css', '500.css', '700.css'], role: 'belge numaraları', license: 'OFL-1.1' },
 ];
 
 const ROOT = process.cwd();
@@ -94,7 +68,7 @@ const manifest = {
   }),
   faces,
 };
-const target = join(ROOT, 'src', 'design', 'fonts.generated.json');
+const target = join(ROOT, 'src', 'themes', 'fonts.generated.json');
 mkdirSync(dirname(target), { recursive: true });
 writeFileSync(target, JSON.stringify(manifest, null, 2));
 console.log(`fonts: ${families.length} families, ${faces.length} faces → public/fonts`);

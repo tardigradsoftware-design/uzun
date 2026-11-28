@@ -13,7 +13,7 @@ import { alignScriptToAsr, TimedWord } from './sequence';
 import { proportionalAlign } from './proportional';
 import { refineWithSpeech } from './refine';
 import { scoreEmphasis } from './emphasis';
-import { segmentScript } from '../planner/segment';
+import { segmentScript } from '../text/segment';
 import { log, warn } from '../lib/exec';
 
 export type Alignment = {
