@@ -26,7 +26,7 @@
     {
       "name": "duration",
       "status": "pass",
-      "detail": "209.280s vs planned 209.244s (Δ 36 ms)"
+      "detail": "185.707s vs planned 185.672s (Δ 35 ms)"
     },
     {
       "name": "audio-present",
@@ -41,7 +41,7 @@
     {
       "name": "audio-fidelity",
       "status": "warn",
-      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.5 LUFS (Δ 3.01 LU), true peak -4.3 dBFS"
+      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.5 LUFS (Δ 3.01 LU), true peak -3.4 dBFS"
     },
     {
       "name": "black-frames",
@@ -53,23 +53,14 @@
       "status": "pass",
       "detail": "content on screen throughout (min ink 0.00%)",
       "data": {
-        "inkMean": 0.08123402860746066
+        "inkMean": 0.11979633991326451
       }
     },
     {
       "name": "static-frames",
-      "status": "warn",
-      "detail": "static ≥2.5s at 34.3-36.9s, 62.4-65.0s (motion should never fully stop)",
-      "data": [
-        {
-          "start": 34.333333,
-          "end": 36.866667
-        },
-        {
-          "start": 62.433333,
-          "end": 65.033333
-        }
-      ]
+      "status": "pass",
+      "detail": "motion present throughout",
+      "data": []
     },
     {
       "name": "blank-scenes",
@@ -91,8 +82,8 @@
     },
     {
       "name": "file-size",
-      "status": "warn",
-      "detail": "21.1 MB, 0.8 Mbit/s average"
+      "status": "pass",
+      "detail": "38.1 MB, 1.6 Mbit/s average"
     }
   ],
   "ok": true
