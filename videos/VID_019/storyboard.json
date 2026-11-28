@@ -1,0 +1,323 @@
+{
+  "id": "VID_019",
+  "title": "Trafik Cezasına İtiraz Nasıl Yapılır? UYAP Üzerinden Radar ve Park Cezası İptal Rehberi",
+  "category": "Trafik / İdari para cezası",
+  "durationSec": 188.60993006993007,
+  "steps": [
+    "15 gün + indirim",
+    "İptal gerekçeleri",
+    "Tek PDF",
+    "UYAP başvurusu",
+    "e-imzasız + iade"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Haksız ceza",
+      "startSec": 0,
+      "endSec": 7.596,
+      "transition": "fade",
+      "step": null,
+      "narration": "Uyarı levhası olmadan kurulan radardan, fotoğrafı bulunmayan tutanaktan veya hatalı plaka okumasından gelen trafik cezasını hemen kabullenip ödemek zorunda değilsin.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "UYAP",
+      "startSec": 7.596,
+      "endSec": 12.335,
+      "transition": "whip",
+      "step": null,
+      "narration": "Adliyeye bile gitmeden UYAP üzerinden ücretsiz itiraz etmenin beş net adımını eksiksiz anlatıyorum.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "İndirim taktiği",
+      "startSec": 12.335,
+      "endSec": 18.175,
+      "transition": "flash",
+      "step": null,
+      "narration": "Üstelik ilk adımda göstereceğim indirim taktiğini uygularsan itirazı kaybetsen bile faiz ödemez, kazanırsan paranı geri alırsın.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "ADIM 1",
+      "startSec": 18.175,
+      "endSec": 22.02,
+      "transition": "zoomThrough",
+      "step": 0,
+      "narration": "Birinci adım, 15 günlük itiraz süresini ve indirim taktiğini bilmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "15 gün",
+      "startSec": 22.02,
+      "endSec": 34.752,
+      "transition": "whip",
+      "step": 0,
+      "narration": "Trafik cezası sana tebliğ edildiği günden itibaren tam 15 takvim günü içinde itiraz etme hakkın vardır. Burada en akıllı strateji şudur: Ceza eline geçtiğinde yüzde 25 erken ödeme indirimiyle ödeyip yine 15 gün içinde itiraz edebilirsin.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Kazan-kazan",
+      "startSec": 34.752,
+      "endSec": 39.515,
+      "transition": "mask",
+      "step": 0,
+      "narration": "İtirazı kazanırsan ödediğin para hesabına geri yatar, kaybedersen de faiz ödememiş olursun.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "ADIM 2",
+      "startSec": 39.515,
+      "endSec": 43.174,
+      "transition": "flash",
+      "step": 1,
+      "narration": "İkinci adım, mahkemenin iptal ettiği güçlü gerekçeleri kontrol etmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Gerekçeler",
+      "startSec": 43.174,
+      "endSec": 57.779,
+      "transition": "flash",
+      "step": 1,
+      "narration": "Cezanın yanında ihlali gösteren fotoğraf veya radar kayıt belgesi yoksa, hız kontrolü öncesi sürücüyü uyaran radar levhası bulunmuyorsa, plaka başka araca aitse ya da ceza tutanağı kesildikten sonra 10 iş günü içinde tebligata çıkarılmadıysa iptal şansın çok yüksektir.",
+      "purpose": "",
+      "visual": "Cards",
+      "components": [
+        "Cards"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Yanılgı",
+      "startSec": 57.779,
+      "endSec": 69.661,
+      "transition": "mask",
+      "step": 1,
+      "narration": "Çoğu sürücü itiraz etsem de nasıl olsa iptal olmaz, uğraşmaya değmez deyip haksız cezayı kabulleniyor; oysa uyarısız radar ve fotoğrafı olmayan cezalarda mahkemeler her gün iptal kararı veriyor.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Geçiş",
+      "startSec": 69.661,
+      "endSec": 73.252,
+      "transition": "flash",
+      "step": 1,
+      "narration": "Şimdi evraklarını tek PDF’te birleştirme adımına geçiyoruz.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "ADIM 3",
+      "startSec": 73.252,
+      "endSec": 76.943,
+      "transition": "flash",
+      "step": 2,
+      "narration": "Üçüncü adım, evraklarını tek PDF dosyasında birleştirmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "PDF",
+      "startSec": 76.943,
+      "endSec": 87.693,
+      "transition": "flash",
+      "step": 2,
+      "narration": "İtiraz dilekçeni, ceza tutanağının ön-arka görselini, araç ruhsat fotokopini, kimlik görüntünü ve varsa ödeme makbuzun ile yol levhasız fotoğrafını tek PDF’te topla.",
+      "purpose": "",
+      "visual": "Cards",
+      "components": [
+        "Cards"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Yorum",
+      "startSec": 87.693,
+      "endSec": 96.834,
+      "transition": "zoomThrough",
+      "step": 2,
+      "narration": "Sana da hiç bulunmadığın bir yerde hatalı plaka okumasından veya uyarı levhasız radardan ceza geldi mi? İtiraz edip iptal ettirebildin mi, aşağıya yaz.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "ADIM 4",
+      "startSec": 96.834,
+      "endSec": 100.552,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Dördüncü adım, UYAP Vatandaş Portalı’ndan ücretsiz başvurmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "UYAP",
+      "startSec": 100.552,
+      "endSec": 120.261,
+      "transition": "fade",
+      "step": 3,
+      "narration": "E-imzan veya mobil imzan varsa vatandas.uyap.gov.tr adresine gir, sol menüden Dava Açılış İşlemleri, ardından Sulh Ceza Hakimliği ve İdari Para Cezasına İtiraz seçeneğine tıkla. Cezanın kesildiği ilin Sulh Ceza Hakimliği’ni seç, PDF dosyanı yükleyip imzala ve gönder; hiçbir mahkeme harcı alınmaz.",
+      "purpose": "",
+      "visual": "Form",
+      "components": [
+        "Form"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "İtiraz kartı",
+      "startSec": 120.261,
+      "endSec": 132.397,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 15 gün kuralını ve belgeleri unutmamak için ekrandaki trafik cezası itiraz kartının ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Abone",
+      "startSec": 132.397,
+      "endSec": 137.602,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Sorular",
+      "startSec": 137.602,
+      "endSec": 144.574,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Peki e-imzan yoksa ücretsiz başvuruyu nasıl yapacaksın ve iptal kararı çıkınca ödediğin parayı nereden geri çekeceksin?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "ADIM 5",
+      "startSec": 144.574,
+      "endSec": 148.179,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Beşinci adım, e-imzan yoksa ve kazanırsan iade.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "İade",
+      "startSec": 148.179,
+      "endSec": 160.493,
+      "transition": "flash",
+      "step": 4,
+      "narration": "E-imzan yoksa aynı evraklarla bulunduğun adliyedeki Sulh Ceza Hakimliği ön bürosuna ücretsiz teslim et. İptal kararı çıktığında kararı Dijital Vergi Dairesi’nden yükleyip ödediğin parayı IBAN’ına geri al.",
+      "purpose": "",
+      "visual": "Flow",
+      "components": [
+        "Flow"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Takvim",
+      "startSec": 160.493,
+      "endSec": 172.515,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Süreç takvimi şöyledir: UYAP’tan 15 gün içinde yapılan başvuru ortalama 1 ila 3 ay içinde karara bağlanır; iptal kararı çıktığında Dijital Vergi Dairesi ödediğin tutarı doğrudan IBAN’ına iade eder.",
+      "purpose": "",
+      "visual": "Bank",
+      "components": [
+        "Bank"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Sıradaki",
+      "startSec": 172.515,
+      "endSec": 189.41,
+      "transition": "mask",
+      "step": 4,
+      "narration": "Haksız trafik cezasını adliyeye bile gitmeden nasıl iptal ettireceğini öğrendin; ama eline hiç tebligat ulaşmadan biriken başka vergi borçların, dava veya icra dosyaların da olabilir. Ekrandaki videoda e-Devlet’ten aylık yapman gereken üç kritik borç kontrolünü gösteriyorum, hemen bak.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    }
+  ]
+}
