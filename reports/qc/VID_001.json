@@ -1,6 +1,6 @@
 {
   "video": "VID_001",
-  "file": "outputs/uzun/VID_001 - e-Devlet'te Unutulmuş Alacakları 5 Adımda Bulma.mp4",
+  "file": "outputs/uzun/VID_001 - e-Devlet'te Adına Biriken Unutulmuş Paralar Nasıl Sorgulanır ve Hesaba Çekilir (Adım Adım).mp4",
   "preset": "1080p30",
   "checks": [
     {
@@ -26,7 +26,7 @@
     {
       "name": "duration",
       "status": "pass",
-      "detail": "185.707s vs planned 185.672s (Δ 35 ms)"
+      "detail": "195.008s vs planned 194.972s (Δ 36 ms)"
     },
     {
       "name": "audio-present",
@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 0.00%)",
+      "detail": "content on screen throughout (min ink 1.48%)",
       "data": {
-        "inkMean": 0.11979633991326451
+        "inkMean": 0.14584902510683756
       }
     },
     {
@@ -83,7 +83,7 @@
     {
       "name": "file-size",
       "status": "pass",
-      "detail": "38.1 MB, 1.6 Mbit/s average"
+      "detail": "42.3 MB, 1.7 Mbit/s average"
     }
   ],
   "ok": true
