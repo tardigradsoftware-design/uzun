@@ -22,7 +22,7 @@ loadBrandFonts();
 export type SceneDef = Anchor & { C: React.FC; subtitle?: 'bottom' | 'top' | 'off'; sfx?: boolean; cam?: 'beat' | 'soft' | 'none' };
 
 /** Sanal kamera: vurgulu kelimelerde/duraklamalarda çerçeve değiştirir (geniş ↔ sola/sağa yakın plan ↔ hafif eğim). Ekran hiç durağan kalmaz. */
-const FRAMES = [{ z: 1, x: 0, y: 0, r: 0 }, { z: 1.13, x: -80, y: -26, r: -0.5 }, { z: 1.09, x: 90, y: 18, r: 0.45 }, { z: 1.16, x: 0, y: -44, r: 0 }, { z: 1.05, x: -36, y: 36, r: 0.3 }];
+const FRAMES = [{ z: 1, x: 0, y: 0, r: 0 }, { z: 1.07, x: 22, y: -14, r: -0.4 }, { z: 1.05, x: 34, y: 10, r: 0.35 }, { z: 1.08, x: 12, y: -18, r: 0 }, { z: 1.04, x: 0, y: 14, r: 0.25 }]; // içerik sol kenarı (x≈150) kadrajda kalır
 const BeatCam: React.FC<{ mode: 'beat' | 'soft'; children: React.ReactNode }> = ({ mode, children }) => {
   const sc = useScene(); const t = useTick();
   if (mode === 'soft') { const z = 1 + clamp(t / 300) * 0.05; return <AbsoluteFill style={{ transform: `scale(${z})` }}>{children}</AbsoluteFill>; }
