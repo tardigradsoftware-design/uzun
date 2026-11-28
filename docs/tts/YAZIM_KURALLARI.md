@@ -31,4 +31,15 @@ Amaç: izleyiciyi ilk 3 saniyede yakalamak, sonuna kadar tutmak, her videonun ke
 - Para örneği "örneğin" ile; kesin kazanç vaadi yok.
 
 ## Uzunluk
-- 380–480 kelime (1.1x hızda ≈ 2:50–3:30).
+- 340–480 kelime (1.1x hızda ≈ 2:30–3:30).
+
+## Büyük YouTuber taktikleri (uygulanan)
+- **Soğuk açılış + bahis:** ilk cümle sahne/sonuç, ikinci cümle "kaybedeceğin şey". Selamlama yok.
+- **Ödül vaadi erken:** 10. saniyeye kadar videonun sonunda ne kazanılacağı söylenir.
+- **Merak boşluğu (open loop):** en değerli bilgi ismiyle anılır ama sona doğru açılır ("o tek cümle", "üçüncü tuzak").
+- **Tırmanma:** bilgiler küçükten büyüğe; en güçlü hamle sona yakın.
+- **Yeniden kanca (re-hook) her 30–40 sn:** "Ama burada işler değişiyor.", "Asıl hata şimdi geliyor."
+- **Ritim kırma:** tek kelimelik cümle, soru, kısa sessizlik yaratan nokta.
+- **Somutluk:** gerçek ekran adı, gerçek cümle, örnek tutar ("örneğin").
+- **Karşı cümle:** karşı tarafın repliği + izleyicinin net cevabı.
+- **Sıfır boşluk kapanış:** özet 1 nefes, ardından sıradaki konuya köprü; "videonun sonu" hissi verilmez.
