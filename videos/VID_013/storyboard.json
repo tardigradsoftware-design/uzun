@@ -1,0 +1,323 @@
+{
+  "id": "VID_013",
+  "title": "İnternet Alışverişinde İade Reddine İtiraz Nasıl Yapılır? 14 Gün Cayma Hakkı Rehberi",
+  "category": "Tüketici hakları / e-ticaret",
+  "durationSec": 182.4051748251748,
+  "steps": [
+    "İstisnalar",
+    "Resmi iade talebi",
+    "Kanıt topla",
+    "Hakem heyeti",
+    "Karar ve icra"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Kutu açıldı",
+      "startSec": 0,
+      "endSec": 6.204,
+      "transition": "fade",
+      "step": null,
+      "narration": "İnternetten satın aldığın bir ürünü 'kutusu açıldı, jelatini söküldü' diyerek iade almayan satıcı açıkça kanunu çiğniyor.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "14 gün",
+      "startSec": 6.204,
+      "endSec": 12.662,
+      "transition": "whip",
+      "step": null,
+      "narration": "Mesafeli Satışlar Yönetmeliği’nin sana verdiği 14 günlük koşulsuz cayma hakkını eksiksiz kullanmanın beş net adımını anlatıyorum.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Hijyen tuzağı",
+      "startSec": 12.662,
+      "endSec": 20.031,
+      "transition": "mask",
+      "step": null,
+      "narration": "Ancak satıcıların en sık kullandığı hijyen istisnası tuzağını ve kutu açma sınırını ilk adımda netleştirmezsen hakem heyetinde zorlanabilirsin.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "ADIM 1",
+      "startSec": 20.031,
+      "endSec": 23.721,
+      "transition": "flash",
+      "step": 0,
+      "narration": "Birinci adım, cayma hakkının istisnalarını kontrol etmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "İstisnalar",
+      "startSec": 23.721,
+      "endSec": 41.512,
+      "transition": "zoomThrough",
+      "step": 0,
+      "narration": "Ürünü teslim aldığın günden itibaren 14 gün içinde hiçbir sebep göstermeden iade edebilirsin. İç giyim, küpe, kulak içi kulaklık, tek kullanımlık kozmetik ve kişiye özel üretilen ürünler hariç; elektronik, giyim veya ev eşyasını kontrol etmek için kutusunu açmak iade hakkını asla bitirmez.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "ADIM 2",
+      "startSec": 41.512,
+      "endSec": 46.143,
+      "transition": "zoomThrough",
+      "step": 1,
+      "narration": "İkinci adım, 14 gün dolmadan platform üzerinden resmi talep açmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "İade talebi",
+      "startSec": 46.143,
+      "endSec": 60.352,
+      "transition": "wipe",
+      "step": 1,
+      "narration": "Süreyi kaçırmamak için alışveriş yaptığın e-ticaret sitesindeki Siparişlerim ekranından İade Talebi Oluştur butonuna bas ve kargo iade kodunu al. Ürünü kargoya vermeden önce hasarsız olduğunu gösteren fotoğraf çek ve kargo teslim fişini sakla.",
+      "purpose": "",
+      "visual": "Phone",
+      "components": [
+        "Phone"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Net cevap",
+      "startSec": 60.352,
+      "endSec": 74.816,
+      "transition": "mask",
+      "step": 1,
+      "narration": "Satıcı sana ürünün kutusunu ve jelatinini açmışsınız, hijyen veya yeniden satılamaz gerekçesiyle iade alamayız derse vereceğin net cevap şu: Yasal inceleme hakkımı kullandım, 14 gün içinde koşulsuz cayma hakkım vardır, ret kararınızı yazılı iletin.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Geçiş",
+      "startSec": 74.816,
+      "endSec": 77.225,
+      "transition": "zoomThrough",
+      "step": 1,
+      "narration": "Şimdi kanıt dosyasını hazırlamaya geçiyoruz.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "ADIM 3",
+      "startSec": 77.225,
+      "endSec": 80.175,
+      "transition": "zoomThrough",
+      "step": 2,
+      "narration": "Üçüncü adım, satıcı reddederse kanıtları toplamak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "PDF",
+      "startSec": 80.175,
+      "endSec": 88.839,
+      "transition": "flash",
+      "step": 2,
+      "narration": "Satıcı ambalaj açıldı bahanesiyle ürünü sana geri gönderirse, platformdaki ret mesajının, sipariş detayının ve e-faturanın ekran görüntülerini PDF yap.",
+      "purpose": "",
+      "visual": "Cards",
+      "components": [
+        "Cards"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Yorum",
+      "startSec": 88.839,
+      "endSec": 97.952,
+      "transition": "whip",
+      "step": 2,
+      "narration": "Senin de kutusunu açtığın için iadesi reddedilen bir internet alışverişin oldu mu? Hangi sitede veya üründe yaşadığını aşağıya yaz, herkes satıcı bahanelerini görsün.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "ADIM 4",
+      "startSec": 97.952,
+      "endSec": 101.389,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Dördüncü adım, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Arama",
+      "startSec": 101.389,
+      "endSec": 107.08,
+      "transition": "wipe",
+      "step": 3,
+      "narration": "e-Devlet arama çubuğuna Tüketici Hakem Heyetlerine Başvuru yaz, Uygulamaya Git ve Yeni Başvuru’ya tıkla.",
+      "purpose": "",
+      "visual": "Search",
+      "components": [
+        "Search"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Başvuru",
+      "startSec": 107.08,
+      "endSec": 122.648,
+      "transition": "slide",
+      "step": 3,
+      "narration": "Faturandaki satıcı vergi numarasını gir, uyuşmazlık tutarını yaz, talep türüne Bedel İadesi seç. Açıklamaya teslim tarihinden itibaren 14 gün içinde 6502 sayılı kanun gereği cayma hakkını kullandığını ve kutu açılımının inceleme amaçlı olduğunu yazıp tüm belgeleri yükle.",
+      "purpose": "",
+      "visual": "Form",
+      "components": [
+        "Form"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Özet kart",
+      "startSec": 122.648,
+      "endSec": 133.834,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. 14 gün cayma adımlarını ve istisnaları unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Abone",
+      "startSec": 133.834,
+      "endSec": 139.521,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Ödemezse",
+      "startSec": 139.521,
+      "endSec": 144.207,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Peki hakem heyeti lehine karar verdikten sonra satıcı hala paranı yatırmazsa ne yapacaksın?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "ADIM 5",
+      "startSec": 144.207,
+      "endSec": 146.634,
+      "transition": "flash",
+      "step": 4,
+      "narration": "Beşinci adım, karar sonrası süreç.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "İcra",
+      "startSec": 146.634,
+      "endSec": 155.557,
+      "transition": "flash",
+      "step": 4,
+      "narration": "Başvuru tamamen ücretsizdir; karar lehine çıktığında satıcı 15 gün içinde paranı iade etmezse kararla doğrudan icra takibi başlatıp faiziyle tahsil edersin.",
+      "purpose": "",
+      "visual": "Flow",
+      "components": [
+        "Flow"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Takvim",
+      "startSec": 155.557,
+      "endSec": 166.148,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Süreç takvimi nettir: Satıcı cayma bildiriminden itibaren 14 gün içinde paranı iade etmek zorundadır; direnirse e-Devlet hakem heyeti ortalama 2 ila 4 ayda paranı kesin olarak geri aldırır.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Sıradaki",
+      "startSec": 166.148,
+      "endSec": 183.205,
+      "transition": "whip",
+      "step": 4,
+      "narration": "İnternet alışverişinde kutusu açılan ürünü 14 günde nasıl iade edeceğini öğrendin; eğer ürün 14 günü geçtikten sonra bozulur ve yetkili servis kullanıcı hatası diyerek seni geri çevirirse 6 ay kuralı devreye girer. Ekrandaki videoda sıfır ürün değişimi ve para iadesi alma yolunu gösteriyorum, oradan devam et.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    }
+  ]
+}
