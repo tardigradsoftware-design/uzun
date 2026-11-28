@@ -1,0 +1,365 @@
+{
+  "id": "VID_003",
+  "title": "Kredi Hayat Sigortası İptali ve Para İadesi Nasıl Alınır? (Şubeye Gitmeden Adım Adım)",
+  "category": "Bankacılık / Sigorta",
+  "durationSec": 201.14013986013987,
+  "steps": [
+    "30 gün cayma",
+    "Poliçeyi bul",
+    "Yazılı iptal",
+    "Faiz blöfü",
+    "B planı"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Para bankada",
+      "startSec": 0,
+      "endSec": 6.569,
+      "transition": "fade",
+      "step": null,
+      "narration": "Bankadan ihtiyaç, taşıt veya konut kredisi çekerken kesilen o yüksek hayat sigortası tutarını bankada bırakmak zorunda değilsin.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Zorunlu değil",
+      "startSec": 6.569,
+      "endSec": 15.835,
+      "transition": "flash",
+      "step": null,
+      "narration": "Sigortacılık mevzuatına göre kredi hayat sigortası yasal olarak zorunlu değildir ve şubeye gitmeden iptal edip paranı geri alabilirsin. Hiçbir detayı atlamadan beş net adımda süreci anlatıyorum.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Blöf",
+      "startSec": 15.835,
+      "endSec": 23.178,
+      "transition": "mask",
+      "step": null,
+      "narration": "Şubeye gitmeden paranı geri alabilirsin ama bankaların neredeyse tamamı dördüncü adımda göstereceğim faiz artışı blöfüyle müşteriyi vazgeçirmeye çalışıyor.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "ADIM 1",
+      "startSec": 23.178,
+      "endSec": 26.183,
+      "transition": "flash",
+      "step": 0,
+      "narration": "Birinci adım, 30 gün cayma hakkını kontrol etmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "30 gün",
+      "startSec": 26.183,
+      "endSec": 36.224,
+      "transition": "flash",
+      "step": 0,
+      "narration": "Krediyi çektiğin ve poliçenin kesildiği günden itibaren ilk 30 gün içinde iptal başvurusu yaparsan, tek kuruş kesinti olmadan ödediğin sigorta priminin yüzde yüzü hesabına geri yatar.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Gün bazlı",
+      "startSec": 36.224,
+      "endSec": 42.106,
+      "transition": "flash",
+      "step": 0,
+      "narration": "Otuz günü geçtiysen de vazgeçme; kalan vade günlerine denk gelen tutar gün bazlı hesaplanıp iade edilir.",
+      "purpose": "",
+      "visual": "Calc",
+      "components": [
+        "Calc"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "ADIM 2",
+      "startSec": 42.106,
+      "endSec": 45.328,
+      "transition": "zoomThrough",
+      "step": 1,
+      "narration": "İkinci adım, poliçe numaranı ve şirketi tespit etmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Arama",
+      "startSec": 45.328,
+      "endSec": 51.774,
+      "transition": "wipe",
+      "step": 1,
+      "narration": "e-Devlet’e gir, arama çubuğuna Hayat Sigortası Poliçe Sorgulama yaz ve Sigorta Bilgi ve Gözetim Merkezi hizmetini aç.",
+      "purpose": "",
+      "visual": "Search",
+      "components": [
+        "Search"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Poliçe",
+      "startSec": 51.774,
+      "endSec": 57.747,
+      "transition": "slide",
+      "step": 1,
+      "narration": "Aktif poliçenin üzerine tıkla; poliçe numarasını, başlangıç tarihini ve sigorta şirketinin tam adını not et.",
+      "purpose": "",
+      "visual": "Table",
+      "components": [
+        "Table"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Net cevap",
+      "startSec": 57.747,
+      "endSec": 69.16,
+      "transition": "mask",
+      "step": 1,
+      "narration": "Banka temsilcisi sana bu sigorta kredi şartıdır, iptal edemeyiz derse vereceğin net cevap şu: 6502 sayılı kanuna göre sigorta zorunlu değildir, yazılı iptal talebimi kayıt altına alın.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Geçiş",
+      "startSec": 69.16,
+      "endSec": 73.028,
+      "transition": "flash",
+      "step": 1,
+      "narration": "Şimdi şubeye gitmeden yazılı talebi gönderme adımına geçiyoruz.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "ADIM 3",
+      "startSec": 73.028,
+      "endSec": 76.265,
+      "transition": "zoomThrough",
+      "step": 2,
+      "narration": "Üçüncü adım, yazılı iptal ve iade talebi göndermek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Telefon değil",
+      "startSec": 76.265,
+      "endSec": 87.356,
+      "transition": "wipe",
+      "step": 2,
+      "narration": "Bankayı arayıp telefonda ikna edilmeye çalışma. Doğrudan ilgili sigorta şirketinin mobil uygulamasındaki Poliçe İşlemleri bölümünden veya resmi müşteri hizmetleri e-posta adresinden yazılı başvuru yap.",
+      "purpose": "",
+      "visual": "Phone",
+      "components": [
+        "Phone"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Talep metni",
+      "startSec": 87.356,
+      "endSec": 99.192,
+      "transition": "mask",
+      "step": 2,
+      "narration": "Metne T.C. kimlik numaranı, poliçe numaranı, 30 gün cayma hakkın veya erken iptal hakkın kapsamında poliçenin iptalini ve prim bedelinin kendi adına kayıtlı IBAN numarana iadesini talep ettiğini yazıp gönder.",
+      "purpose": "",
+      "visual": "Doc",
+      "components": [
+        "Doc"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Yorum",
+      "startSec": 99.192,
+      "endSec": 108.533,
+      "transition": "whip",
+      "step": 2,
+      "narration": "Senin bankan da kredi hayat sigortasını iptal etmek istediğinde faiz artar blöfü yaptı mı? Hangi bankada ne yaşadığını aşağıya yaz, diğer izleyiciler de hazırlıklı olsun.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "ADIM 4",
+      "startSec": 108.533,
+      "endSec": 112.556,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Dördüncü adım, bankanın faiz artışı blöfüne karşı önlem almak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Sözleşme",
+      "startSec": 112.556,
+      "endSec": 122.333,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Banka iptal edersen kredi faizin artar derse kredi sözleşmeni kontrol et; sözleşmede sigortalı-sigortasız faiz farkı açıkça yazmıyorsa faizi değiştiremezler.",
+      "purpose": "",
+      "visual": "Doc",
+      "components": [
+        "Doc"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Ucuz poliçe",
+      "startSec": 122.333,
+      "endSec": 133.21,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Açıkça yazıyorsa bile bankanın pahalı poliçesini iptal edip dışarıdaki başka bir sigorta acentesinden çok daha ucuza aynı teminatlı poliçe yaptırarak bankaya dain-i mürtehin şerhiyle sunabilirsin.",
+      "purpose": "",
+      "visual": "Flow",
+      "components": [
+        "Flow"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "Özet kart",
+      "startSec": 133.21,
+      "endSec": 145.828,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Süreleri ve başvuru sırasını kaçırmamak için ekrandaki kredi sigortası iade özet kartının ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Abone",
+      "startSec": 145.828,
+      "endSec": 151.187,
+      "transition": "mask",
+      "step": 3,
+      "narration": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Ret gelirse",
+      "startSec": 151.187,
+      "endSec": 157.51,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Peki sigorta şirketi veya banka 15 iş günü içinde talebini reddederse paranı zorla nasıl alacaksın?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "ADIM 5",
+      "startSec": 157.51,
+      "endSec": 159.137,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Beşinci adım, B planı.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S23",
+      "title": "B planı",
+      "startSec": 159.137,
+      "endSec": 174.669,
+      "transition": "mask",
+      "step": 4,
+      "narration": "Sigorta şirketi veya banka 15 iş günü içinde paranı iade etmezse, yazılı iptal talebin ve poliçe çıktınla e-Devlet üzerinden BDDK e-Şikayet ekranına ve sigortatahkim.org adresinden Sigorta Tahkim Komisyonu’na başvurarak paranı kuruşu kuruşuna alırsın.",
+      "purpose": "",
+      "visual": "Flow",
+      "components": [
+        "Flow"
+      ]
+    },
+    {
+      "id": "S24",
+      "title": "Takvim",
+      "startSec": 174.669,
+      "endSec": 185.11,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Süreç takvimi nettir: Yazılı başvurudan sonra en geç 15 iş günü içinde prim iadesi hesabına yatar; ret gelirse Sigorta Tahkim süreci ortalama 2 ila 4 ayda bağlayıcı kararla sonuçlanır.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S25",
+      "title": "Sıradaki",
+      "startSec": 185.11,
+      "endSec": 201.94,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Kredi hayat sigortası paranı bankada bırakmadın; ama e-Devlet tarafında eski işyerlerinden kalan otomatik BES kesintilerin ve SGK şahıs ödemelerin de haberin olmadan bekliyor olabilir. Ekrandaki videoda unutulmuş tüm paralarını dakikalar içinde nasıl hesabına aktaracağını anlattım, hemen kontrol et.",
+      "purpose": "",
+      "visual": "Bank",
+      "components": [
+        "Bank"
+      ]
+    }
+  ]
+}

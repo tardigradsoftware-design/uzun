@@ -21,6 +21,7 @@ import { qcVideo, writeQcReport } from './qc/qc';
 import { timeScenes, findPhrase, totalSec, TAIL_SEC, type Alignment } from '../src/sync/timeline';
 import { buildCues, toSrt, toVtt } from '../src/sync/captions';
 import { applySpeed, speedMap, type SpeedPlan } from '../src/sync/speed';
+import { resolveBoard, checkBoardPhrases } from '../src/library/board';
 import { run } from './lib/exec';
 
 const [, , cmd, id, ...rest] = process.argv;
@@ -37,14 +38,22 @@ async function load(id: string) {
   const raw = readJSON<Alignment>(p.alignment);
   const speed = sbMod.META.speed as SpeedPlan | undefined;
   const al = applySpeed(raw, speed);
-  const timed = timeScenes(al, sbMod.BOARD);
-  return { p, raw, speed, al, timed, meta: sbMod.META as { id: string; title: string; category: string; steps: string[] }, board: sbMod.BOARD as Array<{ id: string; title: string; purpose: string; visual: string; components: string[]; transition?: string }> };
+  const lib = !!sbMod.META.accent;
+  const board = lib ? resolveBoard(sbMod.META, sbMod.BOARD) : sbMod.BOARD;
+  const timed = timeScenes(al, board);
+  return { p, raw, speed, al, timed, lib, meta: sbMod.META as { id: string; title: string; category: string; steps: string[] }, board: board as Array<{ id: string; title: string; purpose?: string; visual?: string; components?: string[]; type?: string; transition?: string }> };
 }
 const outName = (meta: { id: string; title: string }) => `${meta.id} - ${safe(meta.title)}.mp4`;
 
 /** Static check: every at('…')/end('…') phrase inside scene S## must exist in that scene's words. */
 async function check(id: string) {
-  const { al, timed } = await load(id);
+  const { al, timed, lib } = await load(id);
+  if (lib) {
+    const errs = checkBoardPhrases(al.words, timed as any);
+    timed.forEach((s) => { if (s.endSec - s.startSec < 1.2) log(`not: ${s.id} kısa (${(s.endSec - s.startSec).toFixed(2)} sn)`); });
+    if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
+    log(`${id}: ${timed.length} sahne, tüm senkron ifadeleri bulundu ✓`); return;
+  }
   const dir = join(ROOT, 'src', 'compositions', id);
   const src = readdirSync(dir).filter((f) => /\.tsx$/.test(f) && !['index.tsx', 'kit.tsx'].includes(f)).map((f) => readFileSync(join(dir, f), 'utf8')).join('\n');
   const blocks = [...src.matchAll(/export const (S\d+): React\.FC = \(\) =>([\s\S]*?)(?=\nexport const |\n\/\*|$)/g)];
@@ -62,7 +71,7 @@ async function check(id: string) {
 
 async function exportAll(id: string) {
   const { p, al, timed, meta, board } = await load(id);
-  const scenes = timed.map((s, k) => ({ id: s.id, title: s.title, startSec: +s.startSec.toFixed(3), endSec: +s.endSec.toFixed(3), transition: k ? s.transition ?? 'slide' : 'fade', step: s.step ?? null, narration: s.text, purpose: board[k].purpose, visual: board[k].visual, components: board[k].components }));
+  const scenes = timed.map((s, k) => ({ id: s.id, title: s.title, startSec: +s.startSec.toFixed(3), endSec: +s.endSec.toFixed(3), transition: k ? s.transition ?? 'slide' : 'fade', step: s.step ?? null, narration: s.text, purpose: board[k].purpose ?? '', visual: board[k].visual ?? board[k].type ?? '', components: board[k].components ?? [board[k].type ?? ''] }));
   writeJSON(p.storyboard, { id, title: meta.title, category: meta.category, durationSec: al.durationSec, steps: meta.steps, scenes });
   const fmt = (x: number) => `${Math.floor(x / 60)}:${(x % 60).toFixed(1).padStart(4, '0')}`;
   const md = [`# ${id} — ${meta.title}`, '', `Kategori: ${meta.category} · Süre: ${fmt(al.durationSec)} · ${scenes.length} sahne`, '', '| # | Zaman | Sahne | Seslendirme | Görsel | Bileşenler | Geçiş |', '|---|---|---|---|---|---|---|',
