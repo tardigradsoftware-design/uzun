@@ -1,0 +1,309 @@
+{
+  "id": "VID_012",
+  "title": "Market Raf ve Kasa Fiyat Farkı Hakları Nelerdir? Etiket Şikayeti ve Para İadesi Rehberi",
+  "category": "Tüketici hakları",
+  "durationSec": 189.3925874125874,
+  "steps": [
+    "Kanıt fotoğrafı",
+    "Fişi al",
+    "HFA şikayeti",
+    "Farkı geri al",
+    "Gramaj kontrolü"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Fiyat farkı",
+      "startSec": 0,
+      "endSec": 8.996,
+      "transition": "fade",
+      "step": null,
+      "narration": "Markette veya mağazada raftaki fiyat etiketiyle kasada okutulan fiyat farklıysa, kasiyerin 'etiket güncellenmemiş, sistem ne diyorsa o' bahanesini kesinlikle kabul etmek zorunda değilsin.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Düşük geçerli",
+      "startSec": 8.996,
+      "endSec": 16.846,
+      "transition": "mask",
+      "step": null,
+      "narration": "6502 sayılı Tüketici Kanunu madde 54 gereği tüketici lehine olan düşük fiyat geçerlidir. Kasada direnirlerse yapman gereken beş net adımı anlatıyorum.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Farkı al",
+      "startSec": 16.846,
+      "endSec": 22.989,
+      "transition": "mask",
+      "step": null,
+      "narration": "Üstelik sadece mağazaya ceza kestirmekle kalmayıp dördüncü adımda fazla ödediğin farkı kuruşuna kadar nasıl geri alacağını göstereceğim.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "ADIM 1",
+      "startSec": 22.989,
+      "endSec": 26.303,
+      "transition": "flash",
+      "step": 0,
+      "narration": "Birinci adım, raftan ayrılmadan kanıt fotoğrafı çekmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Kare",
+      "startSec": 26.303,
+      "endSec": 34.181,
+      "transition": "flash",
+      "step": 0,
+      "narration": "Farkı gördüğün an hemen rafa dön; ürünün adı, gramajı, barkod numarası ve düşük fiyatı aynı karede net okunacak şekilde fotoğraf çek.",
+      "purpose": "",
+      "visual": "Cards",
+      "components": [
+        "Cards"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "ADIM 2",
+      "startSec": 34.181,
+      "endSec": 38.044,
+      "transition": "flash",
+      "step": 1,
+      "narration": "İkinci adım, mağaza sorumlusuna kanunu hatırlatmak ve fişi almak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Fiş",
+      "startSec": 38.044,
+      "endSec": 54.308,
+      "transition": "zoomThrough",
+      "step": 1,
+      "narration": "Mağaza müdürüne 6502 sayılı kanun gereği etiket ile kasa arasında fark varsa düşük fiyatın uygulanmak zorunda olduğunu sakin şekilde söyle. Düşük fiyattan satmayı reddederlerse ve ürünü aldıysan kasa fişini kesinlikle atma; barkodun fişle eşleşmesi en güçlü kanıttır.",
+      "purpose": "",
+      "visual": "Doc",
+      "components": [
+        "Doc"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Net cevap",
+      "startSec": 54.308,
+      "endSec": 69.017,
+      "transition": "whip",
+      "step": 1,
+      "narration": "Kasiyer veya mağaza sorumlusu sana raf etiketi eski kalmış, sistemde yeni fiyat geçiyor, bu fiyattan geçmek zorundayız derse vereceğin net cevap şu: Fiyat Etiketi Yönetmeliği gereği tüketici lehine olan düşük raf fiyatını uygulamak zorundasınız, faturamı kesin.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Geçiş",
+      "startSec": 69.017,
+      "endSec": 71.181,
+      "transition": "whip",
+      "step": 1,
+      "narration": "Şimdi ceza bildirimine geçiyoruz.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "ADIM 3",
+      "startSec": 71.181,
+      "endSec": 75.953,
+      "transition": "zoomThrough",
+      "step": 2,
+      "narration": "Üçüncü adım, Ticaret Bakanlığı HFA Mobil veya e-Devlet şikayeti açmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "HFA",
+      "startSec": 75.953,
+      "endSec": 99.131,
+      "transition": "wipe",
+      "step": 2,
+      "narration": "Telefonuna Haksız Fiyat Artışı Bildirimi yani HFA Mobil uygulamasını indir veya e-Devlet’te Haksız Fiyat Artışı Şikayet Bildirimi ekranını aç. Şikayet türü olarak Etiket ve Kasa Fiyat Farkı seçeneğini işaretle; marketin tam şube adını, açık adresini yazıp raf etiketi fotoğrafı ile kasa fişini yükleyerek gönder. Ticaret müdürlüğü denetiminde mağazaya etiket ihlalinden idari para cezası kesilir.",
+      "purpose": "",
+      "visual": "Phone",
+      "components": [
+        "Phone"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Yorum",
+      "startSec": 99.131,
+      "endSec": 107.94,
+      "transition": "whip",
+      "step": 2,
+      "narration": "Senin de başına markette rafta ucuz görünüp kasada yüksek fiyat çıkması geldi mi? Hangi zincirde veya üründe yaşadığını aşağıya yaz, tüketiciler dikkatli olsun.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "ADIM 4",
+      "startSec": 107.94,
+      "endSec": 111.076,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Dördüncü adım, fazla ödediğin farkı geri almak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "İade",
+      "startSec": 111.076,
+      "endSec": 122.035,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Sadece ceza kestirmekle kalma; aradaki farkı geri almak için aynı fiş ve etiket fotoğrafını e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına yükleyip ücretsiz bedel iadesi talebi oluştur.",
+      "purpose": "",
+      "visual": "Calc",
+      "components": [
+        "Calc"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Özet kart",
+      "startSec": 122.035,
+      "endSec": 134.567,
+      "transition": "whip",
+      "step": 3,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Kasa başında atman gereken adımları unutmamak için ekrandaki etiket hakları özet kartının ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Abone",
+      "startSec": 134.567,
+      "endSec": 139.994,
+      "transition": "mask",
+      "step": 3,
+      "narration": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Gramaj",
+      "startSec": 139.994,
+      "endSec": 145.485,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Peki fiyat farkı dışında reyonlarda en sık yapılan gizli gramaj oyununu nasıl yakalarsın?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "ADIM 5",
+      "startSec": 145.485,
+      "endSec": 149.185,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Beşinci adım, gramaj ve gizli zam kontrolü.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "Birim fiyat",
+      "startSec": 149.185,
+      "endSec": 157.735,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Etikette birim fiyatın yani kilo veya litre fiyatının yazması da zorunludur; birim fiyatı gizleyen reyonları da aynı ekrandan bildirebilirsin.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Takvim",
+      "startSec": 157.735,
+      "endSec": 171.181,
+      "transition": "whip",
+      "step": 4,
+      "narration": "Süreç takvimi nettir: HFA Mobil bildirimiyle ticaret müfettişleri aynı hafta denetime çıkar ve aykırı her ürün etiketi için mağazaya ayrı idari para cezası kesilir; fark iaden ise hakem heyetinden kesin alınır.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Sıradaki",
+      "startSec": 171.181,
+      "endSec": 190.193,
+      "transition": "flash",
+      "step": 4,
+      "narration": "Market kasasında fazla fiyat ödememenin yolunu artık biliyorsun; peki aldığın bir elektronik ürün ya da beyaz eşya kısa sürede bozulduğunda servis kullanıcı hatası deyip senden yüksek tamir parası isterse ne yapacaksın? Ekrandaki videoda 6 ay kuralıyla ücretsiz sıfır ürün alma yolunu anlattım, hemen izle.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    }
+  ]
+}
