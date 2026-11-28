@@ -1,0 +1,323 @@
+{
+  "id": "VID_010",
+  "title": "Web Tapu İşlem Yapılmaz Beyanı Nasıl Konulur? Tapu Dolandırıcılığına Karşı Kilit Rehberi",
+  "category": "Tapu / Dijital güvenlik",
+  "durationSec": 171.61244755244752,
+  "steps": [
+    "Web Tapu girişi",
+    "Beyan işlemleri",
+    "Taşınmaz seç",
+    "SMS mühür",
+    "Kaldırma"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Sahte vekalet",
+      "startSec": 0,
+      "endSec": 9.212,
+      "transition": "fade",
+      "step": null,
+      "narration": "Adına kayıtlı bir ev, arsa veya tarla varsa, sahte kimlik ya da sahte vekaletname kullanılarak haberin olmadan satılmasını Web Tapu üzerinden bir dakikada tamamen engelleyebilirsin.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Kilit",
+      "startSec": 9.212,
+      "endSec": 13.085,
+      "transition": "zoomThrough",
+      "step": null,
+      "narration": "Hiçbir menüyü atlamadan tapu güvenlik kilidi koymanın beş net adımını anlatıyorum.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Hisseli tuzak",
+      "startSec": 13.085,
+      "endSec": 19.62,
+      "transition": "whip",
+      "step": null,
+      "narration": "Üstelik işlem tamamen ücretsiz ve bir dakika sürüyor; ama sadece bir taşınmazı seçip diğer hisseli mülklerini açık bırakan çok kişi var.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "ADIM 1",
+      "startSec": 19.62,
+      "endSec": 22.589,
+      "transition": "flash",
+      "step": 0,
+      "narration": "Birinci adım, Web Tapu portalına giriş yapmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Giriş",
+      "startSec": 22.589,
+      "endSec": 34.184,
+      "transition": "wipe",
+      "step": 0,
+      "narration": "Tarayıcından webtapu.tkgm.gov.tr adresine gir. Ana ekranda Bireysel Giriş sekmesine tıkla ve e-Devlet ile Giriş butonuna basarak T.C. kimlik numaran ve e-Devlet şifrenle oturum aç.",
+      "purpose": "",
+      "visual": "Form",
+      "components": [
+        "Form"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "ADIM 2",
+      "startSec": 34.184,
+      "endSec": 37.139,
+      "transition": "flash",
+      "step": 1,
+      "narration": "İkinci adım, Beyan İşlemleri menüsünü bulmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Menü",
+      "startSec": 37.139,
+      "endSec": 45.539,
+      "transition": "slide",
+      "step": 1,
+      "narration": "Açılan panelin sol tarafındaki ana menüde aşağı in ve Beyan İşlemleri başlığına tıkla. Altında açılan seçeneklerden İşlem Yapılmaz Beyan Tesisi sekmesine bas.",
+      "purpose": "",
+      "visual": "Phone",
+      "components": [
+        "Phone"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Yanılgı",
+      "startSec": 45.539,
+      "endSec": 55.048,
+      "transition": "mask",
+      "step": 1,
+      "narration": "Çoğu mülk sahibi tapu senedim kasamda duruyor, benden habersiz kimse satamaz diye düşünüyor; oysa sahte vekaletle yapılan satışlarda tapu senedinin elinde olması seni korumaz.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Geçiş",
+      "startSec": 55.048,
+      "endSec": 59.184,
+      "transition": "mask",
+      "step": 1,
+      "narration": "Şimdi koruma altına alacağın tüm taşınmazları seçme adımına geçiyoruz.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "ADIM 3",
+      "startSec": 59.184,
+      "endSec": 62.63,
+      "transition": "flash",
+      "step": 2,
+      "narration": "Üçüncü adım, koruma altına alacağın taşınmazları seçmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Liste",
+      "startSec": 62.63,
+      "endSec": 77.262,
+      "transition": "fade",
+      "step": 2,
+      "narration": "Karşına Türkiye genelinde adına kayıtlı tüm ev, dükkan, arsa ve hisseli tapuların listesi gelecek. Kilitlemek istediğin taşınmazın yanındaki kutucuğu işaretle; birden fazla mülkün varsa her biri için ayrı ayrı seçip Beyan Koy butonuna tıkla.",
+      "purpose": "",
+      "visual": "Table",
+      "components": [
+        "Table"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Yorum",
+      "startSec": 77.262,
+      "endSec": 86.189,
+      "transition": "whip",
+      "step": 2,
+      "narration": "Senin veya ailende tapu güvenlik kilidini daha önce açan var mı? Bu ayarı ilk kez duyuyorsan aşağıya yaz, ne kadar kişinin bu riskten habersiz olduğunu görelim.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "ADIM 4",
+      "startSec": 86.189,
+      "endSec": 89.716,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Dördüncü adım, SMS doğrulamasıyla kilidi mühürlemek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "SMS",
+      "startSec": 89.716,
+      "endSec": 96.462,
+      "transition": "slide",
+      "step": 3,
+      "narration": "e-Devlet sisteminde kayıtlı cep telefonuna gelen tek kullanımlık SMS doğrulama kodunu ekrandaki kutuya yazıp Onayla butonuna bas.",
+      "purpose": "",
+      "visual": "Form",
+      "components": [
+        "Form"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "İşlendi",
+      "startSec": 96.462,
+      "endSec": 100.843,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Tapu kütüğüne İşlem Yapılmaz Beyanı anında ve tamamen ücretsiz işlenir.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Özet kart",
+      "startSec": 100.843,
+      "endSec": 111.652,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Menü yolunu unutmamak için ekrandaki Web Tapu güvenlik kilidi özet kartının ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Abone",
+      "startSec": 111.652,
+      "endSec": 116.693,
+      "transition": "flash",
+      "step": 3,
+      "narration": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Kendin satarsan",
+      "startSec": 116.693,
+      "endSec": 122.93,
+      "transition": "zoomThrough",
+      "step": 3,
+      "narration": "Peki bu kilit aktifken ileride evini veya arsanı kendin satmak istediğinde kilidi nasıl kaldıracaksın?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "ADIM 5",
+      "startSec": 122.93,
+      "endSec": 127.434,
+      "transition": "zoomThrough",
+      "step": 4,
+      "narration": "Beşinci adım, bu kilidin nasıl çalıştığını ve nasıl kaldırılacağını bilmek.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Nasıl çalışır",
+      "startSec": 127.434,
+      "endSec": 144.33,
+      "transition": "flash",
+      "step": 4,
+      "narration": "Kilit aktifken noterden düzenlenmiş vekaletnameyle bile kimse senin adına satış, devir veya ipotek işlemi başlatamaz. İleride mülkünü kendin satacağın zaman tapu müdürlüğüne bizzat kimliğinle giderek veya Web Tapu’daki Beyan Kaldırma adımıyla kilidi dakikalar içinde kaldırabilirsin.",
+      "purpose": "",
+      "visual": "Compare",
+      "components": [
+        "Compare"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Takvim",
+      "startSec": 144.33,
+      "endSec": 153.834,
+      "transition": "whip",
+      "step": 4,
+      "narration": "İşlem takvimi anlıktır: SMS onayını girdiğin saniye tapu kütüğüne resmi şerh işlenir ve sen bizzat kaldırmadığın sürece hiçbir vekaletle satış işlemi başlatılamaz.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Sıradaki",
+      "startSec": 153.834,
+      "endSec": 172.412,
+      "transition": "flash",
+      "step": 4,
+      "narration": "Tapulu mülkünü sahte vekalet ve habersiz satışa karşı tamamen kilitledin; ancak kimlik bilgilerin sızdıysa dolandırıcılar bu kez senin adına şirket kurup ağır vergi borcu çıkarabilir. Ekrandaki videoda e-Devlet MERSİS şirket kilidini 1 dakikada nasıl açacağını gösteriyorum, güvenliğini hemen tamamla.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    }
+  ]
+}
