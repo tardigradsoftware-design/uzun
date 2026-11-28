@@ -54,6 +54,5 @@ export const BOARD: BoardEntry[] = [
     nodes: [{ icon: 'doc', title: 'İtiraz formu + ekstre', at: 'itiraz formu' }, { icon: 'gavel', title: 'Savcılık tutanağı', sub: 'varsa', at: 'savcılık' }, { icon: 'search', title: 'e-Devlet başvurusu', sub: 'ücretsiz', at: 'türkiye bankalar' }, { icon: 'money', title: 'Paranı geri al', at: 'geri alırsın', color: '#16A34A' }] } },
   { id: 'S20', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'Ters ibraz', sub: '30–45 gün', at: '30 ila' }, { label: 'Haksız ret', tone: 'danger', at: 'haksız ret' }, { label: 'TBB Hakem Heyeti', sub: '60–90 günde bağlayıcı karar', tone: 'ok', at: '60 ila' }] } },
-  { id: 'S21', from: 'Kredi kartındaki', title: 'Sıradaki', type: 'Bank', props: { title: 'İzinsiz çekimi geri almayı biliyorsun', label: 'Ters ibraz iadesi (temsilî)', amount: 4890, at: 'ters ibrazla',
-    side: [{ icon: 'card', title: 'Yıllık kart aidatları', sub: '10 yıl geriye nakit iade', at: 'yıllık üyelik' }] } },
+  { id: 'S21', from: 'Kredi kartındaki', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_006', at: 'ekrandaki', recap: 'İzinsiz çekimi geri almayı biliyorsun' } },
 ];

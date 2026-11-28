@@ -73,44 +73,27 @@ export const TeaserLock: React.FC<{ text: string; lockAt: number; unlockAt: numb
   );
 };
 
-/** Final reward + next video + subscribe (after narration, OUTRO_SEC long, tick-local). */
-export const Outro: React.FC<{ steps: string[]; nextTitle?: string }> = ({ steps }) => {
-  const t = useTick(); const n = steps.length; const tick = (i: number) => 10 + i * 5; const done = tick(n) + 4;
-  const show2 = t >= 120;
+/**
+ * Kapanış = YouTube bitiş ekranı (10 sn). "Tamamladın" mesajı YOK (izleyiciye "çık" sinyali vermez).
+ * Ölçüler (1280×720 referansı ×1.5): video öğesi 922×518 @170,300; abone dairesi 441 @1290,338 — içleri boş, YouTube doldurur.
+ */
+export const Outro: React.FC<{ steps: string[]; nextTitle?: string; light?: boolean }> = ({ light }) => {
+  const t = useTick(); const V = { x: 170, y: 300, w: 922, h: 518 }, S = { x: 1290, y: 338, d: 441 };
+  const q = springStep(t / TICK, SPRING.ui); const glow = 0.35 + 0.15 * Math.sin(t / 8);
+  const ink = light ? C.ink : '#fff', sub = light ? C.muted : '#CBD5E1', slot = light ? alpha(C.ink, 0.04) : alpha('#000', 0.35), edge = light ? C.blue : '#93C5FD';
   return (
     <AbsoluteFill>
-      <GlowField hue="#16A34A" hue2="#2563EB" />
-      <Particles n={70} seed="outro" color="#86EFAC" burstAt={done} />
-      {!show2 && (
-        <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', opacity: 1 - clamp((t - 112) / 8) }}>
-          <div style={{ fontSize: 120, transform: `scale(${0.5 + 0.5 * springStep((t - done) / TICK, SPRING.pop)})`, opacity: clamp((t - done) / 3) }}>🏆</div>
-          <SlamText size={96} words={[{ text: 'REHBERİ', at: done + 4, color: '#fff' }, { text: 'TAMAMLADIN', at: done + 7, color: '#86EFAC', glow: true }]} />
-          <div style={{ display: 'flex', gap: 16, marginTop: 40 }}>
-            {steps.map((s, i) => { const p = springStep((t - tick(i)) / TICK, SPRING.pop); return (
-              <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '12px 18px', borderRadius: 999, background: alpha('#fff', 0.1), border: `1.5px solid ${alpha('#86EFAC', 0.5)}`, color: '#fff', fontFamily: F.ui, fontSize: 21, fontWeight: 700, transform: `scale(${0.6 + 0.4 * p})`, opacity: clamp((t - tick(i)) / 3) }}>
-                <span style={{ width: 30, height: 30, borderRadius: 99, background: C.green, display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900 }}>✓</span>{s}
-              </div>); })}
-          </div>
-        </AbsoluteFill>
-      )}
-      {show2 && (() => {
-        // YouTube bitiş ekranı ölçüleri (1280×720 referansı ×1.5): video öğesi 615×345 → 922×518, abone öğesi 294×294 → 441×441.
-        // Bu alanların İÇİ boş bırakılır: YouTube kendi küçük resmini ve kanal fotoğrafını üstüne koyar.
-        const V = { x: 170, y: 300, w: 922, h: 518 }, S = { x: 1290, y: 338, d: 441 };
-        const q = springStep((t - 120) / TICK, SPRING.ui); const glow = 0.35 + 0.15 * Math.sin(t / 8);
-        return (
-          <AbsoluteFill style={{ opacity: clamp((t - 120) / 6) }}>
-            <div style={{ position: 'absolute', left: V.x, top: V.y - 70, fontFamily: F.head, fontSize: 40, fontWeight: 800, color: '#fff', letterSpacing: '-0.01em' }}>Sıradaki rehber <span style={{ color: '#93C5FD' }}>▶</span></div>
-            <div style={{ position: 'absolute', left: V.x, top: V.y, width: V.w, height: V.h, borderRadius: 18, background: alpha('#000', 0.35), boxShadow: `0 0 0 3px ${alpha('#93C5FD', glow + 0.2)}, 0 0 80px ${alpha('#60A5FA', glow)}`, transform: `scale(${0.92 + 0.08 * q})` }} />
-            <div style={{ position: 'absolute', left: S.x, top: S.y, width: S.d, height: S.d, borderRadius: 999, background: alpha('#000', 0.35), boxShadow: `0 0 0 3px ${alpha('#fff', glow + 0.2)}, 0 0 80px ${alpha('#fff', glow * 0.6)}`, transform: `scale(${0.92 + 0.08 * q})` }} />
-            <div style={{ position: 'absolute', left: S.x - 40, width: S.d + 80, top: S.y + S.d + 34, textAlign: 'center', fontFamily: F.head, fontSize: 34, fontWeight: 800, color: '#fff' }}>Kanala katıl</div>
-          </AbsoluteFill>
-        );
-      })()}
-      <LightSweep at={done + 8} /><RingBurst at={done} y={420} color="#86EFAC" size={1400} />
-      <Flash at={[done]} max={0.6} />
-      {steps.map((_, i) => <Sfx key={i} at={tick(i)} name="pop" volume={0.25} />)}
-      <Sfx at={done} name="impact" volume={0.4} /><Sfx at={done + 4} name="success" volume={0.35} /><Sfx at={120} name="swish" volume={0.3} />
+      <GlowField hue={C.blue} hue2={C.green} light={light} intensity={0.8} />
+      <Particles n={40} seed="outro" color={light ? C.blue : '#93C5FD'} speed={0.8} />
+      <AbsoluteFill style={{ opacity: clamp(t / 8) }}>
+        <div style={{ position: 'absolute', left: V.x, top: V.y - 84, fontFamily: F.head, fontSize: 44, fontWeight: 800, color: ink, letterSpacing: '-0.02em', transform: `translateY(${(1 - q) * 20}px)` }}>İzlemeye devam et <span style={{ color: edge }}>▶</span></div>
+        <div style={{ position: 'absolute', left: V.x, top: V.y, width: V.w, height: V.h, borderRadius: 20, background: slot, boxShadow: `0 0 0 3px ${alpha(edge, glow + 0.25)}, 0 30px 80px ${alpha(light ? C.ink : '#000', 0.18)}`, transform: `scale(${0.94 + 0.06 * q})` }} />
+        <div style={{ position: 'absolute', left: S.x, top: S.y, width: S.d, height: S.d, borderRadius: 999, background: slot, boxShadow: `0 0 0 3px ${alpha(edge, glow + 0.25)}, 0 30px 80px ${alpha(light ? C.ink : '#000', 0.18)}`, transform: `scale(${0.94 + 0.06 * q})` }} />
+        <div style={{ position: 'absolute', left: S.x - 60, width: S.d + 120, top: S.y + S.d + 30, textAlign: 'center', fontFamily: F.head, fontSize: 34, fontWeight: 800, color: ink }}>Abone ol</div>
+        <div style={{ position: 'absolute', left: S.x - 60, width: S.d + 120, top: S.y + S.d + 78, textAlign: 'center', fontFamily: F.ui, fontSize: 22, fontWeight: 600, color: sub }}>Her hafta yeni hak rehberi</div>
+      </AbsoluteFill>
+      <LightSweep at={6} opacity={light ? 0.35 : 0.55} />
+      <Sfx at={0} name="swish" volume={0.25} />
     </AbsoluteFill>
   );
 };

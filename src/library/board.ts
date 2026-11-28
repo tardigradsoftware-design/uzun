@@ -7,7 +7,7 @@ import type { SpeedPlan } from '../sync/speed';
 export type BoardEntry = { id: string; from: string; title: string; type: string; props: Record<string, unknown>; transition?: TransitionName; step?: number };
 export type Meta = {
   id: string; title: string; category: string; steps: string[]; speed: SpeedPlan;
-  accent: { a: string; b: string }; teaser?: { text: string; from: string; unlock: string }; nextTitle?: string;
+  accent: { a: string; b: string }; theme?: 'dark' | 'light'; teaser?: { text: string; from: string; unlock: string }; nextTitle?: string;
   keywords?: Record<string, string>; thumb: { kicker: string; lines: Array<{ text: string; color?: string }>; badge?: string; big?: string; bigColor?: string };
 };
 const PANEL = ['Search', 'Table', 'Form', 'Phone'];

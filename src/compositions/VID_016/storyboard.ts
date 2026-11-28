@@ -54,5 +54,5 @@ export const BOARD: BoardEntry[] = [
   { id: 'S22', from: 'Bu üç kontrol', title: '3 dakika', type: 'Sms', props: { title: 'Toplam 3 dakika',
     messages: [{ from: 'UETS', text: 'Adınıza yeni elektronik tebligat ulaştırılmıştır.', at: 'uets’yi açtığın' }],
     verdict: { text: 'Her resmi evrak aynı saniye cebinde', at: 'aynı saniye', tone: 'ok' } } },
-  { id: 'S23', from: 'Adına açılmış gizli', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: 'Gizli borçları taradın', at: 'adına açılmış', mark: ['taradın'] }, { text: 'Sırada: paravan şirket kilidi', at: 'paravan', size: 54 }], big: { text: 'MERSİS', at: 'mersis', color: '#DC2626', sub: '1 dakikada kilit' }, icon: 'shield' } },
+  { id: 'S23', from: 'Adına açılmış gizli', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_002', at: 'ekrandaki', recap: 'Gizli borçları taradın' } },
 ];

@@ -54,6 +54,5 @@ export const BOARD: BoardEntry[] = [
     nodes: [{ icon: 'building', title: 'Arabuluculuk Bürosu', sub: 'kimlik + ihtarname, ücretsiz', at: 'arabuluculuk bürosu' }, { icon: 'doc', title: 'Anlaşmama tutanağı', at: 'anlaşmama' }, { icon: 'gavel', title: 'İş mahkemesi', sub: 'dava aç', at: 'iş mahkemesinde' }, { icon: 'money', title: 'Faiziyle tahsil', sub: 'en yüksek mevduat faizi', at: 'mevduat faiziyle', color: '#16A34A' }] } },
   { id: 'S21', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'Noter ihtarı', at: 'noter ihtarı' }, { label: 'Arabuluculuk', sub: 'En fazla 3–4 hafta', tone: 'warn', at: 'zorunlu arabuluculuk' }, { label: 'İş mahkemesi', sub: 'Mevduat faizi işler', tone: 'ok', at: 'iş mahkemesi' }] } },
-  { id: 'S22', from: 'Haklı fesihle', title: 'Sıradaki', type: 'Bank', props: { title: 'Kıdem tazminatın güvende', label: 'Kıdem tazminatı (temsilî)', amount: 84250, at: 'koruma altına',
-    side: [{ icon: 'piggy', title: 'Eski şirketlerin BES kesintileri', sub: 'Senin adına unutulmuş olabilir', at: 'otomatik bes' }, { icon: 'shield', title: 'SGK şahıs ödemeleri', sub: 'e-Devlet’ten tara', at: 'sgk şahıs' }] } },
+  { id: 'S22', from: 'Haklı fesihle', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_001', at: 'ekrandaki', recap: 'Kıdem tazminatın güvende' } },
 ];

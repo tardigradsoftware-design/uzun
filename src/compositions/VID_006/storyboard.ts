@@ -7,6 +7,7 @@ export const META: Meta = {
   steps: ['Kesintiyi belgele', 'Yazılı talep', 'Hakem heyeti', 'Açıklama + belge', '10 yıl geriye'],
   speed: { hookEnd: 'geri alabilirsin', hook: 1.3, body: 1.1 },
   accent: { a: '#D97706', b: '#16A34A' },
+  theme: 'light',
   teaser: { text: 'Geriye dönük 10 yılın aidatı', from: 'üstelik', unlock: 'beşinci adım' },
   keywords: { aidat: '#FCD34D', nakit: '#86EFAC', puan: '#FCA5A5', ekstre: '#93C5FD' },
   thumb: { kicker: 'KREDİ KARTI', lines: [{ text: 'AİDATINI' }, { text: 'NAKİT', color: '#4ADE80' }, { text: 'GERİ AL' }], big: '10 YIL', bigColor: '#FACC15', badge: 'e-DEVLET' },
@@ -33,10 +34,8 @@ export const BOARD: BoardEntry[] = [
     fields: [{ label: 'Konu', value: 'Kart aidatı nakit iadesi', at: 'destek formu' }, { label: 'Açıklama', value: '6502 s. kanun · aidatsız kart sunulmadı · nakit iade', at: 'metne' }],
     submit: { label: 'Gönder', at: 'nakit olarak kartına' }, success: { title: 'Talep oluşturuldu' } } },
   { id: 'S08', from: 'Banka reddederse', title: 'Kayıt al', type: 'Warn', props: { big: 'KAYDET', title: 'Ret veya puan dayatması gelirse yanıtın ekran görüntüsünü al', at: 'banka reddederse', tone: 'warn' } },
-  { id: 'S09', from: 'Banka temsilcisi', title: 'Net cevap', type: 'Compare', props: {
-    wrong: { title: 'Temsilci', items: ['“Nakit iade edemeyiz”', '“Yarısını puan verelim”'], at: 'banka temsilcisi' },
-    right: { title: 'Senin cevabın', items: ['“Puan veya harcama sözü kabul etmiyorum”', '“Tamamını nakit iade edin”'], at: 'vereceğin net' } } },
-  { id: 'S10', from: 'Şimdi ücretsiz', title: 'Geçiş', type: 'Statement', props: { kicker: 'Sıradaki', lines: [{ text: 'Ücretsiz hakem heyeti', at: 'ücretsiz', mark: ['ücretsiz'] }], big: { text: '0 ₺', at: 'hakem heyeti', color: '#16A34A', sub: 'başvuru ücreti' }, icon: 'scale' } },
+  { id: 'S09', from: 'Banka temsilcisi', title: 'Tamamı nakit', type: 'Gauge', props: { title: '“Yarısı puan” teklifine karşı hakkın', value: 100, at: 'tamamını nakit', label: 'Nakit iade hakkın', sub: 'Puan veya harcama sözü yok', side: [{ icon: 'x', title: '“Yarısını puan verelim”', sub: 'Banka teklifi', at: 'yarısını puan', color: '#DC2626' }, { icon: 'money', title: 'Tamamı nakit, ekstrene', sub: 'Senin net cevabın', at: 'puan veya harcama sözü kabul', color: '#16A34A' }] } },
+  { id: 'S10', from: 'Şimdi ücretsiz', title: 'Ücretsiz', type: 'Stats', props: { title: 'Hakem heyeti: ücretsiz yol', stats: [{ value: 0, suffix: ' ₺', label: 'Başvuru ücreti', icon: 'money', at: 'ücretsiz', ring: 1 }, { value: 10, suffix: ' yıl', label: 'Geriye dönük', icon: 'calendar', at: 'hakem heyeti', ring: 1 }] } },
 
   { id: 'S11', from: 'Üçüncü adım', title: 'ADIM 3', type: 'Step', props: { n: 3, total: 5, title: 'e-Devlet’ten Tüketici Hakem Heyeti’ne gir', icon: 'gavel' } },
   { id: 'S12', from: 'e-Devlet arama', title: 'Arama', type: 'Search', props: { portal: 'edevlet', query: 'Tüketici Hakem Heyetlerine Başvuru', type: 'tüketici hakem', typeEnd: 'yaz', resultsAt: 'uygulamaya git', click: 'yeni başvuru', results: [{ title: 'Tüketici Hakem Heyetlerine Başvuru', org: 'Ticaret Bakanlığı' }] } },
@@ -52,13 +51,10 @@ export const BOARD: BoardEntry[] = [
   { id: 'S17', from: 'Çoğu rehber', title: 'Özet kart', type: 'Checklist', props: { title: 'Kart aidatı iade özet kartı', at: 'tek kartta',
     items: [{ text: 'Ekstre PDF (aidat ayı)', at: 'kritik noktaları' }, { text: 'Yazılı talep: nakit, puan değil', at: 'senin için' }, { text: 'Finansal Hizmetler · Bedel İadesi', at: 'başvuru alanlarını' }, { text: 'Ekstre + ret görüntüsünü yükle', at: 'ekran görüntüsünü' }] } },
   { id: 'S18', from: 'Hak kaybı', title: 'Abone', type: 'Cta', props: { text: 'Bu rehberi tekrar aramak zorunda kalma', at: 'abone ol' } },
-  { id: 'S19', from: 'Sadece son yılla', title: 'Geçmiş yıllar', type: 'Statement', props: { kicker: 'Peki ya…', lines: [{ text: 'Geçmiş yıllardaki kesintiler?', at: 'geçmiş yıllardaki', mark: ['kesintiler?'] }, { text: 'Tek hamlede geri al', at: 'tek hamlede' }], icon: 'refund', hits: ['tek hamlede'] } },
+  { id: 'S19', from: 'Sadece son yılla', title: 'Geçmiş yıllar', type: 'Donut', props: { title: 'Sadece son yıl değil: geçmiş yıllar da senin', at: 'geçmiş yıllardaki', segments: [{ label: 'Bu yılın aidatı', value: 1, sub: 'Çoğu kişinin istediği' }, { label: 'Önceki 9 yıl', value: 9, sub: 'Tek hamlede geri alınabilir' }], center: { value: '10 YIL', label: 'geriye dönük' }, note: 'Yıl payları (temsilî)' } },
 
   { id: 'S20', from: 'Beşinci adım', title: 'ADIM 5', type: 'Step', props: { n: 5, total: 5, title: 'Geçmiş 10 yıllık aidatları unutma', icon: 'calendar' } },
-  { id: 'S21', from: 'Sadece bu yıl değil', title: '10 yıl', type: 'Chart', props: { title: 'Son 10 yılın aidatları tek başvuruda', side: 'Ekstreleri bankadan iste, tamamı için ücretsiz nakit iade kararı çıkart.', at: 'son 10 yılda', unit: ' ₺',
-    bars: [{ label: '2017', value: 180 }, { label: '2019', value: 260 }, { label: '2021', value: 390 }, { label: '2023', value: 640 }, { label: 'Toplam', value: 2950, tone: 'ok' }], note: 'Temsilî örnek · gerçek tutarlar karta göre değişir' } },
-  { id: 'S22', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
-    points: [{ label: 'Yazılı talep', sub: 'Bankaya', at: 'banka yazılı' }, { label: '7–15 iş günü', sub: 'Banka dönüşü', at: '7 ila' }, { label: 'Hakem heyeti', sub: '2–4 ayda nakit iade kararı', tone: 'ok', at: 'hakem heyeti' }] } },
-  { id: 'S23', from: 'Kredi kartı aidatını', title: 'Sıradaki', type: 'Bank', props: { title: 'Kart aidatını bankaya bırakmadın', label: 'Aidat iadesi (temsilî)', amount: 640, at: 'bankaya bırakmadın',
-    side: [{ icon: 'shield', title: 'Kredi hayat sigortası iaden', sub: 'Bankada bekliyor olabilir', at: 'hayat sigortası' }, { icon: 'refund', title: 'Kesintisiz geri al', sub: 'Sıradaki videoda', at: 'kesintisiz' }] } },
+  { id: 'S21', from: 'Sadece bu yıl değil', title: '10 yıl', type: 'Pictogram', props: { title: 'Son 10 yılın tüm aidatları tek başvuruda', total: 10, highlight: 10, icon: 'calendar', at: 'son 10 yılda', label: 'yılın aidatı', sub: 'ücretsiz nakit iade kararı' } },
+  { id: 'S22', from: 'Süreç takvimi', title: 'Takvim', type: 'Stats', props: { title: 'Süreç takvimi', stats: [{ value: 15, prefix: '7–', suffix: ' gün', label: 'Bankanın dönüşü', sub: 'iş günü', icon: 'bank', at: '7 ila', ring: 0.35 }, { value: 4, prefix: '2–', suffix: ' ay', label: 'Hakem heyeti kararı', icon: 'gavel', at: '2 ila', ring: 0.7 }, { value: 100, suffix: '%', label: 'Nakit iade', sub: 'kesin karar', icon: 'money', at: 'kesin nakit', ring: 1 }] } },
+  { id: 'S23', from: 'Kredi kartı aidatını', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_003', at: 'ekrandaki', recap: 'Kart aidatını bankaya bırakmadın' } },
 ];

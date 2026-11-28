@@ -62,6 +62,5 @@ export const BOARD: BoardEntry[] = [
     fields: [{ label: 'Talep türü', value: 'Bedel iadesi', at: 'bedel iadesi' }, { label: 'Ekler', value: 'Fatura, dekont, epikriz', at: 'aynı belgelerle' }], submit: { label: 'Başvur', at: 'karar çıktığında' }, success: { title: 'Başvuru alındı', sub: 'Karar → paran hesabına' } } },
   { id: 'S24', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'SABİM + CİMER', sub: 'Çifte kayıt', at: '184 sabim' }, { label: '7–15 gün', sub: 'Genellikle iade teklifi', tone: 'ok', at: '7 ila' }, { label: 'Hakem heyeti', sub: 'Ortalama 2–4 ay', tone: 'warn', at: 'hakem heyeti' }] } },
-  { id: 'S25', from: 'Özel hastanede ödediğin', title: 'Sıradaki', type: 'Bank', props: { title: 'Acil ücretini geri almayı biliyorsun', label: 'Sağlık iadesi (temsilî)', amount: 1850, at: 'geri alma',
-    side: [{ icon: 'shield', title: 'SGK şahıs ödemeleri', sub: 'Rapor parası, sağlık iadesi', at: 'şahıs ödemeleri' }, { icon: 'card', title: 'Doğrudan IBAN’ına', sub: 'Sıradaki videoda', at: 'iban' }] } },
+  { id: 'S25', from: 'Özel hastanede ödediğin', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_001', at: 'ekrandaki', recap: 'Acil ücretini geri almayı biliyorsun' } },
 ];

@@ -56,5 +56,5 @@ export const BOARD: BoardEntry[] = [
   { id: 'S20', from: 'O hat kapatılmadan', title: 'Suç duyurusu', type: 'Flow', props: { nodes: [{ icon: 'doc', title: 'Belgelerin', sub: 'iptal + BTK kaydı', at: 'elindeki belgelerle' }, { icon: 'gavel', title: 'Cumhuriyet Başsavcılığı', at: 'cumhuriyet başsavcılığı' }, { icon: 'shield', title: 'Dosya numaranı sakla', sub: 'suç duyurusu', at: 'dosya numaranı', color: '#16A34A' }] } },
   { id: 'S21', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'Yazılı itiraz + BTK', at: 'bayideki yazılı' }, { label: 'Birkaç gün', sub: 'Hat kapanır', tone: 'ok', at: 'birkaç gün' }, { label: 'Savcılık tutanağı', sub: 'Ömür boyu hukuki güvence', tone: 'ok', at: 'savcılık tutanağın' }] } },
-  { id: 'S22', from: 'Adına kayıtlı gizli', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: 'Hatların güvencede', at: 'adına kayıtlı gizli', mark: ['güvencede'] }, { text: 'Sırada: tapulu mülküne kilit', at: 'tapulu mülkünü', size: 54 }], big: { text: '🔒 TAPU', at: 'web tapu', color: '#1D4ED8', sub: 'işlem yapılmaz beyanı' }, icon: 'home' } },
+  { id: 'S22', from: 'Adına kayıtlı gizli', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_010', at: 'ekrandaki', recap: 'Hatların güvencede' } },
 ];

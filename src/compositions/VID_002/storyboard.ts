@@ -64,5 +64,5 @@ export const BOARD: BoardEntry[] = [
     nodes: [{ icon: 'search', title: 'MERSİS Şirket Bilgileri', sub: 'e-Devlet’ten indir', at: 'mersis şirket' }, { icon: 'clock', title: 'Aynı gün', sub: 'beklemeden', at: 'aynı gün' }, { icon: 'gavel', title: 'Cumhuriyet Başsavcılığı', sub: 'sahtecilik suç duyurusu', at: 'cumhuriyet başsavcılığı' }] } },
   { id: 'S25', from: 'İşlem takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'İşlem takvimi: anlık',
     points: [{ label: 'Onay', sub: 'Başvuruyu tamamla', at: 'onay verdiğin' }, { label: 'Kilit devrede', sub: 'Aynı saniye', at: 'mersis kilidi' }, { label: 'Sen kaldırana kadar', sub: 'Hiçbir kayıt açılamaz', tone: 'ok', at: 'kendi şifrenle' }] } },
-  { id: 'S26', from: 'Kimlik bilgilerini şirket', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: 'Kimliğin artık kilitli', at: 'kimlik bilgilerini', mark: ['kilitli'] }, { text: 'Sırada: unutulmuş devlet ve BES paraların', at: 'unutulmuş', size: 54 }], big: { text: '₺?', at: 'zamanaşımına', color: '#16A34A', sub: 'Unutulmuş paralar' }, icon: 'piggy' } },
+  { id: 'S26', from: 'Kimlik bilgilerini şirket', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_001', at: 'ekrandaki', recap: 'Kimliğin artık kilitli' } },
 ];

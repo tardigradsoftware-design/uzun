@@ -53,5 +53,5 @@ export const BOARD: BoardEntry[] = [
     right: { title: 'Zorunlu', items: ['Kilo / litre fiyatı yazmalı', 'Aynı ekrandan bildir'], at: 'aynı ekrandan' } } },
   { id: 'S20', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'HFA bildirimi', at: 'hfa mobil' }, { label: 'Aynı hafta denetim', sub: 'Her etikete ayrı ceza', tone: 'danger', at: 'aynı hafta' }, { label: 'Fark iadesi', sub: 'Hakem heyetinden kesin', tone: 'ok', at: 'fark iaden' }] } },
-  { id: 'S21', from: 'Market kasasında', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: 'Kasada fazla ödemeyeceksin', at: 'market kasasında', mark: ['ödemeyeceksin'] }, { text: 'Sırada: “kullanıcı hatası” bahanesi', at: 'kullanıcı hatası', size: 54 }], big: { text: '6 AY', at: '6 ay', color: '#16A34A', sub: 'ücretsiz sıfır ürün' }, icon: 'phone' } },
+  { id: 'S21', from: 'Market kasasında', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_008', at: 'ekrandaki', recap: 'Kasada fazla ödemeyeceksin' } },
 ];

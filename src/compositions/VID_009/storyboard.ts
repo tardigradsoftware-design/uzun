@@ -55,5 +55,5 @@ export const BOARD: BoardEntry[] = [
     verdict: { text: 'Ödeme iraden belge altında', at: 'belge altında', tone: 'ok' } } },
   { id: 'S21', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'Her ay gününde', sub: 'Doğru açıklamayla', at: 'her ay' }, { label: '5 yıl dolmadan', sub: 'Zam davası sonuçsuz', tone: 'ok', at: '5 yıl' }, { label: 'Tahliye yok', tone: 'ok', at: 'tahliye davasından' }] } },
-  { id: 'S22', from: 'Kira artışında', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: 'Yasal tavanı korudun', at: 'kira artışında', mark: ['korudun'] }, { text: 'Sırada: internet aboneliğini cezasız kapat', at: 'internet veya', size: 54 }], big: { text: '0 ₺', at: 'cezasız kapatma', color: '#16A34A', sub: 'cayma bedeli' }, icon: 'wifi' } },
+  { id: 'S22', from: 'Kira artışında', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_005', at: 'ekrandaki', recap: 'Yasal tavanı korudun' } },
 ];

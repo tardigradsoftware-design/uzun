@@ -56,5 +56,5 @@ export const BOARD: BoardEntry[] = [
   { id: 'S22', from: 'İYS’de çıkmayan', title: 'BTK', type: 'Flow', props: { nodes: [{ icon: 'phone', title: 'Telefonda spam bildir', sub: 'engelle', at: 'spam bildirimiyle' }, { icon: 'doc', title: 'Ekran görüntüsü', at: 'ekran görüntüsüyle' }, { icon: 'shield', title: 'BTK Tüketici Şikayet', sub: 'hatların kapatılması', at: 'btk tüketici', color: '#16A34A' }] } },
   { id: 'S23', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'İYS’de RED', at: 'iys üzerinden' }, { label: '3 iş günü', sub: 'Hukuken bağlayıcı', tone: 'ok', at: '3 iş' }, { label: 'İhlal = idari ceza', sub: 'Ticaret Bakanlığı', tone: 'danger', at: 'idari ceza' }] } },
-  { id: 'S24', from: 'Telefon numaranı', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: 'Numaran temizlendi', at: 'telefon numaranı', mark: ['temizlendi'] }, { text: 'Sırada: adına şirket kurulmasını engelle', at: 'adına şirket', size: 54 }], big: { text: 'MERSİS', at: 'mersis', color: '#DC2626', sub: '1 dakikada kilit' }, icon: 'shield' } },
+  { id: 'S24', from: 'Telefon numaranı', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_002', at: 'ekrandaki', recap: 'Numaran temizlendi' } },
 ];

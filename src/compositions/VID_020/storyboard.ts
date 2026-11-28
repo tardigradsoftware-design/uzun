@@ -53,5 +53,5 @@ export const BOARD: BoardEntry[] = [
   { id: 'S21', from: 'SHGM incelemesi', title: 'Hakem', type: 'Flow', props: { nodes: [{ icon: 'search', title: 'SHGM incelemesi', at: 'shgm incelemesi' }, { icon: 'doc', title: 'Haklılık raporu', at: 'haklılık raporuyla' }, { icon: 'gavel', title: 'Tüketici Hakem Heyeti', sub: 'e-Devlet', at: 'tüketici hakem' }, { icon: 'money', title: 'Kesin tahsil', at: 'kesin olarak', color: '#16A34A' }] } },
   { id: 'S22', from: 'Süreç takvimi', title: 'Takvim', type: 'Bank', props: { title: 'Ortalama 2–4 ayda hesabında', label: 'Uçuş tazminatı (temsilî)', amount: 12600, at: 'nakit hesabına',
     side: [{ icon: 'clock', title: 'Havayolu cevap süresi: 30 gün', at: 'yasal cevap' }, { icon: 'gavel', title: 'SHGM + hakem heyeti', sub: '2–4 ay', at: 'shgm ve' }] } },
-  { id: 'S23', from: 'Uçuş rötarı ve', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: '600 €’ya kadar hakkını biliyorsun', at: 'uçuş rötarı', mark: ['biliyorsun'], size: 60 }, { text: 'Sırada: 14 gün koşulsuz iade', at: '14 günlük', size: 54 }], big: { text: '14 GÜN', at: 'koşulsuz iadedir', color: '#9333EA', sub: 'kutu açılsa bile' }, icon: 'cart' } },
+  { id: 'S23', from: 'Uçuş rötarı ve', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_013', at: 'ekrandaki', recap: '600 €’ya kadar hakkını biliyorsun' } },
 ];

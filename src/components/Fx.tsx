@@ -32,7 +32,7 @@ export const Flash: React.FC<{ at: number[]; color?: string; max?: number }> = (
   const t = useTick();
   const spaced = at.filter((a, i) => i === 0 || a - at[i - 1] >= 10);
   let o = 0; for (const a of spaced) { const d = t - a; if (d >= 0 && d < 7) o = Math.max(o, max * (d < 1 ? d : Math.pow(1 - (d - 1) / 6, 2))); }
-  return o > 0 ? <AbsoluteFill style={{ background: color, opacity: o, zIndex: 70, pointerEvents: 'none', mixBlendMode: 'screen' }} /> : null;
+  return o > 0 ? <AbsoluteFill style={{ background: color, opacity: o, zIndex: 70, pointerEvents: 'none', mixBlendMode: color.toUpperCase() === '#FFFFFF' ? 'screen' : 'normal' }} /> : null;
 };
 
 /** Scale impulse (zoom punch) multiplier at ticks. */
@@ -64,8 +64,16 @@ export const LightSweep: React.FC<{ at: number; dur?: number; width?: number; op
 };
 
 /** Deep animated backdrop for hooks: navy + moving glow orbs + perspective grid. */
-export const GlowField: React.FC<{ hue?: string; hue2?: string; intensity?: number }> = ({ hue = C.blue, hue2 = '#7C3AED', intensity = 1 }) => {
+export const GlowField: React.FC<{ hue?: string; hue2?: string; intensity?: number; light?: boolean }> = ({ hue = C.blue, hue2 = '#7C3AED', intensity = 1, light }) => {
   const t = useTick(); const s = t / TICK;
+  if (light) return (
+    <AbsoluteFill style={{ background: 'linear-gradient(160deg, #FFFFFF 0%, #F1F5F9 100%)', overflow: 'hidden' }}>
+      <div style={{ position: 'absolute', left: 960 + Math.sin(s * 0.7) * 420 - 750, top: 540 + Math.cos(s * 0.5) * 240 - 750, width: 1500, height: 1500, borderRadius: 999, background: `radial-gradient(circle, ${alpha(hue, 0.22 * intensity)}, transparent 62%)` }} />
+      <div style={{ position: 'absolute', left: 960 + Math.cos(s * 0.6) * 560 - 650, top: 540 + Math.sin(s * 0.8) * 280 - 650, width: 1300, height: 1300, borderRadius: 999, background: `radial-gradient(circle, ${alpha(hue2, 0.18 * intensity)}, transparent 62%)` }} />
+      <AbsoluteFill style={{ backgroundImage: `radial-gradient(${alpha(C.ink, 0.09)} 1.6px, transparent 1.6px)`, backgroundSize: '34px 34px', backgroundPosition: `${(t * 0.6) % 34}px 0`, maskImage: 'radial-gradient(ellipse at center, black 30%, transparent 80%)' }} />
+      <div style={{ position: 'absolute', left: -960, right: -960, bottom: -260, height: 620, transform: 'perspective(600px) rotateX(64deg)', transformOrigin: '50% 100%', backgroundImage: `linear-gradient(${alpha(hue, 0.18)} 2px, transparent 2px), linear-gradient(90deg, ${alpha(hue, 0.18)} 2px, transparent 2px)`, backgroundSize: '90px 90px', backgroundPosition: `0 ${(t * 3) % 90}px`, maskImage: 'linear-gradient(0deg, black, transparent)' }} />
+    </AbsoluteFill>
+  );
   return (
     <AbsoluteFill style={{ background: '#060B1A', overflow: 'hidden' }}>
       <div style={{ position: 'absolute', left: 960 + Math.sin(s * 0.7) * 380 - 700, top: 540 + Math.cos(s * 0.5) * 220 - 700, width: 1400, height: 1400, borderRadius: 999, background: `radial-gradient(circle, ${alpha(hue, 0.55 * intensity)}, transparent 62%)` }} />

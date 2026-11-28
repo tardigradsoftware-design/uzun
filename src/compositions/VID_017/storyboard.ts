@@ -57,5 +57,5 @@ export const BOARD: BoardEntry[] = [
     right: { title: 'Sanal kart', items: ['Limiti sadece kullanırken aç', 'Sürpriz çekim biter'], at: 'sanal kart' } } },
   { id: 'S21', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'Mağaza iadesi', sub: '3–7 iş günü', tone: 'ok', at: '3 ila' }, { label: 'Banka itirazı', sub: '30–45 gün', tone: 'warn', at: '30 ila' }, { label: 'Sonuç', sub: 'Para kartına döner', tone: 'ok', at: 'sonuçlanır' }] } },
-  { id: 'S22', from: 'Unutulan dijital', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: 'Gizli abonelikler kapandı', at: 'unutulan dijital', mark: ['kapandı'] }, { text: 'Sırada: izinsiz çekime ters ibraz', at: 'izinsiz çekim', size: 54 }], big: { text: 'TERS İBRAZ', at: 'ters ibraz başlatman', color: '#2563EB', sub: 'kuruşuna kadar' }, icon: 'card' } },
+  { id: 'S22', from: 'Unutulan dijital', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_014', at: 'ekrandaki', recap: 'Gizli abonelikler kapandı' } },
 ];

@@ -15,7 +15,9 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Para kazanma: her videonun senaryosu kendine özel; kalıplar yalnızca yapı taşı; aynı giriş/akış tekrarlanmaz; telifli öğe yok.
 
 ## İzleyici tutma katmanı (şablonda otomatik)
-- Kilitli sır kartı (META.teaser: hook'ta görünür, ilgili adımda açılır), adım başarı rozetleri + konfeti, üstte bölüm ilerleme çubuğu, 10 sn kapanış: 0–4 sn 🏆 tamamlandı, 4–10 sn YouTube bitiş ekranı alanları (video 922×518 @170,300; abone dairesi 441 @1290,338; içleri boş — YouTube doldurur).
+- Kilitli sır kartı (META.teaser: hook'ta görünür, ilgili adımda açılır), adım başarı rozetleri + konfeti, üstte bölüm ilerleme çubuğu, 10 sn kapanış = yalnızca YouTube bitiş ekranı alanları ("tamamladın" mesajı YOK) (video 922×518 @170,300; abone dairesi 441 @1290,338; içleri boş — YouTube doldurur).
+- Son sahne `NextVideo`: önerilen videonun gerçek küçük resmi + başlığı (src/catalog.ts). "Tamamlandı" tarzı çıkış sinyali verilmez.
+- Tema: META.theme 'light' | 'dark' (hook + kapanış dahil). İnfografik tipleri: Stats, Donut, Bars, Pictogram, Gauge, Chart, Calc, Timeline.
 - Müzik yok. Sahte kazanç vaadi yok (temsilî tutar etiketli).
 - Çıktılar: `storyboards/<ID>.chapters.txt` (YouTube bölümleri), `previews/<ID>/thumbnail.png` (META.thumb).
 - Dosya adı Excel'deki uzun video başlığıdır.

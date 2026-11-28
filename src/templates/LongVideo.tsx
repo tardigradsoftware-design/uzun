@@ -19,14 +19,14 @@ loadBrandFonts();
 
 export type SceneDef = Anchor & { C: React.FC; subtitle?: 'bottom' | 'top' | 'off'; sfx?: boolean };
 export type Teaser = { text: string; from: string; unlock: string };
-export type LongVideoProps = { id: string; title: string; alignment: Alignment; scenes: SceneDef[]; steps: string[]; keywords?: Record<string, string>; voice: string; teaser?: Teaser; nextTitle?: string; darkScenes?: string[] };
+export type LongVideoProps = { id: string; title: string; alignment: Alignment; scenes: SceneDef[]; steps: string[]; keywords?: Record<string, string>; voice: string; teaser?: Teaser; nextTitle?: string; darkScenes?: string[]; light?: boolean };
 
 const StepHeader: React.FC<{ steps: string[]; current: number }> = ({ steps, current }) => {
   const t = useTick(); const o = clamp(t / 10);
   return <div style={{ position: 'absolute', top: 34, left: 48, zIndex: 80, opacity: o }}><StepProgress steps={steps} current={current} /></div>;
 };
 
-export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, keywords, voice, teaser, nextTitle, darkScenes = [] }) => {
+export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, keywords, voice, teaser, nextTitle, darkScenes = [], light }) => {
   const { fps } = useVideoConfig();
   const timed = useMemo(() => timeScenes(alignment, scenes), [alignment, scenes]);
   const cues = useMemo(() => buildCues(alignment.words), [alignment]);
@@ -64,9 +64,9 @@ export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, 
         </Sequence>
       ))}
       {teaserTicks && <TeaserLock text={teaser!.text} lockAt={teaserTicks[0]} unlockAt={teaserTicks[1]} />}
-      <TopProgress nowSec={t} totalSec={alignment.durationSec + TAIL_SEC} marks={timed.filter((s, k) => s.step !== undefined && (k === 0 || timed[k - 1].step !== s.step)).map((s) => s.startSec)} dark={darkScenes.includes(timed[cur]?.id ?? '') || t >= alignment.durationSec + TAIL_SEC} />
+      <TopProgress nowSec={t} totalSec={alignment.durationSec + TAIL_SEC} marks={timed.filter((s, k) => s.step !== undefined && (k === 0 || timed[k - 1].step !== s.step)).map((s) => s.startSec)} dark={!light && (darkScenes.includes(timed[cur]?.id ?? '') || t >= alignment.durationSec + TAIL_SEC)} />
       <Sequence from={Math.round((alignment.durationSec + TAIL_SEC) * fps)} durationInFrames={Math.round(OUTRO_SEC * fps)}>
-        <Outro steps={steps} nextTitle={nextTitle} />
+        <Outro steps={steps} nextTitle={nextTitle} light={light} />
       </Sequence>
       {subPos !== 'off' && <SubtitleSystem words={alignment.words} cues={cues} keywords={keywords} position={subPos} />}
       <Audio src={staticFile(voice)} />

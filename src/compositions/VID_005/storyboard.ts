@@ -60,5 +60,5 @@ export const BOARD: BoardEntry[] = [
     submit: { label: 'Başvur', at: 'ücretsiz bu' }, success: { title: 'Başvuru alındı', sub: 'Karar → ceza silinir' } } },
   { id: 'S22', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'e-Devlet fesih onayı', at: 'e-devlet fesih' }, { label: '24 saat', sub: 'Ücretlendirme durur', tone: 'ok', at: '24 saat' }, { label: 'Cihaz iadesi', sub: 'Sıfır cezayla kapanır', tone: 'ok', at: 'cihaz iadesi' }] } },
-  { id: 'S23', from: 'İnternet operatörünün', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: 'Cayma bedelinden kurtuldun', at: 'internet operatörünün', mark: ['kurtuldun'] }, { text: 'Sırada: kredi hayat sigortası iaden', at: 'hayat sigortası', size: 54 }], big: { text: '₺ İADE', at: 'binlerce', color: '#16A34A', sub: 'şubeye gitmeden' }, icon: 'shield' } },
+  { id: 'S23', from: 'İnternet operatörünün', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_003', at: 'ekrandaki', recap: 'Cayma bedelinden kurtuldun' } },
 ];

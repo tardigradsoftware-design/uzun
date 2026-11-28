@@ -56,5 +56,5 @@ export const BOARD: BoardEntry[] = [
   { id: 'S21', from: 'Heyet cihazı', title: 'Sonuç', type: 'Flow', props: { nodes: [{ icon: 'search', title: 'Tarafsız bilirkişi', sub: 'ücretsiz inceleme', at: 'tarafsız bilirkişiye' }, { icon: 'check', title: 'Lehine karar', at: 'lehine karar' }, { icon: 'gavel', title: 'Uymazsa icra takibi', sub: 'kararla doğrudan', at: 'icra takibi', color: '#16A34A' }] } },
   { id: 'S22', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'TÜBİS başvurusu', at: 'tübis' }, { label: 'Ücretsiz bilirkişi', at: 'ücretsiz bilirkişi' }, { label: '2–4 ay', sub: 'Sıfır ürün veya tam iade', tone: 'ok', at: '2 ila' }] } },
-  { id: 'S23', from: 'Yetkili servisin', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: '“Kullanıcı hatası” bahanesini bozdun', at: 'yetkili servisin', mark: ['bozdun'] }, { text: 'Sırada: kart aidatlarını 10 yıl geriye al', at: 'kredi kartı', size: 54 }], big: { text: '10 YIL', at: 'geriye dönük', color: '#16A34A', sub: 'nakit aidat iadesi' }, icon: 'card' } },
+  { id: 'S23', from: 'Yetkili servisin', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_006', at: 'ekrandaki', recap: '“Kullanıcı hatası” bahanesini bozdun' } },
 ];

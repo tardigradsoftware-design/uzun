@@ -70,6 +70,5 @@ export const BOARD: BoardEntry[] = [
     nodes: [{ icon: 'doc', title: 'Yazılı talep + poliçe', sub: 'elindeki belgeler', at: 'yazılı iptal talebin' }, { icon: 'alert', title: 'BDDK e-Şikayet', sub: 'e-Devlet üzerinden', at: 'bddk' }, { icon: 'scale', title: 'Sigorta Tahkim Komisyonu', sub: 'sigortatahkim.org', at: 'sigorta tahkim' }, { icon: 'money', title: 'Kuruşu kuruşuna', sub: 'paranı al', at: 'kuruşu', color: '#16A34A' }] } },
   { id: 'S24', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'Yazılı başvuru', sub: 'Talep gönderildi', at: 'yazılı başvurudan' }, { label: 'En geç 15 iş günü', sub: 'Prim iadesi hesabına', tone: 'ok', at: 'en geç' }, { label: 'Ret: Tahkim', sub: 'Ortalama 2–4 ay', tone: 'warn', at: 'ret gelirse' }] } },
-  { id: 'S25', from: 'Kredi hayat sigortası paranı', title: 'Sıradaki', type: 'Bank', props: { title: 'Sigorta paran bankada kalmadı', label: 'Prim iadesi (temsilî)', amount: 5400, at: 'bankada bırakmadın',
-    side: [{ icon: 'piggy', title: 'Eski işyeri BES kesintileri', sub: 'Haberin olmadan bekliyor olabilir', at: 'eski işyerlerinden' }, { icon: 'shield', title: 'SGK şahıs ödemeleri', sub: 'e-Devlet’ten kontrol et', at: 'sgk şahıs' }] } },
+  { id: 'S25', from: 'Kredi hayat sigortası paranı', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_001', at: 'ekrandaki', recap: 'Sigorta paran bankada kalmadı' } },
 ];

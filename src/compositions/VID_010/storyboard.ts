@@ -57,5 +57,5 @@ export const BOARD: BoardEntry[] = [
     right: { title: 'Kendin satarken', items: ['Tapu müdürlüğüne kimliğinle git', 'veya Web Tapu → Beyan Kaldırma'], at: 'ileride mülkünü' } } },
   { id: 'S21', from: 'İşlem takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'İşlem takvimi: anlık',
     points: [{ label: 'SMS onayı', at: 'sms onayını' }, { label: 'Resmi şerh', sub: 'Aynı saniye', tone: 'ok', at: 'resmi şerh' }, { label: 'Sen kaldırana kadar', sub: 'Vekaletle satış yok', tone: 'ok', at: 'bizzat kaldırmadığın' }] } },
-  { id: 'S22', from: 'Tapulu mülkünü', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: 'Tapun artık kilitli', at: 'tapulu mülkünü', mark: ['kilitli'] }, { text: 'Sırada: adına şirket kurulmasını engelle', at: 'şirket kurup', size: 54 }], big: { text: 'MERSİS', at: 'mersis', color: '#DC2626', sub: 'şirket kilidi · 1 dakika' }, icon: 'shield' } },
+  { id: 'S22', from: 'Tapulu mülkünü', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_002', at: 'ekrandaki', recap: 'Tapun artık kilitli' } },
 ];

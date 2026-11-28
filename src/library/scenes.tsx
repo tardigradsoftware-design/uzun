@@ -16,8 +16,10 @@ import { Flash, GlowField, LightSweep, Particles, RingBurst, SlamText, Streaks, 
 import { Energy, Flow, Headline, Icon, IconName, InfoCard, Kicker, Note, Tile, fadeIn, fadeOut, sp } from './ui';
 import { PortalStage, PortalSpec } from './Portal';
 import { At, useAt } from './time';
+import { CATALOG } from '../catalog';
+import { Thumbnail } from '../templates/Thumbnail';
 
-export type Accent = { a: string; b: string };
+export type Accent = { a: string; b: string; mode?: 'dark' | 'light' };
 const ThemeCtx = React.createContext<Accent>({ a: C.blue, b: C.green });
 export const ThemeProvider = ThemeCtx.Provider;
 const useAccent = () => React.useContext(ThemeCtx);
@@ -27,9 +29,15 @@ export type Beat = { text: string; at: At; color?: string; size?: number; hit?: 
 export type HookItem = { icon?: IconName; label: string; sub?: string; color?: string; at: At };
 export type HookProps = { mode: 'reveal' | 'alarm' | 'countdown' | 'stack' | 'phone' | 'split'; beats: Beat[]; reveal?: { text: string; at: At; color?: string; sub?: string }; items?: HookItem[]; count?: { from: number; to: number; at: At; until: At; suffix?: string }; riser?: boolean };
 
-const Glass: React.FC<{ children: React.ReactNode; style?: React.CSSProperties; tint?: string }> = ({ children, style, tint = '#93C5FD' }) => (
-  <div style={{ borderRadius: 28, background: `linear-gradient(150deg, ${alpha('#FFFFFF', 0.14)}, ${alpha('#FFFFFF', 0.04)})`, border: `1.5px solid ${alpha(tint, 0.4)}`, boxShadow: `0 30px 80px rgba(0,0,0,0.45), inset 0 1px 0 ${alpha('#FFFFFF', 0.25)}, 0 0 60px ${alpha(tint, 0.18)}`, color: '#fff', fontFamily: F.ui, ...style }}>{children}</div>
-);
+/** açık temada pastel vurgu renklerini okunur tonlara çevir */
+const STRONG: Record<string, string> = { '#4ADE80': C.green, '#86EFAC': C.green, '#F87171': C.red, '#FCA5A5': C.red, '#FDE68A': C.amber, '#FCD34D': C.amber, '#FBBF24': C.amber, '#93C5FD': C.blue, '#60A5FA': C.blue, '#5EEAD4': '#0F766E', '#C4B5FD': '#6D28D9', '#D8B4FE': '#7E22CE', '#FDBA74': '#C2410C', '#F9A8D4': '#BE185D', '#A5B4FC': '#4338CA', '#7DD3FC': '#0369A1', '#67E8F9': '#0E7490' };
+export const useLight = () => React.useContext(ThemeCtx).mode === 'light';
+const strong = (c: string | undefined, light: boolean) => (c && light ? STRONG[c.toUpperCase()] ?? c : c);
+const Glass: React.FC<{ children: React.ReactNode; style?: React.CSSProperties; tint?: string }> = ({ children, style, tint = '#93C5FD' }) => {
+  const L = useLight();
+  if (L) { const tc = strong(tint, true)!; return <div style={{ borderRadius: 28, background: C.white, border: `2px solid ${alpha(tc, 0.35)}`, boxShadow: `0 30px 70px ${alpha(C.ink, 0.14)}, 0 0 0 6px ${alpha(tc, 0.06)}`, color: C.ink, fontFamily: F.ui, ...style }}>{children}</div>; }
+  return <div style={{ borderRadius: 28, background: `linear-gradient(150deg, ${alpha('#FFFFFF', 0.14)}, ${alpha('#FFFFFF', 0.04)})`, border: `1.5px solid ${alpha(tint, 0.4)}`, boxShadow: `0 30px 80px rgba(0,0,0,0.45), inset 0 1px 0 ${alpha('#FFFFFF', 0.25)}, 0 0 60px ${alpha(tint, 0.18)}`, color: '#fff', fontFamily: F.ui, ...style }}>{children}</div>;
+};
 
 const Scramble: React.FC<{ text: string; at: number; settle: number; size: number; color: string }> = ({ text, at, settle, size, color }) => {
   const t = useTick(); if (t < at) return null;
@@ -38,9 +46,12 @@ const Scramble: React.FC<{ text: string; at: number; settle: number; size: numbe
   return <div style={{ fontFamily: F.head, fontWeight: 800, fontSize: size, color, letterSpacing: '-0.03em', textShadow: `0 0 70px ${alpha(color, 0.75)}`, fontVariantNumeric: 'tabular-nums', transform: `scale(${0.7 + 0.3 * springStep((t - at) / TICK, SPRING.pop)})`, whiteSpace: 'nowrap' }}>{out}</div>;
 };
 
-export const Hook: React.FC<HookProps> = ({ mode, beats, reveal, items = [], count, riser = true }) => {
-  const { T } = useAt(); const t = useTick(); const acc = useAccent();
-  const bs = beats.map((b) => ({ ...b, t0: T(b.at) }));
+export const Hook: React.FC<HookProps> = ({ mode, beats, reveal: reveal0, items: items0 = [], count, riser = true }) => {
+  let reveal = reveal0; let items = items0;
+  const { T } = useAt(); const t = useTick(); const acc = useAccent(); const L = acc.mode === 'light';
+  const bs = beats.map((b) => ({ ...b, t0: T(b.at), color: strong(b.color, L) }));
+  if (reveal) reveal = { ...reveal, color: strong(reveal.color, L) };
+  items = items.map((x) => ({ ...x, color: strong(x.color, L) }));
   const cur = bs.reduce((k, b, i) => (t >= b.t0 - 2 ? i : k), 0);
   const rAt = reveal ? T(reveal.at) : 1e9; const its = items.map((x) => ({ ...x, t0: T(x.at) }));
   const hits = [...bs.filter((b) => b.hit !== false).map((b) => b.t0), ...(reveal ? [rAt] : [])];
@@ -50,27 +61,27 @@ export const Hook: React.FC<HookProps> = ({ mode, beats, reveal, items = [], cou
   const center = mode === 'reveal' || mode === 'alarm' || mode === 'countdown';
   return (
     <AbsoluteFill>
-      <GlowField hue={hue} hue2={hue2} intensity={mode === 'alarm' ? 1.2 : 1} />
-      <Particles n={60} seed={'h' + beats[0].text} color={mode === 'alarm' ? '#FCA5A5' : '#93C5FD'} speed={1.5} burstAt={rAt < 1e9 ? rAt : undefined} />
+      <GlowField hue={hue} hue2={hue2} intensity={mode === 'alarm' ? 1.2 : 1} light={L} />
+      <Particles n={60} seed={'h' + beats[0].text} color={L ? acc.a : mode === 'alarm' ? '#FCA5A5' : '#93C5FD'} speed={1.5} burstAt={rAt < 1e9 ? rAt : undefined} />
       <AbsoluteFill style={{ transform: `translate(${s.x}px, ${s.y}px) rotate(${s.r}deg) scale(${z})` }}>
         {/* beat lines: each beat replaces the previous one */}
         <div key={cur} style={{ position: 'absolute', left: 0, right: 0, top: center ? (t >= rAt ? 150 : 330) : 110, textAlign: 'center', transition: 'none' }}>
-          <SlamText size={beat.size ?? (center && t < rAt ? (its.length && mode !== 'countdown' ? 100 : 120) : 84)} words={words.map((w, i) => ({ text: w, at: beat.t0 + i * 2.2, color: beat.color && i === words.length - 1 ? beat.color : undefined, glow: !!beat.color && i === words.length - 1 }))} maxWidth={its.length && (mode === 'reveal' || mode === 'alarm') ? 1250 : 1650} style={{ margin: '0 auto' }} />
+          <SlamText color={L ? C.ink : '#fff'} size={beat.size ?? (center && t < rAt ? (its.length && mode !== 'countdown' ? 100 : 120) : 84)} words={words.map((w, i) => ({ text: w, at: beat.t0 + i * 2.2, color: beat.color && i === words.length - 1 ? beat.color : undefined, glow: !!beat.color && i === words.length - 1 }))} maxWidth={its.length && (mode === 'reveal' || mode === 'alarm') ? 1250 : 1650} style={{ margin: '0 auto' }} />
         </div>
         {mode === 'alarm' && (() => { const pulse = 1 + 0.06 * Math.sin(t / 3); return (
-          <div style={{ position: 'absolute', left: 960 - 150, top: t >= rAt ? 640 : 120, width: 300, height: 300, borderRadius: 999, background: 'radial-gradient(circle, rgba(248,113,113,0.5), rgba(127,29,29,0.1) 70%)', display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${pulse * (t >= rAt ? 0.7 : 1)})`, opacity: t >= rAt ? 0.9 : 1, filter: 'drop-shadow(0 0 40px #EF4444)' }}><Icon name="alert" size={170} color="#FEE2E2" stroke={1.8} /></div>); })()}
+          <div style={{ position: 'absolute', left: 960 - 150, top: t >= rAt ? 640 : 120, width: 300, height: 300, borderRadius: 999, background: 'radial-gradient(circle, rgba(248,113,113,0.5), rgba(127,29,29,0.1) 70%)', display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${pulse * (t >= rAt ? 0.7 : 1)})`, opacity: t >= rAt ? 0.9 : 1, filter: 'drop-shadow(0 0 40px #EF4444)' }}><Icon name="alert" size={170} color={L ? C.red : "#FEE2E2"} stroke={1.8} /></div>); })()}
         {mode === 'countdown' && count && (() => { const a = T(count.at), u = T(count.until); const p = EASE.cubicInOut(clamp((t - a) / Math.max(1, u - a))); const v = Math.round(count.from + (count.to - count.from) * p); return t >= a - 2 && t < rAt ? (
-          <div style={{ position: 'absolute', left: 0, right: 0, top: 560, textAlign: 'center', fontFamily: F.head, fontWeight: 800, fontSize: 240, color: '#FDE68A', textShadow: '0 0 80px rgba(250,204,21,0.6)', fontVariantNumeric: 'tabular-nums' }}>{v}{count.suffix ?? ''}</div>) : null; })()}
-        {mode === 'reveal' && reveal && <div style={{ position: 'absolute', left: 0, right: 0, top: 420, display: 'flex', justifyContent: 'center' }}><Scramble text={reveal.text} at={rAt} settle={rAt + 8} size={230} color={reveal.color ?? '#4ADE80'} /></div>}
-        {mode !== 'reveal' && reveal && t >= rAt && <div style={{ position: 'absolute', left: 0, right: 0, top: mode === 'alarm' ? 360 : 420, textAlign: 'center' }}><SlamText size={150} words={[{ text: reveal.text, at: rAt, color: reveal.color ?? '#FDE68A', glow: true }]} /></div>}
-        {reveal?.sub && t >= rAt + 8 && <div style={{ position: 'absolute', left: 0, right: 0, top: 690, textAlign: 'center', fontFamily: F.ui, fontWeight: 700, fontSize: 40, color: '#CBD5E1', opacity: fadeIn(t, rAt + 8) }}>{reveal.sub}</div>}
+          <div style={{ position: 'absolute', left: 0, right: 0, top: 560, textAlign: 'center', fontFamily: F.head, fontWeight: 800, fontSize: 240, color: L ? C.amber : '#FDE68A', textShadow: L ? 'none' : '0 0 80px rgba(250,204,21,0.6)', fontVariantNumeric: 'tabular-nums' }}>{v}{count.suffix ?? ''}</div>) : null; })()}
+        {mode === 'reveal' && reveal && <div style={{ position: 'absolute', left: 0, right: 0, top: 420, display: 'flex', justifyContent: 'center' }}><Scramble text={reveal.text} at={rAt} settle={rAt + 8} size={230} color={reveal.color ?? (L ? C.green : '#4ADE80')} /></div>}
+        {mode !== 'reveal' && reveal && t >= rAt && <div style={{ position: 'absolute', left: 0, right: 0, top: mode === 'alarm' ? 360 : 420, textAlign: 'center' }}><SlamText size={150} color={L ? C.ink : '#fff'} words={[{ text: reveal.text, at: rAt, color: reveal.color ?? (L ? C.amber : '#FDE68A'), glow: !L }]} /></div>}
+        {reveal?.sub && t >= rAt + 8 && <div style={{ position: 'absolute', left: 0, right: 0, top: 690, textAlign: 'center', fontFamily: F.ui, fontWeight: 700, fontSize: 40, color: L ? C.muted : '#CBD5E1', opacity: fadeIn(t, rAt + 8) }}>{reveal.sub}</div>}
         {mode === 'stack' && <div style={{ position: 'absolute', left: 0, right: 0, top: 380, display: 'flex', justifyContent: 'center', gap: 28, perspective: 1400 }}>
           {its.map((x, i) => { const p = springStep((t - x.t0) / TICK, SPRING.pop); const col = x.color ?? acc.a; return (
             <div key={i} style={{ opacity: clamp((t - x.t0) / 4), transform: `translateY(${(1 - p) * 260}px) rotateY(${(i - (its.length - 1) / 2) * 10}deg) scale(${0.8 + 0.2 * p})` }}>
               <Glass tint={col} style={{ width: 300, height: 300, padding: 30, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
                 <div style={{ fontFamily: F.head, fontWeight: 800, fontSize: 80, color: col, lineHeight: 1 }}>{i + 1}</div>
                 {x.icon && <Icon name={x.icon} size={60} color={col} />}
-                <div><div style={{ fontSize: 30, fontWeight: 800, lineHeight: 1.15 }}>{x.label}</div>{x.sub && <div style={{ fontSize: 20, color: '#CBD5E1', marginTop: 4 }}>{x.sub}</div>}</div>
+                <div><div style={{ fontSize: 30, fontWeight: 800, lineHeight: 1.15 }}>{x.label}</div>{x.sub && <div style={{ fontSize: 20, color: L ? C.muted : '#CBD5E1', marginTop: 4 }}>{x.sub}</div>}</div>
               </Glass>
             </div>); })}
         </div>}
@@ -92,20 +103,20 @@ export const Hook: React.FC<HookProps> = ({ mode, beats, reveal, items = [], cou
           </div>
         </div>}
         {mode === 'split' && its.length >= 2 && <div style={{ position: 'absolute', left: 140, right: 140, top: 340, display: 'flex', gap: 60, alignItems: 'stretch' }}>
-          {its.slice(0, 2).map((x, i) => { const p = springStep((t - x.t0) / TICK, SPRING.pop); const col = x.color ?? (i ? '#4ADE80' : '#F87171'); return (
+          {its.slice(0, 2).map((x, i) => { const p = springStep((t - x.t0) / TICK, SPRING.pop); const col = x.color ?? (i ? (L ? C.green : '#4ADE80') : (L ? C.red : '#F87171')); return (
             <div key={i} style={{ flex: 1, opacity: clamp((t - x.t0) / 4), transform: `translateX(${(1 - p) * (i ? 200 : -200)}px)` }}>
               <Glass tint={col} style={{ height: 380, padding: 40, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 24 }}>
                 {x.icon && <Icon name={x.icon} size={90} color={col} />}
                 <div style={{ fontFamily: F.head, fontSize: 56, fontWeight: 800, color: col, lineHeight: 1.05 }}>{x.label}</div>
-                {x.sub && <div style={{ fontSize: 30, color: '#E2E8F0', fontWeight: 600 }}>{x.sub}</div>}
+                {x.sub && <div style={{ fontSize: 30, color: L ? C.muted : '#E2E8F0', fontWeight: 600 }}>{x.sub}</div>}
               </Glass>
             </div>); })}
-          <div style={{ position: 'absolute', left: '50%', top: 150, transform: 'translateX(-50%)', width: 110, height: 110, borderRadius: 99, background: '#fff', color: C.ink, fontFamily: F.head, fontWeight: 800, fontSize: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 0 60px rgba(255,255,255,0.5)', opacity: fadeIn(t, its[1].t0) }}>VS</div>
+          <div style={{ position: 'absolute', left: '50%', top: 150, transform: 'translateX(-50%)', width: 110, height: 110, borderRadius: 99, background: L ? C.ink : '#fff', color: L ? '#fff' : C.ink, fontFamily: F.head, fontWeight: 800, fontSize: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: L ? `0 20px 40px ${alpha(C.ink, 0.3)}` : '0 0 60px rgba(255,255,255,0.5)', opacity: fadeIn(t, its[1].t0) }}>VS</div>
         </div>}
       </AbsoluteFill>
-      {hits.map((h, i) => <RingBurst key={i} at={h} color={mode === 'alarm' ? '#F87171' : '#93C5FD'} size={1100 + i * 100} />)}
+      {hits.map((h, i) => <RingBurst key={i} at={h} color={L ? acc.a : mode === 'alarm' ? '#F87171' : '#93C5FD'} size={1100 + i * 100} />)}
       <Streaks at={bs[0].t0} /><LightSweep at={rAt < 1e9 ? rAt + 4 : bs[bs.length - 1].t0 + 6} />
-      <Flash at={hits.filter((_, i) => i % 2 === 0 || i === hits.length - 1)} max={0.7} />
+      <Flash at={hits.filter((_, i) => i % 2 === 0 || i === hits.length - 1)} max={L ? 0.35 : 0.7} color={L ? acc.a : '#FFFFFF'} />
       {riser && <Sfx at={0} name="riser" volume={0.3} />}
       {hits.map((h, i) => <Sfx key={i} at={h} name="impact" volume={0.38} />)}
       {its.map((x, i) => <Sfx key={'i' + i} at={x.t0} name={mode === 'phone' ? 'notify' : 'swish'} volume={0.22} />)}
@@ -479,7 +490,180 @@ export const Chart: React.FC<ChartProps> = ({ title, bars, at, unit = '', note =
   );
 };
 
-export const LIB = { Hook, Step, Search, Table, Form, Phone, Sms, Statement, Cards, Flow: FlowScene, Timeline: TimelineScene, Compare, Doc, Bank, Calc, Warn, Question, Checklist, Cta, Sources, Chart } as const;
+
+/* ───────────────────────── İNFOGRAFİKLER ───────────────────────── */
+const Panel: React.FC<{ children: React.ReactNode; style?: React.CSSProperties; at: number }> = ({ children, style, at }) => {
+  const t = useTick(); const p = sp(t, at, SPRING.ui);
+  return <div style={{ borderRadius: R.xl, background: C.white, boxShadow: `0 30px 70px ${alpha(C.ink, 0.12)}`, border: `1px solid ${C.line}`, padding: 36, fontFamily: F.ui, opacity: fadeIn(t, at), transform: `translateY(${(1 - p) * 40}px) scale(${0.96 + 0.04 * p})`, ...style }}>{children}</div>;
+};
+const countFmt = (v: number, d = 0) => v.toLocaleString('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d });
+
+/** KPI kutuları: sayaçla dolan büyük rakamlar + halka ilerleme. */
+export type StatsProps = { title?: string; stats: Array<{ value: number; prefix?: string; suffix?: string; decimals?: number; label: string; sub?: string; icon?: IconName; at: At; color?: string; ring?: number }>; hits?: At[] };
+export const Stats: React.FC<StatsProps> = ({ title, stats, hits = [] }) => {
+  const { T } = useAt(); const t = useTick(); const acc = useAccent(); const n = stats.length; const w = (1600 - (n - 1) * 36) / n;
+  return (
+    <Energy hits={hits.map((h) => T(h))} particles={'kpi' + stats[0].label}>
+      {title && <div style={{ position: 'absolute', left: 160, top: 160 }}><Headline text={title} at={0} size={64} mark={[title.split(' ').slice(-1)[0]]} maxWidth={1600} /></div>}
+      <div style={{ position: 'absolute', left: 160, top: title ? 360 : 260, display: 'flex', gap: 36 }}>
+        {stats.map((st, i) => { const a = T(st.at); const col = st.color ?? [acc.a, acc.b, C.amber, C.blue][i % 4]; const p = EASE.cubicOut(clamp((t - a) / 28)); const R0 = 70, L0 = 2 * Math.PI * R0; const ring = st.ring ?? 1;
+          return (
+            <Panel key={i} at={a - 4} style={{ width: w, height: 430, display: 'flex', flexDirection: 'column', justifyContent: 'space-between', borderTop: `8px solid ${col}` }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                {st.icon && <Tile icon={st.icon} color={col} size={76} />}
+                <svg width={160} height={160}><circle cx={80} cy={80} r={R0} fill="none" stroke={alpha(col, 0.15)} strokeWidth={14} /><circle cx={80} cy={80} r={R0} fill="none" stroke={col} strokeWidth={14} strokeLinecap="round" strokeDasharray={L0} strokeDashoffset={L0 * (1 - p * ring)} transform="rotate(-90 80 80)" /><text x={80} y={92} textAnchor="middle" fontFamily={F.head} fontWeight={800} fontSize={34} fill={col}>{Math.round(p * ring * 100)}%</text></svg>
+              </div>
+              <div>
+                <div style={{ fontFamily: F.head, fontWeight: 800, fontSize: 92, color: C.ink, letterSpacing: '-0.04em', lineHeight: 1, fontVariantNumeric: 'tabular-nums' }}>{st.prefix ?? ''}{countFmt(st.value * p, st.decimals ?? 0)}<span style={{ fontSize: 52, color: col }}>{st.suffix ?? ''}</span></div>
+                <div style={{ marginTop: 14, fontSize: 28, fontWeight: 750, color: C.ink2 }}>{st.label}</div>
+                {st.sub && <div style={{ marginTop: 6, fontSize: 21, color: C.muted }}>{st.sub}</div>}
+              </div>
+            </Panel>); })}
+      </div>
+      {stats.map((st, i) => <Sfx key={i} at={T(st.at)} name="pop" volume={0.2} />)}
+    </Energy>
+  );
+};
+
+/** Halka grafik + açıklamalar. */
+export type DonutProps = { title: string; segments: Array<{ label: string; value: number; color?: string; sub?: string }>; at: At; center?: { value: string; label: string }; note?: string };
+export const Donut: React.FC<DonutProps> = ({ title, segments, at, center, note = 'Temsilî dağılım' }) => {
+  const { T } = useAt(); const t = useTick(); const acc = useAccent(); const a = T(at);
+  const total = segments.reduce((s, x) => s + x.value, 0); const R0 = 210, L0 = 2 * Math.PI * R0; const cols = [acc.a, acc.b, C.amber, C.red, C.blue];
+  let acc0 = 0;
+  return (
+    <Energy hits={[a + 30]} particles={'dn' + title}>
+      <div style={{ position: 'absolute', left: 160, top: 170, width: 760 }}><Headline text={title} at={0} size={62} maxWidth={760} /></div>
+      <div style={{ position: 'absolute', left: 170, top: 380, display: 'flex', flexDirection: 'column', gap: 20 }}>
+        {segments.map((sg, i) => { const c = sg.color ?? cols[i % cols.length]; const d = a + i * 8; return (
+          <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 18, fontFamily: F.ui, opacity: fadeIn(t, d), transform: `translateX(${(1 - sp(t, d)) * -30}px)` }}>
+            <span style={{ width: 26, height: 26, borderRadius: 8, background: c }} />
+            <div><div style={{ fontSize: 30, fontWeight: 800, color: C.ink }}>{sg.label} <span style={{ color: c }}>%{Math.round((sg.value / total) * 100)}</span></div>{sg.sub && <div style={{ fontSize: 21, color: C.muted }}>{sg.sub}</div>}</div>
+          </div>); })}
+        <div style={{ marginTop: 10, fontSize: 17, fontWeight: 700, color: C.amber, fontFamily: F.ui, opacity: fadeIn(t, a + 20) }}>{note}</div>
+      </div>
+      <div style={{ position: 'absolute', left: 1080, top: 170, opacity: fadeIn(t, a - 6) }}>
+        <svg width={620} height={620} style={{ filter: `drop-shadow(0 30px 50px ${alpha(C.ink, 0.15)})` }}>
+          <circle cx={310} cy={310} r={R0} fill="none" stroke={C.line} strokeWidth={90} />
+          {segments.map((sg, i) => { const c = sg.color ?? cols[i % cols.length]; const frac = sg.value / total; const p = EASE.cubicOut(clamp((t - a - i * 8) / 22)); const off = acc0; acc0 += frac;
+            return <circle key={i} cx={310} cy={310} r={R0} fill="none" stroke={c} strokeWidth={90} strokeDasharray={`${L0 * frac * p} ${L0}`} strokeDashoffset={-L0 * off} transform="rotate(-90 310 310)" />; })}
+        </svg>
+        {center && <div style={{ position: 'absolute', left: 0, top: 0, width: 620, height: 620, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', fontFamily: F.head, opacity: fadeIn(t, a + 16) }}><div style={{ fontSize: 86, fontWeight: 800, color: C.ink, letterSpacing: '-0.03em' }}>{center.value}</div><div style={{ fontSize: 26, fontWeight: 700, color: C.muted, fontFamily: F.ui }}>{center.label}</div></div>}
+      </div>
+      <Sfx at={a} name="whoosh" volume={0.2} />
+    </Energy>
+  );
+};
+
+/** Yatay çubuk karşılaştırma. */
+export type BarsProps = { title: string; bars: Array<{ label: string; value: number; display?: string; at: At; tone?: Tone }>; unit?: string; note?: string; side?: string };
+export const Bars: React.FC<BarsProps> = ({ title, bars, unit = '', note, side }) => {
+  const { T } = useAt(); const t = useTick(); const acc = useAccent(); const max = Math.max(...bars.map((b) => b.value));
+  const tc = (tn?: Tone, i = 0) => (tn === 'ok' ? C.green : tn === 'danger' ? C.red : tn === 'warn' ? C.amber : [acc.a, acc.b][i % 2]);
+  return (
+    <Energy hits={[T(bars[bars.length - 1].at)]} particles={'br' + title}>
+      <div style={{ position: 'absolute', left: 160, top: 160, width: 1600 }}><Headline text={title} at={0} size={62} maxWidth={1600} />{side && <div style={{ marginTop: 14, fontFamily: F.ui, fontSize: 28, color: C.muted, opacity: fadeIn(t, 10) }}>{side}</div>}</div>
+      <Panel at={T(bars[0].at) - 8} style={{ position: 'absolute', left: 160, top: side ? 380 : 330, width: 1600 - 72, display: 'flex', flexDirection: 'column', gap: 30 }}>
+        {bars.map((b, i) => { const a = T(b.at); const p = EASE.cubicOut(clamp((t - a) / 22)); const c = tc(b.tone, i); return (
+          <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 24, opacity: 0.25 + 0.75 * fadeIn(t, a - 4) }}>
+            <div style={{ width: 330, fontSize: 28, fontWeight: 750, color: C.ink }}>{b.label}</div>
+            <div style={{ flex: 1, height: 56, borderRadius: 16, background: alpha(c, 0.1), overflow: 'hidden' }}><div style={{ height: '100%', width: `${(b.value / max) * 100 * p}%`, borderRadius: 16, background: `linear-gradient(90deg, ${alpha(c, 0.75)}, ${c})` }} /></div>
+            <div style={{ width: 200, textAlign: 'right', fontFamily: F.head, fontSize: 40, fontWeight: 800, color: c, fontVariantNumeric: 'tabular-nums' }}>{b.display ?? countFmt(b.value * p) + unit}</div>
+          </div>); })}
+        {note && <div style={{ fontSize: 17, fontWeight: 700, color: C.amber }}>{note}</div>}
+      </Panel>
+      {bars.map((b, i) => <Sfx key={i} at={T(b.at)} name="pop" volume={0.16} />)}
+    </Energy>
+  );
+};
+
+/** Piktogram: N ikondan K tanesi vurgulanır (ör. 10 yılın 10'u). */
+export type PictogramProps = { title: string; total: number; highlight: number; icon: IconName; at: At; label: string; sub?: string; color?: string; perRow?: number };
+export const Pictogram: React.FC<PictogramProps> = ({ title, total, highlight, icon, at, label, sub, color, perRow = 10 }) => {
+  const { T } = useAt(); const t = useTick(); const acc = useAccent(); const a = T(at); const col = color ?? acc.a; const each = 3;
+  const on = Math.min(highlight, Math.max(0, Math.floor((t - a) / each)));
+  return (
+    <Energy hits={[a + highlight * each]} particles={'pg' + title}>
+      <div style={{ position: 'absolute', left: 160, top: 170 }}><Headline text={title} at={0} size={64} maxWidth={1600} /></div>
+      <div style={{ position: 'absolute', left: 160, top: 370, width: 1600, display: 'grid', gridTemplateColumns: `repeat(${perRow}, 1fr)`, gap: 20 }}>
+        {Array.from({ length: total }, (_, i) => { const lit = i < on; const p = sp(t, a + i * each, SPRING.pop); return (
+          <div key={i} style={{ height: 150, borderRadius: 26, background: lit ? alpha(col, 0.12) : C.white, border: `3px solid ${lit ? col : C.line}`, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 6, transform: `scale(${lit ? 0.9 + 0.1 * p : 0.92})`, boxShadow: lit ? `0 16px 30px ${alpha(col, 0.25)}` : 'none' }}>
+            <Icon name={icon} size={60} color={lit ? col : C.line2} stroke={2} /><span style={{ fontFamily: F.head, fontWeight: 800, fontSize: 22, color: lit ? col : C.faint }}>{i + 1}</span>
+          </div>); })}
+      </div>
+      <div style={{ position: 'absolute', left: 160, top: 760, display: 'flex', alignItems: 'baseline', gap: 22, fontFamily: F.head, opacity: fadeIn(t, a + 6) }}>
+        <span style={{ fontSize: 110, fontWeight: 800, color: col, letterSpacing: '-0.04em', lineHeight: 1, fontVariantNumeric: 'tabular-nums' }}>{on}/{total}</span>
+        <span style={{ fontSize: 40, fontWeight: 800, color: C.ink }}>{label}</span>{sub && <span style={{ fontFamily: F.ui, fontSize: 26, color: C.muted }}>{sub}</span>}
+      </div>
+      {Array.from({ length: highlight }, (_, i) => <Sfx key={i} at={a + i * each} name="key" volume={0.18} />)}<Sfx at={a + highlight * each} name="success" volume={0.25} />
+    </Energy>
+  );
+};
+
+/** Gösterge (yarım daire) — 0..100 değer. */
+export type GaugeProps = { title: string; value: number; at: At; label: string; sub?: string; left?: { text: string; tone?: Tone }; right?: { text: string; tone?: Tone }; side?: Array<{ icon: IconName; title: string; sub?: string; at: At; color?: string }> };
+export const Gauge: React.FC<GaugeProps> = ({ title, value, at, label, sub, left, right, side = [] }) => {
+  const { T } = useAt(); const t = useTick(); const acc = useAccent(); const a = T(at); const p = EASE.cubicOut(clamp((t - a) / 34)); const v = value * p;
+  const R0 = 300, cx = 360, cy = 360; const ang = Math.PI * (1 - v / 100); const nx = cx + Math.cos(ang) * (R0 - 40), ny = cy - Math.sin(ang) * (R0 - 40); const L0 = Math.PI * R0;
+  const col = v > 66 ? C.green : v > 33 ? C.amber : C.red;
+  return (
+    <Energy hits={[a + 34]} particles={'gg' + title}>
+      <div style={{ position: 'absolute', left: 160, top: 160, width: side.length ? 760 : 1600 }}><Headline text={title} at={0} size={62} maxWidth={side.length ? 760 : 1600} /></div>
+      <div style={{ position: 'absolute', left: side.length ? 160 : 600, top: 330, opacity: fadeIn(t, a - 6) }}>
+        <svg width={720} height={420}>
+          <path d={`M ${cx - R0} ${cy} A ${R0} ${R0} 0 0 1 ${cx + R0} ${cy}`} fill="none" stroke={C.line} strokeWidth={56} strokeLinecap="round" />
+          <path d={`M ${cx - R0} ${cy} A ${R0} ${R0} 0 0 1 ${cx + R0} ${cy}`} fill="none" stroke={col} strokeWidth={56} strokeLinecap="round" strokeDasharray={L0} strokeDashoffset={L0 * (1 - v / 100)} />
+          <line x1={cx} y1={cy} x2={nx} y2={ny} stroke={C.ink} strokeWidth={10} strokeLinecap="round" /><circle cx={cx} cy={cy} r={22} fill={C.ink} />
+        </svg>
+        <div style={{ position: 'absolute', left: 0, width: 720, top: 200, textAlign: 'center', fontFamily: F.head }}><div style={{ fontSize: 96, fontWeight: 800, color: col, letterSpacing: '-0.04em' }}>%{Math.round(v)}</div></div>
+        <div style={{ textAlign: 'center', width: 720, marginTop: 6, fontFamily: F.ui }}><div style={{ fontSize: 32, fontWeight: 800, color: C.ink }}>{label}</div>{sub && <div style={{ fontSize: 22, color: C.muted, marginTop: 4 }}>{sub}</div>}</div>
+        {left && <div style={{ position: 'absolute', left: 0, top: 380, fontFamily: F.ui, fontWeight: 700, fontSize: 20, color: C.muted }}>{left.text}</div>}
+        {right && <div style={{ position: 'absolute', right: 0, top: 380, fontFamily: F.ui, fontWeight: 700, fontSize: 20, color: C.muted }}>{right.text}</div>}
+      </div>
+      {side.length > 0 && <div style={{ position: 'absolute', left: 1000, top: 330, display: 'flex', flexDirection: 'column', gap: 24 }}>{side.map((x, i) => <InfoCard key={i} icon={x.icon} color={x.color ?? acc.a} title={x.title} sub={x.sub} at={T(x.at)} width={760} style={{ padding: 24 }} />)}</div>}
+      <Sfx at={a} name="riser" volume={0.18} /><Sfx at={a + 34} name="success" volume={0.25} />
+    </Energy>
+  );
+};
+
+/* ───────────────────────── ÖNERİLEN VİDEO KARTI ───────────────────────── */
+export type NextProps = { id: string; at: At; recap?: string };
+/** Kapanıştan önceki yönlendirme: hedef videonun gerçek küçük resmi + başlığı, öneri kartı olarak. */
+export const NextVideo: React.FC<NextProps> = ({ id, at, recap }) => {
+  const { T } = useAt(); const t = useTick(); const acc = useAccent(); const a = T(at); const v = CATALOG[id];
+  if (!v) throw new Error(`NextVideo: katalogda yok ${id}`);
+  const W = 900, H = W * 9 / 16; const p = sp(t, 4, SPRING.soft); const hot = clamp((t - a) / 10); const pulse = 1 + 0.05 * Math.sin(t / 5) * hot;
+  return (
+    <AbsoluteFill>
+      <Particles n={30} seed={'nx' + id} color={acc.a} speed={1.2} />
+      <div style={{ position: 'absolute', left: 150, top: 230, width: 680, fontFamily: F.ui }}>
+        {recap && <div style={{ display: 'inline-flex', alignItems: 'center', gap: 12, padding: '10px 18px', borderRadius: 999, background: C.greenSoft, color: C.green, fontWeight: 800, fontSize: 22, opacity: fadeIn(t, 0) }}><span>✓</span>{recap}</div>}
+        <div style={{ marginTop: 40, fontSize: 22, fontWeight: 800, letterSpacing: '0.16em', color: acc.a, opacity: fadeIn(t, 6) }}>SANA ÖNERİLEN REHBER</div>
+        <Headline text={v.title.replace(/\s*\(.*?\)\s*/g, ' ').split('?')[0] + (v.title.includes('?') ? '?' : '')} at={8} size={52} maxWidth={680} each={1.4} style={{ marginTop: 16, lineHeight: 1.15 }} />
+        <div style={{ marginTop: 28, display: 'flex', gap: 14, opacity: fadeIn(t, 20) }}>
+          {['Adım adım', 'e-Devlet ekranlarıyla', 'Ücretsiz yöntem'].map((x) => <span key={x} style={{ padding: '8px 16px', borderRadius: 999, border: `1.5px solid ${C.line2}`, fontSize: 19, fontWeight: 700, color: C.muted }}>{x}</span>)}
+        </div>
+      </div>
+      <div style={{ position: 'absolute', left: 900, top: 200, width: W, transform: `perspective(1600px) rotateY(${(1 - p) * -18}deg) translateY(${(1 - p) * 60}px) scale(${pulse})`, opacity: fadeIn(t, 2) }}>
+        <div style={{ position: 'relative', width: W, height: H, borderRadius: 26, overflow: 'hidden', boxShadow: `0 40px 90px ${alpha(C.ink, 0.35)}, 0 0 0 ${4 + 4 * hot}px ${alpha(acc.a, 0.25 + 0.5 * hot)}` }}>
+          <div style={{ width: 1920, height: 1080, transform: `scale(${W / 1920})`, transformOrigin: '0 0' }}><Thumbnail spec={v.thumb as any} /></div>
+          <div style={{ position: 'absolute', left: '50%', top: '50%', width: 130, height: 130, marginLeft: -65, marginTop: -65, borderRadius: 999, background: alpha('#FFFFFF', 0.92), display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 20px 40px rgba(0,0,0,0.35)', transform: `scale(${0.9 + 0.15 * hot})` }}>
+            <svg width={54} height={54} viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill={C.ink} /></svg>
+          </div>
+          <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 8, background: alpha('#000', 0.35) }}><div style={{ height: '100%', width: `${hot * 100}%`, background: acc.a }} /></div>
+        </div>
+        <div style={{ marginTop: 22, display: 'flex', alignItems: 'center', gap: 14, fontFamily: F.ui }}>
+          <div style={{ width: 52, height: 52, borderRadius: 99, background: C.ink, color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: 20 }}>▶</div>
+          <div><div style={{ fontSize: 22, fontWeight: 800, color: C.ink }}>Sıradaki video</div><div style={{ fontSize: 18, color: C.muted }}>Haklarını koruyan rehberler</div></div>
+        </div>
+      </div>
+      <AnimatedCursor keys={[{ frame: a - 16, x: 1700, y: 900 }, { frame: a - 2, x: 1350, y: 460, click: true }]} />
+      <Sfx at={2} name="whoosh" volume={0.2} /><Sfx at={a} name="click" volume={0.3} />
+    </AbsoluteFill>
+  );
+};
+
+export const LIB = { Hook, Step, Search, Table, Form, Phone, Sms, Statement, Cards, Flow: FlowScene, Timeline: TimelineScene, Compare, Doc, Bank, Calc, Warn, Question, Checklist, Cta, Sources, Chart, Stats, Donut, Bars, Pictogram, Gauge, NextVideo } as const;
 export type SceneType = keyof typeof LIB;
 /** panel (okunaklı) sahne tipleri — geçiş ve enerji seçiminde kullanılır */
 export const PANEL_TYPES: SceneType[] = ['Search', 'Table', 'Form', 'Phone'];

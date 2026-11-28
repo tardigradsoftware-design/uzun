@@ -55,5 +55,5 @@ export const BOARD: BoardEntry[] = [
   { id: 'S20', from: 'Başvuru tamamen', title: 'İcra', type: 'Flow', props: { nodes: [{ icon: 'money', title: 'Başvuru ücretsiz', at: 'tamamen ücretsizdir' }, { icon: 'clock', title: '15 gün içinde iade yoksa', at: '15 gün' }, { icon: 'gavel', title: 'Kararla icra takibi', sub: 'faiziyle tahsil', at: 'icra takibi', color: '#16A34A' }] } },
   { id: 'S21', from: 'Süreç takvimi', title: 'Takvim', type: 'Timeline', props: { title: 'Süreç takvimi',
     points: [{ label: 'Cayma bildirimi', at: 'cayma bildiriminden' }, { label: '14 gün', sub: 'Satıcı iade etmek zorunda', tone: 'warn', at: '14 gün' }, { label: 'Hakem heyeti', sub: '2–4 ayda kesin iade', tone: 'ok', at: 'e-devlet hakem' }] } },
-  { id: 'S22', from: 'İnternet alışverişinde', title: 'Sıradaki', type: 'Statement', props: { kicker: 'Tamamlandı', lines: [{ text: '14 günde iadeyi öğrendin', at: 'internet alışverişinde', mark: ['öğrendin'] }, { text: '14 günden sonra bozulursa: 6 ay kuralı', at: '6 ay', size: 54 }], big: { text: '6 AY', at: 'devreye girer', color: '#16A34A', sub: 'sıfır ürün değişimi' }, icon: 'refund' } },
+  { id: 'S22', from: 'İnternet alışverişinde', title: 'Önerilen video', type: 'NextVideo', props: { id: 'VID_008', at: 'ekrandaki', recap: '14 günde iadeyi öğrendin' } },
 ];
