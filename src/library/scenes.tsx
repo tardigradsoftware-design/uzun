@@ -41,7 +41,7 @@ const Glass: React.FC<{ children: React.ReactNode; style?: React.CSSProperties; 
 
 const Scramble: React.FC<{ text: string; at: number; settle: number; size: number; color: string }> = ({ text, at, settle, size, color }) => {
   const t = useTick(); if (t < at) return null;
-  const pool = '0123456789₺%?#';
+  const pool = '0123456789';
   const out = text.split('').map((ch, i) => (ch === ' ' || t >= settle + i * 2 ? ch : pool[Math.floor((t * 5 + i * 7) % pool.length)])).join('');
   return <div style={{ fontFamily: F.head, fontWeight: 800, fontSize: size, color, letterSpacing: '-0.03em', textShadow: `0 0 70px ${alpha(color, 0.75)}`, fontVariantNumeric: 'tabular-nums', transform: `scale(${0.7 + 0.3 * springStep((t - at) / TICK, SPRING.pop)})`, whiteSpace: 'nowrap' }}>{out}</div>;
 };
@@ -609,7 +609,7 @@ export const Gauge: React.FC<GaugeProps> = ({ title, value, at, label, sub, left
   return (
     <Energy hits={[a + 34]} particles={'gg' + title}>
       <div style={{ position: 'absolute', left: 160, top: 160, width: side.length ? 760 : 1600 }}><Headline text={title} at={0} size={62} maxWidth={side.length ? 760 : 1600} /></div>
-      <div style={{ position: 'absolute', left: side.length ? 160 : 600, top: 330, opacity: fadeIn(t, a - 6) }}>
+      <div style={{ position: 'absolute', left: side.length ? 160 : 600, top: 330, opacity: fadeIn(t, 0) }}>
         <svg width={720} height={420}>
           <path d={`M ${cx - R0} ${cy} A ${R0} ${R0} 0 0 1 ${cx + R0} ${cy}`} fill="none" stroke={C.line} strokeWidth={56} strokeLinecap="round" />
           <path d={`M ${cx - R0} ${cy} A ${R0} ${R0} 0 0 1 ${cx + R0} ${cy}`} fill="none" stroke={col} strokeWidth={56} strokeLinecap="round" strokeDasharray={L0} strokeDashoffset={L0 * (1 - v / 100)} />
