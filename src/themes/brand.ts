@@ -14,6 +14,8 @@ export const F = {
   head: "'Manrope Variable', 'Inter Variable', sans-serif",
   doc: "'IBM Plex Sans Variable', 'Inter Variable', sans-serif",
   sub: "'Source Sans 3 Variable', 'Inter Variable', sans-serif",
+  display: "'Archivo Variable', 'Manrope Variable', sans-serif",
+  serif: "'Instrument Serif', Georgia, serif",
   mono: "'JetBrains Mono Variable', ui-monospace, monospace",
 } as const;
 export const FONT_FAMILIES = ['Inter Variable', 'Manrope Variable', 'IBM Plex Sans Variable', 'Source Sans 3 Variable', 'JetBrains Mono Variable', 'IBM Plex Mono'];

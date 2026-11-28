@@ -32,6 +32,18 @@
       "license": "OFL-1.1"
     },
     {
+      "family": "Archivo Variable",
+      "pkg": "@fontsource-variable/archivo",
+      "role": "ekstra geniş/kalın vitrin başlığı",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Instrument Serif",
+      "pkg": "@fontsource/instrument-serif",
+      "role": "editoryal italik vurgu",
+      "license": "OFL-1.1"
+    },
+    {
       "family": "IBM Plex Mono",
       "pkg": "@fontsource/ibm-plex-mono",
       "role": "belge numaraları",
@@ -182,6 +194,66 @@
       "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
       "subset": "latin",
       "pkg": "@fontsource-variable/jetbrains-mono"
+    },
+    {
+      "family": "Archivo Variable",
+      "file": "fonts/fontsource-variable/archivo/archivo-latin-ext-wdth-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "stretch": "62% 125%",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource-variable/archivo"
+    },
+    {
+      "family": "Archivo Variable",
+      "file": "fonts/fontsource-variable/archivo/archivo-latin-wdth-normal.woff2",
+      "weight": "100 900",
+      "style": "normal",
+      "stretch": "62% 125%",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource-variable/archivo"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "fonts/fontsource/instrument-serif/instrument-serif-latin-ext-400-italic.woff2",
+      "woff": "fonts/fontsource/instrument-serif/instrument-serif-latin-ext-400-italic.woff",
+      "weight": "400",
+      "style": "italic",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource/instrument-serif"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "fonts/fontsource/instrument-serif/instrument-serif-latin-400-italic.woff2",
+      "woff": "fonts/fontsource/instrument-serif/instrument-serif-latin-400-italic.woff",
+      "weight": "400",
+      "style": "italic",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource/instrument-serif"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "fonts/fontsource/instrument-serif/instrument-serif-latin-ext-400-normal.woff2",
+      "woff": "fonts/fontsource/instrument-serif/instrument-serif-latin-ext-400-normal.woff",
+      "weight": "400",
+      "style": "normal",
+      "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "subset": "latin-ext",
+      "pkg": "@fontsource/instrument-serif"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "fonts/fontsource/instrument-serif/instrument-serif-latin-400-normal.woff2",
+      "woff": "fonts/fontsource/instrument-serif/instrument-serif-latin-400-normal.woff",
+      "weight": "400",
+      "style": "normal",
+      "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
+      "subset": "latin",
+      "pkg": "@fontsource/instrument-serif"
     },
     {
       "family": "IBM Plex Mono",

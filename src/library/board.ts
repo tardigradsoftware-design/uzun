@@ -15,11 +15,11 @@ const PANEL = ['Search', 'Table', 'Form', 'Phone'];
 /** step index otomatik: ilk Step sahnesinden itibaren her Step bir artırır; transition seçimi video id'si ile tohumlanır (her videoda farklı ritim). */
 export function resolveBoard(meta: Meta, board: BoardEntry[]): Array<BoardEntry & Anchor> {
   const r = rng(meta.id + 'tr'); let step: number | undefined; let n = 0;
-  const energy: TransitionName[] = ['whip', 'flash', 'zoomThrough', 'whip', 'mask'], panel: TransitionName[] = ['slide', 'fade', 'wipe', 'slide'];
+  const energy: TransitionName[] = ['smear', 'whip', 'flash', 'smear', 'zoomThrough', 'mask'], panel: TransitionName[] = ['slide', 'fade', 'wipe', 'slide'];
   return board.map((b, k) => {
     if (b.type === 'Step') step = n++;
     const isHook = b.type === 'Hook';
-    const tr: TransitionName = b.transition ?? (k === 0 ? 'fade' : b.type === 'Step' ? (r() < 0.5 ? 'flash' : 'zoomThrough') : PANEL.includes(b.type) ? panel[Math.floor(r() * panel.length)] : energy[Math.floor(r() * energy.length)]);
+    const tr: TransitionName = b.transition ?? (k === 0 ? 'fade' : b.type === 'Step' || b.type === 'Poster' ? (r() < 0.5 ? 'smear' : 'flash') : b.type === 'NextVideo' ? 'fade' : PANEL.includes(b.type) ? panel[Math.floor(r() * panel.length)] : energy[Math.floor(r() * energy.length)]);
     return { ...b, transition: tr, step: isHook ? undefined : b.step ?? step };
   });
 }

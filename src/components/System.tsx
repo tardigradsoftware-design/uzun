@@ -40,6 +40,7 @@ export const TransitionIn: React.FC<{ kind: TransitionName; children: React.Reac
   else if (kind === 'mask') style = { clipPath: `circle(${p * 120}% at 50% 50%)` };
   else if (kind === 'wipe') style = { clipPath: `inset(0 ${(1 - p) * 100}% 0 0)` };
   else if (kind === 'whip') { const q = EASE.expoOut(clamp(tick / 9)); style = { transform: `translateX(${(1 - q) * 110}%) skewX(${(1 - q) * -8}deg)`, filter: `blur(${(1 - q) * 28}px)` }; }
+  else if (kind === 'smear') { const q = EASE.expoOut(clamp(tick / 8)); style = { transform: `translateX(${(1 - q) * -70}%) scaleX(${1 + (1 - q) * 0.6})`, filter: `blur(${(1 - q) * 40}px)`, opacity: clamp(tick / 2) }; }
   else if (kind === 'zoomThrough') { const q = EASE.expoOut(clamp(tick / 10)); style = { transform: `scale(${1 + (1 - q) * 0.9})`, filter: `blur(${(1 - q) * 22}px)`, opacity: clamp(tick / 3) }; }
   const flashO = kind === 'flash' || kind === 'zoomThrough' ? (tick < 1 ? Math.max(0, tick) : Math.pow(clamp(1 - (tick - 1) / 7), 2)) * 0.85 : 0;
   return (

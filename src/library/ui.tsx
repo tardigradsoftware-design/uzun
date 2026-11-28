@@ -145,11 +145,11 @@ import { AbsoluteFill } from 'remotion';
 import { Flash, Particles, punchAt, shakeAt } from '../components/Fx';
 import { Sfx } from '../components/System';
 export const Energy: React.FC<{ hits: number[]; flash?: number[]; amp?: number; particles?: string; style?: React.CSSProperties; children: React.ReactNode }> = ({ hits, flash = [], amp = 14, particles, style, children }) => {
-  const t = useTick(); const s = shakeAt(t, hits, amp); const z = punchAt(t, hits, 0.04) * (1 + (t / TICK) * 0.01);
+  const t = useTick(); const s = shakeAt(t, hits, amp); const auto = Array.from({ length: 12 }, (_, i) => 40 + i * 48); const z = punchAt(t, hits, 0.04) * punchAt(t, auto, 0.012) * (1 + (t / TICK) * 0.012); const dx = Math.sin(t / 45) * 6;
   return (
     <AbsoluteFill>
       {particles && <Particles n={35} seed={particles} color={C.blue} speed={1.6} />}
-      <AbsoluteFill style={{ transform: `translate(${s.x}px, ${s.y}px) rotate(${s.r}deg) scale(${z})`, ...style }}>{children}</AbsoluteFill>
+      <AbsoluteFill style={{ transform: `translate(${s.x + dx}px, ${s.y}px) rotate(${s.r}deg) scale(${z})`, ...style }}>{children}</AbsoluteFill>
       <Flash at={flash} max={0.55} />
       {hits.map((h, i) => <Sfx key={i} at={h} name="impact" volume={0.28} />)}
     </AbsoluteFill>

@@ -10,6 +10,7 @@ import { TICK, useTick } from '../animations/motion';
 import { clamp } from '../core/timing';
 import { Alignment, Anchor, OUTRO_SEC, TAIL_SEC, findPhrase, timeScenes } from '../sync/timeline';
 import { AchievementToast, Outro, TeaserLock, TopProgress } from '../components/Retention';
+import { HudFrame } from '../components/Editorial';
 import { buildCues } from '../sync/captions';
 import { SceneProvider } from '../sync/scene';
 import { Backdrop, Sfx, SubtitleSystem, TransitionIn, T_TICKS } from '../components/System';
@@ -26,7 +27,7 @@ const StepHeader: React.FC<{ steps: string[]; current: number }> = ({ steps, cur
   return <div style={{ position: 'absolute', top: 34, left: 48, zIndex: 80, opacity: o }}><StepProgress steps={steps} current={current} /></div>;
 };
 
-export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, keywords, voice, teaser, nextTitle, darkScenes = [], light }) => {
+export const LongVideo: React.FC<LongVideoProps> = ({ id, alignment, scenes, steps, keywords, voice, teaser, nextTitle, darkScenes = [], light }) => {
   const { fps } = useVideoConfig();
   const timed = useMemo(() => timeScenes(alignment, scenes), [alignment, scenes]);
   const cues = useMemo(() => buildCues(alignment.words), [alignment]);
@@ -68,6 +69,7 @@ export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, 
       <Sequence from={Math.round((alignment.durationSec + TAIL_SEC) * fps)} durationInFrames={Math.round(OUTRO_SEC * fps)}>
         <Outro steps={steps} nextTitle={nextTitle} light={light} />
       </Sequence>
+      <HudFrame label={`HAK REHBERİ · ${id.replace('_', ' ')}`} dark={!light && (darkScenes.includes(timed[cur]?.id ?? '') || t >= alignment.durationSec + TAIL_SEC)} />
       {subPos !== 'off' && <SubtitleSystem words={alignment.words} cues={cues} keywords={keywords} position={subPos} />}
       <Audio src={staticFile(voice)} />
     </AbsoluteFill>

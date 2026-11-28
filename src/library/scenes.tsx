@@ -16,8 +16,8 @@ import { Flash, GlowField, LightSweep, Particles, RingBurst, SlamText, Streaks, 
 import { Energy, Flow, Headline, Icon, IconName, InfoCard, Kicker, Note, Tile, fadeIn, fadeOut, sp } from './ui';
 import { PortalStage, PortalSpec } from './Portal';
 import { At, useAt } from './time';
-import { CATALOG } from '../catalog';
-import { Thumbnail } from '../templates/Thumbnail';
+import { BLOCKS, BlockBg, BlockName, DisplayType, SerifLine } from '../components/Editorial';
+import { EndScreen } from '../components/Retention';
 
 export type Accent = { a: string; b: string; mode?: 'dark' | 'light' };
 const ThemeCtx = React.createContext<Accent>({ a: C.blue, b: C.green });
@@ -126,9 +126,24 @@ export const Hook: React.FC<HookProps> = ({ mode, beats, reveal: reveal0, items:
 };
 
 /* ───────────────────────── ADIM GİRİŞİ ───────────────────────── */
-export type StepProps = { n: number; total: number; title: string; icon: IconName; color?: string; org?: string; variant?: 'orb' | 'giant' };
-export const Step: React.FC<StepProps> = ({ n, total, title, icon, color, org, variant = 'orb' }) => {
+export type StepProps = { n: number; total: number; title: string; icon: IconName; color?: string; org?: string; variant?: 'orb' | 'giant' | 'poster' };
+export const Step: React.FC<StepProps> = ({ n, total, title, icon, color, org, variant: v0 }) => {
   const acc = useAccent(); const col = color ?? acc.a; const t = useTick(); const words = title.split(' ');
+  const variant = v0 ?? (n % 2 ? 'poster' : 'orb');
+  if (variant === 'poster') {
+    const blk: BlockName = (['coral', 'blue', 'black', 'lime', 'coral'] as BlockName[])[(n - 1) % 5]; const k = BLOCKS[blk];
+    return (
+      <AbsoluteFill>
+        <BlockBg name={blk} />
+        <div style={{ position: 'absolute', right: 70, top: 40, fontFamily: F.display, fontWeight: 900, fontStretch: '125%', fontSize: 640, lineHeight: 1, color: alpha(k.ink, 0.12), transform: `translateX(${(1 - EASE.expoOut(clamp(t / 12))) * 200}px)` }}>{String(n).padStart(2, '0')}</div>
+        <div style={{ position: 'absolute', left: 150, top: 300, fontFamily: F.mono, fontSize: 24, letterSpacing: '0.24em', color: alpha(k.ink, 0.75), opacity: fadeIn(t, 0, 4) }}>ADIM {String(n).padStart(2, '0')} / {String(total).padStart(2, '0')}</div>
+        <div style={{ position: 'absolute', left: 150, top: 360, width: 1600 }}><DisplayType text={title.split(' ').slice(0, 3).join(' ')} at={2} size={150} color={k.ink} align="left" dot={k.accent} maxWidth={1500} /></div>
+        {words.length > 3 && <div style={{ position: 'absolute', left: 150, top: 540, width: 1600 }}><SerifLine text={words.slice(3).join(' ')} at={8} size={78} color={k.ink} align="left" /></div>}
+        {org && <div style={{ position: 'absolute', left: 150, top: 680, fontFamily: F.mono, fontSize: 22, letterSpacing: '0.16em', color: alpha(k.ink, 0.7), textTransform: 'uppercase', opacity: fadeIn(t, 12) }}>{org}</div>}
+        <Sfx at={2} name="impact" volume={0.38} /><Sfx at={8} name="swish" volume={0.2} />
+      </AbsoluteFill>
+    );
+  }
   const s = shakeAt(t, [2, 8 + words.length * 2], 16); const z = punchAt(t, [2], 0.05); const p = sp(t, 2, SPRING.pop);
   return (
     <AbsoluteFill>
@@ -627,43 +642,33 @@ export const Gauge: React.FC<GaugeProps> = ({ title, value, at, label, sub, left
 };
 
 /* ───────────────────────── ÖNERİLEN VİDEO KARTI ───────────────────────── */
-export type NextProps = { id: string; at: At; recap?: string };
-/** Kapanıştan önceki yönlendirme: hedef videonun gerçek küçük resmi + başlığı, öneri kartı olarak. */
-export const NextVideo: React.FC<NextProps> = ({ id, at, recap }) => {
-  const { T } = useAt(); const t = useTick(); const acc = useAccent(); const a = T(at); const v = CATALOG[id];
-  if (!v) throw new Error(`NextVideo: katalogda yok ${id}`);
-  const W = 900, H = W * 9 / 16; const p = sp(t, 4, SPRING.soft); const hot = clamp((t - a) / 10); const pulse = 1 + 0.05 * Math.sin(t / 5) * hot;
+export type NextProps = { id?: string; at: At; recap?: string };
+/** Son narasyon sahnesi = bitiş ekranının başlangıcı (kapanışla aynı düzen, kesintisiz). Tek bitiş ekranı; içi boş alanlar YouTube öğeleri için. */
+export const NextVideo: React.FC<NextProps> = () => { const L = useLight(); return <EndScreen light={L} intro />; };
+
+/* ───────────────────────── POSTER (editoryal renk bloğu) ───────────────────────── */
+export type PosterProps = { beats: Array<{ text: string; at: At; serif?: string; block?: BlockName; dot?: boolean }>; kicker?: string };
+/** Her vuruşta tam ekran renk değişir, dev yazı sürüklenerek girer, altında italik serif açıklama. */
+export const Poster: React.FC<PosterProps> = ({ beats, kicker }) => {
+  const { T } = useAt(); const t = useTick();
+  const order: BlockName[] = ['coral', 'black', 'cream', 'blue', 'lime'];
+  const bs = beats.map((b, i) => ({ ...b, t0: T(b.at), block: b.block ?? order[i % order.length] }));
+  const cur = bs.reduce((k, b, i) => (t >= b.t0 - 2 ? i : k), 0); const b = bs[cur]; const k = BLOCKS[b.block];
+  const s = shakeAt(t, bs.map((x) => x.t0), 10);
   return (
     <AbsoluteFill>
-      <Particles n={30} seed={'nx' + id} color={acc.a} speed={1.2} />
-      <div style={{ position: 'absolute', left: 150, top: 230, width: 680, fontFamily: F.ui }}>
-        {recap && <div style={{ display: 'inline-flex', alignItems: 'center', gap: 12, padding: '10px 18px', borderRadius: 999, background: C.greenSoft, color: C.green, fontWeight: 800, fontSize: 22, opacity: fadeIn(t, 0) }}><span>✓</span>{recap}</div>}
-        <div style={{ marginTop: 40, fontSize: 22, fontWeight: 800, letterSpacing: '0.16em', color: acc.a, opacity: fadeIn(t, 6) }}>SANA ÖNERİLEN REHBER</div>
-        <Headline text={v.title.replace(/\s*\(.*?\)\s*/g, ' ').split('?')[0] + (v.title.includes('?') ? '?' : '')} at={8} size={52} maxWidth={680} each={1.4} style={{ marginTop: 16, lineHeight: 1.15 }} />
-        <div style={{ marginTop: 28, display: 'flex', gap: 14, opacity: fadeIn(t, 20) }}>
-          {['Adım adım', 'e-Devlet ekranlarıyla', 'Ücretsiz yöntem'].map((x) => <span key={x} style={{ padding: '8px 16px', borderRadius: 999, border: `1.5px solid ${C.line2}`, fontSize: 19, fontWeight: 700, color: C.muted }}>{x}</span>)}
-        </div>
-      </div>
-      <div style={{ position: 'absolute', left: 900, top: 200, width: W, transform: `perspective(1600px) rotateY(${(1 - p) * -18}deg) translateY(${(1 - p) * 60}px) scale(${pulse})`, opacity: fadeIn(t, 2) }}>
-        <div style={{ position: 'relative', width: W, height: H, borderRadius: 26, overflow: 'hidden', boxShadow: `0 40px 90px ${alpha(C.ink, 0.35)}, 0 0 0 ${4 + 4 * hot}px ${alpha(acc.a, 0.25 + 0.5 * hot)}` }}>
-          <div style={{ width: 1920, height: 1080, transform: `scale(${W / 1920})`, transformOrigin: '0 0' }}><Thumbnail spec={v.thumb as any} /></div>
-          <div style={{ position: 'absolute', left: '50%', top: '50%', width: 130, height: 130, marginLeft: -65, marginTop: -65, borderRadius: 999, background: alpha('#FFFFFF', 0.92), display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 20px 40px rgba(0,0,0,0.35)', transform: `scale(${0.9 + 0.15 * hot})` }}>
-            <svg width={54} height={54} viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill={C.ink} /></svg>
-          </div>
-          <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 8, background: alpha('#000', 0.35) }}><div style={{ height: '100%', width: `${hot * 100}%`, background: acc.a }} /></div>
-        </div>
-        <div style={{ marginTop: 22, display: 'flex', alignItems: 'center', gap: 14, fontFamily: F.ui }}>
-          <div style={{ width: 52, height: 52, borderRadius: 99, background: C.ink, color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: 20 }}>▶</div>
-          <div><div style={{ fontSize: 22, fontWeight: 800, color: C.ink }}>Sıradaki video</div><div style={{ fontSize: 18, color: C.muted }}>Haklarını koruyan rehberler</div></div>
-        </div>
-      </div>
-      <AnimatedCursor keys={[{ frame: a - 16, x: 1700, y: 900 }, { frame: a - 2, x: 1350, y: 460, click: true }]} />
-      <Sfx at={2} name="whoosh" volume={0.2} /><Sfx at={a} name="click" volume={0.3} />
+      <div key={cur} style={{ position: 'absolute', inset: 0 }}><BlockBg name={b.block} /></div>
+      <AbsoluteFill style={{ transform: `translate(${s.x}px, ${s.y}px)`, alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 26 }}>
+        {kicker && <div style={{ position: 'absolute', top: 280, fontFamily: F.mono, fontSize: 20, letterSpacing: '0.24em', color: alpha(k.ink, 0.7), textTransform: 'uppercase' }}>{kicker}</div>}
+        <div key={'d' + cur}><DisplayType text={b.text} at={b.t0} color={k.ink} dot={b.dot !== false ? k.accent : undefined} dir={cur % 2 ? -1 : 1} /></div>
+        {b.serif && <div key={'s' + cur}><SerifLine text={b.serif} at={b.t0 + 6} color={k.ink} size={70} /></div>}
+      </AbsoluteFill>
+      {bs.map((x, i) => <Sfx key={i} at={x.t0} name={i ? 'swish' : 'impact'} volume={i ? 0.28 : 0.35} />)}
     </AbsoluteFill>
   );
 };
 
-export const LIB = { Hook, Step, Search, Table, Form, Phone, Sms, Statement, Cards, Flow: FlowScene, Timeline: TimelineScene, Compare, Doc, Bank, Calc, Warn, Question, Checklist, Cta, Sources, Chart, Stats, Donut, Bars, Pictogram, Gauge, NextVideo } as const;
+export const LIB = { Hook, Step, Search, Table, Form, Phone, Sms, Statement, Cards, Flow: FlowScene, Timeline: TimelineScene, Compare, Doc, Bank, Calc, Warn, Question, Checklist, Cta, Sources, Chart, Stats, Donut, Bars, Pictogram, Gauge, NextVideo, Poster } as const;
 export type SceneType = keyof typeof LIB;
 /** panel (okunaklı) sahne tipleri — geçiş ve enerji seçiminde kullanılır */
 export const PANEL_TYPES: SceneType[] = ['Search', 'Table', 'Form', 'Phone'];

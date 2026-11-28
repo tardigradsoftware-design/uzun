@@ -14,12 +14,14 @@ const SPECS: Spec[] = [
   { pkg: '@fontsource-variable/ibm-plex-sans', css: ['wght.css', 'wght-italic.css'], role: 'belge metni', license: 'OFL-1.1' },
   { pkg: '@fontsource-variable/source-sans-3', css: ['wght.css', 'wght-italic.css'], role: 'altyazı', license: 'OFL-1.1' },
   { pkg: '@fontsource-variable/jetbrains-mono', css: ['wght.css'], role: 'sayılar / IBAN / kod', license: 'OFL-1.1' },
+  { pkg: '@fontsource-variable/archivo', css: ['wdth.css'], role: 'ekstra geniş/kalın vitrin başlığı', license: 'OFL-1.1' },
+  { pkg: '@fontsource/instrument-serif', css: ['400-italic.css', '400.css'], role: 'editoryal italik vurgu', license: 'OFL-1.1' },
   { pkg: '@fontsource/ibm-plex-mono', css: ['400.css', '500.css', '700.css'], role: 'belge numaraları', license: 'OFL-1.1' },
 ];
 
 const ROOT = process.cwd();
 const OUT = join(ROOT, 'public', 'fonts');
-const faces: Array<{ family: string; file: string; woff?: string; weight: string; style: string; unicodeRange: string; subset: string; pkg: string }> = [];
+const faces: Array<{ family: string; file: string; woff?: string; weight: string; style: string; stretch?: string; unicodeRange: string; subset: string; pkg: string }> = [];
 
 for (const spec of SPECS) {
   const base = join(ROOT, 'node_modules', spec.pkg);
@@ -51,6 +53,7 @@ for (const spec of SPECS) {
         woff: woff ? rel + woff : undefined,
         weight: get('font-weight'),
         style: get('font-style'),
+        stretch: get('font-stretch') || undefined,
         unicodeRange: get('unicode-range'),
         subset,
         pkg: spec.pkg,

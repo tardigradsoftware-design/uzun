@@ -4,7 +4,7 @@
  */
 export type Word = { text: string; start: number; end: number; sentence?: number; emphasis?: number; pauseAfter?: number };
 export type Alignment = { durationSec: number; words: Word[] };
-export type TransitionName = 'cut' | 'slide' | 'zoom' | 'mask' | 'fade' | 'wipe' | 'whip' | 'flash' | 'zoomThrough';
+export type TransitionName = 'cut' | 'slide' | 'zoom' | 'mask' | 'fade' | 'wipe' | 'whip' | 'flash' | 'zoomThrough' | 'smear';
 export type Anchor = { from: string; id: string; title: string; transition?: TransitionName; step?: number };
 export type TimedScene = Anchor & { w0: number; w1: number; startSec: number; endSec: number; text: string };
 
