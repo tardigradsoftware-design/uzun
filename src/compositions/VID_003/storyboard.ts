@@ -15,7 +15,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Bankadan ihtiyaç', title: 'Para bankada', type: 'Hook', props: { mode: 'reveal',
+  { id: 'S01', from: 'Bankadan ihtiyaç', title: 'Para bankada', type: 'Montage', props: { mode: 'reveal',
     beats: [{ text: 'Kredi çektin mi?', at: 'bankadan' }, { text: 'O hayat sigortası parası', at: 'hayat sigortası' }, { text: 'bankada KALMAK ZORUNDA DEĞİL', at: 'bırakmak', color: G }],
     reveal: { text: '₺ İADE', at: 'zorunda değilsin', color: G },
     items: [{ icon: 'money', label: 'İhtiyaç', sub: 'kredisi', at: 'ihtiyaç' }, { icon: 'car', label: 'Taşıt', sub: 'kredisi', at: 'taşıt' }, { icon: 'home', label: 'Konut', sub: 'kredisi', at: 'konut' }] } },

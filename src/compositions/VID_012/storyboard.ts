@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Markette veya', title: 'Fiyat farkı', type: 'Hook', props: { mode: 'split',
+  { id: 'S01', from: 'Markette veya', title: 'Fiyat farkı', type: 'Montage', props: { mode: 'split',
     beats: [{ text: 'Rafta başka, kasada başka?', at: 'raftaki fiyat' }, { text: 'Bahaneyi KABUL ETME', at: 'kesinlikle kabul', color: '#F87171' }],
     items: [{ icon: 'tag', label: 'Raf: 49,90 ₺', sub: 'etiket', at: 'raftaki', color: '#4ADE80' }, { icon: 'receipt', label: 'Kasa: 64,90 ₺', sub: 'okutulan', at: 'kasada okutulan', color: '#F87171' }] } },
   { id: 'S02', from: '6502 sayılı', title: 'Düşük geçerli', type: 'Hook', props: { mode: 'reveal', riser: false,

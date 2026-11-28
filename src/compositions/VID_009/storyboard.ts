@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Kira sözleşmesi', title: 'Baskı', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'Kira sözleşmesi', title: 'Baskı', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: 'Ev sahibi yüksek zam mı istiyor?', at: 'ev sahibin' }, { text: 'BOYUN EĞMEK ZORUNDA DEĞİLSİN', at: 'boyun eğmek', color: '#5EEAD4' }],
     items: [{ icon: 'msg', label: 'Çevrede kiralar uçtu, zam %80!', sub: 'Ev sahibi', at: 'yüksek ilanları', color: '#F87171' }, { icon: 'home', label: 'Ya öde ya çık.', sub: 'Ev sahibi', at: 'yasal oranın', color: '#F87171' }] } },
   { id: 'S02', from: 'Türk Borçlar Kanunu', title: 'Madde 344', type: 'Hook', props: { mode: 'reveal', riser: false,

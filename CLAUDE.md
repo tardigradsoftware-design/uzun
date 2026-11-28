@@ -16,7 +16,9 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 
 ## İzleyici tutma katmanı (şablonda otomatik)
 - Kilitli sır kartı (META.teaser: hook'ta görünür, ilgili adımda açılır), adım başarı rozetleri + konfeti, üstte bölüm ilerleme çubuğu, 10 sn kapanış = yalnızca YouTube bitiş ekranı alanları ("tamamladın" mesajı YOK) (video 922×518 @170,300; abone dairesi 441 @1290,338; içleri boş — YouTube doldurur).
-- TEK bitiş ekranı: son narasyon sahnesi (`NextVideo`) bitiş ekranı düzeniyle başlar, 10 sn kapanış aynı düzenle kesintisiz sürer. Sahte (tıklanmaz) video kartı/küçük resim KONMAZ; boş alan + efekt. "Tamamlandı" sinyali yok.
+- Bitiş ekranı YALNIZCA son 10 sn (kapanış; dairesel açılışla). Son narasyon sahnesi `NextVideo` = sıradaki konunun kinetik tanıtımı (renk blokları), sahte video kartı yok. "Tamamlandı" sinyali yok.
+- Hook S01 = `Montage` (cold open): seslendirme 1–3 kelimelik çekimlere bölünür, her kesmede farklı düzen/renk, ikon araları, sonra büyük reveal. Altyazı kapalı.
+- `BeatCam`: panel dışı sahnelerde vurgulu kelimelerde sanal kamera çerçeve değiştirir; panellerde yavaş itme.
 - Editoryal dil (referans prompt-motion showreel): `Poster` renk bloğu sahneleri, Archivo geniş/kalın vitrin tipi + Instrument Serif italik, HUD çerçeve, `smear` geçişi, adım girişlerinde poster varyantı.
 - Tema: META.theme 'light' | 'dark' (hook + kapanış dahil). İnfografik tipleri: Stats, Donut, Bars, Pictogram, Gauge, Chart, Calc, Timeline.
 - Müzik yok. Sahte kazanç vaadi yok (temsilî tutar etiketli).

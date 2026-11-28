@@ -18,8 +18,8 @@ export function resolveBoard(meta: Meta, board: BoardEntry[]): Array<BoardEntry 
   const energy: TransitionName[] = ['smear', 'whip', 'flash', 'smear', 'zoomThrough', 'mask'], panel: TransitionName[] = ['slide', 'fade', 'wipe', 'slide'];
   return board.map((b, k) => {
     if (b.type === 'Step') step = n++;
-    const isHook = b.type === 'Hook';
-    const tr: TransitionName = b.transition ?? (k === 0 ? 'fade' : b.type === 'Step' || b.type === 'Poster' ? (r() < 0.5 ? 'smear' : 'flash') : b.type === 'NextVideo' ? 'fade' : PANEL.includes(b.type) ? panel[Math.floor(r() * panel.length)] : energy[Math.floor(r() * energy.length)]);
+    const isHook = b.type === 'Hook' || b.type === 'Montage';
+    const tr: TransitionName = b.transition ?? (k === 0 ? 'fade' : b.type === 'Step' || b.type === 'Poster' ? (r() < 0.5 ? 'smear' : 'flash') : b.type === 'NextVideo' ? 'smear' : b.type === 'Montage' ? 'cut' : PANEL.includes(b.type) ? panel[Math.floor(r() * panel.length)] : energy[Math.floor(r() * energy.length)]);
     return { ...b, transition: tr, step: isHook ? undefined : b.step ?? step };
   });
 }

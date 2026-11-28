@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Haberin olmadan', title: 'Bloke', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'Haberin olmadan', title: 'Bloke', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: 'Haberin olmadan açılan dava…', at: 'haberin olmadan' }, { text: 'MAAŞINA BLOKE gelmeden öğren', at: 'maaş hesabına', color: '#F87171' }, { text: 'Ayda bir: 5 kontrol', at: 'ayda bir', color: '#86EFAC' }],
     items: [{ icon: 'gavel', label: 'Hakkınızda dava açıldı', sub: 'UYAP', at: 'açılmış bir dava', color: '#F87171' }, { icon: 'doc', label: 'İcra dosyası kesinleşti', sub: 'İcra Dairesi', at: 'icra dosyası', color: '#F87171' }, { icon: 'lock', label: 'Maaş hesabına bloke', sub: 'Örnek Bank', at: 'bloke gelince', color: '#F87171' }] } },
   { id: 'S02', from: 'Çünkü tebligat', title: 'Muhtar', type: 'Hook', props: { mode: 'alarm', riser: false,

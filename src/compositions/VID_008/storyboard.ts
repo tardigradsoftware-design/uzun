@@ -13,7 +13,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Bozulan telefonuna', title: 'Kullanıcı hatası', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'Bozulan telefonuna', title: 'Kullanıcı hatası', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: 'Servis “kullanıcı hatası” mı dedi?', at: 'kullanıcı hatası' }, { text: 'HEMEN ÖDEME', at: 'hemen kabul', color: '#F87171' }],
     items: [{ icon: 'phone', label: 'Telefon', sub: 'Yetkili Servis', at: 'telefonuna', color: '#FDBA74' }, { icon: 'alert', label: '“Kullanıcı hatası”', sub: 'Servis raporu', at: 'kullanıcı hatası', color: '#F87171' }, { icon: 'receipt', label: 'Onarım: ₺•.•••', sub: 'Teklif', at: 'yüksek onarım', color: '#F87171' }] } },
   { id: 'S02', from: '6502 sayılı', title: 'Sıfırı al', type: 'Hook', props: { mode: 'split', riser: false,

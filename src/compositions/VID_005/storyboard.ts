@@ -13,7 +13,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'İnternet veya telefon', title: 'Ceza yok', type: 'Hook', props: { mode: 'countdown',
+  { id: 'S01', from: 'İnternet veya telefon', title: 'Ceza yok', type: 'Montage', props: { mode: 'countdown',
     beats: [{ text: 'Aboneliği kapatıyor musun?', at: 'internet veya' }, { text: 'Cayma bedeli ÖDEMEK ZORUNDA DEĞİLSİN', at: 'ödemek zorunda', color: '#4ADE80' }],
     count: { from: 4850, to: 0, at: 'yüksek cayma', until: 'zorunda değilsin', suffix: ' ₺' }, reveal: { text: '0 ₺', at: 'zorunda değilsin', color: '#4ADE80', sub: 'cezasız çıkış' } } },
   { id: 'S02', from: 'Çağrı merkeziyle saatlerce ikna görüşmesi yapmadan', title: 'Kanun', type: 'Hook', props: { mode: 'stack', riser: false,

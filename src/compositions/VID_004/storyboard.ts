@@ -13,7 +13,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Özel hastanenin acil', title: 'Ücret alındıysa', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'Özel hastanenin acil', title: 'Ücret alındıysa', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: 'Acilde para mı ödedin?', at: 'özel hastanenin' }, { text: 'Kuruşu kuruşuna GERİ AL', at: 'kuruşu', color: G }],
     items: [{ icon: 'receipt', label: 'Muayene ücreti', sub: 'Özel Hastane', at: 'muayene', color: '#F87171' }, { icon: 'receipt', label: 'Tahlil + röntgen', sub: 'Özel Hastane', at: 'tahlil', color: '#F87171' }, { icon: 'receipt', label: 'Serum bedeli', sub: 'Özel Hastane', at: 'serum', color: '#F87171' }, { icon: 'refund', label: 'İade hakkın var', sub: 'şimdi', at: 'geri alabilirsin', color: G }] } },
   { id: 'S02', from: 'Sağlık Uygulama Tebliği’ne', title: 'Tek kuruş isteyemez', type: 'Hook', props: { mode: 'split', riser: false,

@@ -12,13 +12,26 @@ import { Alignment, Anchor, OUTRO_SEC, TAIL_SEC, findPhrase, timeScenes } from '
 import { AchievementToast, Outro, TeaserLock, TopProgress } from '../components/Retention';
 import { HudFrame } from '../components/Editorial';
 import { buildCues } from '../sync/captions';
-import { SceneProvider } from '../sync/scene';
+import { SceneProvider, useScene } from '../sync/scene';
+import { springStep } from '../core/springs';
 import { Backdrop, Sfx, SubtitleSystem, TransitionIn, T_TICKS } from '../components/System';
 import { StepProgress } from '../components/Document';
 
 loadBrandFonts();
 
-export type SceneDef = Anchor & { C: React.FC; subtitle?: 'bottom' | 'top' | 'off'; sfx?: boolean };
+export type SceneDef = Anchor & { C: React.FC; subtitle?: 'bottom' | 'top' | 'off'; sfx?: boolean; cam?: 'beat' | 'soft' | 'none' };
+
+/** Sanal kamera: vurgulu kelimelerde/duraklamalarda çerçeve değiştirir (geniş ↔ sola/sağa yakın plan ↔ hafif eğim). Ekran hiç durağan kalmaz. */
+const FRAMES = [{ z: 1, x: 0, y: 0, r: 0 }, { z: 1.13, x: -80, y: -26, r: -0.5 }, { z: 1.09, x: 90, y: 18, r: 0.45 }, { z: 1.16, x: 0, y: -44, r: 0 }, { z: 1.05, x: -36, y: 36, r: 0.3 }];
+const BeatCam: React.FC<{ mode: 'beat' | 'soft'; children: React.ReactNode }> = ({ mode, children }) => {
+  const sc = useScene(); const t = useTick();
+  if (mode === 'soft') { const z = 1 + clamp(t / 300) * 0.05; return <AbsoluteFill style={{ transform: `scale(${z})` }}>{children}</AbsoluteFill>; }
+  const beats: number[] = []; let last = -1e9;
+  sc.words.forEach((w, i) => { const gap = i ? w.t0 - sc.words[i - 1].t1 : 99; if ((gap > 4 || (w.emphasis ?? 0) > 0.55) && w.t0 - last >= 30) { beats.push(w.t0); last = w.t0; } });
+  let x = 0, y = 0, z = 1, r = 0;
+  beats.forEach((b, i) => { const f = FRAMES[i % FRAMES.length], g = FRAMES[(i + FRAMES.length - 1) % FRAMES.length]; const p = springStep((t - b) / TICK, { stiffness: 140, damping: 22, mass: 1 }); if (t >= b) { x = g.x + (f.x - g.x) * p; y = g.y + (f.y - g.y) * p; z = g.z + (f.z - g.z) * p; r = g.r + (f.r - g.r) * p; } });
+  return <AbsoluteFill style={{ transform: `translate(${x}px, ${y}px) scale(${z}) rotate(${r}deg)` }}>{children}</AbsoluteFill>;
+};
 export type Teaser = { text: string; from: string; unlock: string };
 export type LongVideoProps = { id: string; title: string; alignment: Alignment; scenes: SceneDef[]; steps: string[]; keywords?: Record<string, string>; voice: string; teaser?: Teaser; nextTitle?: string; darkScenes?: string[]; light?: boolean };
 
@@ -47,7 +60,7 @@ export const LongVideo: React.FC<LongVideoProps> = ({ id, alignment, scenes, ste
         return (
           <Sequence key={s.id} name={`${s.id} · ${s.title}`} from={from} durationInFrames={Math.max(1, to - from)}>
             <SceneProvider id={s.id} words={alignment.words} w0={s.w0} w1={s.w1} seqStartSec={from / fps}>
-              <TransitionIn kind={kind}><AbsoluteFill style={{ background: C.bg }}><Backdrop /><Comp /></AbsoluteFill></TransitionIn>
+              <TransitionIn kind={kind}><AbsoluteFill style={{ background: C.bg }}><Backdrop />{def.cam && def.cam !== 'none' ? <BeatCam mode={def.cam}><Comp /></BeatCam> : <Comp />}</AbsoluteFill></TransitionIn>
               {k > 0 && kind !== 'cut' && def.sfx !== false && <Sfx at={0} name={kind === 'flash' || kind === 'zoomThrough' ? 'impact' : 'whoosh'} volume={kind === 'flash' || kind === 'zoomThrough' ? 0.3 : 0.18} />}
             </SceneProvider>
           </Sequence>

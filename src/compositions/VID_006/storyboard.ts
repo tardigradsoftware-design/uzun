@@ -14,7 +14,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Kredi kartından', title: 'Aidat', type: 'Hook', props: { mode: 'reveal',
+  { id: 'S01', from: 'Kredi kartından', title: 'Aidat', type: 'Montage', props: { mode: 'reveal',
     beats: [{ text: 'Her yıl kesilen kart aidatı', at: 'kredi kartından' }, { text: 'Bankaya BIRAKMA', at: 'bankaya bırakmak', color: '#FCD34D' }],
     reveal: { text: '₺ NAKİT', at: 'zorunda değilsin', color: '#4ADE80' },
     items: [{ icon: 'card', label: 'Yıllık üyelik', sub: '−₺•••', at: 'yüksek üyelik', color: '#F87171' }, { icon: 'receipt', label: 'Ekstre', sub: 'kesinti', at: 'her yıl', color: '#FBBF24' }] } },

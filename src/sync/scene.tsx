@@ -22,5 +22,6 @@ export function useScene() {
   };
   /** tick where phrase ends */
   const end = (phrase: string) => { const i = findPhrase(v.words, phrase, v.w0, v.w1 + 1); if (i < 0) throw new Error(`[${v.id}] sahnede ifade yok: "${phrase}"`); const m = phrase.split(/\s+/).filter(Boolean).length; return tk(v.words[i + m - 1].end); };
-  return { at, end, start: tk(v.words[v.w0].start), last: tk(v.words[v.w1].end), tk };
+  const words = v.words.slice(v.w0, v.w1 + 1).map((w) => ({ ...w, t0: tk(w.start), t1: tk(w.end) }));
+  return { at, end, start: tk(v.words[v.w0].start), last: tk(v.words[v.w1].end), tk, words };
 }

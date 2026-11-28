@@ -17,7 +17,8 @@ import { Energy, Flow, Headline, Icon, IconName, InfoCard, Kicker, Note, Tile, f
 import { PortalStage, PortalSpec } from './Portal';
 import { At, useAt } from './time';
 import { BLOCKS, BlockBg, BlockName, DisplayType, SerifLine } from '../components/Editorial';
-import { EndScreen } from '../components/Retention';
+import { Montage } from './montage';
+import { CATALOG } from '../catalog';
 
 export type Accent = { a: string; b: string; mode?: 'dark' | 'light' };
 const ThemeCtx = React.createContext<Accent>({ a: C.blue, b: C.green });
@@ -644,8 +645,33 @@ export const Gauge: React.FC<GaugeProps> = ({ title, value, at, label, sub, left
 
 /* ───────────────────────── ÖNERİLEN VİDEO KARTI ───────────────────────── */
 export type NextProps = { id?: string; at: At; recap?: string };
-/** Son narasyon sahnesi = bitiş ekranının başlangıcı (kapanışla aynı düzen, kesintisiz). Tek bitiş ekranı; içi boş alanlar YouTube öğeleri için. */
-export const NextVideo: React.FC<NextProps> = () => { const L = useLight(); return <EndScreen light={L} intro />; };
+/**
+ * Sıradaki rehber tanıtımı (bitiş ekranı DEĞİL; o yalnızca son 10 sn'de açılır): renk bloklarında hedef konunun
+ * anahtar kelimeleri sert kesmelerle gelir, ardından "ekranda" vuruşu. Sahte/tıklanmaz video kartı yok.
+ */
+export const NextVideo: React.FC<NextProps> = ({ id, at, recap }) => {
+  const { T } = useAt(); const t = useTick(); const a = T(at); const v = id ? CATALOG[id] : undefined;
+  const words = v ? v.thumb.lines.map((l) => l.text.replace(/[“”"]/g, '')) : ['Sıradaki', 'rehber'];
+  const blocks: BlockName[] = ['blue', 'coral', 'black', 'lime'];
+  const per = Math.max(10, (a - 6) / Math.max(1, words.length + (recap ? 1 : 0)));
+  const seq = [...(recap ? [{ text: recap, serif: true }] : []), ...words.map((w) => ({ text: w, serif: false }))];
+  const idx = Math.min(seq.length - 1, Math.floor(Math.max(0, t - 2) / per)); const final = t >= a - 2;
+  const blk = final ? 'cream' : blocks[idx % blocks.length]; const K = BLOCKS[blk];
+  return (
+    <AbsoluteFill>
+      <div key={final ? 'f' : idx} style={{ position: 'absolute', inset: 0 }}><BlockBg name={blk} /></div>
+      {!final && <AbsoluteFill key={'w' + idx} style={{ alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 20 }}>
+        <div style={{ fontFamily: F.mono, fontSize: 22, letterSpacing: '0.28em', color: alpha(K.ink, 0.7) }}>{seq[idx].serif ? 'TAMAM. ŞİMDİ SIRADA' : 'SIRADAKİ REHBER'}</div>
+        {seq[idx].serif ? <SerifLine text={seq[idx].text} at={idx * per + 2} size={96} color={K.ink} /> : <DisplayType text={seq[idx].text} at={idx * per + 2} size={230} color={K.ink} dot={K.accent} dir={idx % 2 ? -1 : 1} />}
+      </AbsoluteFill>}
+      {final && <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 18 }}>
+        <DisplayType text="Ekranda" at={a - 2} size={220} color={K.ink} dot={K.accent} />
+        <SerifLine text="bir sonraki adımın seni bekliyor" at={a + 4} size={74} color={K.ink} />
+      </AbsoluteFill>}
+      {seq.map((_, i) => <Sfx key={i} at={i * per + 2} name={i ? 'swish' : 'impact'} volume={0.28} />)}<Sfx at={a - 2} name="impact" volume={0.35} />
+    </AbsoluteFill>
+  );
+};
 
 /* ───────────────────────── POSTER (editoryal renk bloğu) ───────────────────────── */
 export type PosterProps = { beats: Array<{ text: string; at: At; serif?: string; block?: BlockName; dot?: boolean }>; kicker?: string };
@@ -669,7 +695,7 @@ export const Poster: React.FC<PosterProps> = ({ beats, kicker }) => {
   );
 };
 
-export const LIB = { Hook, Step, Search, Table, Form, Phone, Sms, Statement, Cards, Flow: FlowScene, Timeline: TimelineScene, Compare, Doc, Bank, Calc, Warn, Question, Checklist, Cta, Sources, Chart, Stats, Donut, Bars, Pictogram, Gauge, NextVideo, Poster } as const;
+export const LIB = { Hook, Step, Search, Table, Form, Phone, Sms, Statement, Cards, Flow: FlowScene, Timeline: TimelineScene, Compare, Doc, Bank, Calc, Warn, Question, Checklist, Cta, Sources, Chart, Stats, Donut, Bars, Pictogram, Gauge, NextVideo, Poster, Montage } as const;
 export type SceneType = keyof typeof LIB;
 /** panel (okunaklı) sahne tipleri — geçiş ve enerji seçiminde kullanılır */
 export const PANEL_TYPES: SceneType[] = ['Search', 'Table', 'Form', 'Phone'];

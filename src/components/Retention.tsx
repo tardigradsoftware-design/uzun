@@ -84,7 +84,7 @@ export const EndScreen: React.FC<{ light?: boolean; intro?: boolean }> = ({ ligh
   const ang = (t * 2.2) % 360;
   const slotStyle = (r: number | string): React.CSSProperties => ({ borderRadius: r, background: slot, boxShadow: `0 0 0 3px ${alpha(edge, glow + 0.25)}, 0 0 60px ${alpha(edge, glow * 0.6)}, 0 30px 80px ${alpha(light ? C.ink : '#000', 0.16)}` });
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={{ clipPath: intro ? `circle(${EASE.expoOut(clamp(t / 14)) * 130}% at 50% 50%)` : undefined }}>
       <GlowField hue={C.blue} hue2={C.green} light={light} intensity={0.8} />
       <Particles n={40} seed="end" color={edge} speed={0.8} />
       <AbsoluteFill style={{ opacity: intro ? clamp(t / 8) : 1 }}>
@@ -101,4 +101,4 @@ export const EndScreen: React.FC<{ light?: boolean; intro?: boolean }> = ({ ligh
     </AbsoluteFill>
   );
 };
-export const Outro: React.FC<{ steps: string[]; nextTitle?: string; light?: boolean }> = ({ light }) => <EndScreen light={light} />;
+export const Outro: React.FC<{ steps: string[]; nextTitle?: string; light?: boolean }> = ({ light }) => <EndScreen light={light} intro />;

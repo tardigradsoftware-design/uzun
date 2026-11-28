@@ -13,7 +13,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Kimlik fotokopin', title: 'Şüpheli', type: 'Hook', props: { mode: 'alarm',
+  { id: 'S01', from: 'Kimlik fotokopin', title: 'Şüpheli', type: 'Montage', props: { mode: 'alarm',
     beats: [{ text: 'Adına habersiz açılan bir hat…', at: 'haberin olmadan' }, { text: 'dolandırıcılık, yasa dışı bahis…', at: 'dolandırıcılık' }],
     reveal: { text: 'ŞÜPHELİ SEN', at: 'şüpheli konumuna', color: '#F87171', sub: 'olabilirsin' },
     items: [{ icon: 'phone', label: '05•• ••• •• 77', sub: 'tanımadığın hat', at: 'telefon hattı', color: '#F87171' }] } },

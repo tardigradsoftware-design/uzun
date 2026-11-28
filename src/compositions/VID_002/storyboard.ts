@@ -15,7 +15,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Kimlik bilgilerin', title: 'Alarm', type: 'Hook', props: { mode: 'alarm',
+  { id: 'S01', from: 'Kimlik bilgilerin', title: 'Alarm', type: 'Montage', props: { mode: 'alarm',
     beats: [{ text: 'Kimliğin başkasının elinde mi?', at: 'kimlik' }, { text: 'Haberin bile olmadan…', at: 'haberin' }, { text: 'borçlu şirkete ORTAK', at: 'borçlu', color: RED }],
     reveal: { text: 'ADINA ŞİRKET', at: 'adına şirket', color: RED, sub: 'kurulabilir' },
     items: [{ icon: 'id', label: 'Kimlik', sub: 'veri sızıntısı', at: 'veri sızıntısında', color: RED }, { icon: 'doc', label: 'Fotokopi', sub: 'başkasının elinde', at: 'fotokopi', color: '#FBBF24' }] } },

@@ -16,9 +16,9 @@ export function makeVideo(meta: Meta, board: BoardEntry[], raw: Alignment) {
     if (!Comp) throw new Error(`${meta.id}/${b.id}: bilinmeyen sahne tipi ${b.type}`);
     const C: React.FC = () => <ThemeProvider value={{ ...meta.accent, mode: meta.theme ?? 'dark' }}><Comp {...b.props} /></ThemeProvider>;
     C.displayName = `${meta.id}_${b.id}`;
-    return { ...b, C };
+    return { ...b, C, subtitle: b.type === 'Montage' ? 'off' : undefined, cam: b.type === 'Montage' || b.type === 'Hook' || b.type === 'Poster' || b.type === 'NextVideo' ? 'none' : ['Search', 'Table', 'Form', 'Phone'].includes(b.type) ? 'soft' : 'beat' } as SceneDef;
   });
-  const darkScenes = resolved.filter((b) => b.type === 'Hook').map((b) => b.id);
+  const darkScenes = resolved.filter((b) => b.type === 'Hook' || b.type === 'Montage').map((b) => b.id);
   const Component: React.FC = () => <LongVideo id={meta.id} title={meta.title} alignment={alignment} scenes={scenes} steps={meta.steps} keywords={{ ...DEFAULT_KEYWORDS, ...meta.keywords }} voice={`voice/${meta.id}.mp3`} teaser={meta.teaser} nextTitle={meta.nextTitle} darkScenes={meta.theme === 'light' ? [] : darkScenes} light={meta.theme === 'light'} />;
   return { id: meta.id, Component, durationSec: totalSec(alignment), thumb: meta.thumb };
 }

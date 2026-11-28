@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Uyarı levhası', title: 'Haksız ceza', type: 'Hook', props: { mode: 'alarm',
+  { id: 'S01', from: 'Uyarı levhası', title: 'Haksız ceza', type: 'Montage', props: { mode: 'alarm',
     beats: [{ text: 'Levhasız radar, fotoğrafsız tutanak…', at: 'uyarı levhası' }, { text: 'hatalı plaka okuması', at: 'hatalı plaka', color: '#FDBA74' }],
     reveal: { text: 'ÖDEME!', at: 'ödemek zorunda', color: '#FDE68A', sub: 'önce itiraz hakkını bil' },
     items: [{ icon: 'car', label: 'Radar cezası', sub: '•.••• TL', at: 'radardan', color: '#F87171' }, { icon: 'receipt', label: 'Tutanak', sub: 'fotoğraf yok', at: 'tutanaktan', color: '#FBBF24' }] } },

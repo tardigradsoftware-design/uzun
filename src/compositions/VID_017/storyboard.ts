@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Ücretsiz deneme', title: 'Gizli çekim', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'Ücretsiz deneme', title: 'Gizli çekim', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: '“Ücretsiz deneme” bitmedi…', at: 'ücretsiz deneme' }, { text: 'HER AY HABERSİZCE ÇEKİLİYOR', at: 'habersizce', color: '#F87171' }],
     items: [{ icon: 'card', label: '−249,99 TL · Fotoğraf Pro', sub: 'Kart çekimi', at: 'dijital uygulamalar', color: '#F87171' }, { icon: 'card', label: '−189,99 TL · Fitness+', sub: 'Kart çekimi', at: 'her ay', color: '#F87171' }, { icon: 'card', label: '−399,00 TL · AI Asistan', sub: 'Kart çekimi', at: 'yüzlerce lira', color: '#F87171' }] } },
   { id: 'S02', from: 'Tüm gizli abonelikleri', title: '5 adım', type: 'Hook', props: { mode: 'reveal', riser: false,

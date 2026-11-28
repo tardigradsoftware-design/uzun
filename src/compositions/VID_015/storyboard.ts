@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Yapay zeka teknolojisiyle', title: 'Ses klonu', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'Yapay zeka teknolojisiyle', title: 'Ses klonu', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: '3 saniyelik videon yeter', at: 'üç saniyelik', color: '#C4B5FD' }, { text: 'SESİN BİREBİR KOPYALANIYOR', at: 'birebir kopyalayıp', color: '#F87171' }],
     items: [{ icon: 'mic', label: 'Ses örneği alındı', sub: 'sosyal medya', at: 'videondan', color: '#C4B5FD' }, { icon: 'phone', label: '“Anne, kaza yaptım!”', sub: 'Gelen arama', at: 'anneni', color: '#F87171' }, { icon: 'money', label: 'Acil para gönder', sub: 'IBAN: TR•• ••••', at: 'acil para', color: '#F87171' }] } },
   { id: 'S02', from: 'Aileni bu yeni', title: 'Zırh', type: 'Hook', props: { mode: 'stack', riser: false,

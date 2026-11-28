@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'İstifa eden işçi', title: 'Yanlış inanç', type: 'Hook', props: { mode: 'split',
+  { id: 'S01', from: 'İstifa eden işçi', title: 'Yanlış inanç', type: 'Montage', props: { mode: 'split',
     beats: [{ text: '“İstifa eden tazminat alamaz”', at: 'istifa eden' }, { text: 'TAMAMEN YANLIŞ', at: 'tamamen yanlıştır', color: '#F87171' }],
     items: [{ icon: 'x', label: 'Standart istifa', sub: 'Tazminat yanar', at: 'asla kıdem', color: '#F87171' }, { icon: 'gavel', label: 'Haklı fesih', sub: 'Tazminat senin', at: 'tamamen yanlıştır', color: '#4ADE80' }] } },
   { id: 'S02', from: 'İşveren yasal', title: 'Madde 24', type: 'Hook', props: { mode: 'reveal', riser: false,

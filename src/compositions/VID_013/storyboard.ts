@@ -13,7 +13,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'İnternetten satın', title: 'Kutu açıldı', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'İnternetten satın', title: 'Kutu açıldı', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: '“Kutusu açıldı, iade yok”', at: 'kutusu açıldı' }, { text: 'Satıcı KANUNU ÇİĞNİYOR', at: 'kanunu çiğniyor', color: '#F87171' }],
     items: [{ icon: 'cart', label: 'Siparişin teslim edildi', sub: 'e-ticaret', at: 'internetten', color: '#D8B4FE' }, { icon: 'refund', label: 'İade talebi', sub: 'gönderildi', at: 'iade almayan', color: '#FBBF24' }, { icon: 'x', label: 'Reddedildi: jelatin söküldü', sub: 'Satıcı', at: 'jelatini', color: '#F87171' }] } },
   { id: 'S02', from: 'Mesafeli Satışlar', title: '14 gün', type: 'Hook', props: { mode: 'countdown', riser: false,

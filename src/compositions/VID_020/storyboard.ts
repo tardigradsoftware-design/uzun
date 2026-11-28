@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Uçağın 3 saatten', title: 'Rötar', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'Uçağın 3 saatten', title: 'Rötar', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: 'Uçuşun gecikti mi?', at: 'uçağın 3' }, { text: 'Sandviçle YETİNME', at: 'sandviç', color: '#FDE68A' }],
     items: [{ icon: 'plane', label: 'TK•••  RÖTAR +3s 40dk', sub: 'Uçuş bilgisi', at: 'rötar yaptıysa', color: '#FBBF24' }, { icon: 'x', label: 'Sefer iptal edildi', sub: 'Havayolu', at: 'iptal edildiyse', color: '#F87171' }, { icon: 'user', label: 'Uçağa alınmadınız', sub: 'fazla bilet', at: 'uçağa alınmadıysan', color: '#F87171' }] } },
   { id: 'S02', from: 'Sivil Havacılık', title: '600 Euro', type: 'Hook', props: { mode: 'countdown', riser: false,

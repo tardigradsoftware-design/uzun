@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Adına kayıtlı', title: 'Sahte vekalet', type: 'Hook', props: { mode: 'alarm',
+  { id: 'S01', from: 'Adına kayıtlı', title: 'Sahte vekalet', type: 'Montage', props: { mode: 'alarm',
     beats: [{ text: 'Ev, arsa, tarla…', at: 'adına kayıtlı' }, { text: 'SAHTE VEKALETLE SATILABİLİR', at: 'sahte vekaletname', color: '#F87171' }, { text: '1 dakikada tamamen engelle', at: 'bir dakikada', color: '#4ADE80' }],
     items: [{ icon: 'home', label: 'Ev', at: 'bir ev' }, { icon: 'key', label: 'Arsa', at: 'arsa' }, { icon: 'chart', label: 'Tarla', at: 'tarla' }] } },
   { id: 'S02', from: 'Hiçbir menüyü', title: 'Kilit', type: 'Hook', props: { mode: 'reveal', riser: false,

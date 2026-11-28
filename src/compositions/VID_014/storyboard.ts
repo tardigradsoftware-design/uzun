@@ -12,7 +12,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Kredi kartından', title: 'İzinsiz çekim', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'Kredi kartından', title: 'İzinsiz çekim', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: 'Haberin olmadan çekim mi?', at: 'haberin olmadan' }, { text: 'PARANI GERİ AL', at: 'geri alabilirsin', color: '#4ADE80' }],
     items: [{ icon: 'card', label: '−4.890,00 TL · ONLINE MAĞAZA', sub: 'Kart harcaması', at: 'internet harcaması', color: '#F87171' }, { icon: 'cart', label: 'Ürün gelmedi', sub: 'sahte e-ticaret', at: 'sahte e-ticaret', color: '#FBBF24' }, { icon: 'refund', label: 'Ters ibraz', sub: 'chargeback', at: 'ters ibraz', color: '#4ADE80' }] } },
   { id: 'S02', from: 'İlk dakikadan', title: '5 adım', type: 'Hook', props: { mode: 'stack', riser: false,

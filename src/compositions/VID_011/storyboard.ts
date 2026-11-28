@@ -13,7 +13,7 @@ export const META: Meta = {
 };
 
 export const BOARD: BoardEntry[] = [
-  { id: 'S01', from: 'Gün içinde', title: 'Spam yağmuru', type: 'Hook', props: { mode: 'phone',
+  { id: 'S01', from: 'Gün içinde', title: 'Spam yağmuru', type: 'Montage', props: { mode: 'phone',
     beats: [{ text: 'Bitmeyen reklam SMS’leri', at: 'gün içinde' }, { text: 'TEK SEFERDE KAPAT', at: 'tek seferde', color: '#5EEAD4' }, { text: 'Yasağı delene CEZA', at: 'yasağı delen', color: '#F87171' }],
     items: [{ icon: 'phone', label: 'Kampanya! %70 indirim…', sub: '0850 ••• •• ••', at: 'reklam aramalarını', color: '#FBBF24' }, { icon: 'msg', label: 'Size özel kredi fırsatı', sub: 'SMS', at: 'kampanya sms', color: '#FBBF24' }, { icon: 'msg', label: 'Son gün! Hemen tıkla', sub: 'e-posta', at: 'pazarlama e-postalarını', color: '#FBBF24' }] } },
   { id: 'S02', from: 'Beş net', title: '5 adım', type: 'Hook', props: { mode: 'stack', riser: false,
