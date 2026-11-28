@@ -74,7 +74,7 @@ export const TeaserLock: React.FC<{ text: string; lockAt: number; unlockAt: numb
 };
 
 /** Final reward + next video + subscribe (after narration, OUTRO_SEC long, tick-local). */
-export const Outro: React.FC<{ steps: string[]; nextTitle?: string }> = ({ steps, nextTitle }) => {
+export const Outro: React.FC<{ steps: string[]; nextTitle?: string }> = ({ steps }) => {
   const t = useTick(); const n = steps.length; const tick = (i: number) => 10 + i * 5; const done = tick(n) + 4;
   const show2 = t >= 120;
   return (
@@ -93,22 +93,24 @@ export const Outro: React.FC<{ steps: string[]; nextTitle?: string }> = ({ steps
           </div>
         </AbsoluteFill>
       )}
-      {show2 && (
-        <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', gap: 60, flexDirection: 'row', opacity: clamp((t - 120) / 6) }}>
-          <div style={{ width: 760, height: 428, borderRadius: 28, border: `3px solid ${alpha('#93C5FD', 0.7)}`, background: alpha('#fff', 0.06), boxShadow: '0 0 60px rgba(96,165,250,0.35)', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', padding: 34, fontFamily: F.ui, color: '#fff', transform: `scale(${0.85 + 0.15 * springStep((t - 120) / TICK, SPRING.pop)})` }}>
-            <div style={{ fontSize: 18, fontWeight: 800, letterSpacing: '0.16em', color: '#93C5FD' }}>SIRADAKİ REHBER ▶</div>
-            {nextTitle && <div style={{ marginTop: 12, fontFamily: F.head, fontSize: 36, fontWeight: 800, lineHeight: 1.15 }}>{nextTitle}</div>}
-          </div>
-          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22 }}>
-            <div style={{ width: 300, height: 300, borderRadius: 999, border: `3px solid ${alpha('#fff', 0.5)}`, background: alpha('#fff', 0.06), display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 110, boxShadow: '0 0 50px rgba(255,255,255,0.15)' }}>🔔</div>
-            <div style={{ padding: '20px 44px', borderRadius: 999, background: t >= 170 ? C.ink : C.red, border: '2px solid #fff', color: '#fff', fontFamily: F.ui, fontWeight: 800, fontSize: 32, transform: `scale(${1 + 0.06 * Math.sin(t / 5)})` }}>{t >= 170 ? '✓ Abone olundu' : 'Abone ol'}</div>
-          </div>
-        </AbsoluteFill>
-      )}
+      {show2 && (() => {
+        // YouTube bitiş ekranı ölçüleri (1280×720 referansı ×1.5): video öğesi 615×345 → 922×518, abone öğesi 294×294 → 441×441.
+        // Bu alanların İÇİ boş bırakılır: YouTube kendi küçük resmini ve kanal fotoğrafını üstüne koyar.
+        const V = { x: 170, y: 300, w: 922, h: 518 }, S = { x: 1290, y: 338, d: 441 };
+        const q = springStep((t - 120) / TICK, SPRING.ui); const glow = 0.35 + 0.15 * Math.sin(t / 8);
+        return (
+          <AbsoluteFill style={{ opacity: clamp((t - 120) / 6) }}>
+            <div style={{ position: 'absolute', left: V.x, top: V.y - 70, fontFamily: F.head, fontSize: 40, fontWeight: 800, color: '#fff', letterSpacing: '-0.01em' }}>Sıradaki rehber <span style={{ color: '#93C5FD' }}>▶</span></div>
+            <div style={{ position: 'absolute', left: V.x, top: V.y, width: V.w, height: V.h, borderRadius: 18, background: alpha('#000', 0.35), boxShadow: `0 0 0 3px ${alpha('#93C5FD', glow + 0.2)}, 0 0 80px ${alpha('#60A5FA', glow)}`, transform: `scale(${0.92 + 0.08 * q})` }} />
+            <div style={{ position: 'absolute', left: S.x, top: S.y, width: S.d, height: S.d, borderRadius: 999, background: alpha('#000', 0.35), boxShadow: `0 0 0 3px ${alpha('#fff', glow + 0.2)}, 0 0 80px ${alpha('#fff', glow * 0.6)}`, transform: `scale(${0.92 + 0.08 * q})` }} />
+            <div style={{ position: 'absolute', left: S.x - 40, width: S.d + 80, top: S.y + S.d + 34, textAlign: 'center', fontFamily: F.head, fontSize: 34, fontWeight: 800, color: '#fff' }}>Kanala katıl</div>
+          </AbsoluteFill>
+        );
+      })()}
       <LightSweep at={done + 8} /><RingBurst at={done} y={420} color="#86EFAC" size={1400} />
       <Flash at={[done]} max={0.6} />
       {steps.map((_, i) => <Sfx key={i} at={tick(i)} name="pop" volume={0.25} />)}
-      <Sfx at={done} name="impact" volume={0.4} /><Sfx at={done + 4} name="success" volume={0.35} /><Sfx at={120} name="swish" volume={0.3} /><Sfx at={170} name="click" volume={0.35} />
+      <Sfx at={done} name="impact" volume={0.4} /><Sfx at={done + 4} name="success" volume={0.35} /><Sfx at={120} name="swish" volume={0.3} />
     </AbsoluteFill>
   );
 };
