@@ -9,7 +9,7 @@ import { useScene } from '../../sync/scene';
 import { AnimatedCursor, MobilePhoneSimulation, SearchInteraction } from '../../components/Interface';
 import { AnimatedTimeline, BankAccountSimulation, DataTable, DocumentHighlight, LegalDocument, OfficialSourcePanel, StatusPill, SummaryChecklist, VerificationTag, WarningPanel } from '../../components/Document';
 import { Sfx, TypingSfx } from '../../components/System';
-import { EDevlet, Flow, Headline, IBAN_MASKED, Icon, InfoCard, Kicker, Note, Tile, fadeIn, fadeOut, sp } from './kit';
+import { Energy, EDevlet, Flow, Headline, IBAN_MASKED, Icon, InfoCard, Kicker, Note, Tile, fadeIn, fadeOut, sp } from './kit';
 import { StepIntroScene } from './scenes1';
 
 export const S19: React.FC = () => <StepIntroScene n={4} icon="card" color={C.blue} org="Şahıs Ödemeleri Banka Hesabı Tanımlama" />;
@@ -71,7 +71,7 @@ export const S21: React.FC = () => {
   const { at } = useScene(); const t = useTick();
   const bk = at('beklemeden'), inc = at('doğrudan');
   return (
-    <AbsoluteFill>
+    <Energy hits={[at('beklemeden'), at('doğrudan')]} flash={[at('doğrudan')]} particles="S21">
       <div style={{ position: 'absolute', left: 160, top: 200, width: 820 }}>
         <div style={{ position: 'relative', padding: 36, borderRadius: R.lg, background: C.white, boxShadow: SHADOW.float, opacity: fadeIn(t, 0) * (1 - 0.45 * clamp((t - bk) / 10)) }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}><Tile icon="post" color={C.amber} /><div style={{ fontSize: 34, fontWeight: 800, color: C.ink, fontFamily: F.ui }}>PTT şubesinde sıra</div></div>
@@ -86,7 +86,7 @@ export const S21: React.FC = () => {
         </MobilePhoneSimulation>
       </div>
       <Sfx at={inc} name="notify" volume={0.22} />
-    </AbsoluteFill>
+    </Energy>
   );
 };
 
@@ -97,7 +97,7 @@ export const S22: React.FC = () => {
   const a = at('üç sorgulama');
   const br = EASE.cubicOut(clamp((t - shot) / 10));
   return (
-    <AbsoluteFill>
+    <Energy hits={[at('tek kartta'), at('ekran görüntüsünü')]} flash={[at('ekran görüntüsünü')]} particles="S22">
       <div style={{ position: 'absolute', left: 160, top: 150, opacity: fadeOut(t, card - 4) }}><Headline text="Çoğu rehber burada biter" at={0} size={68} /></div>
       <div style={{ position: 'absolute', left: 260, top: 130, transform: `translateY(${(1 - sp(t, card)) * 50}px)`, opacity: fadeIn(t, card) }}>
         <div style={{ position: 'relative' }}>
@@ -117,7 +117,7 @@ export const S22: React.FC = () => {
         <span style={{ display: 'inline-flex', alignItems: 'center', gap: 10, padding: '12px 20px', borderRadius: 999, background: C.greenSoft, color: C.green, fontSize: 22, fontWeight: 700, opacity: fadeIn(t, yearly) }}><Icon name="calendar" size={26} color={C.green} /> Yılda 1 kez kontrol</span>
       </div>
       <Sfx at={card} name="paper" volume={0.2} /><Sfx at={shot + 2} name="click" volume={0.3} />
-    </AbsoluteFill>
+    </Energy>
   );
 };
 
@@ -125,14 +125,14 @@ export const S22: React.FC = () => {
 export const S23: React.FC = () => {
   const { at } = useScene(); const t = useTick(); const ab = at('abone ol'); const on = t >= ab + 10;
   return (
-    <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
+    <Energy hits={[at('abone ol')]} flash={[at('abone ol')]} particles="S23" style={{ alignItems: 'center', justifyContent: 'center' }}>
       <Headline text="Hak kaybı yaşamamak için rehberi kaydet" at={0} size={64} align="center" maxWidth={1300} each={2} />
       <div style={{ marginTop: 60, position: 'relative', display: 'inline-flex', alignItems: 'center', gap: 16, padding: '24px 44px', borderRadius: 999, background: on ? C.ink : C.red, color: '#fff', fontFamily: F.ui, fontWeight: 800, fontSize: 34, opacity: fadeIn(t, ab - 20), transform: `scale(${0.9 + 0.1 * sp(t, ab - 20, SPRING.pop)})` }}>
         <Icon name="bell" size={40} color="#fff" />{on ? 'Abone olundu' : 'Abone ol'}
         <AnimatedCursor keys={[{ frame: ab - 20, x: 420, y: 140 }, { frame: ab - 4, x: 180, y: 50, click: true }]} />
       </div>
       <Sfx at={ab + 10} name="click" />
-    </AbsoluteFill>
+    </Energy>
   );
 };
 
@@ -140,7 +140,7 @@ export const S23: React.FC = () => {
 export const S24: React.FC = () => {
   const { at } = useScene(); const t = useTick();
   return (
-    <AbsoluteFill>
+    <Energy hits={[at('kuruma iade'), at('paranı')]} flash={[at('paranı')]} particles="S24">
       <EDevlet at={-20} height={460} breadcrumb="Sosyal Güvenlik Kurumu  ›  Şahıs Ödemeleri Sorgulama">
         <div style={{ position: 'absolute', left: 40, right: 40, top: 20 }}>
           <DataTable at={0} rowAt={[at('ekranda'), at('kuruma')]} widths={[2.2, 1, 1, 1.4]} fontSize={21} columns={['Ödeme türü', 'Tutar', 'Tarih', 'Durum']}
@@ -153,7 +153,7 @@ export const S24: React.FC = () => {
         <Headline text="Paran nasıl geri alınır?" at={at('paranı')} size={64} />
       </div>
       <Sfx at={at('pttye')} name="alert" volume={0.14} />
-    </AbsoluteFill>
+    </Energy>
   );
 };
 
@@ -167,7 +167,7 @@ export const S26: React.FC = () => {
     <div style={{ width: 300, opacity: fadeIn(t, a), fontFamily: F.ui }}><StatusPill tone={tone}>{label}</StatusPill></div>
   );
   return (
-    <AbsoluteFill>
+    <Energy hits={[at('yeniden')]} flash={[]} particles="S26">
       <div style={{ position: 'absolute', left: 140, top: 150, display: 'flex', alignItems: 'center', gap: 20, fontSize: 28 }}>
         {lane('PTT’ye aktarıldı', 'warn', laneA)}
         <Flow width={1320} nodeW={410} nodes={[
@@ -191,7 +191,7 @@ export const S26: React.FC = () => {
         <InfoCard icon="card" color={C.green} title="Hesabına yeniden yatırılır" at={at('yeniden')} width={480} style={{ padding: 24 }} />
       </div>
       <Sfx at={dil - 6} name="paper" volume={0.2} /><Sfx at={at('yeniden')} name="stamp" volume={0.3} />
-    </AbsoluteFill>
+    </Energy>
   );
 };
 
@@ -199,7 +199,7 @@ export const S26: React.FC = () => {
 export const S27: React.FC = () => {
   const { at } = useScene(); const t = useTick();
   return (
-    <AbsoluteFill>
+    <Energy hits={[at('5')]} flash={[at('5')]} particles="S27">
       <div style={{ position: 'absolute', left: 160, top: 160 }}><Headline text="Süreç nasıl işler?" at={0} size={68} /></div>
       <div style={{ position: 'absolute', left: 140, top: 330 }}>
         <AnimatedTimeline width={1640} at={at('iban')} each={(at('doğrudan') - at('iban')) / 2}
@@ -209,7 +209,7 @@ export const S27: React.FC = () => {
         <InfoCard icon="clock" color={C.green} title="Genellikle 5–15 iş günü" sub="Mevcut şahıs ödemeleri doğrudan banka hesabına aktarılır" at={at('5')} width={1000} />
       </div>
       <Sfx at={at('doğrudan')} name="success" volume={0.16} />
-    </AbsoluteFill>
+    </Energy>
   );
 };
 
@@ -217,7 +217,7 @@ export const S27: React.FC = () => {
 export const S28: React.FC = () => {
   const { at } = useScene(); const t = useTick();
   return (
-    <AbsoluteFill>
+    <Energy hits={[at('haklarını'), at('abone')]} flash={[at('haklarını')]} particles="S28">
       <div style={{ position: 'absolute', left: 160, top: 170, width: 700 }}>
         <Kicker text="Kapanış" at={0} />
         <Headline text="Hakkını sistemde bırakma" at={at('haklarını')} size={76} mark={['hakkını']} style={{ marginTop: 16 }} />
@@ -231,6 +231,6 @@ export const S28: React.FC = () => {
           { org: 'BDDK', title: 'Zamanaşımı · 5411 s. Kanun md. 62', url: 'bddk.org.tr/Sss/Liste/126' },
         ]} />
       </div>
-    </AbsoluteFill>
+    </Energy>
   );
 };

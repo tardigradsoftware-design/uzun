@@ -13,3 +13,7 @@ Tümü `scripts/gen-sfx.ts` ile kodla sentezlenmiştir (özgün). Üçüncü tar
 | alert.wav | uyarı |
 | stamp.wav | belge mühürü |
 | paper.wav | belge |
+| impact.wav | vuruş / flaş |
+| riser.wav | gerilim yükselişi |
+| swish.wav | hızlı geçiş |
+| cash.wav | para |

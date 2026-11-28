@@ -44,7 +44,7 @@ export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, 
           <Sequence key={s.id} name={`${s.id} · ${s.title}`} from={from} durationInFrames={Math.max(1, to - from)}>
             <SceneProvider id={s.id} words={alignment.words} w0={s.w0} w1={s.w1} seqStartSec={from / fps}>
               <TransitionIn kind={kind}><AbsoluteFill style={{ background: C.bg }}><Backdrop /><Comp /></AbsoluteFill></TransitionIn>
-              {k > 0 && kind !== 'cut' && def.sfx !== false && <Sfx at={0} name="whoosh" volume={0.16} />}
+              {k > 0 && kind !== 'cut' && def.sfx !== false && <Sfx at={0} name={kind === 'flash' || kind === 'zoomThrough' ? 'impact' : 'whoosh'} volume={kind === 'flash' || kind === 'zoomThrough' ? 0.3 : 0.18} />}
             </SceneProvider>
           </Sequence>
         );

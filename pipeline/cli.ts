@@ -2,6 +2,7 @@
  * Video CLI.  npx tsx pipeline/cli.ts <komut> <ID> [bayraklar]
  *
  *   check  <ID>                     storyboard çapaları + sahne içi at()/end() ifadeleri seslendirmede var mı (statik)
+ *   prepare <ID>                    seslendirmeyi hız eğrisiyle public/voice/'a hazırla (orijinal değişmez)
  *   export <ID>                     storyboard.json/md, sahne zaman çizelgesi, SRT/VTT, kaynak listesi
  *   stills <ID> [--scale 0.5]       sahne başına bir kare (+ kontak tabaka) → previews/<ID>/   (yalnızca CI)
  *   render <ID> [--preset 1080p30]  outputs/uzun/"ID - Başlık.mp4"                              (yalnızca CI)
@@ -18,6 +19,8 @@ import { PRESETS } from './render/presets';
 import { qcVideo, writeQcReport } from './qc/qc';
 import { timeScenes, findPhrase, type Alignment } from '../src/sync/timeline';
 import { buildCues, toSrt, toVtt } from '../src/sync/captions';
+import { applySpeed, speedMap, type SpeedPlan } from '../src/sync/speed';
+import { run } from './lib/exec';
 
 const [, , cmd, id, ...rest] = process.argv;
 const flags: Record<string, string> = {};
@@ -30,9 +33,11 @@ const safe = (s: string) => s.replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ').
 async function load(id: string) {
   const p = videoPaths(id);
   const sbMod = await import(join(ROOT, 'src', 'compositions', id, 'storyboard.ts'));
-  const al = readJSON<Alignment>(p.alignment);
+  const raw = readJSON<Alignment>(p.alignment);
+  const speed = sbMod.META.speed as SpeedPlan | undefined;
+  const al = applySpeed(raw, speed);
   const timed = timeScenes(al, sbMod.BOARD);
-  return { p, al, timed, meta: sbMod.META as { id: string; title: string; category: string; steps: string[] }, board: sbMod.BOARD as Array<{ id: string; title: string; purpose: string; visual: string; components: string[]; transition?: string }> };
+  return { p, raw, speed, al, timed, meta: sbMod.META as { id: string; title: string; category: string; steps: string[] }, board: sbMod.BOARD as Array<{ id: string; title: string; purpose: string; visual: string; components: string[]; transition?: string }> };
 }
 const outName = (meta: { id: string; title: string }) => `${meta.id} - ${safe(meta.title)}.mp4`;
 
@@ -40,7 +45,7 @@ const outName = (meta: { id: string; title: string }) => `${meta.id} - ${safe(me
 async function check(id: string) {
   const { al, timed } = await load(id);
   const dir = join(ROOT, 'src', 'compositions', id);
-  const src = readdirSync(dir).filter((f) => /^scenes.*\.tsx$/.test(f)).map((f) => readFileSync(join(dir, f), 'utf8')).join('\n');
+  const src = readdirSync(dir).filter((f) => /\.tsx$/.test(f) && !['index.tsx', 'kit.tsx'].includes(f)).map((f) => readFileSync(join(dir, f), 'utf8')).join('\n');
   const blocks = [...src.matchAll(/export const (S\d+): React\.FC = \(\) =>([\s\S]*?)(?=\nexport const |\n\/\*|$)/g)];
   const errs: string[] = [];
   for (const [, sid, body] of blocks) {
@@ -67,13 +72,20 @@ async function exportAll(id: string) {
   log(`${id}: storyboard.json, ${p.storyboardMd.replace(ROOT + '/', '')}, ${cues.length} altyazı kümesi (SRT/VTT)`);
 }
 
-function ensureVoice(id: string) {
-  const p = videoPaths(id);
-  if (!existsSync(p.publicVoice)) { ensureDir(join(p.publicVoice, '..')); copyFileSync(p.voice, p.publicVoice); }
+/** public/voice/<ID>.mp3 = seslendirme, hız eğrisiyle (ton korunarak) hızlandırılmış. Orijinal dosyaya dokunulmaz. */
+async function prepare(id: string) {
+  const { p, raw, speed } = await load(id);
+  ensureDir(join(p.publicVoice, '..'));
+  if (!speed) { copyFileSync(p.voice, p.publicVoice); return; }
+  const { cut } = speedMap(raw, speed);
+  const fc = `[0:a]atrim=0:${cut.toFixed(3)},asetpts=PTS-STARTPTS,atempo=${speed.hook}[a];[0:a]atrim=${cut.toFixed(3)},asetpts=PTS-STARTPTS,atempo=${speed.body}[b];[a][b]concat=n=2:v=0:a=1[o]`;
+  run('ffmpeg', ['-y', '-loglevel', 'error', '-i', p.voice, '-filter_complex', fc, '-map', '[o]', '-ar', '48000', '-c:a', 'libmp3lame', '-q:a', '0', p.publicVoice]);
+  log(`${id}: ses ${speed.hook}x (0–${cut.toFixed(2)} sn) + ${speed.body}x → ${p.publicVoiceRel}`);
 }
+const ensureVoice = (id: string) => prepare(id);
 
 async function stills(id: string) {
-  const { p, timed } = await load(id); ensureVoice(id);
+  const { p, timed } = await load(id); await ensureVoice(id);
   const fps = 30; const dir = join(p.previewDir, 'stills');
   const frames = timed.map((s) => Math.round(((s.startSec + Math.min(s.endSec, s.startSec + 8)) / 2 + 1.2) * fps));
   const { files } = await renderStills({ compositionId: id.replace(/_/g, '-'), inputProps: { fps }, frames, outDir: dir, scale: Number(flags.scale ?? 0.5), prefix: 'f' });
@@ -82,7 +94,7 @@ async function stills(id: string) {
 }
 
 async function render(id: string) {
-  const { meta } = await load(id); ensureVoice(id);
+  const { meta } = await load(id); await ensureVoice(id);
   const preset = PRESETS[flags.preset ?? '1080p30'];
   if (!preset) throw new Error(`preset yok: ${flags.preset}`);
   const out = join(ROOT, 'outputs', preset.name === 'draft' ? 'test' : 'uzun', outName(meta));
@@ -97,7 +109,8 @@ async function qc(id: string) {
   const preset = PRESETS[flags.preset ?? '1080p30'];
   const scale = preset.scale ?? 1;
   const spec = { durationSec: al.durationSec + 1.5, width: 1920 * scale, height: 1080 * scale, fps: preset.fps, scenes: timed.map((s) => ({ id: s.id, startSec: s.startSec, endSec: Math.min(s.endSec, al.durationSec + 1.5) })), words: al.words };
-  const res = qcVideo({ video: file, spec, sourceAudio: p.voice, framesDir: join(p.work, 'qc-frames') });
+  if (!existsSync(p.publicVoice)) await prepare(id);
+  const res = qcVideo({ video: file, spec, sourceAudio: p.publicVoice, framesDir: join(p.work, 'qc-frames') });
   ensureDir(join(p.qcReport, '..'));
   writeQcReport(res.checks, p.qcReport.replace(/\.md$/, '.json'), { video: id, file: file.replace(ROOT + '/', ''), preset: preset.name });
   log(`QC ${res.ok ? 'geçti' : 'KALDI'} → ${p.qcReport.replace(ROOT + '/', '')}`);
@@ -110,6 +123,6 @@ async function done(id: string) {
   console.log(existsSync(out) && existsSync(join(ROOT, 'logs', id, `render-${preset.name}.json`)) ? 'yes' : 'no');
 }
 
-const cmds: Record<string, (id: string) => Promise<void>> = { check, export: exportAll, stills, render, qc, done };
+const cmds: Record<string, (id: string) => Promise<void>> = { check, prepare, export: exportAll, stills, render, qc, done };
 if (!cmds[cmd] || !id) { console.log(readFileSync(__filename, 'utf8').split('*/')[0]); process.exit(cmd ? 1 : 0); }
 cmds[cmd](id).catch((e) => { console.error(e); process.exit(1); });

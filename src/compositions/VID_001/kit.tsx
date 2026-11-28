@@ -119,3 +119,19 @@ export const Note: React.FC<{ text: string; at: number; style?: React.CSSPropert
 };
 
 export const IBAN_MASKED = 'TR•• •••• •••• •••• •••• •••• 00';
+
+/** Panel dışı sahneler için enerji katmanı: vurgu anlarında sarsıntı + zoom punch + flaş + vuruş sesi + yavaş kamera itişi. */
+import { AbsoluteFill } from 'remotion';
+import { Flash, Particles, punchAt, shakeAt } from '../../components/Fx';
+import { Sfx } from '../../components/System';
+export const Energy: React.FC<{ hits: number[]; flash?: number[]; amp?: number; particles?: string; style?: React.CSSProperties; children: React.ReactNode }> = ({ hits, flash = [], amp = 14, particles, style, children }) => {
+  const t = useTick(); const s = shakeAt(t, hits, amp); const z = punchAt(t, hits, 0.04) * (1 + (t / TICK) * 0.01);
+  return (
+    <AbsoluteFill>
+      {particles && <Particles n={35} seed={particles} color={C.blue} speed={1.6} />}
+      <AbsoluteFill style={{ transform: `translate(${s.x}px, ${s.y}px) rotate(${s.r}deg) scale(${z})`, ...style }}>{children}</AbsoluteFill>
+      <Flash at={flash} max={0.55} />
+      {hits.map((h, i) => <Sfx key={i} at={h} name="impact" volume={0.28} />)}
+    </AbsoluteFill>
+  );
+};

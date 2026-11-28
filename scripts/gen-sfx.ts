@@ -36,5 +36,13 @@ wav('alert', make(0.5, (t) => { const n = (f: number, t0: number) => (t < t0 ? 0
 wav('stamp', make(0.2, (t) => (Math.sin(2 * Math.PI * 110 * t) * 0.9 + rnd() * 0.4) * Math.exp(-t * 30)));
 // paper: page slide
 { const a = make(0.35, (t) => rnd() * Math.sin(Math.PI * t / 0.35)); wav('paper', hp(onepole(a, 0.3), 0.05)); }
-writeFileSync(join(__dirname, '..', 'assets', 'sfx', 'LICENSE.md'), '# Ses efektleri\n\nTümü `scripts/gen-sfx.ts` ile kodla sentezlenmiştir (özgün). Üçüncü taraf ses içermez; lisans gerektirmez.\n\n| Dosya | Kullanım |\n|---|---|\n| click.wav | imleç tıklaması |\n| key.wav | klavye |\n| whoosh.wav | sahne geçişi |\n| pop.wav | öğe girişi |\n| success.wav | işlem tamam |\n| notify.wav | gelen ödeme |\n| alert.wav | uyarı |\n| stamp.wav | belge mühürü |\n| paper.wav | belge |\n');
+// impact: cinematic hit (sub thump + noise crack)
+wav('impact', make(0.9, (t) => Math.sin(2 * Math.PI * (55 + 60 * Math.exp(-t * 12)) * t) * Math.exp(-t * 4.5) * 1.0 + rnd() * Math.exp(-t * 40) * 0.6));
+// riser: rising tension sweep into the hook payoff
+{ const d = 1.6; const a = make(d, (t) => { const f = 180 + 900 * Math.pow(t / d, 2); return (Math.sin(2 * Math.PI * f * t) * 0.35 + rnd() * 0.25) * Math.pow(t / d, 1.6); }); wav('riser', hp(a, 0.02)); }
+// swish: fast whip
+{ const d = 0.22; const a = make(d, (t) => rnd() * Math.sin(Math.PI * t / d) ** 3); wav('swish', hp(onepole(a, 0.25), 0.04)); }
+// cash: bright coin chime cluster
+wav('cash', make(0.7, (t) => { const n = (f: number, t0: number) => (t < t0 ? 0 : Math.sin(2 * Math.PI * f * (t - t0)) * Math.exp(-(t - t0) * 9)); return n(1318.5, 0) + n(1760, 0.05) + n(2093, 0.1) + 0.6 * n(2637, 0.15); }));
+writeFileSync(join(__dirname, '..', 'assets', 'sfx', 'LICENSE.md'), '# Ses efektleri\n\nTümü `scripts/gen-sfx.ts` ile kodla sentezlenmiştir (özgün). Üçüncü taraf ses içermez; lisans gerektirmez.\n\n| Dosya | Kullanım |\n|---|---|\n| click.wav | imleç tıklaması |\n| key.wav | klavye |\n| whoosh.wav | sahne geçişi |\n| pop.wav | öğe girişi |\n| success.wav | işlem tamam |\n| notify.wav | gelen ödeme |\n| alert.wav | uyarı |\n| stamp.wav | belge mühürü |\n| paper.wav | belge |\n| impact.wav | vuruş / flaş |\n| riser.wav | gerilim yükselişi |\n| swish.wav | hızlı geçiş |\n| cash.wav | para |\n');
 console.log('sfx ok');

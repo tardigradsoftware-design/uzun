@@ -9,7 +9,7 @@ import { useScene } from '../../sync/scene';
 import { AnimatedCursor, BrowserSimulation, DynamicCamera, GovernmentPortalSimulation, SearchInteraction } from '../../components/Interface';
 import { AnimatedChart, AnimatedTimeline, DataTable, StatusPill, VerificationTag, WarningPanel } from '../../components/Document';
 import { Sfx, TypingSfx } from '../../components/System';
-import { EDevlet, Flow, Headline, Icon, InfoCard, Kicker, Note, Tile, fadeIn, sp } from './kit';
+import { Energy, EDevlet, Flow, Headline, Icon, InfoCard, Kicker, Note, Tile, fadeIn, sp } from './kit';
 import { StepIntroScene } from './scenes1';
 
 export const S10: React.FC = () => <StepIntroScene n={2} icon="piggy" color={C.green} org="Otomatik katılım (OKS) · BES" />;
@@ -71,7 +71,7 @@ export const S13: React.FC = () => {
   const { at } = useScene(); const t = useTick();
   const oysa = at('oysa'); const strike = EASE.cubicOut(clamp((t - oysa) / 12));
   return (
-    <AbsoluteFill>
+    <Energy hits={[at('oysa'), at('binlerce')]} flash={[at('oysa')]} particles="S13">
       <div style={{ position: 'absolute', left: 160, top: 200, width: 700 }}>
         <div style={{ position: 'relative', padding: '40px 44px', borderRadius: 40, background: C.white, boxShadow: SHADOW.float, fontFamily: F.head, fontSize: 48, fontWeight: 800, color: C.ink, lineHeight: 1.2, opacity: fadeIn(t, 0), transform: `scale(${0.92 + 0.08 * sp(t, 0, SPRING.pop)})` }}>
           “Benim adıma ne para kalmış olabilir ki?”
@@ -90,7 +90,7 @@ export const S13: React.FC = () => {
         <div style={{ marginTop: 40, fontFamily: F.ui, fontSize: 17, fontWeight: 700, color: C.amber }}>Temsilî örnek · gerçek tutarlar kişiye göre değişir</div>
       </div>
       <Sfx at={oysa} name="alert" volume={0.14} />
-    </AbsoluteFill>
+    </Energy>
   );
 };
 
@@ -98,7 +98,7 @@ export const S13: React.FC = () => {
 export const S14: React.FC = () => {
   const { at } = useScene(); const t = useTick(); const a = at('en çok');
   return (
-    <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
+    <Energy hits={[at('en çok')]} flash={[at('en çok')]} particles="S14" style={{ alignItems: 'center', justifyContent: 'center' }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 50 }}>
         <div style={{ width: 260, height: 260, borderRadius: 80, background: alpha(C.amber, 0.12), display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${0.7 + 0.3 * sp(t, 0, SPRING.pop)})` }}><Icon name="bank" size={150} color={C.amber} stroke={1.7} /></div>
         <div>
@@ -106,7 +106,7 @@ export const S14: React.FC = () => {
           <Headline text="En çok unutulan: banka hesapları" at={a} size={76} mark={['unutulan']} maxWidth={1000} style={{ marginTop: 14 }} />
         </div>
       </div>
-    </AbsoluteFill>
+    </Energy>
   );
 };
 
@@ -158,7 +158,7 @@ export const S18: React.FC = () => {
   const { at } = useScene(); const t = useTick();
   const yaz = at('aşağıya'); const msg = 'SGK ödemesi çıktı!'; const n = Math.floor(clamp((t - yaz) / 20) * msg.length);
   return (
-    <AbsoluteFill>
+    <Energy hits={[at('senin'), at('aşağıya')]} flash={[]} particles="S18">
       <div style={{ position: 'absolute', left: 160, top: 190 }}><Headline text="Beklemediğin bir SGK veya BES bakiyesi çıktı mı?" at={at('senin')} size={70} mark={['SGK', 'BES']} maxWidth={1500} each={2} /></div>
       <div style={{ position: 'absolute', left: 160, top: 520, width: 1100, padding: 30, borderRadius: R.lg, background: C.white, boxShadow: SHADOW.float, display: 'flex', alignItems: 'center', gap: 20, fontFamily: F.ui, opacity: fadeIn(t, yaz - 4) }}>
         <div style={{ width: 60, height: 60, borderRadius: 99, background: C.blueSoft, display: 'flex', alignItems: 'center', justifyContent: 'center' }}><Icon name="user" size={34} color={C.blue} /></div>
@@ -170,6 +170,6 @@ export const S18: React.FC = () => {
       </div>
       <Note text="Örnek yorum" at={yaz} style={{ position: 'absolute', left: 160, top: 660 }} />
       <TypingSfx at={yaz} chars={msg.length} dur={20} />
-    </AbsoluteFill>
+    </Energy>
   );
 };

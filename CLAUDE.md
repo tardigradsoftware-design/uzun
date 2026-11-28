@@ -8,6 +8,12 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Render yalnızca GitHub Actions'ta. Bu ortamda render / still alınmaz. Kullanıcıya sadece GitHub linki verilir.
 - Kullanıcıya her zaman kısa özet halinde yaz (madde madde, sadece önemli olanlar).
 
+## Tempo ve görsel (kullanıcı talimatı)
+- Seslendirme hızı: giriş hook'u **1.3x**, sonrası **1.1x** (META.speed; ton korunarak `cli prepare` ile; orijinal dosya değişmez).
+- Hook'lar üst düzey görsel şölen: koyu sahne, kinetik tipografi, flaş, sarsıntı, parçacık, ışık süpürmesi (src/components/Fx.tsx).
+- Panel (e-Devlet/portal) sahneleri okunaklı; panel dışı her şey yüksek tempo (Energy katmanı, whip/flash/zoomThrough geçişleri).
+- Para kazanma: her videonun senaryosu kendine özel; kalıplar yalnızca yapı taşı; aynı giriş/akış tekrarlanmaz; telifli öğe yok.
+
 ## Kurallar
 - Excel (`input/uzun_tts.xlsx`) salt okunur.
 - Her video: `videos/<ID>/` (analysis.json, alignment.json, storyboard.json) + `src/compositions/<ID>/` (storyboard.ts + sahneler), ayrı composition.

@@ -29,7 +29,7 @@ export const SubtitleSystem: React.FC<{ words: Word[]; cues: Cue[]; keywords?: R
   );
 };
 
-export const T_TICKS = 12; // geçiş süresi (0.4 sn)
+export const T_TICKS = 10; // geçiş süresi (0.4 sn)
 /** Incoming-scene transition (drawn over the outgoing scene). */
 export const TransitionIn: React.FC<{ kind: TransitionName; children: React.ReactNode }> = ({ kind, children }) => {
   const tick = useTick(); const p = EASE.cubicOut(clamp(tick / T_TICKS));
@@ -39,11 +39,19 @@ export const TransitionIn: React.FC<{ kind: TransitionName; children: React.Reac
   else if (kind === 'zoom') style = { opacity: clamp(p * 1.6), transform: `scale(${1.05 - 0.05 * p})` };
   else if (kind === 'mask') style = { clipPath: `circle(${p * 120}% at 50% 50%)` };
   else if (kind === 'wipe') style = { clipPath: `inset(0 ${(1 - p) * 100}% 0 0)` };
-  return <AbsoluteFill style={style}>{children}</AbsoluteFill>;
+  else if (kind === 'whip') { const q = EASE.expoOut(clamp(tick / 9)); style = { transform: `translateX(${(1 - q) * 110}%) skewX(${(1 - q) * -8}deg)`, filter: `blur(${(1 - q) * 28}px)` }; }
+  else if (kind === 'zoomThrough') { const q = EASE.expoOut(clamp(tick / 10)); style = { transform: `scale(${1 + (1 - q) * 0.9})`, filter: `blur(${(1 - q) * 22}px)`, opacity: clamp(tick / 3) }; }
+  const flashO = kind === 'flash' || kind === 'zoomThrough' ? (tick < 1 ? tick : Math.max(0, Math.pow(1 - (tick - 1) / 7, 2))) * 0.85 : 0;
+  return (
+    <AbsoluteFill style={style}>
+      {children}
+      {flashO > 0 && <AbsoluteFill style={{ background: '#fff', opacity: flashO, pointerEvents: 'none' }} />}
+    </AbsoluteFill>
+  );
 };
 
 /** One-shot sound effect at a scene-local tick. */
-export const Sfx: React.FC<{ at: number; name: 'click' | 'key' | 'whoosh' | 'pop' | 'success' | 'notify' | 'alert' | 'stamp' | 'paper'; volume?: number }> = ({ at, name, volume = 0.35 }) => {
+export const Sfx: React.FC<{ at: number; name: 'click' | 'key' | 'whoosh' | 'pop' | 'success' | 'notify' | 'alert' | 'stamp' | 'paper' | 'impact' | 'riser' | 'swish' | 'cash'; volume?: number }> = ({ at, name, volume = 0.35 }) => {
   const { fps } = useVideoConfig();
   return <Sequence from={Math.max(0, Math.round((at * fps) / TICK))} durationInFrames={Math.round(fps * 1)} layout="none"><Audio src={staticFile(`sfx/${name}.wav`)} volume={volume} /></Sequence>;
 };
