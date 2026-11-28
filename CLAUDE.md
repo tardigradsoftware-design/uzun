@@ -3,7 +3,7 @@
 Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM_BELGESI.md). Önceki tasarım katmanı kaldırıldı; yalnızca teknik altyapı korunur.
 
 ## Görev sınırı (kullanıcı talimatı)
-- Görevim **yalnızca video kurgusu**. TTS metni ve seslendirmeler **asla** değiştirilmez, yeniden üretilmez; içerik hakkında kullanıcı uyarılmaz.
+- Mevcut TTS metni ve seslendirmeler değiştirilmez, yeniden üretilmez. YENİ uzun TTS metinlerini kullanıcının isteğiyle Claude kendi kurallarıyla yazar (docs/tts/YAZIM_KURALLARI.md); kısa metinlere şimdilik dokunulmaz.
 - Görseller seslendirmede söyleneni birebir gösterir (ekranda seslendirmeyle çelişen "doğrulama" uyarısı yok).
 - Render yalnızca GitHub Actions'ta. Bu ortamda render / still alınmaz. Kullanıcıya sadece GitHub linki verilir.
 - Kullanıcıya her zaman kısa özet halinde yaz (madde madde, sadece önemli olanlar).
