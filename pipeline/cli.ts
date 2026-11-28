@@ -18,7 +18,7 @@ import { renderStills, renderVideo } from './render/render';
 import { contactSheetFromImages } from './render/contactSheet';
 import { PRESETS } from './render/presets';
 import { qcVideo, writeQcReport } from './qc/qc';
-import { timeScenes, findPhrase, totalSec, type Alignment } from '../src/sync/timeline';
+import { timeScenes, findPhrase, totalSec, TAIL_SEC, type Alignment } from '../src/sync/timeline';
 import { buildCues, toSrt, toVtt } from '../src/sync/captions';
 import { applySpeed, speedMap, type SpeedPlan } from '../src/sync/speed';
 import { run } from './lib/exec';
@@ -92,9 +92,13 @@ async function prepare(id: string) {
 const ensureVoice = (id: string) => prepare(id);
 
 async function stills(id: string) {
-  const { p, timed } = await load(id); await ensureVoice(id);
+  const { p, timed, al } = await load(id); await ensureVoice(id);
   const fps = 30; const dir = join(p.previewDir, 'stills');
   const frames = timed.map((s) => Math.round(((s.startSec + Math.min(s.endSec, s.startSec + 8)) / 2 + 1.2) * fps));
+  // tutma katmanı kontrol kareleri: ilk adım rozeti, kapanış (ödül + sıradaki)
+  const st = timed.find((s, k) => k > 0 && s.step !== undefined && timed[k - 1].step !== undefined && s.step !== timed[k - 1].step);
+  if (st) frames.push(Math.round((st.startSec + 1.2) * fps));
+  const end = al.durationSec + TAIL_SEC; frames.push(Math.round((end + 2.6) * fps), Math.round((end + 6.5) * fps));
   const { files } = await renderStills({ compositionId: id.replace(/_/g, '-'), inputProps: { fps }, frames, outDir: dir, scale: Number(flags.scale ?? 0.5), prefix: 'f' });
   contactSheetFromImages(files, join(p.previewDir, 'contact.png'), 4, 480);
   log(`${files.length} kare → ${p.previewDir.replace(ROOT + '/', '')}`);

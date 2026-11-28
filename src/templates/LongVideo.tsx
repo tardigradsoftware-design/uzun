@@ -57,6 +57,17 @@ export const LongVideo: React.FC<LongVideoProps> = ({ alignment, scenes, steps, 
           <StepHeader steps={steps} current={s.step} />
         </Sequence>
       ))}
+      {/* izleyici tutma katmanı */}
+      {timed.map((s, k) => k > 0 && s.step !== undefined && timed[k - 1].step !== undefined && s.step > (timed[k - 1].step as number) && (
+        <Sequence key={`a${k}`} from={Math.round(s.startSec * fps) + Math.round(fps * 0.6)} durationInFrames={Math.round(fps * 2.2)} layout="none">
+          <AchievementToast n={s.step} total={steps.length} label={steps[(s.step as number) - 1]} />
+        </Sequence>
+      ))}
+      {teaserTicks && <TeaserLock text={teaser!.text} lockAt={teaserTicks[0]} unlockAt={teaserTicks[1]} />}
+      <TopProgress nowSec={t} totalSec={alignment.durationSec + TAIL_SEC} marks={timed.filter((s, k) => s.step !== undefined && (k === 0 || timed[k - 1].step !== s.step)).map((s) => s.startSec)} dark={darkScenes.includes(timed[cur]?.id ?? '') || t >= alignment.durationSec + TAIL_SEC} />
+      <Sequence from={Math.round((alignment.durationSec + TAIL_SEC) * fps)} durationInFrames={Math.round(OUTRO_SEC * fps)}>
+        <Outro steps={steps} nextTitle={nextTitle} />
+      </Sequence>
       {subPos !== 'off' && <SubtitleSystem words={alignment.words} cues={cues} keywords={keywords} position={subPos} />}
       <Audio src={staticFile(voice)} />
     </AbsoluteFill>
