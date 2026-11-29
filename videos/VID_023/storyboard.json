@@ -1,0 +1,307 @@
+{
+  "id": "VID_023",
+  "title": "Elden Maaş ve Eksik SGK Primi Nasıl İspatlanır? Şikayet ve Tazminat Rehberi",
+  "category": "Elden Maaş ve Eksik SGK Primi Nasıl İspatlanır",
+  "durationSec": 172.0648951048951,
+  "steps": [
+    "Elden ödemeyi ispatlayacak…",
+    "Kimliğini gizleyerek resmi…",
+    "Haklı fesihle gerçek maaştan…"
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "Cold open",
+      "startSec": 0,
+      "endSec": 9.077,
+      "transition": "fade",
+      "step": null,
+      "narration": "Patronun maaşının asgari ücret kısmını bankaya yatırıp kalanını elden veriyorsa, sadece bugünkü gelirin değil kıdem tazminatın ve gelecekteki emekli maaşın da yarı yarıya eriyor.",
+      "purpose": "",
+      "visual": "Montage",
+      "components": [
+        "Montage"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Kanca",
+      "startSec": 9.077,
+      "endSec": 14.692,
+      "transition": "flash",
+      "step": null,
+      "narration": "Üstelik işten atılma korkusu yaşamadan, kimliğini gizleyerek resmi müfettiş denetimi başlatmanın yasal yolu var.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Hook 3",
+      "startSec": 14.692,
+      "endSec": 23.092,
+      "transition": "smear",
+      "step": null,
+      "narration": "İlk nokta, e-Devlet’ten gerçek prim matrahını kontrol etmek. e-Devlet’e gir, arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, Barkodlu Belge Oluştur butonuna bas.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Hook 3",
+      "startSec": 23.092,
+      "endSec": 29.736,
+      "transition": "mask",
+      "step": null,
+      "narration": "Her ayın karşısındaki Prime Esas Kazanç sütunundaki brüt tutara bak; gerçek maaşından düşükse eksik sigorta bildirimi yapılıyor demektir.",
+      "purpose": "",
+      "visual": "Hook",
+      "components": [
+        "Hook"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "ADIM 1",
+      "startSec": 29.736,
+      "endSec": 33.969,
+      "transition": "smear",
+      "step": 0,
+      "narration": "İkinci nokta, elden ödemeyi ispatlayacak delilleri işten ayrılmadan toplamak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Belge",
+      "startSec": 33.969,
+      "endSec": 49.264,
+      "transition": "smear",
+      "step": 0,
+      "narration": "İşe girerken insan kaynaklarından gelen maaş teklifi e-postasını, elden ödeme günlerinde gelen WhatsApp mesajlarını, o tarihlerde kendi banka hesabına bankamatikten yatırdığın düzenli nakit dekontlarını ve varsa şirket içi imzalı elden ödeme pusulalarının fotoğrafını arşivle.",
+      "purpose": "",
+      "visual": "Doc",
+      "components": [
+        "Doc"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Hazır cevap",
+      "startSec": 49.264,
+      "endSec": 62.891,
+      "transition": "smear",
+      "step": 0,
+      "narration": "Patronun sana sigortanı yüksek gösterirsek eline daha az para geçer, bu senin iyiliğin için derse vereceğin net cevap şu: Eksik prim hem kıdem tazminatımı hem emekli maaşımı yakıyor, maaşımın tamamının gerçek tutardan yatırılmasını istiyorum.",
+      "purpose": "",
+      "visual": "Sms",
+      "components": [
+        "Sms"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Geçiş",
+      "startSec": 62.891,
+      "endSec": 66.532,
+      "transition": "smear",
+      "step": 0,
+      "narration": "Şimdi kimliğini gizleyerek resmi denetim başlatma adımına geçiyoruz.",
+      "purpose": "",
+      "visual": "Poster",
+      "components": [
+        "Poster"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "ADIM 2",
+      "startSec": 66.532,
+      "endSec": 70.119,
+      "transition": "smear",
+      "step": 1,
+      "narration": "Üçüncü nokta, kimliğini gizleyerek resmi denetim başlatmak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Resmi yol",
+      "startSec": 70.119,
+      "endSec": 82.364,
+      "transition": "mask",
+      "step": 1,
+      "narration": "ALO 170 Çalışma Hayatım iletişim merkezini ara veya e-Devlet’te CİMER üzerinden Çalışma ve Sosyal Güvenlik Bakanlığı’nı seçerek eksik prim ihbarı yap; müfettiş incelemesinde ihbar eden işçinin kimliği gizli tutulur.",
+      "purpose": "",
+      "visual": "Flow",
+      "components": [
+        "Flow"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Yorum",
+      "startSec": 82.364,
+      "endSec": 91.455,
+      "transition": "flash",
+      "step": 1,
+      "narration": "Senin çalıştığın veya daha önce çalıştığın işyerinde de maaşın asgari ücret kısmı bankaya, kalanı elden mi ödeniyordu? Aşağıya yaz, bu mağduriyetin boyutunu görelim.",
+      "purpose": "",
+      "visual": "Question",
+      "components": [
+        "Question"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "ADIM 3",
+      "startSec": 91.455,
+      "endSec": 95.609,
+      "transition": "smear",
+      "step": 2,
+      "narration": "Dördüncü nokta, haklı fesihle gerçek maaştan kıdem tazminatı almak.",
+      "purpose": "",
+      "visual": "Step",
+      "components": [
+        "Step"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Vurgu",
+      "startSec": 95.609,
+      "endSec": 102.264,
+      "transition": "mask",
+      "step": 2,
+      "narration": "SGK priminin gerçek ücret üzerinden yatırılmaması İş Kanunu madde 24/2 gereği kesin haklı fesih sebebidir.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Resmi yol",
+      "startSec": 102.264,
+      "endSec": 112.132,
+      "transition": "smear",
+      "step": 2,
+      "narration": "Noterden bu gerekçeyle fesih ihtarnamesi çekip arabuluculuğa ve iş mahkemesine başvur; mahkeme meslek odalarından emsal ücret sorarak kıdem tazminatını gerçek maaşın üzerinden hesaplatır.",
+      "purpose": "",
+      "visual": "Flow",
+      "components": [
+        "Flow"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Özet kart",
+      "startSec": 112.132,
+      "endSec": 123.205,
+      "transition": "mask",
+      "step": 2,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Delil listesini ve ALO 170 adımını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin.",
+      "purpose": "",
+      "visual": "Checklist",
+      "components": [
+        "Checklist"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Abone",
+      "startSec": 123.205,
+      "endSec": 128.132,
+      "transition": "smear",
+      "step": 2,
+      "narration": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol.",
+      "purpose": "",
+      "visual": "Cta",
+      "components": [
+        "Cta"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Soru",
+      "startSec": 128.132,
+      "endSec": 133.423,
+      "transition": "smear",
+      "step": 2,
+      "narration": "Peki geçmiş yıllarda eksik yatan tüm sigorta primlerini işverene geriye dönük nasıl tamamlatacaksın?",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Vurgu",
+      "startSec": 133.423,
+      "endSec": 136.723,
+      "transition": "whip",
+      "step": 2,
+      "narration": "Son nokta, geriye dönük 5 yıllık hizmet tespit davası.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "Vurgu",
+      "startSec": 136.723,
+      "endSec": 143.9,
+      "transition": "flash",
+      "step": 2,
+      "narration": "İşten ayrıldıktan itibaren 5 yıl içinde prim düzeltme davası açarak eksik yatan tüm sigorta primlerini işverene faiziyle tamamlatabilirsin.",
+      "purpose": "",
+      "visual": "Statement",
+      "components": [
+        "Statement"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Takvim",
+      "startSec": 143.9,
+      "endSec": 156.196,
+      "transition": "mask",
+      "step": 2,
+      "narration": "Süreç takvimi şöyledir: ALO 170 denetimi işyerinde resmi tutanak oluşturur; haklı fesih sonrası arabuluculuk 3 ila 4 haftada biter ve 5 yıl geriye dönük primlerin işverenden tahsil edilir.",
+      "purpose": "",
+      "visual": "Timeline",
+      "components": [
+        "Timeline"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Sıradaki video",
+      "startSec": 156.196,
+      "endSec": 172.865,
+      "transition": "smear",
+      "step": 2,
+      "narration": "Elden maaş ve eksik SGK primini nasıl ispatlayacağını öğrendin; bu durum sana aynı zamanda kendi isteğinle ayrılıp tüm kıdem tazminatını alma hakkı verir. Ekrandaki videoda haklı fesih noter ihtarnamesini hatasız nasıl çekeceğini adım adım gösteriyorum, oradan devam et.",
+      "purpose": "",
+      "visual": "NextVideo",
+      "components": [
+        "NextVideo"
+      ]
+    }
+  ]
+}
