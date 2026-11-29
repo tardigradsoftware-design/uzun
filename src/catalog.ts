@@ -1,23 +1,6 @@
-/** Video kataloğu (saf veri): önerilen video kartı ve kapanış için başlık + küçük resim. Otomatik üretilir: scripts/gen-catalog. */
+/** Video kataloğu (saf veri) — otomatik üretilir: npx tsx scripts/gen-registry.ts */
 import { META as M001 } from './compositions/VID_001/storyboard';
-import { META as M002 } from './compositions/VID_002/storyboard';
-import { META as M003 } from './compositions/VID_003/storyboard';
-import { META as M004 } from './compositions/VID_004/storyboard';
-import { META as M005 } from './compositions/VID_005/storyboard';
-import { META as M006 } from './compositions/VID_006/storyboard';
-import { META as M007 } from './compositions/VID_007/storyboard';
-import { META as M008 } from './compositions/VID_008/storyboard';
-import { META as M009 } from './compositions/VID_009/storyboard';
-import { META as M010 } from './compositions/VID_010/storyboard';
-import { META as M011 } from './compositions/VID_011/storyboard';
-import { META as M012 } from './compositions/VID_012/storyboard';
-import { META as M013 } from './compositions/VID_013/storyboard';
 import { META as M014 } from './compositions/VID_014/storyboard';
-import { META as M015 } from './compositions/VID_015/storyboard';
-import { META as M016 } from './compositions/VID_016/storyboard';
-import { META as M017 } from './compositions/VID_017/storyboard';
-import { META as M018 } from './compositions/VID_018/storyboard';
-import { META as M019 } from './compositions/VID_019/storyboard';
-import { META as M020 } from './compositions/VID_020/storyboard';
+import { META as M021 } from './compositions/VID_021/storyboard';
 export type CatalogEntry = { id: string; title: string; thumb: { kicker: string; lines: Array<{ text: string; color?: string }>; badge?: string; big?: string; bigColor?: string } };
-export const CATALOG: Record<string, CatalogEntry> = Object.fromEntries([M001, M002, M003, M004, M005, M006, M007, M008, M009, M010, M011, M012, M013, M014, M015, M016, M017, M018, M019, M020].map((m: any) => [m.id, { id: m.id, title: m.title, thumb: m.thumb }]));
+export const CATALOG: Record<string, CatalogEntry> = Object.fromEntries([M001, M014, M021].map((m: any) => [m.id, { id: m.id, title: m.title, thumb: m.thumb }]));

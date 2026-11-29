@@ -5,7 +5,7 @@
  *   3. fallback: proportional pause-mapped alignment
  *   4. emphasis + pause annotations, sentence spans, quality metrics
  */
-import { writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { writeFileSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { analyzeAudio, AudioAnalysis } from '../audio/analyze';
 import { transcribe, whisperAvailable } from './whisper';
@@ -36,9 +36,12 @@ export async function alignNarration(opts: { audioFile: string; script: string; 
   const prop = proportionalAlign(scriptWords, audio.speech);
   if (!opts.forceProportional && whisperAvailable()) {
     const asrPath = join(opts.workDir, 'asr');
-    const res = existsSync(asrPath + '.cache.json') && JSON.parse(readFileSync(asrPath + '.cache.json', 'utf8')).model === (opts.model ?? 'large-v3-turbo')
-      ? JSON.parse(readFileSync(asrPath + '.cache.json', 'utf8'))
-      : transcribe(opts.audioFile, asrPath, { lang, model: opts.model });
+    // önbellek ses dosyasının boyutuna bağlı: ses değişirse yeniden transkripsiyon
+    const audioKey = statSync(opts.audioFile).size;
+    const cached = existsSync(asrPath + '.cache.json') ? JSON.parse(readFileSync(asrPath + '.cache.json', 'utf8')) : null;
+    const res = cached && cached.model === (opts.model ?? 'large-v3-turbo') && cached.audioKey === audioKey
+      ? cached
+      : { ...transcribe(opts.audioFile, asrPath, { lang, model: opts.model }), audioKey };
     writeFileSync(asrPath + '.cache.json', JSON.stringify(res));
     model = res.model;
     const al = alignScriptToAsr(scriptWords, res.words, lang);
