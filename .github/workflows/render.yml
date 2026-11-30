@@ -9,8 +9,8 @@ on:
         description: "Video ID'leri (VID_002,VID_003) | pending (bitmemiş hepsi)"
         default: pending
       preset:
-        description: 1080p30 (master) | 1080p60 | 4k30 | draft
-        default: 1080p30
+        description: draft (taslak, en düşük) | 1080p30 (master) | 1080p60 | 4k30
+        default: draft
       mode:
         description: preview | render | both
         default: both
@@ -22,7 +22,7 @@ permissions:
   contents: write
 
 env:
-  PRESET: ${{ inputs.preset || '1080p30' }}
+  PRESET: ${{ inputs.preset || 'draft' }}
   FORCE: ${{ inputs.force || 'false' }}
   RELEASE: uzun-videolar
 
@@ -83,7 +83,7 @@ jobs:
         run: |
           gh release view "$RELEASE" >/dev/null 2>&1 || gh release create "$RELEASE" --title "Uzun videolar" --notes "Otomatik üretilen uzun videolar (ID - başlık)." --target "${GITHUB_REF_NAME}" || true
           name=$(node -e 'const p=require("path").basename(process.argv[1]);const m={"ç":"c","Ç":"C","ğ":"g","Ğ":"G","ı":"i","İ":"I","ö":"o","Ö":"O","ş":"s","Ş":"S","ü":"u","Ü":"U"};console.log(p.replace(/[çÇğĞıİöÖşŞüÜ]/g,c=>m[c]).replace(/[^A-Za-z0-9._-]+/g,"-").replace(/-+/g,"-"))' "$OUT")
-          cp "$OUT" "/tmp/$name"; gh release upload "$RELEASE" "/tmp/$name" --clobber
+          [ "$PRESET" = draft ] && name="TASLAK-$name"; cp "$OUT" "/tmp/$name"; gh release upload "$RELEASE" "/tmp/$name" --clobber
           echo "https://github.com/${GITHUB_REPOSITORY}/releases/download/$RELEASE/$name" > "logs/$VID/release-url.txt"
       - name: Commit (mp4 hariç)
         run: |

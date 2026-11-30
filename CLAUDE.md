@@ -5,6 +5,8 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 ## Görev sınırı (kullanıcı talimatı)
 - Mevcut TTS metni ve seslendirmeler değiştirilmez, yeniden üretilmez. YENİ uzun TTS metinlerini kullanıcının isteğiyle Claude kendi kurallarıyla yazar (docs/tts/YAZIM_KURALLARI.md); kısa metinlere şimdilik dokunulmaz.
 - Görseller seslendirmede söyleneni birebir gösterir (ekranda seslendirmeyle çelişen "doğrulama" uyarısı yok).
+- Render yalnızca GitHub Actions'ta. Kullanıcı taslağı onaylayana kadar render **en düşük kalitede** (`preset=draft`, dosya adı `TASLAK-…`); onaydan sonra 1080p30.
+- Hizalama: `.github/workflows/align.yml` (ids=stale|VID_x,..) paralel Whisper; sonuçları depoya işler.
 - Render yalnızca GitHub Actions'ta. Bu ortamda render / still alınmaz. Kullanıcıya sadece GitHub linki verilir.
 - Kullanıcıya her zaman kısa özet halinde yaz (madde madde, sadece önemli olanlar).
 

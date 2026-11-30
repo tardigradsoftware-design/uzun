@@ -1,0 +1,78 @@
+name: Align voices
+
+# Whisper kelime hizalaması (render değil): seslendirmeleri paralel hizalar, alignment.json'ları depoya işler.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "VID_001,VID_002 | stale (eksik/eski hizalamalar)"
+        default: stale
+      chunk:
+        description: İş başına video sayısı
+        default: '8'
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.p.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          want="${{ inputs.ids || 'stale' }}"
+          if [ "$want" = stale ]; then
+            list=$(for f in input/voiceovers/VID_*_uzun.mp3; do v=$(basename "$f" _uzun.mp3); a="videos/$v/alignment.json"
+              if [ ! -f "$a" ]; then echo $v; else
+                d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+                jq -e --argjson d "$d" '(.words[-1].end > $d + 0.5) or ((.durationSec - $d)|fabs > 0.5)' "$a" >/dev/null && echo $v; fi; done)
+          else list=$(echo "$want" | tr ',' ' '); fi
+          chunks=$(printf '%s\n' $list | grep . | jq -R . | jq -cs --argjson n "${{ inputs.chunk || 8 }}" '[range(0; length; $n) as $i | .[$i:$i+$n] | join(" ")]')
+          echo "chunks=${chunks:-[]}" >> $GITHUB_OUTPUT; echo "plan: $chunks"
+
+  align:
+    needs: plan
+    if: ${{ needs.plan.outputs.chunks != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        ids: ${{ fromJSON(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/cache@v4
+        with:
+          path: |
+            tools/whisper.cpp/build/bin
+            tools/whisper.cpp/build/src
+            tools/whisper.cpp/build/ggml
+          key: whisper-v1.9.6-${{ runner.os }}-v2
+      - uses: actions/cache@v4
+        with: { path: tools/models/ggml-large-v3-turbo.bin, key: whisper-model-large-v3-turbo }
+      - name: whisper.cpp + model
+        run: |
+          if [ ! -x tools/whisper.cpp/build/bin/whisper-cli ]; then
+            rm -rf tools/whisper.cpp; git clone --depth 1 --branch v1.9.6 https://github.com/ggml-org/whisper.cpp tools/whisper.cpp
+            cmake -S tools/whisper.cpp -B tools/whisper.cpp/build -DCMAKE_BUILD_TYPE=Release -DWHISPER_BUILD_TESTS=OFF -DBUILD_SHARED_LIBS=OFF >/dev/null
+            cmake --build tools/whisper.cpp/build -j"$(nproc)" --config Release --target whisper-cli >/dev/null
+          fi
+          mkdir -p tools/models; f=tools/models/ggml-large-v3-turbo.bin
+          [ -s "$f" ] || curl -fL --retry 4 -o "$f" https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo.bin
+          tools/whisper.cpp/build/bin/whisper-cli --help >/dev/null 2>&1 || true
+      - name: Hizala
+        run: for v in ${{ matrix.ids }}; do npx tsx pipeline/sync/align.ts "$v" || echo "FAIL $v"; done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          for v in ${{ matrix.ids }}; do git add videos/$v/alignment.json videos/$v/audio-analysis.json 2>/dev/null || true; done
+          git diff --cached --quiet && exit 0; git commit -m "align: ${{ matrix.ids }} [skip ci]"
+          ok=0; for i in 1 2 3 4 5 6 7 8 9 10; do if git pull --rebase origin "${GITHUB_REF_NAME}"; then git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; else git rebase --abort || true; fi; sleep $((i*4+RANDOM%7)); done; [ "$ok" = 1 ]
