@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 1.29%)",
+      "detail": "content on screen throughout (min ink 1.28%)",
       "data": {
-        "inkMean": 0.10288055048661793
+        "inkMean": 0.10250722323600968
       }
     },
     {
