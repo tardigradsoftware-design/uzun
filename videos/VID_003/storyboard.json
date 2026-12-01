@@ -1,0 +1,288 @@
+{
+  "id": "VID_003",
+  "title": "Kredi Hayat Sigortası İptali ve Para İadesi Nasıl Alınır? (Şubeye Gitmeden Adım Adım)",
+  "category": "Bankacılık · Kredi sigortası",
+  "durationSec": 195.95034965034966,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Kredi çekerken",
+      "startSec": 0,
+      "endSec": 2.414,
+      "chapter": null,
+      "narration": "Kredi çekerken kesilen yüksek hayat sigortası"
+    },
+    {
+      "id": "S02",
+      "at": "bankanın zorunlu",
+      "startSec": 2.414,
+      "endSec": 3.991,
+      "chapter": null,
+      "narration": "bankanın zorunlu şartı değil;"
+    },
+    {
+      "id": "S03",
+      "at": "sigortacılık",
+      "startSec": 3.991,
+      "endSec": 5.375,
+      "chapter": null,
+      "narration": "sigortacılık mevzuatına göre"
+    },
+    {
+      "id": "S04",
+      "at": "şubeye bile",
+      "startSec": 5.375,
+      "endSec": 6.314,
+      "chapter": null,
+      "narration": "şubeye bile uğramadan"
+    },
+    {
+      "id": "S05",
+      "at": "iptal edip",
+      "startSec": 6.314,
+      "endSec": 8.545,
+      "chapter": null,
+      "narration": "iptal edip paranı geri isteyebilirsin."
+    },
+    {
+      "id": "S06",
+      "at": "Fakat",
+      "startSec": 8.545,
+      "endSec": 11.406,
+      "chapter": null,
+      "narration": "Fakat bankaların neredeyse tamamı iptal isteyen müşteriyi"
+    },
+    {
+      "id": "S07",
+      "at": "faiz artışı blöfüyle",
+      "startSec": 11.406,
+      "endSec": 13.391,
+      "chapter": null,
+      "narration": "faiz artışı blöfüyle geri çeviriyor."
+    },
+    {
+      "id": "S08",
+      "at": "O blöfü",
+      "startSec": 13.391,
+      "endSec": 17.429,
+      "chapter": null,
+      "narration": "O blöfü nasıl bozacağını ve paranı nasıl geri alacağını hemen netleştirelim."
+    },
+    {
+      "id": "S09",
+      "at": "Başlangıçta",
+      "startSec": 17.429,
+      "endSec": 20.51,
+      "chapter": "30 gün cayma hakkını kontrol et",
+      "narration": "Başlangıçta, 30 gün cayma hakkını kontrol etmek."
+    },
+    {
+      "id": "S10",
+      "at": "Krediyi çektiğin",
+      "startSec": 20.51,
+      "endSec": 26.51,
+      "chapter": null,
+      "narration": "Krediyi çektiğin ve poliçenin kesildiği günden itibaren ilk 30 gün içinde iptal başvurusu yaparsan,"
+    },
+    {
+      "id": "S11",
+      "at": "tek kuruş",
+      "startSec": 26.51,
+      "endSec": 31.156,
+      "chapter": null,
+      "narration": "tek kuruş kesinti olmadan ödediğin sigorta priminin yüzde yüzü hesabına geri yatar."
+    },
+    {
+      "id": "S12",
+      "at": "Otuz günü",
+      "startSec": 31.156,
+      "endSec": 37.41,
+      "chapter": null,
+      "narration": "Otuz günü geçtiysen de vazgeçme; kalan vade günlerine denk gelen tutar gün bazlı hesaplanıp iade edilir."
+    },
+    {
+      "id": "S13",
+      "at": "Devamında",
+      "startSec": 37.41,
+      "endSec": 40.41,
+      "chapter": "Poliçe numaranı ve şirketi tespit et",
+      "narration": "Devamında, poliçe numaranı ve şirketi tespit etmek."
+    },
+    {
+      "id": "S14",
+      "at": "e-Devlet’e gir",
+      "startSec": 40.41,
+      "endSec": 47.183,
+      "chapter": null,
+      "narration": "e-Devlet’e gir, arama çubuğuna Hayat Sigortası Poliçe Sorgulama yaz ve Sigorta Bilgi ve Gözetim Merkezi hizmetini aç."
+    },
+    {
+      "id": "S15",
+      "at": "Aktif poliçenin",
+      "startSec": 47.183,
+      "endSec": 53.647,
+      "chapter": null,
+      "narration": "Aktif poliçenin üzerine tıkla; poliçe numarasını, başlangıç tarihini ve sigorta şirketinin tam adını not et."
+    },
+    {
+      "id": "S16",
+      "at": "Banka temsilcisi",
+      "startSec": 53.647,
+      "endSec": 65.019,
+      "chapter": null,
+      "narration": "Banka temsilcisi sana bu sigorta kredi şartıdır, iptal edemeyiz derse vereceğin net cevap şu: 6502 sayılı kanuna göre sigorta zorunlu değildir, yazılı iptal talebimi kayıt altına alın."
+    },
+    {
+      "id": "S17",
+      "at": "Şimdi şubeye",
+      "startSec": 65.019,
+      "endSec": 68.629,
+      "chapter": null,
+      "narration": "Şimdi şubeye gitmeden yazılı talebi gönderme adımına geçiyoruz."
+    },
+    {
+      "id": "S18",
+      "at": "Bundan sonra",
+      "startSec": 68.629,
+      "endSec": 71.747,
+      "chapter": "Yazılı iptal ve iade talebi gönder",
+      "narration": "Bundan sonra, yazılı iptal ve iade talebi göndermek."
+    },
+    {
+      "id": "S19",
+      "at": "Bankayı arayıp",
+      "startSec": 71.747,
+      "endSec": 74.419,
+      "chapter": null,
+      "narration": "Bankayı arayıp telefonda ikna edilmeye çalışma."
+    },
+    {
+      "id": "S20",
+      "at": "Doğrudan ilgili",
+      "startSec": 74.419,
+      "endSec": 82.565,
+      "chapter": null,
+      "narration": "Doğrudan ilgili sigorta şirketinin mobil uygulamasındaki Poliçe İşlemleri bölümünden veya resmi müşteri hizmetleri e-posta adresinden yazılı başvuru yap."
+    },
+    {
+      "id": "S21",
+      "at": "Metne",
+      "startSec": 82.565,
+      "endSec": 95.065,
+      "chapter": null,
+      "narration": "Metne T.C. kimlik numaranı, poliçe numaranı, 30 gün cayma hakkın veya erken iptal hakkın kapsamında poliçenin iptalini ve prim bedelinin kendi adına kayıtlı IBAN numarana iadesini talep ettiğini yazıp gönder."
+    },
+    {
+      "id": "S22",
+      "at": "Senin bankan",
+      "startSec": 95.065,
+      "endSec": 104.238,
+      "chapter": null,
+      "narration": "Senin bankan da kredi hayat sigortasını iptal etmek istediğinde faiz artar blöfü yaptı mı? Hangi bankada ne yaşadığını aşağıya yaz, diğer izleyiciler de hazırlıklı olsun."
+    },
+    {
+      "id": "S23",
+      "at": "Unutmaman gereken",
+      "startSec": 104.238,
+      "endSec": 108.874,
+      "chapter": "Faiz artışı blöfüne karşı önlem al",
+      "narration": "Unutmaman gereken nokta, bankanın faiz artışı blöfüne karşı önlem almak."
+    },
+    {
+      "id": "S24",
+      "at": "Banka iptal edersen",
+      "startSec": 108.874,
+      "endSec": 113.256,
+      "chapter": null,
+      "narration": "Banka iptal edersen kredi faizin artar derse kredi sözleşmeni kontrol et;"
+    },
+    {
+      "id": "S25",
+      "at": "sözleşmede",
+      "startSec": 113.256,
+      "endSec": 118.456,
+      "chapter": null,
+      "narration": "sözleşmede sigortalı-sigortasız faiz farkı açıkça yazmıyorsa faizi değiştiremezler."
+    },
+    {
+      "id": "S26",
+      "at": "Açıkça yazıyorsa",
+      "startSec": 118.456,
+      "endSec": 129.001,
+      "chapter": null,
+      "narration": "Açıkça yazıyorsa bile bankanın pahalı poliçesini iptal edip dışarıdaki başka bir sigorta acentesinden çok daha ucuza aynı teminatlı poliçe yaptırarak bankaya dain-i mürtehin şerhiyle sunabilirsin."
+    },
+    {
+      "id": "S27",
+      "at": "Çoğu rehber",
+      "startSec": 129.001,
+      "endSec": 134.438,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S28",
+      "at": "Süreleri ve",
+      "startSec": 134.438,
+      "endSec": 140.719,
+      "chapter": null,
+      "narration": "Süreleri ve başvuru sırasını kaçırmamak için ekrandaki kredi sigortası iade özet kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S29",
+      "at": "Tek bir hak",
+      "startSec": 140.719,
+      "endSec": 145.719,
+      "chapter": null,
+      "narration": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "id": "S30",
+      "at": "Peki sigorta",
+      "startSec": 145.719,
+      "endSec": 151.229,
+      "chapter": null,
+      "narration": "Peki sigorta şirketi veya banka 15 iş günü içinde talebini reddederse paranı zorla nasıl alacaksın?"
+    },
+    {
+      "id": "S31",
+      "at": "Devreye giren",
+      "startSec": 151.229,
+      "endSec": 152.892,
+      "chapter": "B planı",
+      "narration": "Devreye giren B planı."
+    },
+    {
+      "id": "S32",
+      "at": "Sigorta şirketi veya banka 15",
+      "startSec": 152.892,
+      "endSec": 158.729,
+      "chapter": null,
+      "narration": "Sigorta şirketi veya banka 15 iş günü içinde paranı iade etmezse, yazılı iptal talebin ve poliçe çıktınla"
+    },
+    {
+      "id": "S33",
+      "at": "e-Devlet üzerinden",
+      "startSec": 158.729,
+      "endSec": 166.765,
+      "chapter": null,
+      "narration": "e-Devlet üzerinden BDDK e-Şikayet ekranına ve sigortatahkim.org adresinden Sigorta Tahkim Komisyonu’na başvurarak paranı kuruşu kuruşuna alırsın."
+    },
+    {
+      "id": "S34",
+      "at": "Süreç takvimi",
+      "startSec": 166.765,
+      "endSec": 178.883,
+      "chapter": null,
+      "narration": "Süreç takvimi nettir: Yazılı başvurudan sonra en geç 15 iş günü içinde prim iadesi hesabına yatar; ret gelirse Sigorta Tahkim süreci ortalama 2 ila 4 ayda bağlayıcı kararla sonuçlanır."
+    },
+    {
+      "id": "S35",
+      "at": "Kredi hayat sigortası paranı",
+      "startSec": 178.883,
+      "endSec": 196.75,
+      "chapter": null,
+      "narration": "Kredi hayat sigortası paranı bankada bırakmadın; ama e-Devlet tarafında eski işyerlerinden kalan otomatik BES kesintilerin ve SGK şahıs ödemelerin de haberin olmadan bekliyor olabilir. Ekrandaki videoda unutulmuş tüm paralarını dakikalar içinde nasıl hesabına aktaracağını anlattım, hemen kontrol et."
+    }
+  ]
+}
