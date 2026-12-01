@@ -1,0 +1,232 @@
+{
+  "id": "VID_005",
+  "title": "İnternet Cayma Bedeli Ödemeden İptal Nasıl Edilir? e-Devlet Abonelik Fesih Rehberi",
+  "category": "Tüketici · Abonelik",
+  "durationSec": 189.85594405594404,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "İnternetini veya",
+      "startSec": 0,
+      "endSec": 2.506,
+      "chapter": null,
+      "narration": "İnternetini veya telefon hattını kapatmak istediğinde"
+    },
+    {
+      "id": "S02",
+      "at": "önüne binlerce",
+      "startSec": 2.506,
+      "endSec": 5.275,
+      "chapter": null,
+      "narration": "önüne binlerce liralık cayma bedeli koyuyorlarsa dur."
+    },
+    {
+      "id": "S03",
+      "at": "6502 sayılı",
+      "startSec": 5.275,
+      "endSec": 11.606,
+      "chapter": null,
+      "narration": "6502 sayılı Tüketici Kanunu’na göre çağrı merkeziyle tek dakika bile tartışmadan cezasız çıkış yapabileceğin resmi bir yol var;"
+    },
+    {
+      "id": "S04",
+      "at": "ama modem",
+      "startSec": 11.606,
+      "endSec": 15.489,
+      "chapter": null,
+      "narration": "ama modem teslim tuzağını atlayanlara aylar sonra cihaz faturası kesiliyor."
+    },
+    {
+      "id": "S05",
+      "at": "İlk nokta",
+      "startSec": 15.489,
+      "endSec": 20.643,
+      "chapter": "Cezasız çıkış hakkı veren üç yasal gerekçe",
+      "narration": "İlk nokta, cezasız çıkış hakkı veren üç yasal gerekçeden hangisine girdiğini belirlemek."
+    },
+    {
+      "id": "S06",
+      "at": "Taahhüt sözleşmen",
+      "startSec": 20.643,
+      "endSec": 34.116,
+      "chapter": null,
+      "narration": "Taahhüt sözleşmen 12 aydan uzunsa, operatörün altyapısının bulunmadığı bir adrese taşınıyorsan veya sözleşmede vaat edilen internet hızını alamadığın sürekli kopma ve hizmet ayıbı varsa kanunen tek kuruş cayma bedeli ödemeden çıkabilirsin."
+    },
+    {
+      "id": "S07",
+      "at": "İkinci nokta",
+      "startSec": 34.116,
+      "endSec": 37.343,
+      "chapter": "Reddedilemez kanıt dosyanı hazırla",
+      "narration": "İkinci nokta, reddedilemez kanıt dosyanı hazırlamak."
+    },
+    {
+      "id": "S08",
+      "at": "Sözlü şikayetler",
+      "startSec": 37.343,
+      "endSec": 39.298,
+      "chapter": null,
+      "narration": "Sözlü şikayetler geçersizdir."
+    },
+    {
+      "id": "S09",
+      "at": "Taşınıyorsan",
+      "startSec": 39.298,
+      "endSec": 46.634,
+      "chapter": null,
+      "narration": "Taşınıyorsan e-Devlet’ten Yerleşim Yeri Belgesi indir ve yeni adresinde altyapı olmadığına dair operatör sorgu ekranının görüntüsünü al."
+    },
+    {
+      "id": "S10",
+      "at": "Hız veya kopma",
+      "startSec": 46.634,
+      "endSec": 55.889,
+      "chapter": null,
+      "narration": "Hız veya kopma sorunu yaşıyorsan farklı günlerde üç kez hız testi yapıp tarihli ekran görüntüsü kaydet ve operatörden aldığın arıza takip numaralarını tek klasörde topla."
+    },
+    {
+      "id": "S11",
+      "at": "Müşteri temsilcisi",
+      "startSec": 55.889,
+      "endSec": 68.08,
+      "chapter": null,
+      "narration": "Müşteri temsilcisi sana taahhüdün bitmedi, binlerce lira cayma bedeli çıkmadan iptal edemeyiz derse vereceğin net cevap şu: Hizmet ayıplı olduğu için e-Devlet üzerinden fesih hakkımı kullanıyorum, görüşmeyi kayıt altında tutun."
+    },
+    {
+      "id": "S12",
+      "at": "Şimdi çağrı merkezini",
+      "startSec": 68.08,
+      "endSec": 71.498,
+      "chapter": null,
+      "narration": "Şimdi çağrı merkezini tamamen aşan e-Devlet adımına geçiyoruz."
+    },
+    {
+      "id": "S13",
+      "at": "Üçüncü nokta",
+      "startSec": 71.498,
+      "endSec": 76.098,
+      "chapter": "Aramadan e-Devlet’ten resmi fesih başlat",
+      "narration": "Üçüncü nokta, müşteri hizmetlerini aramadan e-Devlet’ten resmi fesih başlatmak."
+    },
+    {
+      "id": "S14",
+      "at": "e-Devlet’e gir",
+      "startSec": 76.098,
+      "endSec": 81.343,
+      "chapter": null,
+      "narration": "e-Devlet’e gir, arama çubuğuna Abonelik Fesih Başvurusu yaz ve BTK hizmetini aç."
+    },
+    {
+      "id": "S15",
+      "at": "Listeden internet",
+      "startSec": 81.343,
+      "endSec": 89.243,
+      "chapter": null,
+      "narration": "Listeden internet veya GSM operatörünü seç, abonelik numaranın yanındaki Fesih Başvurusu Yap butonuna bas, gerekçeni seçip onayla."
+    },
+    {
+      "id": "S16",
+      "at": "Bu işlem resmi",
+      "startSec": 89.243,
+      "endSec": 96.152,
+      "chapter": null,
+      "narration": "Bu işlem resmi bildirim sayılır ve operatör 24 saat içinde ücretlendirmeyi durdurup iptal sürecini başlatmak zorundadır."
+    },
+    {
+      "id": "S17",
+      "at": "Senin internet",
+      "startSec": 96.152,
+      "endSec": 106.116,
+      "chapter": null,
+      "narration": "Senin internet veya telefon operatörün de iptal etmek istediğinde yüksek cayma bedeli çıkardı mı? Hangi operatörde ne kadar ceza istediklerini aşağıya yaz, herkes görsün."
+    },
+    {
+      "id": "S18",
+      "at": "Dördüncü nokta",
+      "startSec": 106.116,
+      "endSec": 109.58,
+      "chapter": "Modem iadesi tuzağını engelle",
+      "narration": "Dördüncü nokta, modem iadesi tuzağını engellemek."
+    },
+    {
+      "id": "S19",
+      "at": "Kiralık modem",
+      "startSec": 109.58,
+      "endSec": 122.107,
+      "chapter": null,
+      "narration": "Kiralık modem veya TV kutusu varsa, fesih sonrası belirlenen süre içinde yetkili bayiye teslim et ve üzerinde cihaz seri numarası yazan ıslak imzalı teslim fişini mutlaka sakla; yoksa cihaz bedeli fatura edilir."
+    },
+    {
+      "id": "S20",
+      "at": "Çoğu rehber",
+      "startSec": 122.107,
+      "endSec": 127.734,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S21",
+      "at": "Fesih adımlarını",
+      "startSec": 127.734,
+      "endSec": 133.625,
+      "chapter": null,
+      "narration": "Fesih adımlarını ve 24 saat kuralını kaçırmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S22",
+      "at": "Haklarını tek tek",
+      "startSec": 133.625,
+      "endSec": 138.543,
+      "chapter": null,
+      "narration": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "id": "S23",
+      "at": "Peki resmi fesih",
+      "startSec": 138.543,
+      "endSec": 144.852,
+      "chapter": null,
+      "narration": "Peki resmi fesih yapmana rağmen son faturaya hala cayma bedeli yansıtılırsa onu nasıl sildireceksin?"
+    },
+    {
+      "id": "S24",
+      "at": "Son nokta",
+      "startSec": 144.852,
+      "endSec": 149.207,
+      "chapter": "Son faturaya yine de yansırsa: B planı",
+      "narration": "Son nokta, son faturaya yine de cayma bedeli yansıtılırsa B planı."
+    },
+    {
+      "id": "S25",
+      "at": "Fatura PDF’ini",
+      "startSec": 149.207,
+      "endSec": 157.398,
+      "chapter": null,
+      "narration": "Fatura PDF’ini, fesih kaydını ve kanıtlarını e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından yükle, faturadaki vergi numarasıyla operatörü seç ve"
+    },
+    {
+      "id": "S26",
+      "at": "haksız cayma bedelinin",
+      "startSec": 157.398,
+      "endSec": 163.089,
+      "chapter": null,
+      "narration": "haksız cayma bedelinin iptalini talep et; ücretsiz bu kararla ceza tamamen silinir."
+    },
+    {
+      "id": "S27",
+      "at": "Süreç takvimi",
+      "startSec": 163.089,
+      "endSec": 172.625,
+      "chapter": null,
+      "narration": "Süreç takvimi nettir: e-Devlet fesih onayından itibaren 24 saat içinde ücretlendirme durur, cihaz iadesi tamamlandığında dosya sıfır cezayla kapanır."
+    },
+    {
+      "id": "S28",
+      "at": "İnternet operatörünün",
+      "startSec": 172.625,
+      "endSec": 190.656,
+      "chapter": null,
+      "narration": "İnternet operatörünün haksız cayma bedelini ödemekten kurtuldun; bankaların da kredi çekerken zorunluymuş gibi kestiği binlerce liralık hayat sigortası ücretini aynı netlikle geri alabilirsin. Ekrandaki videoda şubeye bile gitmeden kredi sigortası iadesini nasıl alacağını adım adım anlattım, hemen incele."
+    }
+  ]
+}
