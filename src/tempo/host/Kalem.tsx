@@ -108,6 +108,8 @@ export const Kalem: React.FC<KProps> = ({ outfit = "yok", expr = "normal", mouth
         <rect x={150} y={58} width={16} height={180} rx={8} fill="rgba(255,255,255,0.16)" />
         {outfit !== "kep" && <rect x={146} y={24} width={108} height={30} rx={14} fill="url(#kGold)" stroke={OUT} strokeWidth={4} />}
         <rect x={126} y={246} width={148} height={26} rx={7} fill="url(#kGold)" stroke={OUT} strokeWidth={4} />
+        {/* kanal imzası: kalemin gövdesine kazınmış "HUKUK NOTU" — maskotla birlikte hareket eder */}
+        <text x={0} y={0} transform="translate(212 376) rotate(-90)" textAnchor="middle" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={30} letterSpacing={3} fill="url(#kGold)" stroke={OUT} strokeWidth={1}>HUKUK NOTU</text>
         {outfit === "kep" && (
           <g transform="rotate(-6 200 40)">
             <path d="M138 44 Q200 62 262 44 L262 86 Q200 104 138 86 Z" fill="#16171C" stroke={OUT} strokeWidth={5} strokeLinejoin="round" />
