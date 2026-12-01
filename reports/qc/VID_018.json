@@ -26,7 +26,7 @@
     {
       "name": "duration",
       "status": "pass",
-      "detail": "174.848s vs planned 174.821s (Δ 27 ms)"
+      "detail": "168.320s vs planned 168.273s (Δ 47 ms)"
     },
     {
       "name": "audio-present",
@@ -41,7 +41,7 @@
     {
       "name": "audio-fidelity",
       "status": "warn",
-      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.5 LUFS (Δ 3.01 LU), true peak -4.6 dBFS"
+      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.5 LUFS (Δ 3.01 LU), true peak -3 dBFS"
     },
     {
       "name": "black-frames",
@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 1.21%)",
+      "detail": "content on screen throughout (min ink 1.28%)",
       "data": {
-        "inkMean": 0.12520950067556832
+        "inkMean": 0.12961204494799403
       }
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "blank-scenes",
       "status": "pass",
-      "detail": "22 scene midpoints have visual content",
+      "detail": "25 scene midpoints have visual content",
       "data": {
         "framesDir": "/home/runner/work/uzun/uzun/logs/VID_018/qc-frames"
       }
@@ -73,7 +73,7 @@
     {
       "name": "scene-timing",
       "status": "pass",
-      "detail": "22 contiguous scenes covering the narration"
+      "detail": "25 contiguous scenes covering the narration"
     },
     {
       "name": "subtitle-sync",
@@ -83,7 +83,7 @@
     {
       "name": "file-size",
       "status": "warn",
-      "detail": "3.5 MB, 0.2 Mbit/s average"
+      "detail": "3.6 MB, 0.2 Mbit/s average"
     }
   ],
   "ok": false
