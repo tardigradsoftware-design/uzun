@@ -95,6 +95,9 @@ export const Kalem: React.FC<KProps> = ({ outfit = "yok", expr = "normal", mouth
         <radialGradient id="kFace" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stopColor="#4A4C55" /><stop offset="1" stopColor="#1A1B20" stopOpacity="0" /></radialGradient>
       </defs>
       <g transform={`rotate(${tilt} 200 330) translate(200 634) scale(${sx} ${sq}) translate(-200 -634)`}>
+        {/* kanal imzası: kalemin altında gölgesiymiş gibi duran "HUKUK NOTU" — maskotla hareket eder */}
+        <ellipse cx={200} cy={652} rx={118} ry={14} fill="rgba(15,23,42,0.10)" />
+        <text x={0} y={0} transform="translate(200 660) scale(1 0.55)" textAnchor="middle" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={40} letterSpacing={2} fill="rgba(15,23,42,0.42)">HUKUK NOTU</text>
         <path d={arm(SH_L, lh, -1)} stroke={OUT} strokeWidth={16} fill="none" strokeLinecap="round" />
         <path d={arm(SH_R, rh, 1)} stroke={OUT} strokeWidth={16} fill="none" strokeLinecap="round" />
         <path d="M160 520 Q158 572 200 634 Q242 572 240 520 Z" fill="url(#kSilver)" stroke={OUT} strokeWidth={5} strokeLinejoin="round" />
@@ -108,8 +111,6 @@ export const Kalem: React.FC<KProps> = ({ outfit = "yok", expr = "normal", mouth
         <rect x={150} y={58} width={16} height={180} rx={8} fill="rgba(255,255,255,0.16)" />
         {outfit !== "kep" && <rect x={146} y={24} width={108} height={30} rx={14} fill="url(#kGold)" stroke={OUT} strokeWidth={4} />}
         <rect x={126} y={246} width={148} height={26} rx={7} fill="url(#kGold)" stroke={OUT} strokeWidth={4} />
-        {/* kanal imzası: kalemin gövdesine kazınmış "HUKUK NOTU" — maskotla birlikte hareket eder */}
-        <text x={0} y={0} transform="translate(212 376) rotate(-90)" textAnchor="middle" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={30} letterSpacing={3} fill="url(#kGold)" stroke={OUT} strokeWidth={1}>HUKUK NOTU</text>
         {outfit === "kep" && (
           <g transform="rotate(-6 200 40)">
             <path d="M138 44 Q200 62 262 44 L262 86 Q200 104 138 86 Z" fill="#16171C" stroke={OUT} strokeWidth={5} strokeLinejoin="round" />
