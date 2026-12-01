@@ -2,7 +2,7 @@
   "id": "VID_015",
   "title": "Yapay Zeka Ses ve Görüntü Klonlama Dolandırıcılığından Nasıl Korunulur? Aile Güvenlik Rehberi",
   "category": "Dijital güvenlik · Aile",
-  "durationSec": 167.4965034965035,
+  "durationSec": 160.87357859531775,
   "shots": [
     {
       "id": "S01",
@@ -14,7 +14,7 @@
     },
     {
       "id": "S02",
-      "at": "sesini yapay zekayla",
+      "at": "sesini yapay",
       "startSec": 2.329,
       "endSec": 4.491,
       "chapter": null,
@@ -32,167 +32,183 @@
       "id": "S04",
       "at": "Panik anında",
       "startSec": 8.46,
-      "endSec": 15.229,
+      "endSec": 11.614,
       "chapter": null,
-      "narration": "Panik anında ses birebir aynı olduğu için mantık kilitleniyor; aileni bu tuzağa karşı zırhlayacak 10 saniyelik protokolü hemen kuralım."
+      "narration": "Panik anında ses birebir aynı olduğu için mantık kilitleniyor;"
     },
     {
       "id": "S05",
+      "at": "aileni bu tuzağa",
+      "startSec": 11.614,
+      "endSec": 15.225,
+      "chapter": null,
+      "narration": "aileni bu tuzağa karşı zırhlayacak 10 saniyelik protokolü hemen kuralım."
+    },
+    {
+      "id": "S06",
       "at": "Başlangıçta",
-      "startSec": 15.229,
-      "endSec": 18.675,
+      "startSec": 15.225,
+      "endSec": 18.521,
       "chapter": "Aile içi gizli güvenlik parolası oluştur",
       "narration": "Başlangıçta, aile içi gizli güvenlik parolası oluşturmak."
     },
     {
-      "id": "S06",
-      "at": "Eşin, anne-baban",
-      "startSec": 18.675,
-      "endSec": 27.429,
+      "id": "S07",
+      "at": "Eşin",
+      "startSec": 18.521,
+      "endSec": 26.894,
       "chapter": null,
       "narration": "Eşin, anne-baban ve çocuklarınla sadece yüz yüze belirlediğiniz, hiçbir WhatsApp grubunda veya not uygulamasında yazılı olmayan tek bir gizli parola seçin."
     },
     {
-      "id": "S07",
+      "id": "S08",
       "at": "Biri seni arayıp",
-      "startSec": 27.429,
-      "endSec": 37.457,
+      "startSec": 26.894,
+      "endSec": 36.486,
       "chapter": null,
       "narration": "Biri seni arayıp kaza yaptım, karakoldayım, hemen şu IBAN’a para at dediğinde sesi birebir aynı olsa bile bu parolayı sor; parolayı söyleyemiyorsa telefonu saniyesinde kapat."
     },
     {
-      "id": "S08",
+      "id": "S09",
       "at": "Devamında",
-      "startSec": 37.457,
-      "endSec": 40.393,
+      "startSec": 36.486,
+      "endSec": 39.294,
       "chapter": "Mutlaka geri arama kuralını uygula",
       "narration": "Devamında, mutlaka geri arama kuralını uygula."
     },
     {
-      "id": "S09",
+      "id": "S10",
       "at": "Dolandırıcılar panik",
-      "startSec": 40.393,
-      "endSec": 49.92,
+      "startSec": 39.294,
+      "endSec": 42.807,
       "chapter": null,
-      "narration": "Dolandırıcılar panik ve ağlama sesiyle mantığını kilitlemeye çalışır. Gelen aramayı kapat, rehberinden yakınının kayıtlı kendi numarasını bizzat sen geri ara ve durumu doğrula."
+      "narration": "Dolandırıcılar panik ve ağlama sesiyle mantığını kilitlemeye çalışır."
     },
     {
-      "id": "S10",
+      "id": "S11",
+      "at": "Gelen aramayı kapat",
+      "startSec": 42.807,
+      "endSec": 48.407,
+      "chapter": null,
+      "narration": "Gelen aramayı kapat, rehberinden yakınının kayıtlı kendi numarasını bizzat sen geri ara ve durumu doğrula."
+    },
+    {
+      "id": "S12",
       "at": "Telefondaki panik",
-      "startSec": 49.92,
-      "endSec": 61.266,
+      "startSec": 48.407,
+      "endSec": 59.26,
       "chapter": null,
       "narration": "Telefondaki panik ses sana sakın kimseyi arama, şu an çok acil, hemen bu IBAN’a para at derse vereceğin tek net cevap şu: Aile parolamızı söyle, yoksa telefonu kapatıp seni kendi numarandan geri arıyorum."
     },
     {
-      "id": "S11",
+      "id": "S13",
       "at": "Şimdi ses örneği",
-      "startSec": 61.266,
-      "endSec": 64.602,
+      "startSec": 59.26,
+      "endSec": 62.451,
       "chapter": null,
       "narration": "Şimdi ses örneği toplama tuzağını nasıl kapatacağına geçiyoruz."
     },
     {
-      "id": "S12",
+      "id": "S14",
       "at": "Bundan sonra",
-      "startSec": 64.602,
-      "endSec": 67.657,
+      "startSec": 62.451,
+      "endSec": 65.373,
       "chapter": "Bilinmeyen aramalarda ses örneği verme",
       "narration": "Bundan sonra, bilinmeyen aramalarda ses örneği verme."
     },
     {
-      "id": "S13",
+      "id": "S15",
       "at": "Tanımadığın bir numara",
-      "startSec": 67.657,
-      "endSec": 78.557,
+      "startSec": 65.373,
+      "endSec": 75.799,
       "chapter": null,
       "narration": "Tanımadığın bir numara arayıp açtığında karşıdan ses gelmiyorsa alo, evet, onaylıyorum gibi kelimeleri arka arkaya söylemeden hattı kapat; bu aramalar ses klonlama için kayıt topluyor olabilir."
     },
     {
-      "id": "S14",
+      "id": "S16",
       "at": "Sizi veya ailenizden",
-      "startSec": 78.557,
-      "endSec": 90.238,
+      "startSec": 75.799,
+      "endSec": 86.973,
       "chapter": null,
       "narration": "Sizi veya ailenizden birini hiç polis, savcı ya da akraba sesiyle arayıp acil para isteyen oldu mu? Nasıl fark ettiğini aşağıya yaz, herkes bu senaryolara karşı hazırlıklı olsun."
     },
     {
-      "id": "S15",
+      "id": "S17",
       "at": "Unutmaman gereken",
-      "startSec": 90.238,
-      "endSec": 94.747,
+      "startSec": 86.973,
+      "endSec": 91.286,
       "chapter": "Sosyal medya profillerini ve ses gizliliğini kilitle",
       "narration": "Unutmaman gereken nokta, sosyal medya profillerini ve ses gizliliğini kilitle."
     },
     {
-      "id": "S16",
+      "id": "S18",
       "at": "Aile bireylerinin",
-      "startSec": 94.747,
-      "endSec": 105.793,
+      "startSec": 91.286,
+      "endSec": 101.851,
       "chapter": null,
       "narration": "Aile bireylerinin, özellikle yaşlı yakınlarının Instagram, TikTok ve Facebook hesaplarını Gizli Hesap ayarına çek ki herkese açık videolardan ses ve yüz klonlama verisi toplanamasın."
     },
     {
-      "id": "S17",
+      "id": "S19",
       "at": "Çoğu rehber",
-      "startSec": 105.793,
-      "endSec": 111.911,
+      "startSec": 101.851,
+      "endSec": 107.703,
       "chapter": null,
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
-      "id": "S18",
+      "id": "S20",
       "at": "Aile grubunda",
-      "startSec": 111.911,
-      "endSec": 117.629,
+      "startSec": 107.703,
+      "endSec": 113.173,
       "chapter": null,
       "narration": "Aile grubunda paylaşmak için ekrandaki yapay zeka koruma protokolünün ekran görüntüsünü alabilirsin."
     },
     {
-      "id": "S19",
+      "id": "S21",
       "at": "Haklarını tek tek",
-      "startSec": 117.629,
-      "endSec": 122.602,
+      "startSec": 113.173,
+      "endSec": 117.929,
       "chapter": null,
       "narration": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
     },
     {
-      "id": "S20",
+      "id": "S22",
       "at": "Peki tüm önlemlere",
-      "startSec": 122.602,
-      "endSec": 129.057,
+      "startSec": 117.929,
+      "endSec": 124.103,
       "chapter": null,
       "narration": "Peki tüm önlemlere rağmen bir yakının tuzağa düşüp para gönderdiyse ilk 5 dakikada ne yapacaksın?"
     },
     {
-      "id": "S21",
+      "id": "S23",
       "at": "Kapanışta",
-      "startSec": 129.057,
-      "endSec": 131.966,
+      "startSec": 124.103,
+      "endSec": 126.886,
       "chapter": "Biri tuzağa düştüyse acil hamle",
       "narration": "Kapanışta, biri tuzağa düştüyse acil hamle."
     },
     {
-      "id": "S22",
+      "id": "S24",
       "at": "Para gönderildiyse",
-      "startSec": 131.966,
-      "endSec": 140.447,
+      "startSec": 126.886,
+      "endSec": 134.999,
       "chapter": null,
       "narration": "Para gönderildiyse ilk 5 dakikada banka dolandırıcılık hattını arayıp karşı hesaba bloke uyarısı geç ve aynı gün savcılığa suç duyurusu yap."
     },
     {
-      "id": "S23",
+      "id": "S25",
       "at": "Koruma anında",
-      "startSec": 140.447,
-      "endSec": 150.466,
+      "startSec": 134.999,
+      "endSec": 144.581,
       "chapter": null,
       "narration": "Koruma anında başlar: Aile parolanı bugün grupta belirlediğin dakika yapay zeka ses klonlama girişimlerinin neredeyse tamamı daha ilk 10 saniyede boşa düşer."
     },
     {
-      "id": "S24",
-      "at": "Aileni yapay zeka",
-      "startSec": 150.466,
-      "endSec": 168.297,
+      "id": "S26",
+      "at": "Aileni yapay",
+      "startSec": 144.581,
+      "endSec": 161.674,
       "chapter": null,
       "narration": "Aileni yapay zeka ses klonlama dolandırıcılığına karşı parolayla koruma altına aldın; ancak dolandırıcılar sadece telefonla değil, sızdırılan kimlik bilgileriyle tapulu mülklerine de saldırabiliyor. Ekrandaki videoda Web Tapu güvenlik kilidini 1 dakikada nasıl açacağını gösteriyorum, korumanı hemen tamamla."
     }
