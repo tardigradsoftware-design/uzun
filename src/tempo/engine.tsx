@@ -90,9 +90,24 @@ export function useShot() { const c = useContext(ShotCtx); if (!c) throw new Err
  * Taşma denetimi: her karede yazı içeren öğeler ekran sınırına göre ölçülür; taşan olursa "[taşma]" günlüğü düşer
  * (render günlüğünden logs/<ID>/overflow.txt; CI raporu). Dekoratif öğeler `data-free` ile hariç.
  */
-const ShotCam: React.FC<{ shot: TimedShot; k: number; children: React.ReactNode }> = ({ shot, children }) => {
+/** uzun çekimlerde iç vuruşlar: cümle/virgül sonrasında ~3.5 sn'de bir (çekim sonuna 1.5 sn kala durur) — tik, çekim başına göre */
+export function innerBeats(al: Alignment, s: TimedShot): number[] {
+  const out: number[] = []; let last = s.startSec;
+  for (let i = s.w0 + 1; i <= s.w1; i++) {
+    const w = al.words[i], prev = al.words[i - 1];
+    const boundary = /[.,;:!?]$/.test(prev.text) || w.start - prev.end > 0.35;
+    if ((boundary && w.start - last >= 3.5) || w.start - last >= 5.5) { if (s.endSec - w.start < 1.5) break; out.push((w.start - s.startSec) * TICK); last = w.start; }
+  }
+  return out;
+}
+
+const ShotCam: React.FC<{ shot: TimedShot; k: number; beats: number[]; children: React.ReactNode }> = ({ shot, beats, children }) => {
   const t = useTick(); const ref = useRef<HTMLDivElement>(null);
   const punch = 0.94 + 0.06 * EASE.expoOut(clamp(t / 9));
+  // iç vuruş: son geçilen vuruşta 0.965→1 mini yakınlaşma + dönüşümlü küçük kayma (kamera asla 1'i aşmaz)
+  let bi = -1; beats.forEach((b, i) => { if (t >= b) bi = i; });
+  const ip = bi < 0 ? 1 : EASE.expoOut(clamp((t - beats[bi]) / 10));
+  const inner = bi < 0 ? 1 : 0.965 + 0.035 * ip; const pan = bi < 0 ? 0 : (bi % 2 ? 1 : -1) * 10 * (1 - ip);
   const sh = shot.shake ? Math.max(0, 1 - t / 12) * 12 : 0; const dx = Math.sin(t * 2.7) * sh, dy = Math.cos(t * 3.1) * sh;
   useLayoutEffect(() => {
     const root = ref.current; if (!root) return;
@@ -108,7 +123,7 @@ const ShotCam: React.FC<{ shot: TimedShot; k: number; children: React.ReactNode 
   });
   return (
     <AbsoluteFill ref={ref} style={{ background: shot.bg ?? `radial-gradient(ellipse at 50% 40%, ${C.bg2}, ${C.bg} 75%)`, overflow: 'hidden' }}>
-      <AbsoluteFill style={{ transform: `translate(${dx}px, ${dy}px) scale(${punch})` }}>{children}</AbsoluteFill>
+      <AbsoluteFill style={{ transform: `translate(${dx + pan}px, ${dy}px) scale(${punch * inner})` }}>{children}</AbsoluteFill>
       {shot.flash && t < 4 && <AbsoluteFill style={{ background: '#fff', opacity: 1 - t / 4 }} />}
     </AbsoluteFill>
   );
@@ -142,6 +157,7 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
   const al = applySpeed(raw, meta.speed);
   const timed = timeShots(al, shots);
   const cuesH = hostCues(al, timed);
+  const beatsBy = timed.map((s) => innerBeats(al, s));
   const win = endWindow(meta, al);
   /** giriş (hook) altyazısız: ekrandaki iri kelimeler yeterli */
   const hi = findPhrase(al.words, meta.speed.hookEnd);
@@ -160,7 +176,7 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
           return (
             <Sequence key={s.id} name={`${s.id} · ${s.at}`} from={from} durationInFrames={Math.max(1, to - from)}>
               <ShotCtx.Provider value={{ T, dur: ((to - from) / fps) * TICK }}>
-                <ShotCam shot={s} k={k}><s.C /></ShotCam>
+                <ShotCam shot={s} k={k} beats={beatsBy[k]}><s.C /></ShotCam>
                 {s.sfx !== null && <Sfx at={0} name={s.sfx ?? (k % 2 ? 'whoosh' : 'swish')} volume={s.sfx === 'impact' ? 0.4 : s.sfx === 'riser' ? 0.3 : 0.2} />}
               </ShotCtx.Provider>
             </Sequence>
