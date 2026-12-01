@@ -29,7 +29,9 @@ export type Shot = {
   /** sunucu (maskot) işaretleri; yoksa varsayılan: köşede anlatır */
   host?: HostCue[];
 };
-export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'white' | 'gold' | 'red' }>; badge?: string; /** konu parayla ilgiliyse süs paraları */ coins?: boolean };
+export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'white' | 'gold' | 'red' }>; badge?: string; /** konu parayla ilgiliyse süs paraları */ coins?: boolean;
+  /** fotoğraflı küçük resim: public/ altındaki görsel + temsilî kanıt kartı + ok (SVG path, 1920×1080) */
+  photo?: { src: string; card?: { x: number; y: number; label: string; amount: string; status: string }; arrow?: string } };
 export type TempoMeta = { id: string; title: string; category: string; speed: SpeedPlan; thumb: ThumbSpec;
   /** seslendirme sonraki videoyu gösterdiği cümle ("Ekrandaki videoda…"): bitiş ekranı bu ifadede başlar */
   endAt?: string };
