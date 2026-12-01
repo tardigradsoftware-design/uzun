@@ -2,7 +2,7 @@
  * Tempo motoru: video = seslendirmedeki ifadelere bağlı çekimler listesi. Her çekim kendi bileşenini çizer;
  * motor kesme, vuruş yakınlaşması, kayma, sarsıntı, flaş, kesme sesi, altyazı, ses ve 10 sn bitiş ekranını ekler.
  */
-import React, { createContext, useContext, useMemo } from 'react';
+import React, { createContext, useContext, useLayoutEffect, useMemo, useRef } from 'react';
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { loadBrandFonts } from '../themes/fonts';
 import { TICK, useTick } from '../animations/motion';
@@ -72,13 +72,29 @@ const ShotCtx = createContext<Ctx | null>(null);
 /** çekim içi zaman: t = çekim başından tik; T('ifade') = ifadenin söylendiği tik; dur = çekim süresi (tik) */
 export function useShot() { const c = useContext(ShotCtx); if (!c) throw new Error('useShot çekim dışında'); return { ...c, t: useTick() }; }
 
-/** vuruş yakınlaşması + yavaş kayma + sarsıntı + flaş */
-const ShotCam: React.FC<{ shot: TimedShot; k: number; children: React.ReactNode }> = ({ shot, k, children }) => {
-  const t = useTick(); const punch = 1 + 0.12 * (1 - EASE.expoOut(clamp(t / 8))); const drift = 1 + t * 0.001;
-  const sh = shot.shake ? Math.max(0, 1 - t / 12) * 22 : 0; const dx = Math.sin(t * 2.7) * sh, dy = Math.cos(t * 3.1) * sh;
+/**
+ * Çekim kabı. Kamera ASLA 1'den büyük ölçeklemez (yazı ekran dışına itilmez): giriş vuruşu 0.94→1, vurguda kısa sarsıntı, flaş.
+ * Taşma denetimi: her karede yazı içeren öğeler ekran sınırına göre ölçülür; taşan olursa "[taşma]" günlüğü düşer
+ * (render günlüğünden logs/<ID>/overflow.txt; CI raporu). Dekoratif öğeler `data-free` ile hariç.
+ */
+const ShotCam: React.FC<{ shot: TimedShot; k: number; children: React.ReactNode }> = ({ shot, children }) => {
+  const t = useTick(); const ref = useRef<HTMLDivElement>(null);
+  const punch = 0.94 + 0.06 * EASE.expoOut(clamp(t / 9));
+  const sh = shot.shake ? Math.max(0, 1 - t / 12) * 12 : 0; const dx = Math.sin(t * 2.7) * sh, dy = Math.cos(t * 3.1) * sh;
+  useLayoutEffect(() => {
+    const root = ref.current; if (!root) return;
+    const fr = root.getBoundingClientRect(); const k = fr.width / 1920; const tol = 2 * k;
+    root.querySelectorAll<HTMLElement>('*').forEach((el) => {
+      if (el.closest('[data-free]')) return;
+      const own = Array.from(el.childNodes).some((n) => n.nodeType === 3 && (n.textContent ?? '').trim().length > 0); if (!own) return;
+      const b = el.getBoundingClientRect(); if (b.width === 0 || b.height === 0) return;
+      if (b.left < fr.left - tol || b.right > fr.right + tol || b.top < fr.top - tol || b.bottom > fr.bottom + tol)
+        console.warn(`[taşma] ${shot.id} "${shot.at}" t=${Math.round(t)} → "${(el.textContent ?? '').trim().slice(0, 40)}"`);
+    });
+  });
   return (
-    <AbsoluteFill style={{ background: shot.bg ?? `radial-gradient(ellipse at 50% 45%, ${C.bg2}, ${C.bg} 70%)`, overflow: 'hidden' }}>
-      <AbsoluteFill style={{ transform: `translate(${dx + (k % 2 ? 1 : -1) * t * 0.2}px, ${dy}px) scale(${punch * drift})` }}>{children}</AbsoluteFill>
+    <AbsoluteFill ref={ref} style={{ background: shot.bg ?? `radial-gradient(ellipse at 50% 40%, ${C.bg2}, ${C.bg} 75%)`, overflow: 'hidden' }}>
+      <AbsoluteFill style={{ transform: `translate(${dx}px, ${dy}px) scale(${punch})` }}>{children}</AbsoluteFill>
       {shot.flash && t < 4 && <AbsoluteFill style={{ background: '#fff', opacity: 1 - t / 4 }} />}
     </AbsoluteFill>
   );
@@ -86,7 +102,7 @@ const ShotCam: React.FC<{ shot: TimedShot; k: number; children: React.ReactNode 
 
 const Caption: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => (
   <div style={{ position: 'absolute', left: 0, right: 260, bottom: 40, display: 'flex', justifyContent: 'center', pointerEvents: 'none' }}>
-    <div style={{ maxWidth: 1380, textAlign: 'center', background: 'rgba(5,7,13,0.82)', borderRadius: 12, padding: '10px 26px', fontFamily: F.u, fontWeight: 700, fontSize: 40, lineHeight: 1.25, color: C.white }}>
+    <div style={{ maxWidth: 1380, textAlign: 'center', background: 'rgba(15,23,42,0.88)', borderRadius: 12, padding: '10px 26px', fontFamily: F.u, fontWeight: 700, fontSize: 40, lineHeight: 1.25, color: C.white }}>
       {words.map((w, i) => <span key={i} style={{ color: now >= w.start && now < w.end + 0.05 ? C.gold : C.white }}>{w.text}{i < words.length - 1 ? ' ' : ''}</span>)}
     </div>
   </div>
@@ -96,9 +112,9 @@ const Caption: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => (
 const EndScreen: React.FC = () => {
   const t = useTick(); const p = r8(t);
   return (
-    <AbsoluteFill style={{ background: `radial-gradient(ellipse at ${50 + Math.sin(t / 60) * 12}% ${45 + Math.cos(t / 70) * 8}%, ${C.bg2}, ${C.bg} 70%)` }}>
+    <AbsoluteFill style={{ background: `radial-gradient(ellipse at ${50 + Math.sin(t / 60) * 12}% ${45 + Math.cos(t / 70) * 8}%, ${C.bg2}, ${C.bg} 75%)` }}>
       {Array.from({ length: 10 }, (_, i) => { const y = ((i * 137 + t * (0.6 + (i % 3) * 0.25)) % 1300) - 120; return <Coin key={i} s={40 + (i % 3) * 16} style={{ left: 60 + i * 190, top: 1080 - y, opacity: 0.16, transform: `rotate(${t * 2 + i * 40}deg)` }} />; })}
-      <div style={{ position: 'absolute', left: 170, top: 200, fontFamily: F.d, fontWeight: 900, fontSize: 64, letterSpacing: '-0.03em', color: C.gold, opacity: p }}>SIRADAKİ REHBER</div>
+      <div style={{ position: 'absolute', left: 170, top: 200, fontFamily: F.d, fontWeight: 900, fontSize: 64, letterSpacing: '-0.03em', color: C.hi, opacity: p }}>SIRADAKİ REHBER</div>
       <div style={{ position: 'absolute', left: 170, top: 300, width: 922, height: 518, borderRadius: 18, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.94 + 0.06 * p})` }} />
       <div style={{ position: 'absolute', left: 1290, top: 338, width: 441, height: 441, borderRadius: 999, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.9 + 0.1 * p})` }} />
       <div style={{ position: 'absolute', left: 1100, top: 520, opacity: p }}><KalemPose g="wave" e="mutlu" size={190} t={t} mouth={0} /></div>

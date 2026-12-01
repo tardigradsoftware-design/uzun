@@ -28,7 +28,7 @@ async function compose(id: string, inputProps: Record<string, unknown>) {
   return { serveUrl, composition, exe };
 }
 
-export async function renderVideo(opts: { compositionId?: string; inputProps?: Record<string, unknown>; outFile: string; preset?: RenderPreset | string; concurrency?: number; frameRange?: [number, number]; muted?: boolean }) {
+export async function renderVideo(opts: { compositionId?: string; inputProps?: Record<string, unknown>; outFile: string; preset?: RenderPreset | string; concurrency?: number; frameRange?: [number, number]; muted?: boolean; onWarn?: (text: string) => void }) {
   const preset = typeof opts.preset === 'string' ? PRESETS[opts.preset] : opts.preset ?? PRESETS['1080p30'];
   const { serveUrl, composition, exe } = await compose(opts.compositionId ?? 'Storyboard', opts.inputProps ?? {});
   const t0 = Date.now();
@@ -39,6 +39,7 @@ export async function renderVideo(opts: { compositionId?: string; inputProps?: R
     audioBitrate: preset.audioBitrate, audioCodec: 'aac', pixelFormat: 'yuv420p', imageFormat: 'jpeg', jpegQuality: preset.jpegQuality, scale: preset.scale ?? 1,
     concurrency: opts.concurrency ?? Math.max(1, cpus().length), browserExecutable: exe, chromiumOptions, frameRange: opts.frameRange ?? null, muted: opts.muted,
     timeoutInMilliseconds: 180000, logLevel: 'error', colorSpace: 'bt709',
+    onBrowserLog: opts.onWarn ? (l) => { if (l.text.includes('[taşma]')) opts.onWarn!(l.text); } : undefined,
     onProgress: ({ progress, renderedFrames }) => {
       const pct = Math.floor(progress * 100);
       if (pct >= last + 10) { last = pct; const s = (Date.now() - t0) / 1000; log(`render ${pct}% (${renderedFrames} frames, ${(renderedFrames / Math.max(0.1, s)).toFixed(1)} fps)`); }

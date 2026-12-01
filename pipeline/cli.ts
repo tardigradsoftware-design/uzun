@@ -104,7 +104,12 @@ async function render(id: string) {
   const preset = PRESETS[flags.preset ?? '1080p30'];
   if (!preset) throw new Error(`preset yok: ${flags.preset}`);
   const out = join(ROOT, 'outputs', preset.name === 'draft' ? 'test' : 'uzun', outName(meta));
-  const r = await renderVideo({ compositionId: id.replace(/_/g, '-'), inputProps: { fps: preset.fps }, outFile: out, preset });
+  const warns = new Map<string, number[]>();
+  const r = await renderVideo({ compositionId: id.replace(/_/g, '-'), inputProps: { fps: preset.fps }, outFile: out, preset, onWarn: (t) => { const m = t.match(/\[taşma\] (.*) t=(\d+) → (.*)$/); const k = m ? `${m[1]} → ${m[3]}` : t; const v = warns.get(k) ?? []; v.push(m ? +m[2] : 0); warns.set(k, v); } });
+  // ekran dışına taşan yazı raporu (kare sayısıyla; giriş animasyonundaki 1–2 karelik değmeler de listelenir)
+  const lines = [...warns.entries()].map(([k, v]) => `${v.length} kare (t ${Math.min(...v)}–${Math.max(...v)}) · ${k}`).sort((a, b) => parseInt(b) - parseInt(a));
+  ensureDir(join(ROOT, 'logs', id)); writeFileSync(join(ROOT, 'logs', id, 'overflow.txt'), lines.length ? lines.join('\n') + '\n' : 'taşma yok\n');
+  log(lines.length ? `UYARI: ${lines.length} taşma kaydı → logs/${id}/overflow.txt` : 'taşma yok ✓');
   writeJSON(join(ROOT, 'logs', id, `render-${preset.name}.json`), { ...r, file: out.replace(ROOT + '/', ''), at: new Date().toISOString() });
   console.log(out);
 }

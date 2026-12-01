@@ -7,7 +7,7 @@ import { KalemPose } from './host/actor';
 import type { ThumbSpec } from './engine';
 
 loadBrandFonts();
-const TONE = { white: C.white, gold: C.gold, red: C.red } as const;
+const TONE = { white: C.fg, gold: C.hi, red: C.red } as const;
 
 export const Thumbnail: React.FC<{ spec: ThumbSpec; id?: string }> = ({ spec }) => (
   <AbsoluteFill style={{ background: `radial-gradient(ellipse at 70% 50%, ${C.bg2}, ${C.bg} 70%)` }}>
@@ -15,7 +15,7 @@ export const Thumbnail: React.FC<{ spec: ThumbSpec; id?: string }> = ({ spec }) 
     <div style={{ position: 'absolute', left: 1390, top: 170 }}><KalemPose g="point" e="saskin" size={480} flip mouth={0.6} /></div>
     <div style={{ position: 'absolute', left: 110, top: 110, display: 'inline-block', padding: '14px 30px', borderRadius: 14, background: C.edv, fontFamily: F.d, fontWeight: 900, fontSize: 56, color: '#fff', transform: 'rotate(-2deg)' }}>{spec.kicker}</div>
     <div style={{ position: 'absolute', left: 110, top: 250 }}>
-      {spec.lines.map((l, i) => <div key={i} style={{ fontFamily: F.d, fontWeight: 900, fontSize: 124, lineHeight: 1, letterSpacing: '-0.045em', color: TONE[l.tone ?? 'white'], textShadow: '0 10px 0 rgba(0,0,0,0.35)' }}>{l.text}</div>)}
+      {spec.lines.map((l, i) => <div key={i} style={{ fontFamily: F.d, fontWeight: 900, fontSize: 124, lineHeight: 1, letterSpacing: '-0.045em', color: TONE[l.tone ?? 'white'], textShadow: '0 6px 0 rgba(15,23,42,0.12)' }}>{l.text}</div>)}
     </div>
     {spec.badge && <div style={{ position: 'absolute', left: 110, bottom: 90, padding: '18px 36px', borderRadius: 999, background: C.gold, fontFamily: F.d, fontWeight: 900, fontSize: 60, color: C.ink }}>{spec.badge}</div>}
   </AbsoluteFill>

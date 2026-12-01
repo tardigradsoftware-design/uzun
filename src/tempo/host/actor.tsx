@@ -35,12 +35,12 @@ const POSES: Record<Gesture, (t: number) => Pose> = {
 };
 /** konum: sol üst köşe (px) + Kalem genişliği (yükseklik = 1.6 × genişlik) */
 const PLACES: Record<Place, { x: number; y: number; s: number }> = {
-  corner: { x: 1690, y: 735, s: 210 },
+  corner: { x: 1690, y: 730, s: 210 },
   cornerL: { x: 20, y: 735, s: 210 },
   side: { x: 1470, y: 420, s: 360 },
   sideL: { x: 60, y: 420, s: 360 },
   stage: { x: 1360, y: 330, s: 430 },
-  hide: { x: 1690, y: 1180, s: 210 },
+  hide: { x: 1790, y: 900, s: 0 },
 };
 
 const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
@@ -65,14 +65,15 @@ export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick
   const pose: Pose = { L: lerpH(A.L, B.L, p), R: lerpH(A.R, B.R, p), look: { x: lerp(A.look.x, B.look.x, p), y: lerp(A.look.y, B.look.y, p) }, brow: lerp(A.brow, B.brow, p), tilt: lerp(A.tilt, B.tilt, p), squash: lerp(A.squash, B.squash, p), lift: lerp(A.lift, B.lift, p) };
   // konum geçişi (biraz daha yavaş, yaylı)
   const pp = i === 0 ? EASE.backOut(clamp(dt / 12)) : EASE.backOut(clamp(dt / 12));
-  const P0 = i === 0 ? PLACES.hide : PLACES[prev.place], P1 = PLACES[cur.place];
+  const P0 = PLACES[prev.place], P1 = PLACES[cur.place];
   const x = lerp(P0.x, P1.x, pp), y = lerp(P0.y, P1.y, pp), s = lerp(P0.s, P1.s, pp);
   const f0 = prev.flip ? -1 : 1, f1 = cur.flip ? -1 : 1; const fx = i === 0 ? f1 : lerp(f0, f1, EASE.cubicInOut(clamp(dt / 6)));
   const blinkT = tick % 104; const blink = blinkT < 4 ? Math.sin((blinkT / 4) * Math.PI) : 0;
-  const hover = Math.sin(tick / 20) * 8;
+  const hover = Math.sin(tick / 20) * 6;
+  const intro = i === 0 ? EASE.backOut(clamp(dt / 10)) : 1; // ilk görünüş: yerinde büyüyerek
   return (
-    <div style={{ position: 'absolute', left: x, top: y - pose.lift * (s / 400) + hover, width: s, pointerEvents: 'none', filter: 'drop-shadow(0 0 2px rgba(255,255,255,0.95)) drop-shadow(0 0 14px rgba(120,160,255,0.35))' }}>
-      <div style={{ transform: `scaleX(${fx})`, transformOrigin: '50% 50%' }}>
+    <div style={{ position: 'absolute', left: x, top: y - pose.lift * (s / 400) + hover, width: s, pointerEvents: 'none', filter: 'drop-shadow(0 12px 18px rgba(15,23,42,0.22))' }}>
+      <div style={{ transform: `scaleX(${fx}) scale(${Math.min(1, intro)})`, transformOrigin: '50% 100%', opacity: clamp(intro * 2) }}>
         <Kalem size={s} outfit="kep" expr={cur.e} mouth={mouthAt(words, now)} blink={blink} tilt={pose.tilt} L={pose.L} R={pose.R} look={pose.look} brow={pose.brow} squash={pose.squash} />
       </div>
     </div>
@@ -82,5 +83,5 @@ export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick
 /** statik poz (küçük resim, bitiş ekranı): jest t anındaki hali */
 export const KalemPose: React.FC<{ g: Gesture; e?: KExpr; size: number; t?: number; flip?: boolean; mouth?: number }> = ({ g, e = 'normal', size, t = 0, flip, mouth = 0 }) => {
   const P = POSES[g](t);
-  return <div style={{ transform: flip ? 'scaleX(-1)' : undefined, filter: 'drop-shadow(0 0 2px rgba(255,255,255,0.95))' }}><Kalem size={size} outfit="kep" expr={e} mouth={mouth} tilt={P.tilt} L={P.L} R={P.R} look={P.look} brow={P.brow} squash={P.squash} /></div>;
+  return <div style={{ transform: flip ? 'scaleX(-1)' : undefined, filter: 'drop-shadow(0 12px 18px rgba(15,23,42,0.22))' }}><Kalem size={size} outfit="kep" expr={e} mouth={mouth} tilt={P.tilt} L={P.L} R={P.R} look={P.look} brow={P.brow} squash={P.squash} /></div>;
 };

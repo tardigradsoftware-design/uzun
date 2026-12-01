@@ -6,20 +6,20 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { clamp } from '../core/timing';
 import { EASE } from '../core/easing';
-import { C, F, Person, Sfx, Slam, Win, r } from './art';
+import { C, F, Person, SAFE, SHADOW, Sfx, Slam, Win, r } from './art';
 import { type Shot, useShot } from './engine';
 
 export const typed = (text: string, t: number, a: number, b: number) => text.slice(0, Math.round(clamp((t - a) / Math.max(1, b - a)) * text.length));
 
 /* ── BÖLÜM: anlatıdaki geçiş ifadesi dev yazı + flaş, ardından konu satırı ── */
 export function chapter(at: string, o: { kicker: string; title: string; titleAt: string; tone?: 'gold' | 'red' }): Shot {
-  const col = o.tone === 'red' ? C.red : C.gold;
+  const col = o.tone === 'red' ? C.red : C.gold; const txt = o.tone === 'red' ? C.red : C.hi;
   const Comp: React.FC = () => {
     const { t, T } = useShot(); const s = T(o.titleAt); const strobe = t < 10 && Math.floor(t / 2) % 2 === 0;
     return (
       <AbsoluteFill style={{ background: strobe ? col : 'transparent' }}>
-        <Slam at={0} text={o.kicker.toLocaleUpperCase('tr-TR')} size={o.kicker.length > 14 ? 130 : o.kicker.length > 10 ? 170 : 230} color={strobe ? C.ink : col} style={{ left: 170, top: 200, width: 1250, whiteSpace: 'normal' }} />
-        {t >= s && <div style={{ position: 'absolute', left: 175, top: 500, width: 1240, fontFamily: F.d, fontWeight: 850, fontSize: 100, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.white, clipPath: `inset(-10% ${(1 - r(t, s, 12)) * 100}% -10% 0)` }}>{o.title}</div>}
+        <Slam at={0} text={o.kicker.toLocaleUpperCase('tr-TR')} size={o.kicker.length > 14 ? 130 : o.kicker.length > 10 ? 170 : 230} color={strobe ? C.ink : txt} style={{ left: 170, top: 200, width: 1250, whiteSpace: 'normal' }} />
+        {t >= s && <div style={{ position: 'absolute', left: 175, top: 500, width: 1240, fontFamily: F.d, fontWeight: 850, fontSize: 100, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.fg, clipPath: `inset(-10% ${(1 - r(t, s, 12)) * 100}% -10% 0)` }}>{o.title}</div>}
         <div style={{ position: 'absolute', left: 175, top: 850, height: 14, width: 700 * r(t, s + 6, 14), background: C.red }} />
       </AbsoluteFill>
     );
@@ -34,7 +34,12 @@ type Key = { t: number; x: number; y: number; z: number };
 export const FocusCam: React.FC<{ keys: Key[]; children: React.ReactNode }> = ({ keys, children }) => {
   const { t } = useShot(); let k = keys[0];
   for (let i = 1; i < keys.length; i++) { const a = keys[i - 1], b = keys[i]; if (t >= b.t - 10) { const p = EASE.cubicInOut(clamp((t - b.t + 10) / 14)); k = { t: 0, x: a.x + (b.x - a.x) * p, y: a.y + (b.y - a.y) * p, z: a.z + (b.z - a.z) * p }; } }
-  return <AbsoluteFill style={{ transform: `translate(${960 - k.x * k.z}px, ${540 - k.y * k.z}px) scale(${k.z})`, transformOrigin: '0 0' }}>{children}</AbsoluteFill>;
+  // güvenlik: yakınlık ve kaydırma, pencere + etiket (WX..WX+WW, WY..WY+WH+50) her an tamamen kadrajda kalacak şekilde sınırlanır
+  const zMax = Math.min((1920 - 2 * SAFE) / WW, (1080 - 2 * SAFE) / (WH + 50)); const z = Math.min(k.z, zMax);
+  const cx = (a: number, lo: number, hi: number) => (lo > hi ? (lo + hi) / 2 : Math.max(lo, Math.min(hi, a)));
+  let tx = 960 - k.x * z, ty = 540 - k.y * z;
+  tx = cx(tx, 1920 - SAFE - (WX + WW) * z, SAFE - WX * z); ty = cx(ty, 1080 - SAFE - (WY + WH + 50) * z, SAFE - WY * z);
+  return <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${z})`, transformOrigin: '0 0' }}>{children}</AbsoluteFill>;
 };
 const WX = 310, WY = 150, WW = 1300, WH = 780, BODY = WY + 40 + 96; // pencere ve gövde üstü (sahne koordinatı)
 const Screen: React.FC<{ keys: Key[]; head: string; children: React.ReactNode }> = ({ keys, head, children }) => (
@@ -158,14 +163,14 @@ export function ask(at: string, o: { question: string; hintAt: string }): Shot {
     const { t, T } = useShot(); const h = T(o.hintAt);
     return (
       <AbsoluteFill>
-        <Slam at={0} text="?" size={520} color={C.gold} style={{ left: 120, top: 60 }} />
-        <div style={{ position: 'absolute', left: 520, top: 170, width: 1240, fontFamily: F.d, fontWeight: 850, fontSize: 84, lineHeight: 1.05, letterSpacing: '-0.03em', color: C.white, opacity: r(t, 4, 10), transform: `translateY(${(1 - r(t, 4, 10)) * 40}px)` }}>{o.question}</div>
+        <Slam at={0} text="?" size={520} color={C.hi} style={{ left: 120, top: 60 }} />
+        <div style={{ position: 'absolute', left: 520, top: 170, width: 1240, fontFamily: F.d, fontWeight: 850, fontSize: 84, lineHeight: 1.05, letterSpacing: '-0.03em', color: C.fg, opacity: r(t, 4, 10), transform: `translateY(${(1 - r(t, 4, 10)) * 40}px)` }}>{o.question}</div>
         {t >= h && <div style={{ position: 'absolute', left: 520, top: 640, width: 1200, transform: `translateY(${(1 - r(t, h, 10, 'backOut')) * 80}px)`, opacity: r(t, h, 6) }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 24, background: C.white, borderRadius: 20, padding: '26px 30px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 24, background: C.white, borderRadius: 20, padding: '26px 30px', boxShadow: SHADOW }}>
             <div style={{ width: 70, height: 70, borderRadius: 99, background: '#C9CFDF', display: 'grid', placeItems: 'end center', overflow: 'hidden' }}><Person s={0.32} color="#7C86A6" style={{ position: 'relative' }} /></div>
             <div style={{ fontFamily: F.u, fontSize: 38, color: '#8A92A8' }}>Yorum ekle<span style={{ color: C.edv, opacity: Math.floor(t / 8) % 2 ? 0 : 1 }}>|</span></div>
           </div>
-          <div style={{ marginTop: 26, fontFamily: F.d, fontWeight: 900, fontSize: 64, color: C.gold, transform: `translateY(${Math.sin(t / 5) * 8}px)` }}>↓ AŞAĞIYA YAZ</div>
+          <div style={{ marginTop: 26, fontFamily: F.d, fontWeight: 900, fontSize: 64, color: C.hi, transform: `translateY(${Math.sin(t / 5) * 8}px)` }}>↓ AŞAĞIYA YAZ</div>
         </div>}
         <Sfx at={h} name="notify" volume={0.25} />
       </AbsoluteFill>
@@ -180,9 +185,9 @@ export function subscribe(at: string, o: { text: string; at: string }): Shot {
     const { t, T } = useShot(); const a = T(o.at); const press = t >= a && t < a + 6; const on = t >= a + 3;
     return (
       <AbsoluteFill>
-        <div style={{ position: 'absolute', left: 170, top: 190, width: 1150, fontFamily: F.d, fontWeight: 900, fontSize: 110, lineHeight: 0.98, letterSpacing: '-0.04em', color: C.white, opacity: r(t, 0, 8) }}>{o.text}</div>
+        <div style={{ position: 'absolute', left: 170, top: 190, width: 1150, fontFamily: F.d, fontWeight: 900, fontSize: 110, lineHeight: 0.98, letterSpacing: '-0.04em', color: C.fg, opacity: r(t, 0, 8) }}>{o.text}</div>
         <div style={{ position: 'absolute', left: 170, top: 560, display: 'flex', alignItems: 'center', gap: 40 }}>
-          <div style={{ padding: '30px 70px', borderRadius: 24, background: on ? '#2A3352' : C.red, fontFamily: F.d, fontWeight: 900, fontSize: 84, color: '#fff', transform: `scale(${press ? 0.9 : 1 + (t < a ? Math.sin(t / 4) * 0.02 : 0)})`, boxShadow: on ? 'none' : '0 20px 60px rgba(255,59,71,0.5)' }}>{on ? 'ABONE OLUNDU' : 'ABONE OL'}</div>
+          <div style={{ padding: '30px 70px', borderRadius: 24, background: on ? '#8A93AD' : C.red, fontFamily: F.d, fontWeight: 900, fontSize: 84, color: '#fff', transform: `scale(${press ? 0.9 : 1 + (t < a ? Math.sin(t / 4) * 0.02 : 0)})`, boxShadow: on ? 'none' : '0 20px 60px rgba(255,59,71,0.5)' }}>{on ? 'ABONE OLUNDU' : 'ABONE OL'}</div>
           {on && <svg width="120" height="120" viewBox="0 0 24 24" style={{ transform: `rotate(${Math.sin((t - a) / 2) * 18 * Math.max(0, 1 - (t - a) / 30)}deg)` }}><path d="M6 16V11a6 6 0 1112 0v5l1.5 2h-15z" fill={C.gold} /><circle cx="12" cy="20.5" r="2" fill={C.gold} /></svg>}
         </div>
         <Sfx at={a} name="click" volume={0.4} /><Sfx at={a + 4} name="success" volume={0.25} />
@@ -198,7 +203,7 @@ export function checklist(at: string, o: { title: string; items: Array<{ text: s
     const { t, T } = useShot(); const ia = o.items.map((x) => T(x.at)); const sa = o.shotAt ? T(o.shotAt) : 1e9;
     return (
       <AbsoluteFill>
-        <div style={{ position: 'absolute', left: 420, top: 90, width: 1080, borderRadius: 32, background: C.white, padding: '44px 56px', boxShadow: '0 40px 100px rgba(0,0,0,0.55)', transform: `rotate(${-1.5 + r(t, 0, 12) * 1.5}deg) translateY(${(1 - r(t, 0, 10, 'backOut')) * 300}px)` }}>
+        <div style={{ position: 'absolute', left: 420, top: 90, width: 1080, borderRadius: 32, background: C.white, padding: '44px 56px', transform: `rotate(${-1.5 + r(t, 0, 12) * 1.5}deg) scale(${0.8 + 0.2 * r(t, 0, 10)})`, opacity: r(t, 0, 6), boxShadow: SHADOW }}>
           <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 56, letterSpacing: '-0.02em', color: C.ink }}>{o.title}</div>
           <div style={{ height: 8, width: 180, background: C.red, margin: '16px 0 20px' }} />
           {o.items.map((x, i) => { const on = t >= ia[i]; const p = r(t, ia[i], 8, 'backOut'); return (
@@ -219,7 +224,7 @@ export function checklist(at: string, o: { title: string; items: Array<{ text: s
 
 /** köşede nabız atan "SIRADA" etiketi: içerik bitmedi sinyali */
 export const NextTag: React.FC<{ text: string; t: number; style?: React.CSSProperties }> = ({ text, t, style }) => (
-  <div style={{ position: 'absolute', right: 60, top: 60, display: 'flex', alignItems: 'center', gap: 16, padding: '14px 26px', borderRadius: 999, background: C.ink, border: `3px solid ${C.gold}`, transform: `translateX(${(1 - r(t, 0, 10, 'backOut')) * 400}px) scale(${1 + Math.max(0, Math.sin(t / 6)) * 0.04})`, ...style }}>
+  <div style={{ position: 'absolute', right: 60, top: 60, display: 'flex', alignItems: 'center', gap: 16, padding: '14px 26px', borderRadius: 999, background: C.ink, border: `3px solid ${C.gold}`, transform: `scale(${Math.min(1, 0.6 + 0.4 * r(t, 0, 10)) * (1 - Math.max(0, Math.sin(t / 6)) * 0.03)})`, transformOrigin: '100% 50%', opacity: r(t, 0, 6), ...style }}>
     <div style={{ width: 18, height: 18, borderRadius: 99, background: C.red, opacity: Math.floor(t / 8) % 2 ? 0.35 : 1 }} />
     <span style={{ fontFamily: F.u, fontWeight: 700, fontSize: 26, letterSpacing: '0.08em', color: C.dim }}>SIRADA</span>
     <span style={{ fontFamily: F.d, fontWeight: 900, fontSize: 34, color: C.gold }}>{text}</span>
@@ -234,7 +239,7 @@ export function midCta(at: string, o: { at: string; next: string; Teaser: React.
       <AbsoluteFill>
         <o.Teaser />
         <NextTag text={o.next} t={t} />
-        <div style={{ position: 'absolute', right: 300, bottom: 60, display: 'flex', alignItems: 'center', gap: 18, padding: '16px 30px', borderRadius: 18, background: C.red, boxShadow: '0 16px 40px rgba(255,59,71,0.45)', transform: `translateY(${(1 - r(t, a - 12, 10, 'backOut')) * 200}px) scale(${press ? 0.9 : 1})` }}>
+        <div style={{ position: 'absolute', right: 300, bottom: 60, display: 'flex', alignItems: 'center', gap: 18, padding: '16px 30px', borderRadius: 18, background: C.red, boxShadow: '0 16px 40px rgba(255,59,71,0.45)', transform: `scale(${press ? 0.9 : 0.6 + 0.4 * r(t, a - 12, 10)})`, opacity: r(t, a - 12, 6) }}>
           <svg width="44" height="44" viewBox="0 0 24 24" style={{ transform: `rotate(${t >= a ? Math.sin((t - a) / 2) * 16 * Math.max(0, 1 - (t - a) / 24) : 0}deg)` }}><path d="M6 16V11a6 6 0 1112 0v5l1.5 2h-15z" fill="#fff" /><circle cx="12" cy="20.5" r="2" fill="#fff" /></svg>
           <span style={{ fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff' }}>ABONE OL</span>
         </div>
