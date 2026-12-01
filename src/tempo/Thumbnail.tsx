@@ -31,9 +31,7 @@ const PhotoThumb: React.FC<{ spec: ThumbSpec }> = ({ spec }) => {
             <div style={{ marginTop: 4, fontFamily: F.u, fontWeight: 600, fontSize: 20, color: '#8A92A8' }}>temsilî</div>
           </div>
           {/* kırmızı el çizimi daire */}
-<svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ position: 'absolute', left: -46, top: -40, width: 'calc(100% + 92px)', height: 'calc(100% + 80px)', overflow: 'visible' }}>
-            <path d="M6 52 C 4 10, 96 4, 97 48 C 98 92, 8 98, 3 56 C 2 40, 14 22, 30 16" fill="none" stroke={C.red} strokeWidth="14" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
-          </svg>
+<div style={{ position: 'absolute', left: -48, top: -44, right: -48, bottom: -44, borderRadius: '50%', border: `13px solid ${C.red}`, transform: 'rotate(-4deg)' }} />
         </div>
       )}
       {p.arrow && (
