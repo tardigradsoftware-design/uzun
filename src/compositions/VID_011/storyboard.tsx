@@ -11,7 +11,7 @@ export const META: TempoMeta = {
   id: 'VID_011',
   title: 'İzinsiz Reklam SMS ve Aramaları Nasıl Engellenir? e-Devlet İYS ve Şikayet Rehberi',
   category: 'Tüketici · İYS',
-  speed: { hookEnd: 'kestirebilirsin', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'kestirebilirsin', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'e-DEVLET İYS', lines: [{ text: 'REKLAM SMS' }, { text: 'TEK HAMLEDE', tone: 'gold' }, { text: 'BİTİR', tone: 'red' }], badge: '3 İŞ GÜNÜ' },
   endAt: 'Ekrandaki videoda',
 };

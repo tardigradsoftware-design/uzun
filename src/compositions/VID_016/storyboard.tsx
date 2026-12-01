@@ -8,7 +8,7 @@ export const META: TempoMeta = {
   id: 'VID_016',
   title: "e-Devlet'ten Gizli Borç, Dava ve İcra Nasıl Sorgulanır? Aylık Güvenlik Rutini",
   category: 'e-Devlet · Borç ve icra',
-  speed: { hookEnd: 'hemen geçelim', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'hemen geçelim', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'e-DEVLET', lines: [{ text: 'GİZLİ İCRA' }, { text: 'VAR MI?', tone: 'red' }, { text: 'AYLIK RUTİN', tone: 'gold' }], badge: '3 DAKİKA' },
   endAt: 'Ekrandaki videoda',
 };

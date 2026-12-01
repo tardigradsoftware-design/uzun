@@ -11,7 +11,7 @@ export const META: TempoMeta = {
   id: 'VID_013',
   title: 'İnternet Alışverişinde İade Reddine İtiraz Nasıl Yapılır? 14 Gün Cayma Hakkı Rehberi',
   category: 'Tüketici · Cayma hakkı',
-  speed: { hookEnd: 'baştan bozalım', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'baştan bozalım', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'İNTERNET ALIŞVERİŞİ', lines: [{ text: 'KUTU AÇILDI?' }, { text: 'YİNE İADE', tone: 'gold' }, { text: '14 GÜN', tone: 'red' }], badge: 'KOŞULSUZ' },
   endAt: 'Ekrandaki videoda',
 };

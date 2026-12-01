@@ -8,7 +8,7 @@ export const META: TempoMeta = {
   id: 'VID_015',
   title: 'Yapay Zeka Ses ve Görüntü Klonlama Dolandırıcılığından Nasıl Korunulur? Aile Güvenlik Rehberi',
   category: 'Dijital güvenlik · Aile',
-  speed: { hookEnd: 'hemen kuralım', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'hemen kuralım', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'YAPAY ZEKA', lines: [{ text: 'SESİN' }, { text: 'KOPYALANDI', tone: 'red' }, { text: 'AİLE PAROLASI', tone: 'gold' }], badge: '10 SANİYE' },
   endAt: 'Ekrandaki videoda',
 };

@@ -8,7 +8,7 @@ export const META: TempoMeta = {
   id: 'VID_017',
   title: 'Gizli Abonelikler Nasıl İptal Edilir ve Para İadesi Alınır? (iPhone, Android ve Banka)',
   category: 'Dijital · Abonelikler',
-  speed: { hookEnd: 'çekimler kesilmez', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'çekimler kesilmez', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'GİZLİ ABONELİK', lines: [{ text: 'SİLDİN AMA' }, { text: 'HÂLÂ ÇEKİYOR', tone: 'red' }, { text: 'İPTAL + İADE', tone: 'gold' }], badge: '3 KATMAN', coins: true },
   endAt: 'Ekrandaki videoda',
 };

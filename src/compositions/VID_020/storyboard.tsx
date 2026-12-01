@@ -8,7 +8,7 @@ export const META: TempoMeta = {
   id: 'VID_020',
   title: 'Uçuş Rötarı ve İptal Tazminatı Nasıl Alınır? SHGM Yolcu Hakları Başvuru Rehberi',
   category: 'Seyahat · Yolcu hakları',
-  speed: { hookEnd: 'yoluna geçelim', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'yoluna geçelim', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'UÇUŞ RÖTARI', lines: [{ text: '600 €’YA KADAR' }, { text: 'NAKİT TAZMİNAT', tone: 'gold' }, { text: 'KUPONU REDDET', tone: 'red' }], badge: 'SHGM', coins: true },
   endAt: 'Ekrandaki videoda',
 };

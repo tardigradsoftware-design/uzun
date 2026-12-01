@@ -8,7 +8,7 @@ export const META: TempoMeta = {
   id: 'VID_018',
   title: "e-Devlet'ten Adıma Kayıtlı Telefon Hatları Nasıl Sorgulanır ve İzinsiz Hat Nasıl Kapatılır?",
   category: 'e-Devlet · Hat güvenliği',
-  speed: { hookEnd: 'yapman şart', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'yapman şart', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'e-DEVLET', lines: [{ text: 'ADINA HAT' }, { text: 'AÇILMIŞ OLABİLİR', tone: 'red' }, { text: 'HEMEN SORGULA', tone: 'gold' }], badge: 'BTK' },
   endAt: 'Ekrandaki videoda',
 };

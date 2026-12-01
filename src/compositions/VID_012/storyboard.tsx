@@ -11,7 +11,7 @@ export const META: TempoMeta = {
   id: 'VID_012',
   title: 'Market Raf ve Kasa Fiyat Farkı Hakları Nelerdir? Etiket Şikayeti ve Para İadesi Rehberi',
   category: 'Tüketici · Fiyat etiketi',
-  speed: { hookEnd: 'hemen bakalım', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'hemen bakalım', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'MARKET', lines: [{ text: 'RAFTA UCUZ' }, { text: 'KASADA PAHALI?', tone: 'red' }, { text: 'DÜŞÜK FİYAT', tone: 'gold' }], badge: 'MADDE 54', coins: true },
   endAt: 'Ekrandaki videoda',
 };

@@ -8,7 +8,7 @@ export const META: TempoMeta = {
   id: 'VID_019',
   title: 'Trafik Cezasına İtiraz Nasıl Yapılır? UYAP Üzerinden Radar ve Park Cezası İptal Rehberi',
   category: 'Trafik · Ceza itirazı',
-  speed: { hookEnd: 'geri alırsın', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'geri alırsın', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'TRAFİK CEZASI', lines: [{ text: 'İTİRAZ ET' }, { text: 'İPTAL ETTİR', tone: 'gold' }, { text: '15 GÜN', tone: 'red' }], badge: 'UYAP · ÜCRETSİZ', coins: true },
   endAt: 'Ekrandaki videoda',
 };

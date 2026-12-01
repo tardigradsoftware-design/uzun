@@ -16,6 +16,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 
 ## Stil: "Tempo" (kullanıcı onayı, 2026-12-01; önceki stiller geçersiz)
 - Video = seslendirmedeki ifadelere bağlı ÇEKİM listesi (`src/compositions/<ID>/storyboard.tsx` → META + SHOTS). Motor: `src/tempo/` (engine: zamanlama/kamera/ses/altyazı/bitiş; art: kodla çizilmiş nesneler; kits: hazır çekim kalıpları — chapter, login, search, table, form, ask, subscribe, checklist).
+- Hız (atempo, ton korunur): hook 1.3x; hook sonrası VID_001–010 1.1x, VID_011+ 1.15x (kullanıcı talimatı).
 - Giriş (hook) yüksek tempo: ≈1 sn'de bir kesme, her vurgulu kelimede yeni görüntü; yazı değil hareketli nesne (para, kasa, kum saati, bina, kart…), ekranda en fazla 1–3 iri kelime. Hook'ta altyazı yok.
 - Her kesmede vuruş yakınlaşması + kayma; vurgu anlarında sarsıntı/flaş; her kesmede ses vuruşu (whoosh/impact/cash/riser). Müzik yok.
 - Gövde: e-Devlet ekranlarında odak kamerası (doldurulan alana yakınlaşma), ekranlar arasında hızlı çizim araları; 9 sn'den uzun durağan çekim yok (motor uzun çekimlerde cümle aralarında ~3.5 sn'de bir iç kamera vuruşu yapar). Çekim listesi yazımında veri kalıbı `beat()` (src/tempo/beat.tsx) + `guides()` + `teaser()` kullanılabilir. Bölüm geçişi = anlatıdaki ifade ("İlk hamle", "Hemen ardından"…) dev yazı + flaş; numaralandırma yok.

@@ -11,7 +11,7 @@ export const META: TempoMeta = {
   id: 'VID_014',
   title: 'Kredi Kartı İzinsiz Çekim ve Chargeback (Ters İbraz) Nasıl Yapılır? Adım Adım İade',
   category: 'Bankacılık · Ters ibraz',
-  speed: { hookEnd: 'hızlı geri alıyor', hook: 1.3, body: 1.1 },
+  speed: { hookEnd: 'hızlı geri alıyor', hook: 1.3, body: 1.15 },
   thumb: { kicker: 'KREDİ KARTI', lines: [{ text: 'İZİNSİZ ÇEKİM?' }, { text: 'PARANI GERİ AL', tone: 'gold' }, { text: '3D SECURE KURALI', tone: 'red' }], badge: 'TERS İBRAZ', coins: true },
   endAt: 'Ekrandaki videoda',
 };
