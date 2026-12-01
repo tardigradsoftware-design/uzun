@@ -1,5 +1,5 @@
 import raw from '../../../videos/VID_001/alignment.json';
-import { makeVideo } from '../../library/video';
+import { makeDosya } from '../../dosya/video';
 import { BOARD, META } from './storyboard';
 
-export default makeVideo(META, BOARD, raw);
+export default makeDosya(META, BOARD, raw);

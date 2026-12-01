@@ -1,7 +1,7 @@
 /** Her video ayrı composition. fps input props ile değişir (30 → 60 fps; 4K = scale 2). */
 import React from 'react';
 import { Composition, Still } from 'remotion';
-import { Thumbnail } from './templates/Thumbnail';
+import { Thumbnail } from './dosya/Thumbnail';
 import { VIDEOS } from './registry';
 
 export const RemotionRoot: React.FC = () => (
@@ -11,6 +11,6 @@ export const RemotionRoot: React.FC = () => (
         defaultProps={{ fps: 30 }}
         calculateMetadata={({ props }) => { const fps = Number((props as { fps?: number }).fps) || 30; return { fps, durationInFrames: Math.ceil(v.durationSec * fps) }; }} />
     ))}
-    {VIDEOS.map((v) => <Still key={v.id + 't'} id={`${v.id.replace(/_/g, '-')}-thumb`} component={Thumbnail} width={1920} height={1080} defaultProps={{ spec: v.thumb }} />)}
+    {VIDEOS.map((v) => <Still key={v.id + 't'} id={`${v.id.replace(/_/g, '-')}-thumb`} component={Thumbnail} width={1920} height={1080} defaultProps={{ spec: v.thumb, id: v.id }} />)}
   </>
 );

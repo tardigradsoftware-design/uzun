@@ -1,7 +1,7 @@
 /** Storyboard çapalarından yeni metinde bulunmayanları listeler: npx tsx scripts/miss.ts VID_001 [...] */
 import { readFileSync, existsSync } from 'node:fs';
 import { findPhrase, type Word } from '../src/sync/timeline';
-import { collectPhrases } from '../src/library/board';
+import { collectPhrases } from '../src/dosya/board';
 const recs = JSON.parse(readFileSync('storyboards/scripts.json', 'utf8')) as any[];
 (async () => {
   for (const id of process.argv.slice(2)) {

@@ -10,22 +10,16 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Render yalnızca GitHub Actions'ta. Bu ortamda render / still alınmaz. Kullanıcıya sadece GitHub linki verilir.
 - Kullanıcıya her zaman kısa özet halinde yaz (madde madde, sadece önemli olanlar).
 
-## Tempo ve görsel (kullanıcı talimatı)
-- Seslendirme hızı: giriş hook'u **1.3x**, sonrası **1.1x** (META.speed; ton korunarak `cli prepare` ile; orijinal dosya değişmez).
-- Hook'lar üst düzey görsel şölen: koyu sahne, kinetik tipografi, flaş, sarsıntı, parçacık, ışık süpürmesi (src/components/Fx.tsx).
-- Panel (e-Devlet/portal) sahneleri okunaklı; panel dışı her şey yüksek tempo (Energy katmanı, whip/flash/zoomThrough geçişleri).
-- Para kazanma: her videonun senaryosu kendine özel; kalıplar yalnızca yapı taşı; aynı giriş/akış tekrarlanmaz; telifli öğe yok.
-
-## İzleyici tutma katmanı (şablonda otomatik)
-- Kilitli sır kartı (META.teaser: hook'ta görünür, ilgili adımda açılır), adım başarı rozetleri + konfeti, üstte bölüm ilerleme çubuğu, 10 sn kapanış = yalnızca YouTube bitiş ekranı alanları ("tamamladın" mesajı YOK) (video 922×518 @170,300; abone dairesi 441 @1290,338; içleri boş — YouTube doldurur).
-- Bitiş ekranı YALNIZCA son 10 sn (kapanış; dairesel açılışla). Son narasyon sahnesi `NextVideo` = sıradaki konunun kinetik tanıtımı (renk blokları), sahte video kartı yok. "Tamamlandı" sinyali yok.
-- Hook S01 = `Montage` (cold open): seslendirme 1–3 kelimelik çekimlere bölünür, her kesmede farklı düzen/renk, ikon araları, sonra büyük reveal. Altyazı kapalı.
-- `BeatCam`: panel dışı sahnelerde vurgulu kelimelerde sanal kamera çerçeve değiştirir; panellerde yavaş itme.
-- Editoryal dil (referans prompt-motion showreel): `Poster` renk bloğu sahneleri, Archivo geniş/kalın vitrin tipi + Instrument Serif italik, HUD çerçeve, `smear` geçişi, adım girişlerinde poster varyantı.
-- Tema: META.theme 'light' | 'dark' (hook + kapanış dahil). İnfografik tipleri: Stats, Donut, Bars, Pictogram, Gauge, Chart, Calc, Timeline.
-- Müzik yok. Sahte kazanç vaadi yok (temsilî tutar etiketli).
-- Çıktılar: `storyboards/<ID>.chapters.txt` (YouTube bölümleri), `previews/<ID>/thumbnail.png` (META.thumb).
-- Dosya adı Excel'deki uzun video başlığıdır.
+## Stil: "Vaka Dosyası" (kullanıcı seçimi, 2026-12-01; önceki tasarım kuralları geçersiz)
+- Krem kâğıt zemin, siyah editoryal yazı (Archivo / Instrument Serif / IBM Plex), tek kırmızı vurgu, fosforlu kalem, mühür, dosya sekmesi. Kod: `src/dosya/` (theme, kit, scenes, screens, board, video, Thumbnail).
+- Sahne tipleri: Kapak (giriş kancası), Bolum (anlatıdaki geçiş cümlesi kicker olur: "İlk hamle", "Hemen ardından"…), Not, Madde, Cevap, Yanilgi, Rakam, Akis, Liste, Soru, Abone, Sonraki, Ekran (arama | tablo | form).
+- YOK: "ADIM n/5" numaralandırma, ilerleme çubuğu, rozet/konfeti, kilitli sır kartı, Montage, müzik, sahte yorum/video kartı, "tamamladın" mesajı.
+- Her senaryo farklıdır: storyboard metnin kendi yapısından kurulur; şablon kalıbı dayatılmaz.
+- Seslendirme hızı: giriş **1.3x** (META.speed.hookEnd'e kadar), sonrası **1.1x** (`cli prepare`; orijinal değişmez).
+- Altyazı altta mürekkep şerit (Kapak/Bolum/Cevap/Madde'de kapalı). Üstte dosya künyesi: Dosya № · § bölüm · kategori.
+- Bitiş ekranı yalnızca son 10 sn: boş YouTube alanları (video 922×518 @170,300; abone dairesi 441 @1290,338).
+- Sahte kazanç vaadi yok (temsilî tutar etiketli); telifli öğe yok.
+- Çıktılar: `storyboards/<ID>.chapters.txt` (Bolum sahnelerinden), `previews/<ID>/thumbnail.png` (META.thumb). Dosya adı Excel'deki uzun video başlığıdır.
 
 ## Kurallar
 - Excel (`input/uzun_tts.xlsx`) salt okunur.

@@ -5,7 +5,7 @@ const ROOT = join(__dirname, '..');
 for (const id of process.argv.slice(2)) {
   const dir = join(ROOT, 'src', 'compositions', id);
   const idx = join(dir, 'index.tsx');
-  if (!existsSync(idx)) writeFileSync(idx, `import raw from '../../../videos/${id}/alignment.json';\nimport { makeVideo } from '../../library/video';\nimport { BOARD, META } from './storyboard';\n\nexport default makeVideo(META, BOARD, raw);\n`);
+  if (!existsSync(idx)) writeFileSync(idx, `import raw from '../../../videos/${id}/alignment.json';\nimport { makeDosya } from '../../dosya/video';\nimport { BOARD, META } from './storyboard';\n\nexport default makeDosya(META, BOARD, raw);\n`);
   const reg = join(ROOT, 'src', 'registry.ts'); let r = readFileSync(reg, 'utf8');
   const v = id.replace('VID_', 'V');
   if (!r.includes(`'${id}'`)) {

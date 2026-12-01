@@ -1,4 +1,0 @@
-/** Video kataloğu (saf veri) — otomatik üretilir: npx tsx scripts/gen-registry.ts */
-import { META as M001 } from './compositions/VID_001/storyboard';
-export type CatalogEntry = { id: string; title: string; thumb: { kicker: string; lines: Array<{ text: string; color?: string }>; badge?: string; big?: string; bigColor?: string } };
-export const CATALOG: Record<string, CatalogEntry> = Object.fromEntries([M001].map((m: any) => [m.id, { id: m.id, title: m.title, thumb: m.thumb }]));
