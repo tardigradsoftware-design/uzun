@@ -7,6 +7,16 @@ Mevcut kurallarla uyum (değişmez):
 - Hiçbir şey ekran dışına taşmaz. Zoom efektleri kadrajı büyütmez; içerik kadraj içinde ölçeklenir, e-Devlet paneli istisnadır.
 - Telifli logo kullanılmaz.
 
+## Profesyonellik ilkeleri (kullanıcı: "anlamlı, mantıklı, efektif; ben çıktıları bilirim")
+- **Anlam önce:** her efekt seslendirmedeki ifadeyi görselleştirir; efekt adı değil anlatım seçilir. Anlamı yoksa kullanılmaz.
+- **Ölçülülük:** bir çekimde en fazla 1 ana efekt + 1 destek efekti. Aynı efekt arka arkaya gelmez.
+- **Easing:** doğrusal hareket yok. Girişler ease-out, çıkışlar ease-in, yaylanma yalnızca vurguda. Süreler tutarlı: mikro 6–10 tik, giriş 10–16, geçiş 12–20.
+- **Örtüşen hareket:** öğeler kademeli (stagger 2–4 tik) gelir, hepsi aynı anda değil. Ana nesne önce, destek sonra.
+- **Derinlik:** gölge yönü ve büyüklüğü tutarlı. Ön plan hızlı, arka plan yavaş hareket eder (parallax).
+- **Okunabilirlik:** yazı hareket hâlindeyken okunmaz. Metin oturduktan sonra en az 1 sn sabit kalır.
+- **Sesle uyum:** her olay hareketi kelime vurgusuna ve ses efektine kare kare denk gelir.
+- **Kalite kontrolü:** her taslakta kareler incelenir. Ucuz görünen, gereksiz ya da üst üste binen her şey düzeltilir.
+
 Uygulama: `src/tempo/fx.tsx` (+ yeni efektler eklendikçe aynı dosya); çekimde kod adıyla yorum: `// CAM-04`.
 
 | Kod | Efekt | Ne zaman kullanılır (anlatım) |
