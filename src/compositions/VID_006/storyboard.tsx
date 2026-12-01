@@ -12,6 +12,7 @@ export const META: TempoMeta = {
   speed: { hookEnd: 'geri isteyebilirsin', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'KREDİ KARTI', lines: [{ text: 'AİDATI' }, { text: 'GERİ AL', tone: 'gold' }, { text: '10 YIL GERİYE', tone: 'red' }], badge: 'NAKİT İADE', coins: true },
   endAt: 'Ekrandaki videoda',
+  brand: 'flat',
 };
 
 /* ── bu videoya özel çizimler ── */

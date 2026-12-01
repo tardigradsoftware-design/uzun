@@ -54,7 +54,7 @@ const mouthAt = (words: Word[], now: number) => {
 };
 
 /** sunucu katmanı: `now` (sn), `cues` zaman sıralı */
-export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick: number }> = ({ cues, now, words, tick }) => {
+export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick: number; brand?: 'flat' | 'arc' }> = ({ cues, now, words, tick, brand = 'arc' }) => {
   if (!cues.length || now < cues[0].sec) return null;
   let i = 0; cues.forEach((c, k) => { if (now >= c.sec) i = k; });
   const cur = cues[i], prev = cues[Math.max(0, i - 1)];
@@ -74,7 +74,7 @@ export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick
   return (
     <div style={{ position: 'absolute', left: x, top: y - pose.lift * (s / 400) + hover, width: s, pointerEvents: 'none', filter: 'drop-shadow(0 12px 18px rgba(15,23,42,0.22))' }}>
       <div style={{ transform: `scaleX(${fx}) scale(${Math.min(1, intro)})`, transformOrigin: '50% 100%', opacity: clamp(intro * 2) }}>
-        <Kalem size={s} mirror={fx} outfit="kep" expr={cur.e} mouth={mouthAt(words, now)} blink={blink} tilt={pose.tilt} L={pose.L} R={pose.R} look={pose.look} brow={pose.brow} squash={pose.squash} />
+        <Kalem size={s} mirror={fx} brand={brand} outfit="kep" expr={cur.e} mouth={mouthAt(words, now)} blink={blink} tilt={pose.tilt} L={pose.L} R={pose.R} look={pose.look} brow={pose.brow} squash={pose.squash} />
       </div>
     </div>
   );

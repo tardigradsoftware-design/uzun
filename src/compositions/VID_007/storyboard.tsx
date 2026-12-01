@@ -13,6 +13,7 @@ export const META: TempoMeta = {
   speed: { hookEnd: 'saniyeler içinde yanar', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'İŞ KANUNU 24', lines: [{ text: 'İSTİFA ETTİN' }, { text: 'TAZMİNAT AL', tone: 'gold' }, { text: 'BUNU İMZALAMA', tone: 'red' }], badge: 'HAKLI FESİH' },
   endAt: 'Ekrandaki videoda',
+  brand: 'flat',
 };
 
 /* ── bu videoya özel çizimler ── */

@@ -13,6 +13,7 @@ export const META: TempoMeta = {
   speed: { hookEnd: 'hemen netleştirelim', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'KREDİ SİGORTASI', lines: [{ text: 'İPTAL ET' }, { text: 'PARANI GERİ AL', tone: 'gold' }, { text: 'FAİZ BLÖFÜ', tone: 'red' }], badge: 'ŞUBESİZ', coins: true },
   endAt: 'Ekrandaki videoda',
+  brand: 'flat',
 };
 
 /* ── yerel çizimler ── */

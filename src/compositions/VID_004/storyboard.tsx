@@ -14,6 +14,7 @@ export const META: TempoMeta = {
   speed: { hookEnd: 'tuzağı bozalım', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'ÖZEL HASTANE', lines: [{ text: 'ACİL ÜCRETİ' }, { text: 'GERİ AL', tone: 'gold' }, { text: 'e-NABIZ TUZAĞI', tone: 'red' }], badge: 'SGK İADE', coins: true },
   endAt: 'Ekrandaki videoda',
+  brand: 'flat',
 };
 
 /* ── bu videoya özel çizimler ── */

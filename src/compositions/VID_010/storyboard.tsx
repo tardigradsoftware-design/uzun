@@ -13,6 +13,7 @@ export const META: TempoMeta = {
   speed: { hookEnd: 'açık bırakıyor', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'WEB TAPU', lines: [{ text: 'EVİNİ' }, { text: 'KİLİTLE', tone: 'gold' }, { text: 'SAHTE VEKALET', tone: 'red' }], badge: 'ÜCRETSİZ' },
   endAt: 'Ekrandaki videoda',
+  brand: 'flat',
 };
 
 /* ── bu videoya özel çizimler ── */

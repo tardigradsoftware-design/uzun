@@ -13,6 +13,7 @@ export const META: TempoMeta = {
   speed: { hookEnd: 'yolu burada', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'GARANTİ', lines: [{ text: '"KULLANICI HATASI"' }, { text: 'DEDİLERSE', tone: 'red' }, { text: 'SIFIRI AL', tone: 'gold' }], badge: '6 AY KURALI' },
   endAt: 'Ekrandaki videoda',
+  brand: 'flat',
 };
 
 /* ── bu videoya özel çizimler ── */

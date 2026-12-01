@@ -35,7 +35,9 @@ export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'w
   photo?: { src: string; card?: { x: number; y: number; label: string; amount: string; status: string }; arrow?: string } };
 export type TempoMeta = { id: string; title: string; category: string; speed: SpeedPlan; thumb: ThumbSpec;
   /** seslendirme sonraki videoyu gösterdiği cümle ("Ekrandaki videoda…"): bitiş ekranı bu ifadede başlar */
-  endAt?: string };
+  endAt?: string;
+  /** maskot altındaki kanal imzası: 'flat' (VID_001–010) | 'arc' (U kıvrımlı, varsayılan; VID_011+) */
+  brand?: 'flat' | 'arc' };
 
 /** bitiş ekranı penceresi: başlangıç (sn) ve video toplam süresi. Bitiş ekranı her zaman son OUTRO_SEC saniyedir. */
 export function endWindow(meta: TempoMeta, al: Alignment) {
@@ -185,7 +187,7 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
           );
         })}
         {now < narEnd && <Brand t={now * TICK} now={now} />}
-        {now < narEnd && <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} />}
+        {now < narEnd && <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} brand={meta.brand ?? 'arc'} />}
         {cue && now < narEnd && <Caption words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} />}
         <Sequence from={Math.round(win.start * fps)} durationInFrames={Math.round((win.total - win.start) * fps)}><EndScreen /></Sequence>
         <Audio src={staticFile(`voice/${meta.id}.mp3`)} />

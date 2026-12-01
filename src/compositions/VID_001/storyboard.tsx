@@ -13,6 +13,7 @@ export const META: TempoMeta = {
   category: 'e-Devlet · Unutulmuş paralar',
   speed: { hookEnd: 'geçiyoruz', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'e-DEVLET', lines: [{ text: 'ADINA PARA' }, { text: 'VAR MI?', tone: 'red' }], photo: { src: 'thumbs/VID_001.png', card: { x: 500, y: 640, label: 'SGK · Şahıs Ödemesi', amount: '4.010,00 TL', status: 'Bekliyor' } } },
+  brand: 'flat',
 };
 
 const SRC = [['SGK', 'Şahıs ödemeleri', C.edv], ['BES', 'Otomatik katılım', C.purple], ['BANKA', 'Zamanaşımı', C.green]] as const;

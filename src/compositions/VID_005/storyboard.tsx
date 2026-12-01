@@ -12,6 +12,7 @@ export const META: TempoMeta = {
   speed: { hookEnd: 'cihaz faturası kesiliyor', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'İNTERNET / HAT', lines: [{ text: 'CAYMA BEDELİ' }, { text: 'ÖDEME', tone: 'red' }, { text: 'e-DEVLET FESİH', tone: 'gold' }], badge: '24 SAAT' },
   endAt: 'Ekrandaki videoda',
+  brand: 'flat',
 };
 
 /* ── bu videoya özel çizimler ── */

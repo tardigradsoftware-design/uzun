@@ -13,6 +13,7 @@ export const META: TempoMeta = {
   speed: { hookEnd: 'açık bırakıyor', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'e-DEVLET', lines: [{ text: 'ADINA ŞİRKET' }, { text: 'AÇILMASIN', tone: 'gold' }, { text: 'MERSİS KİLİDİ', tone: 'red' }], badge: '1 DAKİKA' },
   endAt: 'Ekrandaki videoda',
+  brand: 'flat',
 };
 
 /* ════════ GİRİŞ (1.3x) ════════ */

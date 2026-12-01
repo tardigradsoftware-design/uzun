@@ -13,6 +13,7 @@ export const META: TempoMeta = {
   speed: { hookEnd: 'baştan bozalım', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'KİRACI', lines: [{ text: '2 KAT ZAM?' }, { text: 'YASAL TAVAN', tone: 'gold' }, { text: 'TAHLİYE TUZAĞI', tone: 'red' }], badge: 'TBK 344' },
   endAt: 'Ekrandaki videoda',
+  brand: 'flat',
 };
 
 /* ── bu videoya özel çizimler ── */
