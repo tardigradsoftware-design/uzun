@@ -1,0 +1,4139 @@
+{
+  "method": "whisper+script",
+  "model": "large-v3-turbo",
+  "language": "tr",
+  "durationSec": 199.56,
+  "words": [
+    {
+      "text": "Market",
+      "start": 0.3,
+      "end": 0.41,
+      "sentence": 0,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "rafında",
+      "start": 0.41,
+      "end": 0.87,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ucuz",
+      "start": 0.87,
+      "end": 1.14,
+      "sentence": 0,
+      "emphasis": 0.107,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "görünen",
+      "start": 1.14,
+      "end": 1.59,
+      "sentence": 0,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ürün",
+      "start": 1.59,
+      "end": 1.91,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kasada",
+      "start": 1.91,
+      "end": 2.24,
+      "sentence": 0,
+      "emphasis": 0.089,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "pahalı",
+      "start": 2.24,
+      "end": 2.71,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "çıktı,",
+      "start": 2.71,
+      "end": 3.35,
+      "sentence": 0,
+      "emphasis": 0.32,
+      "pauseAfter": 0.31,
+      "matched": true
+    },
+    {
+      "text": "kasiyer",
+      "start": 3.66,
+      "end": 3.88,
+      "sentence": 0,
+      "emphasis": 0.063,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "de",
+      "start": 3.88,
+      "end": 4.05,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "'etiket",
+      "start": 4.05,
+      "end": 4.35,
+      "sentence": 0,
+      "emphasis": 0.2,
+      "pauseAfter": 0.21,
+      "matched": true
+    },
+    {
+      "text": "eski",
+      "start": 4.56,
+      "end": 4.92,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kalmış,",
+      "start": 4.92,
+      "end": 5.66,
+      "sentence": 0,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sistem",
+      "start": 5.66,
+      "end": 6.08,
+      "sentence": 0,
+      "emphasis": 0.014,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ne",
+      "start": 6.08,
+      "end": 6.22,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "diyorsa",
+      "start": 6.22,
+      "end": 6.76,
+      "sentence": 0,
+      "emphasis": 0.499,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "o'",
+      "start": 6.76,
+      "end": 6.96,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "dedi.",
+      "start": 6.96,
+      "end": 7.36,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0.27,
+      "matched": true
+    },
+    {
+      "text": "6502",
+      "start": 7.63,
+      "end": 8.34,
+      "sentence": 1,
+      "emphasis": 0.638,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sayılı",
+      "start": 8.34,
+      "end": 8.63,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Tüketici",
+      "start": 8.63,
+      "end": 9.22,
+      "sentence": 1,
+      "emphasis": 0.518,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Kanunu",
+      "start": 9.22,
+      "end": 9.66,
+      "sentence": 1,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "madde",
+      "start": 9.66,
+      "end": 10.03,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "54",
+      "start": 10.03,
+      "end": 10.48,
+      "sentence": 1,
+      "emphasis": 1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "açık:",
+      "start": 10.48,
+      "end": 11,
+      "sentence": 1,
+      "emphasis": 0.066,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Tüketici",
+      "start": 11,
+      "end": 11.44,
+      "sentence": 1,
+      "emphasis": 0.37,
+      "pauseAfter": 0.39,
+      "matched": true
+    },
+    {
+      "text": "lehine",
+      "start": 11.83,
+      "end": 12.03,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "olan",
+      "start": 12.03,
+      "end": 12.55,
+      "sentence": 1,
+      "emphasis": 0.364,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "düşük",
+      "start": 12.55,
+      "end": 12.71,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiyat",
+      "start": 12.71,
+      "end": 13.07,
+      "sentence": 1,
+      "emphasis": 0.341,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geçerlidir.",
+      "start": 13.07,
+      "end": 14.21,
+      "sentence": 1,
+      "emphasis": 0.28,
+      "pauseAfter": 0.33,
+      "matched": true
+    },
+    {
+      "text": "Kasada",
+      "start": 14.54,
+      "end": 14.77,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0.15,
+      "matched": true
+    },
+    {
+      "text": "direnirlerse",
+      "start": 14.92,
+      "end": 15.45,
+      "sentence": 2,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hem",
+      "start": 15.45,
+      "end": 15.63,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "farkı",
+      "start": 15.63,
+      "end": 16.01,
+      "sentence": 2,
+      "emphasis": 0.125,
+      "pauseAfter": 0.15,
+      "matched": true
+    },
+    {
+      "text": "geri",
+      "start": 16.16,
+      "end": 16.26,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "almanın",
+      "start": 16.26,
+      "end": 16.83,
+      "sentence": 2,
+      "emphasis": 0.022,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hem",
+      "start": 16.83,
+      "end": 16.96,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "mağazaya",
+      "start": 16.96,
+      "end": 17.6,
+      "sentence": 2,
+      "emphasis": 0.181,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ceza",
+      "start": 17.6,
+      "end": 17.8,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kestirmenin",
+      "start": 17.8,
+      "end": 18.62,
+      "sentence": 2,
+      "emphasis": 0.457,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yoluna",
+      "start": 18.62,
+      "end": 18.98,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hemen",
+      "start": 18.98,
+      "end": 19.48,
+      "sentence": 2,
+      "emphasis": 0.524,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bakalım.",
+      "start": 19.48,
+      "end": 20.2,
+      "sentence": 2,
+      "emphasis": 0.268,
+      "pauseAfter": 0.31,
+      "matched": true
+    },
+    {
+      "text": "İlk",
+      "start": 20.51,
+      "end": 20.564,
+      "sentence": 3,
+      "emphasis": 0.25,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aşamada,",
+      "start": 20.564,
+      "end": 20.78,
+      "sentence": 3,
+      "emphasis": 0,
+      "pauseAfter": 0.2,
+      "matched": true
+    },
+    {
+      "text": "raftan",
+      "start": 20.98,
+      "end": 21.41,
+      "sentence": 3,
+      "emphasis": 0.353,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ayrılmadan",
+      "start": 21.41,
+      "end": 22.17,
+      "sentence": 3,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kanıt",
+      "start": 22.17,
+      "end": 22.6,
+      "sentence": 3,
+      "emphasis": 0.353,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fotoğrafı",
+      "start": 22.6,
+      "end": 23.23,
+      "sentence": 3,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "çekmek.",
+      "start": 23.23,
+      "end": 24.06,
+      "sentence": 3,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Farkı",
+      "start": 24.06,
+      "end": 24.28,
+      "sentence": 4,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "gördüğün",
+      "start": 24.28,
+      "end": 25.02,
+      "sentence": 4,
+      "emphasis": 0.145,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "an",
+      "start": 25.02,
+      "end": 25.15,
+      "sentence": 4,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hemen",
+      "start": 25.15,
+      "end": 25.56,
+      "sentence": 4,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "rafa",
+      "start": 25.56,
+      "end": 25.84,
+      "sentence": 4,
+      "emphasis": 0.015,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "dön;",
+      "start": 25.84,
+      "end": 26.38,
+      "sentence": 4,
+      "emphasis": 0.441,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "ürünün",
+      "start": 26.55,
+      "end": 27.22,
+      "sentence": 4,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "adı,",
+      "start": 27.22,
+      "end": 27.61,
+      "sentence": 4,
+      "emphasis": 0,
+      "pauseAfter": 0.15,
+      "matched": true
+    },
+    {
+      "text": "gramajı,",
+      "start": 27.76,
+      "end": 28.12,
+      "sentence": 4,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "barkod",
+      "start": 28.12,
+      "end": 28.37,
+      "sentence": 4,
+      "emphasis": 0.008,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "numarası",
+      "start": 28.54,
+      "end": 29.08,
+      "sentence": 4,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ve",
+      "start": 29.08,
+      "end": 29.16,
+      "sentence": 4,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "düşük",
+      "start": 29.16,
+      "end": 29.52,
+      "sentence": 4,
+      "emphasis": 0.324,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiyatı",
+      "start": 29.52,
+      "end": 29.87,
+      "sentence": 4,
+      "emphasis": 0.016,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aynı",
+      "start": 29.87,
+      "end": 30.25,
+      "sentence": 4,
+      "emphasis": 0.009,
+      "pauseAfter": 0.12,
+      "matched": true
+    },
+    {
+      "text": "karede",
+      "start": 30.37,
+      "end": 30.54,
+      "sentence": 4,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "net",
+      "start": 30.54,
+      "end": 30.71,
+      "sentence": 4,
+      "emphasis": 0.051,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "okunacak",
+      "start": 30.71,
+      "end": 31.4,
+      "sentence": 4,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "şekilde",
+      "start": 31.4,
+      "end": 31.69,
+      "sentence": 4,
+      "emphasis": 0.249,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fotoğraf",
+      "start": 31.69,
+      "end": 32.2,
+      "sentence": 4,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "çek.",
+      "start": 32.2,
+      "end": 32.84,
+      "sentence": 4,
+      "emphasis": 0.2,
+      "pauseAfter": 0.26,
+      "matched": true
+    },
+    {
+      "text": "Ardından,",
+      "start": 33.1,
+      "end": 33.38,
+      "sentence": 5,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "mağaza",
+      "start": 33.38,
+      "end": 33.96,
+      "sentence": 5,
+      "emphasis": 0.13,
+      "pauseAfter": 0.21,
+      "matched": true
+    },
+    {
+      "text": "sorumlusuna",
+      "start": 34.17,
+      "end": 34.62,
+      "sentence": 5,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kanunu",
+      "start": 34.62,
+      "end": 35.06,
+      "sentence": 5,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hatırlatmak",
+      "start": 35.06,
+      "end": 35.88,
+      "sentence": 5,
+      "emphasis": 0.469,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ve",
+      "start": 35.88,
+      "end": 36.06,
+      "sentence": 5,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fişi",
+      "start": 36.06,
+      "end": 36.32,
+      "sentence": 5,
+      "emphasis": 0.055,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "almak.",
+      "start": 36.32,
+      "end": 36.98,
+      "sentence": 5,
+      "emphasis": 0.41,
+      "pauseAfter": 0.36,
+      "matched": true
+    },
+    {
+      "text": "Mağaza",
+      "start": 37.34,
+      "end": 37.76,
+      "sentence": 6,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "müdürüne",
+      "start": 37.76,
+      "end": 38.06,
+      "sentence": 6,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "6502",
+      "start": 38.06,
+      "end": 38.54,
+      "sentence": 6,
+      "emphasis": 0.801,
+      "pauseAfter": 0.22,
+      "matched": true
+    },
+    {
+      "text": "sayılı",
+      "start": 38.76,
+      "end": 39.28,
+      "sentence": 6,
+      "emphasis": 0.474,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kanun",
+      "start": 39.28,
+      "end": 39.67,
+      "sentence": 6,
+      "emphasis": 0.197,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "gereği",
+      "start": 39.67,
+      "end": 40.06,
+      "sentence": 6,
+      "emphasis": 0.335,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "etiket",
+      "start": 40.06,
+      "end": 40.47,
+      "sentence": 6,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ile",
+      "start": 40.47,
+      "end": 40.68,
+      "sentence": 6,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kasa",
+      "start": 40.68,
+      "end": 41,
+      "sentence": 6,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "arasında",
+      "start": 41,
+      "end": 41.52,
+      "sentence": 6,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fark",
+      "start": 41.52,
+      "end": 41.8,
+      "sentence": 6,
+      "emphasis": 0.169,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "varsa",
+      "start": 41.8,
+      "end": 42.32,
+      "sentence": 6,
+      "emphasis": 0.474,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "düşük",
+      "start": 42.32,
+      "end": 42.53,
+      "sentence": 6,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiyatın",
+      "start": 42.53,
+      "end": 43.03,
+      "sentence": 6,
+      "emphasis": 0.101,
+      "pauseAfter": 0.13,
+      "matched": true
+    },
+    {
+      "text": "uygulanmak",
+      "start": 43.16,
+      "end": 43.69,
+      "sentence": 6,
+      "emphasis": 0.248,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zorunda",
+      "start": 43.69,
+      "end": 44.18,
+      "sentence": 6,
+      "emphasis": 0.317,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "olduğunu",
+      "start": 44.18,
+      "end": 44.81,
+      "sentence": 6,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sakin",
+      "start": 44.81,
+      "end": 45.08,
+      "sentence": 6,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "şekilde",
+      "start": 45.08,
+      "end": 45.78,
+      "sentence": 6,
+      "emphasis": 0.071,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "söyle.",
+      "start": 45.78,
+      "end": 46.33,
+      "sentence": 6,
+      "emphasis": 0.157,
+      "pauseAfter": 0.25,
+      "matched": true
+    },
+    {
+      "text": "Düşük",
+      "start": 46.58,
+      "end": 46.83,
+      "sentence": 7,
+      "emphasis": 0,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "fiyattan",
+      "start": 47,
+      "end": 47.23,
+      "sentence": 7,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "satmayı",
+      "start": 47.23,
+      "end": 47.77,
+      "sentence": 7,
+      "emphasis": 0.295,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "reddederlerse",
+      "start": 47.77,
+      "end": 48.74,
+      "sentence": 7,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ve",
+      "start": 48.74,
+      "end": 48.9,
+      "sentence": 7,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ürünü",
+      "start": 48.9,
+      "end": 49.27,
+      "sentence": 7,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aldıysan",
+      "start": 49.27,
+      "end": 49.94,
+      "sentence": 7,
+      "emphasis": 0.488,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kasa",
+      "start": 49.94,
+      "end": 50.2,
+      "sentence": 7,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fişini",
+      "start": 50.2,
+      "end": 50.45,
+      "sentence": 7,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kesinlikle",
+      "start": 50.45,
+      "end": 51.42,
+      "sentence": 7,
+      "emphasis": 0.781,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "atma;",
+      "start": 51.42,
+      "end": 52.02,
+      "sentence": 7,
+      "emphasis": 0.2,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "barkodun",
+      "start": 52.16,
+      "end": 52.66,
+      "sentence": 7,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fişle",
+      "start": 52.66,
+      "end": 52.95,
+      "sentence": 7,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "eşleşmesi",
+      "start": 52.95,
+      "end": 53.59,
+      "sentence": 7,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "en",
+      "start": 53.59,
+      "end": 53.73,
+      "sentence": 7,
+      "emphasis": 0.6,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "güçlü",
+      "start": 53.73,
+      "end": 54.09,
+      "sentence": 7,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kanıttır.",
+      "start": 54.09,
+      "end": 54.96,
+      "sentence": 7,
+      "emphasis": 0.407,
+      "pauseAfter": 0.7,
+      "matched": true
+    },
+    {
+      "text": "Kasiyer",
+      "start": 55.66,
+      "end": 56.11,
+      "sentence": 8,
+      "emphasis": 0.397,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "veya",
+      "start": 56.11,
+      "end": 56.37,
+      "sentence": 8,
+      "emphasis": 0.476,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "mağaza",
+      "start": 56.37,
+      "end": 56.8,
+      "sentence": 8,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sorumlusu",
+      "start": 56.8,
+      "end": 57.21,
+      "sentence": 8,
+      "emphasis": 0.414,
+      "pauseAfter": 0.11,
+      "matched": true
+    },
+    {
+      "text": "sana",
+      "start": 57.32,
+      "end": 57.58,
+      "sentence": 8,
+      "emphasis": 0.202,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "raf",
+      "start": 57.58,
+      "end": 57.77,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "etiketi",
+      "start": 57.77,
+      "end": 58.22,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "eski",
+      "start": 58.22,
+      "end": 58.48,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kalmış,",
+      "start": 58.48,
+      "end": 59.36,
+      "sentence": 8,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sistemde",
+      "start": 59.36,
+      "end": 59.58,
+      "sentence": 8,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yeni",
+      "start": 59.58,
+      "end": 59.81,
+      "sentence": 8,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiyat",
+      "start": 59.81,
+      "end": 60.22,
+      "sentence": 8,
+      "emphasis": 0.55,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geçiyor,",
+      "start": 60.22,
+      "end": 60.66,
+      "sentence": 8,
+      "emphasis": 0.036,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bu",
+      "start": 60.66,
+      "end": 60.78,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiyattan",
+      "start": 60.78,
+      "end": 61.28,
+      "sentence": 8,
+      "emphasis": 0.204,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geçmek",
+      "start": 61.28,
+      "end": 61.66,
+      "sentence": 8,
+      "emphasis": 0.34,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zorundayız",
+      "start": 61.66,
+      "end": 62.31,
+      "sentence": 8,
+      "emphasis": 0.271,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "derse",
+      "start": 62.31,
+      "end": 62.8,
+      "sentence": 8,
+      "emphasis": 0.093,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "vereceğin",
+      "start": 62.8,
+      "end": 63.27,
+      "sentence": 8,
+      "emphasis": 0.191,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "net",
+      "start": 63.27,
+      "end": 63.62,
+      "sentence": 8,
+      "emphasis": 0.534,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "cevap",
+      "start": 63.62,
+      "end": 63.75,
+      "sentence": 8,
+      "emphasis": 0.176,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "şu:",
+      "start": 63.75,
+      "end": 64.12,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0.24,
+      "matched": true
+    },
+    {
+      "text": "Fiyat",
+      "start": 64.36,
+      "end": 64.54,
+      "sentence": 8,
+      "emphasis": 0.15,
+      "pauseAfter": 0.16,
+      "matched": true
+    },
+    {
+      "text": "Etiketi",
+      "start": 64.7,
+      "end": 65,
+      "sentence": 8,
+      "emphasis": 0.32,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Yönetmeliği",
+      "start": 65,
+      "end": 65.57,
+      "sentence": 8,
+      "emphasis": 0.25,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "gereği",
+      "start": 65.57,
+      "end": 65.9,
+      "sentence": 8,
+      "emphasis": 0.053,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tüketici",
+      "start": 65.9,
+      "end": 66.32,
+      "sentence": 8,
+      "emphasis": 0.139,
+      "pauseAfter": 0.18,
+      "matched": true
+    },
+    {
+      "text": "lehine",
+      "start": 66.5,
+      "end": 66.76,
+      "sentence": 8,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "olan",
+      "start": 66.76,
+      "end": 67.01,
+      "sentence": 8,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "düşük",
+      "start": 67.01,
+      "end": 67.38,
+      "sentence": 8,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "raf",
+      "start": 67.38,
+      "end": 67.52,
+      "sentence": 8,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiyatını",
+      "start": 67.52,
+      "end": 67.98,
+      "sentence": 8,
+      "emphasis": 0.187,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "uygulamak",
+      "start": 67.98,
+      "end": 68.53,
+      "sentence": 8,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zorundasınız,",
+      "start": 68.53,
+      "end": 69.77,
+      "sentence": 8,
+      "emphasis": 0.335,
+      "pauseAfter": 0.15,
+      "matched": true
+    },
+    {
+      "text": "faturamı",
+      "start": 69.92,
+      "end": 70.22,
+      "sentence": 8,
+      "emphasis": 0.403,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kesin.",
+      "start": 70.22,
+      "end": 70.57,
+      "sentence": 8,
+      "emphasis": 0.12,
+      "pauseAfter": 0.31,
+      "matched": true
+    },
+    {
+      "text": "Şimdi",
+      "start": 70.88,
+      "end": 71.09,
+      "sentence": 9,
+      "emphasis": 0,
+      "pauseAfter": 0.16,
+      "matched": true
+    },
+    {
+      "text": "ceza",
+      "start": 71.25,
+      "end": 71.47,
+      "sentence": 9,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bildirimine",
+      "start": 71.47,
+      "end": 71.94,
+      "sentence": 9,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geçiyoruz.",
+      "start": 71.94,
+      "end": 72.82,
+      "sentence": 9,
+      "emphasis": 0.3,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Hemen",
+      "start": 72.82,
+      "end": 73.3,
+      "sentence": 10,
+      "emphasis": 0,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "peşinden,",
+      "start": 73.44,
+      "end": 73.86,
+      "sentence": 10,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Ticaret",
+      "start": 73.86,
+      "end": 74.23,
+      "sentence": 10,
+      "emphasis": 0.459,
+      "pauseAfter": 0.19,
+      "matched": true
+    },
+    {
+      "text": "Bakanlığı",
+      "start": 74.42,
+      "end": 75.14,
+      "sentence": 10,
+      "emphasis": 0.526,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "HFA",
+      "start": 75.14,
+      "end": 75.38,
+      "sentence": 10,
+      "emphasis": 0.477,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Mobil",
+      "start": 75.38,
+      "end": 75.78,
+      "sentence": 10,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "veya",
+      "start": 75.78,
+      "end": 76.09,
+      "sentence": 10,
+      "emphasis": 0.453,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "e-Devlet",
+      "start": 76.09,
+      "end": 76.74,
+      "sentence": 10,
+      "emphasis": 0.266,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "şikayeti",
+      "start": 76.74,
+      "end": 77.38,
+      "sentence": 10,
+      "emphasis": 0.18,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "açmak.",
+      "start": 77.38,
+      "end": 78.06,
+      "sentence": 10,
+      "emphasis": 0.277,
+      "pauseAfter": 0.31,
+      "matched": true
+    },
+    {
+      "text": "Telefonuna",
+      "start": 78.37,
+      "end": 78.59,
+      "sentence": 11,
+      "emphasis": 0.1,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "Haksız",
+      "start": 78.76,
+      "end": 79.29,
+      "sentence": 11,
+      "emphasis": 0.552,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Fiyat",
+      "start": 79.29,
+      "end": 79.63,
+      "sentence": 11,
+      "emphasis": 0.347,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Artışı",
+      "start": 79.63,
+      "end": 80.03,
+      "sentence": 11,
+      "emphasis": 0.498,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Bildirimi",
+      "start": 80.03,
+      "end": 80.67,
+      "sentence": 11,
+      "emphasis": 0.6,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yani",
+      "start": 80.67,
+      "end": 81,
+      "sentence": 11,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "HFA",
+      "start": 81,
+      "end": 81.15,
+      "sentence": 11,
+      "emphasis": 0.5,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Mobil",
+      "start": 81.15,
+      "end": 81.5,
+      "sentence": 11,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "uygulamasını",
+      "start": 81.5,
+      "end": 82.46,
+      "sentence": 11,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "indir",
+      "start": 82.46,
+      "end": 82.69,
+      "sentence": 11,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "veya",
+      "start": 82.69,
+      "end": 82.97,
+      "sentence": 11,
+      "emphasis": 0.081,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "e-Devlet’te",
+      "start": 82.97,
+      "end": 83.76,
+      "sentence": 11,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Haksız",
+      "start": 83.76,
+      "end": 84.16,
+      "sentence": 11,
+      "emphasis": 0.284,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Fiyat",
+      "start": 84.16,
+      "end": 84.59,
+      "sentence": 11,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Artışı",
+      "start": 84.59,
+      "end": 84.93,
+      "sentence": 11,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Şikayet",
+      "start": 84.93,
+      "end": 85.42,
+      "sentence": 11,
+      "emphasis": 0.384,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Bildirimi",
+      "start": 85.42,
+      "end": 86.05,
+      "sentence": 11,
+      "emphasis": 0.6,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ekranını",
+      "start": 86.05,
+      "end": 86.75,
+      "sentence": 11,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aç.",
+      "start": 86.75,
+      "end": 87.18,
+      "sentence": 11,
+      "emphasis": 0.365,
+      "pauseAfter": 0.22,
+      "matched": true
+    },
+    {
+      "text": "Şikayet",
+      "start": 87.4,
+      "end": 87.89,
+      "sentence": 12,
+      "emphasis": 0.145,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "türü",
+      "start": 87.89,
+      "end": 88.17,
+      "sentence": 12,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "olarak",
+      "start": 88.17,
+      "end": 88.6,
+      "sentence": 12,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Etiket",
+      "start": 88.6,
+      "end": 88.83,
+      "sentence": 12,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ve",
+      "start": 88.83,
+      "end": 89,
+      "sentence": 12,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Kasa",
+      "start": 89,
+      "end": 89.25,
+      "sentence": 12,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Fiyat",
+      "start": 89.25,
+      "end": 89.55,
+      "sentence": 12,
+      "emphasis": 0.386,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Farkı",
+      "start": 89.55,
+      "end": 89.86,
+      "sentence": 12,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "seçeneğini",
+      "start": 89.86,
+      "end": 90.5,
+      "sentence": 12,
+      "emphasis": 0.29,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "işaretle;",
+      "start": 90.5,
+      "end": 91.26,
+      "sentence": 12,
+      "emphasis": 0.109,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "marketin",
+      "start": 91.26,
+      "end": 91.99,
+      "sentence": 12,
+      "emphasis": 0.241,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tam",
+      "start": 91.99,
+      "end": 92.077,
+      "sentence": 12,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "şube",
+      "start": 92.077,
+      "end": 92.25,
+      "sentence": 12,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "adını,",
+      "start": 92.25,
+      "end": 92.58,
+      "sentence": 12,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "açık",
+      "start": 92.58,
+      "end": 92.85,
+      "sentence": 12,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "adresini",
+      "start": 92.85,
+      "end": 93.09,
+      "sentence": 12,
+      "emphasis": 0.1,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "yazıp",
+      "start": 93.26,
+      "end": 93.71,
+      "sentence": 12,
+      "emphasis": 0.445,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "raf",
+      "start": 93.71,
+      "end": 93.9,
+      "sentence": 12,
+      "emphasis": 0.353,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "etiketi",
+      "start": 93.9,
+      "end": 94.36,
+      "sentence": 12,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fotoğrafı",
+      "start": 94.36,
+      "end": 95.07,
+      "sentence": 12,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ile",
+      "start": 95.07,
+      "end": 95.15,
+      "sentence": 12,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kasa",
+      "start": 95.15,
+      "end": 95.47,
+      "sentence": 12,
+      "emphasis": 0.124,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fişini",
+      "start": 95.47,
+      "end": 95.8,
+      "sentence": 12,
+      "emphasis": 0.031,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yükleyerek",
+      "start": 95.8,
+      "end": 96.47,
+      "sentence": 12,
+      "emphasis": 0.541,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "gönder.",
+      "start": 96.47,
+      "end": 97.3,
+      "sentence": 12,
+      "emphasis": 0.32,
+      "pauseAfter": 0.58,
+      "matched": true
+    },
+    {
+      "text": "Ticaret",
+      "start": 97.88,
+      "end": 98.25,
+      "sentence": 13,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "müdürlüğü",
+      "start": 98.25,
+      "end": 98.82,
+      "sentence": 13,
+      "emphasis": 0.302,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "denetiminde",
+      "start": 98.82,
+      "end": 99.54,
+      "sentence": 13,
+      "emphasis": 0.434,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "mağazaya",
+      "start": 99.54,
+      "end": 100.06,
+      "sentence": 13,
+      "emphasis": 0.445,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "etiket",
+      "start": 100.06,
+      "end": 100.51,
+      "sentence": 13,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ihlalinden",
+      "start": 100.51,
+      "end": 101.07,
+      "sentence": 13,
+      "emphasis": 0.231,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "idari",
+      "start": 101.07,
+      "end": 101.5,
+      "sentence": 13,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "para",
+      "start": 101.5,
+      "end": 101.69,
+      "sentence": 13,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "cezası",
+      "start": 101.69,
+      "end": 102.28,
+      "sentence": 13,
+      "emphasis": 0.19,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kesilir.",
+      "start": 102.28,
+      "end": 102.89,
+      "sentence": 13,
+      "emphasis": 0.078,
+      "pauseAfter": 0.28,
+      "matched": true
+    },
+    {
+      "text": "Senin",
+      "start": 103.17,
+      "end": 103.5,
+      "sentence": 14,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "de",
+      "start": 103.5,
+      "end": 103.585,
+      "sentence": 14,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "başına",
+      "start": 103.585,
+      "end": 103.84,
+      "sentence": 14,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "markette",
+      "start": 103.84,
+      "end": 104.41,
+      "sentence": 14,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "rafta",
+      "start": 104.41,
+      "end": 104.77,
+      "sentence": 14,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ucuz",
+      "start": 104.77,
+      "end": 105.04,
+      "sentence": 14,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "görünüp",
+      "start": 105.04,
+      "end": 105.53,
+      "sentence": 14,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kasada",
+      "start": 105.53,
+      "end": 105.95,
+      "sentence": 14,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yüksek",
+      "start": 105.95,
+      "end": 106.13,
+      "sentence": 14,
+      "emphasis": 0.35,
+      "pauseAfter": 0.18,
+      "matched": true
+    },
+    {
+      "text": "fiyat",
+      "start": 106.31,
+      "end": 106.73,
+      "sentence": 14,
+      "emphasis": 0.55,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "çıkması",
+      "start": 106.73,
+      "end": 107.21,
+      "sentence": 14,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geldi",
+      "start": 107.21,
+      "end": 107.57,
+      "sentence": 14,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "mi?",
+      "start": 107.57,
+      "end": 108.06,
+      "sentence": 14,
+      "emphasis": 0,
+      "pauseAfter": 0.58,
+      "matched": true
+    },
+    {
+      "text": "Hangi",
+      "start": 108.64,
+      "end": 108.76,
+      "sentence": 15,
+      "emphasis": 0.046,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zincirde",
+      "start": 108.76,
+      "end": 108.94,
+      "sentence": 15,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "veya",
+      "start": 108.94,
+      "end": 109.18,
+      "sentence": 15,
+      "emphasis": 0.421,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "üründe",
+      "start": 109.18,
+      "end": 109.58,
+      "sentence": 15,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yaşadığını",
+      "start": 109.58,
+      "end": 110.25,
+      "sentence": 15,
+      "emphasis": 0.257,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aşağıya",
+      "start": 110.25,
+      "end": 110.71,
+      "sentence": 15,
+      "emphasis": 0.308,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yaz,",
+      "start": 110.71,
+      "end": 111.04,
+      "sentence": 15,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tüketiciler",
+      "start": 111.04,
+      "end": 111.81,
+      "sentence": 15,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "dikkatli",
+      "start": 111.81,
+      "end": 112.34,
+      "sentence": 15,
+      "emphasis": 0.18,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "olsun.",
+      "start": 112.34,
+      "end": 113.07,
+      "sentence": 15,
+      "emphasis": 0.32,
+      "pauseAfter": 0.34,
+      "matched": true
+    },
+    {
+      "text": "Kritik",
+      "start": 113.41,
+      "end": 113.74,
+      "sentence": 16,
+      "emphasis": 0.25,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kontrol,",
+      "start": 113.74,
+      "end": 114.17,
+      "sentence": 16,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fazla",
+      "start": 114.17,
+      "end": 114.57,
+      "sentence": 16,
+      "emphasis": 0.35,
+      "pauseAfter": 0.24,
+      "matched": true
+    },
+    {
+      "text": "ödediğin",
+      "start": 114.81,
+      "end": 115.17,
+      "sentence": 16,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "farkı",
+      "start": 115.17,
+      "end": 115.55,
+      "sentence": 16,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geri",
+      "start": 115.55,
+      "end": 115.86,
+      "sentence": 16,
+      "emphasis": 0.188,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "almak.",
+      "start": 115.86,
+      "end": 116.53,
+      "sentence": 16,
+      "emphasis": 0.665,
+      "pauseAfter": 0.36,
+      "matched": true
+    },
+    {
+      "text": "Sadece",
+      "start": 116.89,
+      "end": 117.24,
+      "sentence": 17,
+      "emphasis": 0.25,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ceza",
+      "start": 117.24,
+      "end": 117.43,
+      "sentence": 17,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kestirmekle",
+      "start": 117.43,
+      "end": 118.19,
+      "sentence": 17,
+      "emphasis": 0.273,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kalma;",
+      "start": 118.19,
+      "end": 118.72,
+      "sentence": 17,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aradaki",
+      "start": 118.72,
+      "end": 119.11,
+      "sentence": 17,
+      "emphasis": 0,
+      "pauseAfter": 0.15,
+      "matched": true
+    },
+    {
+      "text": "farkı",
+      "start": 119.26,
+      "end": 119.64,
+      "sentence": 17,
+      "emphasis": 0.026,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geri",
+      "start": 119.64,
+      "end": 119.95,
+      "sentence": 17,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "almak",
+      "start": 119.95,
+      "end": 120.33,
+      "sentence": 17,
+      "emphasis": 0.365,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "için",
+      "start": 120.33,
+      "end": 120.84,
+      "sentence": 17,
+      "emphasis": 0,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "aynı",
+      "start": 120.98,
+      "end": 121.08,
+      "sentence": 17,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiş",
+      "start": 121.08,
+      "end": 121.29,
+      "sentence": 17,
+      "emphasis": 0.415,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ve",
+      "start": 121.29,
+      "end": 121.43,
+      "sentence": 17,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "etiket",
+      "start": 121.43,
+      "end": 121.85,
+      "sentence": 17,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fotoğrafını",
+      "start": 121.85,
+      "end": 122.68,
+      "sentence": 17,
+      "emphasis": 0.148,
+      "pauseAfter": 0.21,
+      "matched": true
+    },
+    {
+      "text": "e-Devlet’ten",
+      "start": 122.89,
+      "end": 123.66,
+      "sentence": 17,
+      "emphasis": 0.185,
+      "pauseAfter": 0.15,
+      "matched": true
+    },
+    {
+      "text": "Tüketici",
+      "start": 123.81,
+      "end": 124.13,
+      "sentence": 17,
+      "emphasis": 0.25,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Hakem",
+      "start": 124.13,
+      "end": 124.44,
+      "sentence": 17,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Heyetlerine",
+      "start": 124.44,
+      "end": 125.26,
+      "sentence": 17,
+      "emphasis": 0.569,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Başvuru",
+      "start": 125.26,
+      "end": 125.52,
+      "sentence": 17,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ekranına",
+      "start": 125.52,
+      "end": 126,
+      "sentence": 17,
+      "emphasis": 0.276,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yükleyip",
+      "start": 126,
+      "end": 126.66,
+      "sentence": 17,
+      "emphasis": 0.3,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "ücretsiz",
+      "start": 126.83,
+      "end": 127.08,
+      "sentence": 17,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bedel",
+      "start": 127.08,
+      "end": 127.4,
+      "sentence": 17,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "iadesi",
+      "start": 127.4,
+      "end": 127.71,
+      "sentence": 17,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "talebi",
+      "start": 127.71,
+      "end": 128.08,
+      "sentence": 17,
+      "emphasis": 0.344,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "oluştur.",
+      "start": 128.08,
+      "end": 128.86,
+      "sentence": 17,
+      "emphasis": 0.31,
+      "pauseAfter": 0.32,
+      "matched": true
+    },
+    {
+      "text": "Çoğu",
+      "start": 129.18,
+      "end": 129.26,
+      "sentence": 18,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "rehber",
+      "start": 129.26,
+      "end": 129.53,
+      "sentence": 18,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "burada",
+      "start": 129.53,
+      "end": 129.95,
+      "sentence": 18,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bitirir",
+      "start": 129.95,
+      "end": 130.42,
+      "sentence": 18,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ama",
+      "start": 130.42,
+      "end": 130.63,
+      "sentence": 18,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "asıl",
+      "start": 130.63,
+      "end": 130.8,
+      "sentence": 18,
+      "emphasis": 0,
+      "pauseAfter": 0.21,
+      "matched": true
+    },
+    {
+      "text": "farkı",
+      "start": 131.01,
+      "end": 131.22,
+      "sentence": 18,
+      "emphasis": 0.35,
+      "pauseAfter": 0.13,
+      "matched": true
+    },
+    {
+      "text": "yaratan",
+      "start": 131.35,
+      "end": 131.77,
+      "sentence": 18,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tüm",
+      "start": 131.77,
+      "end": 131.98,
+      "sentence": 18,
+      "emphasis": 0.077,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kritik",
+      "start": 131.98,
+      "end": 132.43,
+      "sentence": 18,
+      "emphasis": 0.715,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "noktaları",
+      "start": 132.43,
+      "end": 133.05,
+      "sentence": 18,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "senin",
+      "start": 133.05,
+      "end": 133.41,
+      "sentence": 18,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "için",
+      "start": 133.41,
+      "end": 133.82,
+      "sentence": 18,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tek",
+      "start": 133.82,
+      "end": 133.92,
+      "sentence": 18,
+      "emphasis": 0.6,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kartta",
+      "start": 133.92,
+      "end": 134.34,
+      "sentence": 18,
+      "emphasis": 0.077,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "topladım.",
+      "start": 134.34,
+      "end": 135.28,
+      "sentence": 18,
+      "emphasis": 0.42,
+      "pauseAfter": 0.31,
+      "matched": true
+    },
+    {
+      "text": "Kasa",
+      "start": 135.59,
+      "end": 135.92,
+      "sentence": 19,
+      "emphasis": 0.018,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "başında",
+      "start": 135.92,
+      "end": 136.13,
+      "sentence": 19,
+      "emphasis": 0.077,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "atman",
+      "start": 136.13,
+      "end": 136.33,
+      "sentence": 19,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "gereken",
+      "start": 136.33,
+      "end": 136.79,
+      "sentence": 19,
+      "emphasis": 0.333,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "adımları",
+      "start": 136.79,
+      "end": 137.31,
+      "sentence": 19,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "unutmamak",
+      "start": 137.31,
+      "end": 137.9,
+      "sentence": 19,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "için",
+      "start": 137.9,
+      "end": 138.16,
+      "sentence": 19,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ekrandaki",
+      "start": 138.16,
+      "end": 138.59,
+      "sentence": 19,
+      "emphasis": 0.1,
+      "pauseAfter": 0.16,
+      "matched": true
+    },
+    {
+      "text": "etiket",
+      "start": 138.75,
+      "end": 139.15,
+      "sentence": 19,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hakları",
+      "start": 139.15,
+      "end": 139.33,
+      "sentence": 19,
+      "emphasis": 0,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "özet",
+      "start": 139.47,
+      "end": 139.86,
+      "sentence": 19,
+      "emphasis": 0.105,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kartının",
+      "start": 139.86,
+      "end": 140.48,
+      "sentence": 19,
+      "emphasis": 0.239,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ekran",
+      "start": 140.48,
+      "end": 140.71,
+      "sentence": 19,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "görüntüsünü",
+      "start": 140.71,
+      "end": 141.43,
+      "sentence": 19,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "alabilirsin.",
+      "start": 141.43,
+      "end": 142.5,
+      "sentence": 19,
+      "emphasis": 0.73,
+      "pauseAfter": 0.33,
+      "matched": true
+    },
+    {
+      "text": "Yarın",
+      "start": 142.83,
+      "end": 143.2,
+      "sentence": 20,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "karşına",
+      "start": 143.2,
+      "end": 143.5,
+      "sentence": 20,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "çıkabilecek",
+      "start": 143.5,
+      "end": 144.07,
+      "sentence": 20,
+      "emphasis": 0.293,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hukuki",
+      "start": 144.07,
+      "end": 144.43,
+      "sentence": 20,
+      "emphasis": 0.349,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tuzaklarda",
+      "start": 144.43,
+      "end": 145.11,
+      "sentence": 20,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hazırlıksız",
+      "start": 145.11,
+      "end": 145.91,
+      "sentence": 20,
+      "emphasis": 0.478,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yakalanmamak",
+      "start": 145.91,
+      "end": 146.86,
+      "sentence": 20,
+      "emphasis": 0.362,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "için",
+      "start": 146.86,
+      "end": 147.03,
+      "sentence": 20,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "şimdi",
+      "start": 147.03,
+      "end": 147.2,
+      "sentence": 20,
+      "emphasis": 0,
+      "pauseAfter": 0.12,
+      "matched": true
+    },
+    {
+      "text": "abone",
+      "start": 147.32,
+      "end": 147.69,
+      "sentence": 20,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ol.",
+      "start": 147.69,
+      "end": 148.12,
+      "sentence": 20,
+      "emphasis": 0.67,
+      "pauseAfter": 0.37,
+      "matched": true
+    },
+    {
+      "text": "Peki",
+      "start": 148.49,
+      "end": 148.67,
+      "sentence": 21,
+      "emphasis": 0,
+      "pauseAfter": 0.15,
+      "matched": true
+    },
+    {
+      "text": "fiyat",
+      "start": 148.82,
+      "end": 149.02,
+      "sentence": 21,
+      "emphasis": 0.13,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "farkı",
+      "start": 149.02,
+      "end": 149.264,
+      "sentence": 21,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "dışında",
+      "start": 149.264,
+      "end": 149.63,
+      "sentence": 21,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "reyonlarda",
+      "start": 149.63,
+      "end": 150.36,
+      "sentence": 21,
+      "emphasis": 0.186,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "en",
+      "start": 150.36,
+      "end": 150.5,
+      "sentence": 21,
+      "emphasis": 0.6,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sık",
+      "start": 150.5,
+      "end": 150.71,
+      "sentence": 21,
+      "emphasis": 0.361,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yapılan",
+      "start": 150.71,
+      "end": 151.23,
+      "sentence": 21,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "gizli",
+      "start": 151.23,
+      "end": 151.58,
+      "sentence": 21,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "gramaj",
+      "start": 151.58,
+      "end": 152,
+      "sentence": 21,
+      "emphasis": 0.361,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "oyununu",
+      "start": 152,
+      "end": 152.52,
+      "sentence": 21,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "nasıl",
+      "start": 152.52,
+      "end": 152.89,
+      "sentence": 21,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yakalarsın?",
+      "start": 152.89,
+      "end": 153.98,
+      "sentence": 21,
+      "emphasis": 0.602,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Ve",
+      "start": 153.98,
+      "end": 154.28,
+      "sentence": 22,
+      "emphasis": 0,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "son",
+      "start": 154.45,
+      "end": 154.568,
+      "sentence": 22,
+      "emphasis": 0.25,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "olarak,",
+      "start": 154.568,
+      "end": 154.92,
+      "sentence": 22,
+      "emphasis": 0,
+      "pauseAfter": 0.12,
+      "matched": true
+    },
+    {
+      "text": "gramaj",
+      "start": 155.04,
+      "end": 155.42,
+      "sentence": 22,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ve",
+      "start": 155.42,
+      "end": 155.59,
+      "sentence": 22,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "gizli",
+      "start": 155.59,
+      "end": 155.91,
+      "sentence": 22,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zam",
+      "start": 155.91,
+      "end": 156.28,
+      "sentence": 22,
+      "emphasis": 0.532,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kontrolü.",
+      "start": 156.28,
+      "end": 157.54,
+      "sentence": 22,
+      "emphasis": 0.65,
+      "pauseAfter": 0.28,
+      "matched": true
+    },
+    {
+      "text": "Etikette",
+      "start": 157.82,
+      "end": 157.99,
+      "sentence": 23,
+      "emphasis": 0.1,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "birim",
+      "start": 158.16,
+      "end": 158.3,
+      "sentence": 23,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiyatın",
+      "start": 158.3,
+      "end": 158.83,
+      "sentence": 23,
+      "emphasis": 0.185,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yani",
+      "start": 158.83,
+      "end": 159.06,
+      "sentence": 23,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kilo",
+      "start": 159.06,
+      "end": 159.36,
+      "sentence": 23,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "veya",
+      "start": 159.36,
+      "end": 159.68,
+      "sentence": 23,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "litre",
+      "start": 159.68,
+      "end": 159.93,
+      "sentence": 23,
+      "emphasis": 0.35,
+      "pauseAfter": 0.16,
+      "matched": true
+    },
+    {
+      "text": "fiyatının",
+      "start": 160.09,
+      "end": 160.83,
+      "sentence": 23,
+      "emphasis": 0.591,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yazması",
+      "start": 160.83,
+      "end": 161.29,
+      "sentence": 23,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "da",
+      "start": 161.29,
+      "end": 161.42,
+      "sentence": 23,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zorunludur;",
+      "start": 161.42,
+      "end": 162.52,
+      "sentence": 23,
+      "emphasis": 0.343,
+      "pauseAfter": 0.18,
+      "matched": true
+    },
+    {
+      "text": "birim",
+      "start": 162.7,
+      "end": 163.02,
+      "sentence": 23,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiyatı",
+      "start": 163.02,
+      "end": 163.24,
+      "sentence": 23,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "gizleyen",
+      "start": 163.24,
+      "end": 163.68,
+      "sentence": 23,
+      "emphasis": 0.176,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "reyonları",
+      "start": 163.68,
+      "end": 164.2,
+      "sentence": 23,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "da",
+      "start": 164.2,
+      "end": 164.32,
+      "sentence": 23,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aynı",
+      "start": 164.32,
+      "end": 164.65,
+      "sentence": 23,
+      "emphasis": 0.35,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "ekrandan",
+      "start": 164.79,
+      "end": 165.04,
+      "sentence": 23,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bildirebilirsin.",
+      "start": 165.04,
+      "end": 166.22,
+      "sentence": 23,
+      "emphasis": 0.537,
+      "pauseAfter": 0.32,
+      "matched": true
+    },
+    {
+      "text": "Süreç",
+      "start": 166.54,
+      "end": 166.69,
+      "sentence": 24,
+      "emphasis": 0,
+      "pauseAfter": 0.13,
+      "matched": true
+    },
+    {
+      "text": "takvimi",
+      "start": 166.82,
+      "end": 167.18,
+      "sentence": 24,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "nettir:",
+      "start": 167.18,
+      "end": 167.97,
+      "sentence": 24,
+      "emphasis": 0.32,
+      "pauseAfter": 0.36,
+      "matched": true
+    },
+    {
+      "text": "HFA",
+      "start": 168.33,
+      "end": 168.66,
+      "sentence": 24,
+      "emphasis": 0.566,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Mobil",
+      "start": 168.66,
+      "end": 168.89,
+      "sentence": 24,
+      "emphasis": 0.5,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bildirimiyle",
+      "start": 168.89,
+      "end": 169.65,
+      "sentence": 24,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ticaret",
+      "start": 169.65,
+      "end": 170.1,
+      "sentence": 24,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "müfettişleri",
+      "start": 170.1,
+      "end": 170.87,
+      "sentence": 24,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aynı",
+      "start": 170.87,
+      "end": 171.01,
+      "sentence": 24,
+      "emphasis": 0.297,
+      "pauseAfter": 0.12,
+      "matched": true
+    },
+    {
+      "text": "hafta",
+      "start": 171.13,
+      "end": 171.45,
+      "sentence": 24,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "denetime",
+      "start": 171.45,
+      "end": 172.06,
+      "sentence": 24,
+      "emphasis": 0.337,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "çıkar",
+      "start": 172.06,
+      "end": 172.4,
+      "sentence": 24,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ve",
+      "start": 172.4,
+      "end": 172.6,
+      "sentence": 24,
+      "emphasis": 0,
+      "pauseAfter": 0.13,
+      "matched": true
+    },
+    {
+      "text": "aykırı",
+      "start": 172.73,
+      "end": 172.96,
+      "sentence": 24,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "her",
+      "start": 172.96,
+      "end": 173.17,
+      "sentence": 24,
+      "emphasis": 0.351,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ürün",
+      "start": 173.17,
+      "end": 173.45,
+      "sentence": 24,
+      "emphasis": 0.183,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "etiketi",
+      "start": 173.45,
+      "end": 173.94,
+      "sentence": 24,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "için",
+      "start": 173.94,
+      "end": 174.23,
+      "sentence": 24,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "mağazaya",
+      "start": 174.23,
+      "end": 174.79,
+      "sentence": 24,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ayrı",
+      "start": 174.79,
+      "end": 175.06,
+      "sentence": 24,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "idari",
+      "start": 175.06,
+      "end": 175.5,
+      "sentence": 24,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "para",
+      "start": 175.5,
+      "end": 175.68,
+      "sentence": 24,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "cezası",
+      "start": 175.68,
+      "end": 176.34,
+      "sentence": 24,
+      "emphasis": 0.414,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kesilir;",
+      "start": 176.34,
+      "end": 177.34,
+      "sentence": 24,
+      "emphasis": 0.2,
+      "pauseAfter": 0.15,
+      "matched": true
+    },
+    {
+      "text": "fark",
+      "start": 177.49,
+      "end": 177.78,
+      "sentence": 24,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "iaden",
+      "start": 177.78,
+      "end": 178.02,
+      "sentence": 24,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ise",
+      "start": 178.02,
+      "end": 178.2,
+      "sentence": 24,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hakem",
+      "start": 178.2,
+      "end": 178.38,
+      "sentence": 24,
+      "emphasis": 0.117,
+      "pauseAfter": 0.12,
+      "matched": true
+    },
+    {
+      "text": "heyetinden",
+      "start": 178.5,
+      "end": 179.11,
+      "sentence": 24,
+      "emphasis": 0.208,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kesin",
+      "start": 179.11,
+      "end": 179.41,
+      "sentence": 24,
+      "emphasis": 0.319,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "alınır.",
+      "start": 179.41,
+      "end": 180.04,
+      "sentence": 24,
+      "emphasis": 0.161,
+      "pauseAfter": 0.56,
+      "matched": true
+    },
+    {
+      "text": "Market",
+      "start": 180.6,
+      "end": 180.747,
+      "sentence": 25,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kasasında",
+      "start": 180.747,
+      "end": 181.04,
+      "sentence": 25,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fazla",
+      "start": 181.04,
+      "end": 181.37,
+      "sentence": 25,
+      "emphasis": 0.087,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "fiyat",
+      "start": 181.37,
+      "end": 181.74,
+      "sentence": 25,
+      "emphasis": 0.214,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ödememenin",
+      "start": 181.74,
+      "end": 182.34,
+      "sentence": 25,
+      "emphasis": 0.237,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yolunu",
+      "start": 182.34,
+      "end": 182.74,
+      "sentence": 25,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "artık",
+      "start": 182.74,
+      "end": 183.07,
+      "sentence": 25,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "biliyorsun;",
+      "start": 183.07,
+      "end": 184.06,
+      "sentence": 25,
+      "emphasis": 0.3,
+      "pauseAfter": 0.21,
+      "matched": true
+    },
+    {
+      "text": "peki",
+      "start": 184.27,
+      "end": 184.46,
+      "sentence": 25,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aldığın",
+      "start": 184.46,
+      "end": 184.8,
+      "sentence": 25,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bir",
+      "start": 184.8,
+      "end": 185.02,
+      "sentence": 25,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "elektronik",
+      "start": 185.02,
+      "end": 185.75,
+      "sentence": 25,
+      "emphasis": 0.349,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ürün",
+      "start": 185.75,
+      "end": 186.03,
+      "sentence": 25,
+      "emphasis": 0.058,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ya",
+      "start": 186.03,
+      "end": 186.18,
+      "sentence": 25,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "da",
+      "start": 186.18,
+      "end": 186.37,
+      "sentence": 25,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "beyaz",
+      "start": 186.37,
+      "end": 186.7,
+      "sentence": 25,
+      "emphasis": 0.387,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "eşya",
+      "start": 186.7,
+      "end": 186.99,
+      "sentence": 25,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kısa",
+      "start": 186.99,
+      "end": 187.31,
+      "sentence": 25,
+      "emphasis": 0.202,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "sürede",
+      "start": 187.48,
+      "end": 187.71,
+      "sentence": 25,
+      "emphasis": 0.172,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bozulduğunda",
+      "start": 187.71,
+      "end": 189.02,
+      "sentence": 25,
+      "emphasis": 0.314,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "servis",
+      "start": 189.02,
+      "end": 189.23,
+      "sentence": 25,
+      "emphasis": 0.268,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kullanıcı",
+      "start": 189.23,
+      "end": 189.87,
+      "sentence": 25,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hatası",
+      "start": 189.87,
+      "end": 190.33,
+      "sentence": 25,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "deyip",
+      "start": 190.33,
+      "end": 190.76,
+      "sentence": 25,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "senden",
+      "start": 190.76,
+      "end": 191.11,
+      "sentence": 25,
+      "emphasis": 0.34,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yüksek",
+      "start": 191.11,
+      "end": 191.55,
+      "sentence": 25,
+      "emphasis": 0.044,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tamir",
+      "start": 191.55,
+      "end": 191.65,
+      "sentence": 25,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "parası",
+      "start": 191.65,
+      "end": 192.06,
+      "sentence": 25,
+      "emphasis": 0.012,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "isterse",
+      "start": 192.06,
+      "end": 192.48,
+      "sentence": 25,
+      "emphasis": 0.264,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ne",
+      "start": 192.48,
+      "end": 192.656,
+      "sentence": 25,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yapacaksın?",
+      "start": 192.656,
+      "end": 193.36,
+      "sentence": 25,
+      "emphasis": 0.1,
+      "pauseAfter": 0.26,
+      "matched": true
+    },
+    {
+      "text": "Ekrandaki",
+      "start": 193.62,
+      "end": 194.22,
+      "sentence": 26,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "videoda",
+      "start": 194.22,
+      "end": 194.51,
+      "sentence": 26,
+      "emphasis": 0.041,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "6",
+      "start": 194.51,
+      "end": 194.79,
+      "sentence": 26,
+      "emphasis": 1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ay",
+      "start": 194.79,
+      "end": 194.89,
+      "sentence": 26,
+      "emphasis": 0.35,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "kuralıyla",
+      "start": 195.06,
+      "end": 195.58,
+      "sentence": 26,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ücretsiz",
+      "start": 195.58,
+      "end": 196.08,
+      "sentence": 26,
+      "emphasis": 0.45,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "sıfır",
+      "start": 196.22,
+      "end": 196.41,
+      "sentence": 26,
+      "emphasis": 0.262,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ürün",
+      "start": 196.41,
+      "end": 196.7,
+      "sentence": 26,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "alma",
+      "start": 196.7,
+      "end": 197.01,
+      "sentence": 26,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yolunu",
+      "start": 197.01,
+      "end": 197.58,
+      "sentence": 26,
+      "emphasis": 0.37,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "anlattım,",
+      "start": 197.58,
+      "end": 198.42,
+      "sentence": 26,
+      "emphasis": 0.385,
+      "pauseAfter": 0.22,
+      "matched": true
+    },
+    {
+      "text": "hemen",
+      "start": 198.64,
+      "end": 198.73,
+      "sentence": 26,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "izle.",
+      "start": 198.73,
+      "end": 199.18,
+      "sentence": 26,
+      "emphasis": 0.209,
+      "pauseAfter": 0.38,
+      "matched": true
+    }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "text": "Market rafında ucuz görünen ürün kasada pahalı çıktı, kasiyer de 'etiket eski kalmış, sistem ne diyorsa o' dedi.",
+      "wordStart": 0,
+      "wordEnd": 17,
+      "start": 0.3,
+      "end": 7.36
+    },
+    {
+      "index": 1,
+      "text": "6502 sayılı Tüketici Kanunu madde 54 açık: Tüketici lehine olan düşük fiyat geçerlidir.",
+      "wordStart": 18,
+      "wordEnd": 30,
+      "start": 7.63,
+      "end": 14.21
+    },
+    {
+      "index": 2,
+      "text": "Kasada direnirlerse hem farkı geri almanın hem mağazaya ceza kestirmenin yoluna hemen bakalım.",
+      "wordStart": 31,
+      "wordEnd": 43,
+      "start": 14.54,
+      "end": 20.2
+    },
+    {
+      "index": 3,
+      "text": "İlk aşamada, raftan ayrılmadan kanıt fotoğrafı çekmek.",
+      "wordStart": 44,
+      "wordEnd": 50,
+      "start": 20.51,
+      "end": 24.06
+    },
+    {
+      "index": 4,
+      "text": "Farkı gördüğün an hemen rafa dön; ürünün adı, gramajı, barkod numarası ve düşük fiyatı aynı karede net okunacak şekilde fotoğraf çek.",
+      "wordStart": 51,
+      "wordEnd": 71,
+      "start": 24.06,
+      "end": 32.84
+    },
+    {
+      "index": 5,
+      "text": "Ardından, mağaza sorumlusuna kanunu hatırlatmak ve fişi almak.",
+      "wordStart": 72,
+      "wordEnd": 79,
+      "start": 33.1,
+      "end": 36.98
+    },
+    {
+      "index": 6,
+      "text": "Mağaza müdürüne 6502 sayılı kanun gereği etiket ile kasa arasında fark varsa düşük fiyatın uygulanmak zorunda olduğunu sakin şekilde söyle.",
+      "wordStart": 80,
+      "wordEnd": 99,
+      "start": 37.34,
+      "end": 46.33
+    },
+    {
+      "index": 7,
+      "text": "Düşük fiyattan satmayı reddederlerse ve ürünü aldıysan kasa fişini kesinlikle atma; barkodun fişle eşleşmesi en güçlü kanıttır.",
+      "wordStart": 100,
+      "wordEnd": 116,
+      "start": 46.58,
+      "end": 54.96
+    },
+    {
+      "index": 8,
+      "text": "Kasiyer veya mağaza sorumlusu sana raf etiketi eski kalmış, sistemde yeni fiyat geçiyor, bu fiyattan geçmek zorundayız derse vereceğin net cevap şu: Fiyat Etiketi Yönetmeliği gereği tüketici lehine olan düşük raf fiyatını uygulamak zorundasınız, faturamı kesin.",
+      "wordStart": 117,
+      "wordEnd": 152,
+      "start": 55.66,
+      "end": 70.57
+    },
+    {
+      "index": 9,
+      "text": "Şimdi ceza bildirimine geçiyoruz.",
+      "wordStart": 153,
+      "wordEnd": 156,
+      "start": 70.88,
+      "end": 72.82
+    },
+    {
+      "index": 10,
+      "text": "Hemen peşinden, Ticaret Bakanlığı HFA Mobil veya e-Devlet şikayeti açmak.",
+      "wordStart": 157,
+      "wordEnd": 166,
+      "start": 72.82,
+      "end": 78.06
+    },
+    {
+      "index": 11,
+      "text": "Telefonuna Haksız Fiyat Artışı Bildirimi yani HFA Mobil uygulamasını indir veya e-Devlet’te Haksız Fiyat Artışı Şikayet Bildirimi ekranını aç.",
+      "wordStart": 167,
+      "wordEnd": 185,
+      "start": 78.37,
+      "end": 87.18
+    },
+    {
+      "index": 12,
+      "text": "Şikayet türü olarak Etiket ve Kasa Fiyat Farkı seçeneğini işaretle; marketin tam şube adını, açık adresini yazıp raf etiketi fotoğrafı ile kasa fişini yükleyerek gönder.",
+      "wordStart": 186,
+      "wordEnd": 210,
+      "start": 87.4,
+      "end": 97.3
+    },
+    {
+      "index": 13,
+      "text": "Ticaret müdürlüğü denetiminde mağazaya etiket ihlalinden idari para cezası kesilir.",
+      "wordStart": 211,
+      "wordEnd": 220,
+      "start": 97.88,
+      "end": 102.89
+    },
+    {
+      "index": 14,
+      "text": "Senin de başına markette rafta ucuz görünüp kasada yüksek fiyat çıkması geldi mi?",
+      "wordStart": 221,
+      "wordEnd": 233,
+      "start": 103.17,
+      "end": 108.06
+    },
+    {
+      "index": 15,
+      "text": "Hangi zincirde veya üründe yaşadığını aşağıya yaz, tüketiciler dikkatli olsun.",
+      "wordStart": 234,
+      "wordEnd": 243,
+      "start": 108.64,
+      "end": 113.07
+    },
+    {
+      "index": 16,
+      "text": "Kritik kontrol, fazla ödediğin farkı geri almak.",
+      "wordStart": 244,
+      "wordEnd": 250,
+      "start": 113.41,
+      "end": 116.53
+    },
+    {
+      "index": 17,
+      "text": "Sadece ceza kestirmekle kalma; aradaki farkı geri almak için aynı fiş ve etiket fotoğrafını e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına yükleyip ücretsiz bedel iadesi talebi oluştur.",
+      "wordStart": 251,
+      "wordEnd": 276,
+      "start": 116.89,
+      "end": 128.86
+    },
+    {
+      "index": 18,
+      "text": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım.",
+      "wordStart": 277,
+      "wordEnd": 292,
+      "start": 129.18,
+      "end": 135.28
+    },
+    {
+      "index": 19,
+      "text": "Kasa başında atman gereken adımları unutmamak için ekrandaki etiket hakları özet kartının ekran görüntüsünü alabilirsin.",
+      "wordStart": 293,
+      "wordEnd": 307,
+      "start": 135.59,
+      "end": 142.5
+    },
+    {
+      "index": 20,
+      "text": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol.",
+      "wordStart": 308,
+      "wordEnd": 318,
+      "start": 142.83,
+      "end": 148.12
+    },
+    {
+      "index": 21,
+      "text": "Peki fiyat farkı dışında reyonlarda en sık yapılan gizli gramaj oyununu nasıl yakalarsın?",
+      "wordStart": 319,
+      "wordEnd": 331,
+      "start": 148.49,
+      "end": 153.98
+    },
+    {
+      "index": 22,
+      "text": "Ve son olarak, gramaj ve gizli zam kontrolü.",
+      "wordStart": 332,
+      "wordEnd": 339,
+      "start": 153.98,
+      "end": 157.54
+    },
+    {
+      "index": 23,
+      "text": "Etikette birim fiyatın yani kilo veya litre fiyatının yazması da zorunludur; birim fiyatı gizleyen reyonları da aynı ekrandan bildirebilirsin.",
+      "wordStart": 340,
+      "wordEnd": 358,
+      "start": 157.82,
+      "end": 166.22
+    },
+    {
+      "index": 24,
+      "text": "Süreç takvimi nettir: HFA Mobil bildirimiyle ticaret müfettişleri aynı hafta denetime çıkar ve aykırı her ürün etiketi için mağazaya ayrı idari para cezası kesilir; fark iaden ise hakem heyetinden kesin alınır.",
+      "wordStart": 359,
+      "wordEnd": 389,
+      "start": 166.54,
+      "end": 180.04
+    },
+    {
+      "index": 25,
+      "text": "Market kasasında fazla fiyat ödememenin yolunu artık biliyorsun; peki aldığın bir elektronik ürün ya da beyaz eşya kısa sürede bozulduğunda servis kullanıcı hatası deyip senden yüksek tamir parası isterse ne yapacaksın?",
+      "wordStart": 390,
+      "wordEnd": 420,
+      "start": 180.6,
+      "end": 193.36
+    },
+    {
+      "index": 26,
+      "text": "Ekrandaki videoda 6 ay kuralıyla ücretsiz sıfır ürün alma yolunu anlattım, hemen izle.",
+      "wordStart": 421,
+      "wordEnd": 433,
+      "start": 193.62,
+      "end": 199.18
+    }
+  ],
+  "quality": {
+    "matchedRatio": 1,
+    "asrText": "Market rafında ucuz görünen ürün kasada pahalı çıktı. Kasiyer de etiket eski kalmış, sistem ne diyorsa o dedi. 6502 sayılı tüketici kanunu madde 54 açık. Tüketici lehine olan düşük fiyat geçerlidir. Kasada dirinirlerse hem farkı geri almanın hem mağazaya ceza kestirmenin yoluna hemen dakalım. İlk aşamada raftan ayrılmadan kanıt fotoğrafı çekmek. Farkı gördüğün an hemen rafa dön. Ürünün adı, gramajı, barkod numarası ve düşük fiyatı aynı karede net okunacak şekilde fotoğraf çek. Ardından mağaza sorumlusuna kanunu hatırlatmak ve fişi almak. Mağaza müdürüne 6502 sayılı kanun gereği etiket ile kasa arasında fark varsa düşük fiyatın uygulanmak zorunda olduğunu sakin şekilde söyle. Düşük fiyattan satmayı reddederlerse ve ürünü aldıysan kasa fişini kesinlikle atma. Barkodun fişle eşleşmesi en güçlü kanıttır. Kasiyer veya mağaza sorumlusu sana raf etiketi eski kalmış, sistemde yeni fiyat geçiyor, bu fiyattan geçmek zorundayız derse vereceğin net cevap şu. Fiyat etiketi yönetmeliği gereği tüketici lehine olan düşük raf fiyatını uygulamak zorundasınız. Faturamı kesin. Şimdi ceza bildirimine geçiyoruz. Hemen peşinden Ticaret Bakanlığı HFA mobil veya E-Devlet şikayeti açmak. Telefonuna haksız fiyat artışı bildirimi yani HFA mobil uygulamasını indir veya E-Devlet'te haksız fiyat artışı şikayet bildirimi ekranını aç. Şikayet türü olarak etiket ve kasa fiyat farkı seçeneğini işaretle, marketin tam şube adını açık adresini yazıp raf etiketi fotoğrafı ile kasa fişini yükleyerek gönder. Ticaret müdürlüğü denetiminde mağazaya etiket ihlalinden idari para cezası kesilir. Senin de başına markette rafta ucuz görünüp kasada yüksek fiyat çıkması geldi mi? Hangi zincirde veya üründe yaşadığını aşağıya yaz, tüketiciler dikkatli olsun. Kritik kontrol, fazla ödediğin farkı geri almak. Sadece ceza kestirmekle kalma, aradaki farkı geri almak için aynı fiş ve etiket fotoğrafını E-Devlet'ten tüketici hakem heyetlerine başvuru ekranına yükleyip, ücretsiz bedel iadesi talebi oluştur. Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Kasa başında atman gereken adımları unutmamak için ekrandaki etiket hakları özet kartının ekran görüntüsünü alabilirsin. Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol. Peki fiyat farkı dışında reyonlarda en sık yapılan gizli gramaj oyununu nasıl yakalarsın? Ve son olarak gramaj ve gizli zam kontrolü. Etikette birim fiyatın yani kilo veya litre fiyatının yazması da zorunludur. Birim fiyatı gizleyen reyonları da aynı ekrandan bildirebilirsin. Süreç takvimi nettir. HFA mobil bildirimiyle ticaret müfettişleri aynı hafta denetime çıkar ve aykırı her ürün etiketi için mağazaya ayrı idari para cezası kesilir. Fark iadem ise hakem heyetinden kesin alınır. Market kasasında fazla fiyat ödememenin yolunu artık biliyorsun. Peki aldığın bir elektronik ürün ya da beyaz eşya kısa sürede bozulduğunda servis kullanıcı hatası deyip senden yüksek tamir parası istersen ne yapacaksın? Ekrandaki videoda 6 ay kuralıyla ücretsiz 0 ürün alma yolunu anlattım. Hemen izle.",
+    "refineAdjustments": 145,
+    "meanOnsetShift": 0.10255172413792987,
+    "crossCheckMeanDiff": 1.0990556371163358
+  }
+}
