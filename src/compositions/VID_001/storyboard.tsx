@@ -19,7 +19,7 @@ const SRC = [['SGK', 'Şahıs ödemeleri', C.edv], ['BES', 'Otomatik katılım',
 
 /* ════════ GİRİŞ (1.3x) ════════ */
 const Alarm: React.FC = () => { const { t } = useShot(); const blink = Math.floor(t / 4) % 2;
-  return <Center><Phone head="e-Devlet" style={{ position: 'relative', transform: `scale(${1.25 - 0.25 * r(t, 0, 10)}) rotate(${-6 + 6 * r(t, 0, 12)}deg)` }}>
+  return <Center><Phone head="e-Devlet" style={{ position: 'relative', transform: `scale(${0.8 + 0.2 * r(t, 0, 10)}) rotate(${-6 + 6 * r(t, 0, 12)}deg)` }}>
     <div style={{ display: 'grid', placeItems: 'center', height: 520, background: blink ? '#FFE5E7' : C.white }}><div style={{ width: 170, height: 170, borderRadius: 99, background: C.red, display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 120, color: '#fff', transform: `scale(${1 + 0.08 * blink})` }}>!</div></div>
   </Phone></Center>; };
 const VaultArt: React.FC<{ done?: boolean }> = ({ done }) => { const { t: t0 } = useShot(); const t = done ? 999 : t0; const open = r(t, 2, 14, 'cubicOut');
