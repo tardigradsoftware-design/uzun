@@ -74,7 +74,7 @@ export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick
   return (
     <div style={{ position: 'absolute', left: x, top: y - pose.lift * (s / 400) + hover, width: s, pointerEvents: 'none', filter: 'drop-shadow(0 12px 18px rgba(15,23,42,0.22))' }}>
       <div style={{ transform: `scaleX(${fx}) scale(${Math.min(1, intro)})`, transformOrigin: '50% 100%', opacity: clamp(intro * 2) }}>
-        <Kalem size={s} outfit="kep" expr={cur.e} mouth={mouthAt(words, now)} blink={blink} tilt={pose.tilt} L={pose.L} R={pose.R} look={pose.look} brow={pose.brow} squash={pose.squash} />
+        <Kalem size={s} mirror={fx} outfit="kep" expr={cur.e} mouth={mouthAt(words, now)} blink={blink} tilt={pose.tilt} L={pose.L} R={pose.R} look={pose.look} brow={pose.brow} squash={pose.squash} />
       </div>
     </div>
   );
@@ -83,5 +83,5 @@ export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick
 /** statik poz (küçük resim, bitiş ekranı): jest t anındaki hali */
 export const KalemPose: React.FC<{ g: Gesture; e?: KExpr; size: number; t?: number; flip?: boolean; mouth?: number }> = ({ g, e = 'normal', size, t = 0, flip, mouth = 0 }) => {
   const P = POSES[g](t);
-  return <div style={{ transform: flip ? 'scaleX(-1)' : undefined, filter: 'drop-shadow(0 12px 18px rgba(15,23,42,0.22))' }}><Kalem size={size} outfit="kep" expr={e} mouth={mouth} tilt={P.tilt} L={P.L} R={P.R} look={P.look} brow={P.brow} squash={P.squash} /></div>;
+  return <div style={{ transform: flip ? 'scaleX(-1)' : undefined, filter: 'drop-shadow(0 12px 18px rgba(15,23,42,0.22))' }}><Kalem size={size} mirror={flip ? -1 : 1} outfit="kep" expr={e} mouth={mouth} tilt={P.tilt} L={P.L} R={P.R} look={P.look} brow={P.brow} squash={P.squash} /></div>;
 };
