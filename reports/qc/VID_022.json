@@ -1,0 +1,90 @@
+{
+  "video": "VID_022",
+  "file": "outputs/test/VID_022 - Tahliye Taahhütnamesi Nasıl İptal Edilir 7 Gün İtiraz ve Aile Konutu Kuralı.mp4",
+  "preset": "draft",
+  "checks": [
+    {
+      "name": "integrity",
+      "status": "pass",
+      "detail": "h264 yuv420p, mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "name": "decode",
+      "status": "pass",
+      "detail": "full decode without errors"
+    },
+    {
+      "name": "resolution",
+      "status": "pass",
+      "detail": "960x540 (expected 960x540)"
+    },
+    {
+      "name": "framerate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "name": "duration",
+      "status": "pass",
+      "detail": "172.117s vs planned 172.095s (Δ 22 ms)"
+    },
+    {
+      "name": "audio-present",
+      "status": "pass",
+      "detail": "aac 48000Hz 2ch 93kbps"
+    },
+    {
+      "name": "audio-sync",
+      "status": "pass",
+      "detail": "rendered audio offset vs source: 0 ms (±10 ms resolution)"
+    },
+    {
+      "name": "audio-fidelity",
+      "status": "warn",
+      "detail": "source -19.6 LUFS (mono, +3.01 LU as dual-mono) → output -19.6 LUFS (Δ 3.01 LU), true peak -4.3 dBFS"
+    },
+    {
+      "name": "black-frames",
+      "status": "pass",
+      "detail": "no unintended black frames"
+    },
+    {
+      "name": "empty-frames",
+      "status": "pass",
+      "detail": "content on screen throughout (min ink 0.00%)",
+      "data": {
+        "inkMean": 0.09261029857073644
+      }
+    },
+    {
+      "name": "static-frames",
+      "status": "pass",
+      "detail": "motion present throughout",
+      "data": []
+    },
+    {
+      "name": "blank-scenes",
+      "status": "pass",
+      "detail": "33 scene midpoints have visual content",
+      "data": {
+        "framesDir": "/home/runner/work/uzun/uzun/logs/VID_022/qc-frames"
+      }
+    },
+    {
+      "name": "scene-timing",
+      "status": "warn",
+      "detail": "S04 very short (1.08s); S09 very short (1.10s)"
+    },
+    {
+      "name": "subtitle-sync",
+      "status": "pass",
+      "detail": "435 timed words, 0 invalid"
+    },
+    {
+      "name": "file-size",
+      "status": "warn",
+      "detail": "3.5 MB, 0.2 Mbit/s average"
+    }
+  ],
+  "ok": true
+}
