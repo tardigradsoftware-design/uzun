@@ -1,0 +1,256 @@
+{
+  "id": "VID_004",
+  "title": "Özel Hastane Acil Servis Ücreti Nasıl Geri Alınır? e-Nabız ve SGK İade Rehberi",
+  "category": "Sağlık · Hasta hakları",
+  "durationSec": 204.34825174825176,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Gece yarısı",
+      "startSec": 0,
+      "endSec": 2.898,
+      "chapter": null,
+      "narration": "Gece yarısı özel hastanenin acil servisine girdin,"
+    },
+    {
+      "id": "S02",
+      "at": "çıkışta önüne",
+      "startSec": 2.898,
+      "endSec": 5.122,
+      "chapter": null,
+      "narration": "çıkışta önüne binlerce liralık fatura koydular."
+    },
+    {
+      "id": "S03",
+      "at": "Sağlık Uygulama",
+      "startSec": 5.122,
+      "endSec": 12.122,
+      "chapter": null,
+      "narration": "Sağlık Uygulama Tebliği’ne göre hastanenin SGK anlaşması olsun ya da olmasın, acil hallerde tek kuruş ilave ücret alınması yasak."
+    },
+    {
+      "id": "S04",
+      "at": "Ama hastanelerin",
+      "startSec": 12.122,
+      "endSec": 17.514,
+      "chapter": null,
+      "narration": "Ama hastanelerin önemli bir kısmı e-Nabız’daki tek bir kayıt oyunuyla ilk iade talebini reddettiriyor;"
+    },
+    {
+      "id": "S05",
+      "at": "şimdi o tuzağı",
+      "startSec": 17.514,
+      "endSec": 18.799,
+      "chapter": null,
+      "narration": "şimdi o tuzağı bozalım."
+    },
+    {
+      "id": "S06",
+      "at": "İlk kural",
+      "startSec": 18.799,
+      "endSec": 22.79,
+      "chapter": "Hastaneden çıkarken üç belgeyi eksiksiz al",
+      "narration": "İlk kural, hastaneden çıkarken üç belgeyi eksiksiz almak."
+    },
+    {
+      "id": "S07",
+      "at": "Acil anda",
+      "startSec": 22.79,
+      "endSec": 28.336,
+      "chapter": null,
+      "narration": "Acil anda tartışmak istemeyip kartla ödeme yaptıysan bile asla sadece POS slibiyle çıkma."
+    },
+    {
+      "id": "S08",
+      "at": "Vezneye gidip",
+      "startSec": 28.336,
+      "endSec": 40.436,
+      "chapter": null,
+      "narration": "Vezneye gidip şu üç belgeyi mutlaka iste: Yapılan işlemlerin kalem kalem yazılı olduğu detaylı hizmet faturası, ödeme dekontu ve doktorun acil müdahaleyi yazdığı acil servis epikriz raporu."
+    },
+    {
+      "id": "S09",
+      "at": "Epikriz vermekten",
+      "startSec": 40.436,
+      "endSec": 47.226,
+      "chapter": null,
+      "narration": "Epikriz vermekten kaçınırlarsa Hasta Hakları Yönetmeliği gereği tıbbi kayıt örneği almanın yasal hakkın olduğunu hatırlat."
+    },
+    {
+      "id": "S10",
+      "at": "İkinci kritik",
+      "startSec": 47.226,
+      "endSec": 51.763,
+      "chapter": "Yeşil alan ve poliklinik tuzağını e-Nabız’dan yakala",
+      "narration": "İkinci kritik nokta, yeşil alan ve poliklinik tuzağını e-Nabız’dan yakalamak."
+    },
+    {
+      "id": "S11",
+      "at": "Bazı hastaneler",
+      "startSec": 51.763,
+      "endSec": 58.999,
+      "chapter": null,
+      "narration": "Bazı hastaneler ücret kesebilmek için acil girişini sisteme normal poliklinik veya acil olmayan yeşil alan olarak işler."
+    },
+    {
+      "id": "S12",
+      "at": "e-Nabız’a gir",
+      "startSec": 58.999,
+      "endSec": 68.836,
+      "chapter": null,
+      "narration": "e-Nabız’a gir, sol menüden Ziyaretlerim sekmesine tıkla, ilgili hastane kaydını aç. Bölüm adının Acil Servis göründüğünü ve tanı kodlarını kontrol edip ekran görüntüsü al;"
+    },
+    {
+      "id": "S13",
+      "at": "acil gittiğin",
+      "startSec": 68.836,
+      "endSec": 74.454,
+      "chapter": null,
+      "narration": "acil gittiğin halde poliklinik yazılmışsa şikayet metninde bu usulsüzlüğü mutlaka vurgula."
+    },
+    {
+      "id": "S14",
+      "at": "Hastane veznesi",
+      "startSec": 74.454,
+      "endSec": 85.817,
+      "chapter": null,
+      "narration": "Hastane veznesi sana acil servisimiz sistemde ücretli görünüyor, iade yapamıyoruz derse vereceğin net cevap şu: Acil giriş kaydımı ve bu reddi gösteren kaşeli belgeyi yazılı olarak verin."
+    },
+    {
+      "id": "S15",
+      "at": "Şimdi e-Devlet",
+      "startSec": 85.817,
+      "endSec": 89.617,
+      "chapter": null,
+      "narration": "Şimdi e-Devlet üzerinden resmi şikayeti açma adımına geçiyoruz."
+    },
+    {
+      "id": "S16",
+      "at": "Üçüncü hamle",
+      "startSec": 89.617,
+      "endSec": 93.172,
+      "chapter": "e-Devlet üzerinden SGK şikayeti oluştur",
+      "narration": "Üçüncü hamle, e-Devlet üzerinden SGK şikayeti oluşturmak."
+    },
+    {
+      "id": "S17",
+      "at": "e-Devlet’te CİMER",
+      "startSec": 93.172,
+      "endSec": 98.09,
+      "chapter": null,
+      "narration": "e-Devlet’te CİMER yazıp uygulamaya git, başvuru türünü mutlaka Şikayet seç."
+    },
+    {
+      "id": "S18",
+      "at": "Metin kutusuna",
+      "startSec": 98.09,
+      "endSec": 111.236,
+      "chapter": null,
+      "narration": "Metin kutusuna şu tarihte şu hastanenin acil servisine başvurduğunu, Sağlık Uygulama Tebliği’ne aykırı olarak şu tutarda haksız ilave ücret alındığını, tutarın kendi IBAN numarana iadesini ve hastaneye yaptırım uygulanmasını talep ettiğini yaz."
+    },
+    {
+      "id": "S19",
+      "at": "Dosya Ekle",
+      "startSec": 111.236,
+      "endSec": 118.563,
+      "chapter": null,
+      "narration": "Dosya Ekle bölümünden fatura, dekont, epikriz ve e-Nabız görüntünü yükle; kurum olarak Sosyal Güvenlik Kurumu’nu seçip onayla."
+    },
+    {
+      "id": "S20",
+      "at": "Senden de",
+      "startSec": 118.563,
+      "endSec": 127.917,
+      "chapter": null,
+      "narration": "Senden de özel hastane acil servisinde muayene, tahlil veya serum ücreti istendi mi? Hangi bahaneyi öne sürdüler, aşağıya yaz ki kimse aynı tuzağa düşmesin."
+    },
+    {
+      "id": "S21",
+      "at": "Dördüncü detay",
+      "startSec": 127.917,
+      "endSec": 131.299,
+      "chapter": "184 SABİM paralel kaydı aç",
+      "narration": "Dördüncü detay, 184 SABİM paralel kaydı açmak."
+    },
+    {
+      "id": "S22",
+      "at": "Aynı gün 184",
+      "startSec": 131.299,
+      "endSec": 141.526,
+      "chapter": null,
+      "narration": "Aynı gün 184 Sağlık Bakanlığı iletişim merkezini arayıp fatura numaranla haksız acil ücreti bildirimi oluştur; çift denetim açıldığında hastaneler genellikle hızla arayıp iade yapar."
+    },
+    {
+      "id": "S23",
+      "at": "Çoğu rehber",
+      "startSec": 141.526,
+      "endSec": 146.89,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S24",
+      "at": "Unutmamak için",
+      "startSec": 146.89,
+      "endSec": 151.708,
+      "chapter": null,
+      "narration": "Unutmamak için ekranda gördüğün üç belge ve çifte şikayet özet kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S25",
+      "at": "Bu tür acil",
+      "startSec": 151.708,
+      "endSec": 156.717,
+      "chapter": null,
+      "narration": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "id": "S26",
+      "at": "Peki çift denetime",
+      "startSec": 156.717,
+      "endSec": 161.672,
+      "chapter": null,
+      "narration": "Peki çift denetime rağmen hastane iadeyi geciktirirse kesin sonuç aldıran B planı nedir?"
+    },
+    {
+      "id": "S27",
+      "at": "İşte B planı",
+      "startSec": 161.672,
+      "endSec": 162.845,
+      "chapter": "B planı",
+      "narration": "İşte B planı."
+    },
+    {
+      "id": "S28",
+      "at": "İade gecikirse",
+      "startSec": 162.845,
+      "endSec": 170.217,
+      "chapter": null,
+      "narration": "İade gecikirse elindeki aynı belgelerle e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına girip bedel iadesi talebi aç;"
+    },
+    {
+      "id": "S29",
+      "at": "karar çıktığında",
+      "startSec": 170.217,
+      "endSec": 174.272,
+      "chapter": null,
+      "narration": "karar çıktığında paran hesabına yatar ve hastaneye idari ceza kesilir."
+    },
+    {
+      "id": "S30",
+      "at": "Süreç takvimi",
+      "startSec": 174.272,
+      "endSec": 187.245,
+      "chapter": null,
+      "narration": "Süreç takvimi şöyledir: 184 SABİM ve CİMER çifte kaydı açıldığında hastaneler genellikle 7 ila 15 gün içinde seni arayıp iade teklif eder; hakem heyeti yolu ise ortalama 2 ila 4 ayda kesin iadeyle biter."
+    },
+    {
+      "id": "S31",
+      "at": "Özel hastanede ödediğin",
+      "startSec": 187.245,
+      "endSec": 205.148,
+      "chapter": null,
+      "narration": "Özel hastanede ödediğin haksız acil ücretini geri alma yolunu artık biliyorsun; buna ek olarak e-Devlet SGK şahıs ödemeleri ekranında rapor parası veya sağlık iadesi olarak adına bekleyen başka tutarlar da olabilir. Ekrandaki videoda bu ödemeleri doğrudan IBAN’ına nasıl çekeceğini gösteriyorum, oradan devam et."
+    }
+  ]
+}
