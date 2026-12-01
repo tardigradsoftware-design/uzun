@@ -14,3 +14,4 @@ public/sfx/
 logs/*/*
 !logs/*/render-*.json
 !logs/*/release-url.txt
+!logs/*/overflow.txt

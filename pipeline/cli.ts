@@ -109,7 +109,7 @@ async function render(id: string) {
   // ekran dışına taşan yazı raporu (kare sayısıyla; giriş animasyonundaki 1–2 karelik değmeler de listelenir)
   const lines = [...warns.entries()].map(([k, v]) => `${v.length} kare (t ${Math.min(...v)}–${Math.max(...v)}) · ${k}`).sort((a, b) => parseInt(b) - parseInt(a));
   ensureDir(join(ROOT, 'logs', id)); writeFileSync(join(ROOT, 'logs', id, 'overflow.txt'), lines.length ? lines.join('\n') + '\n' : 'taşma yok\n');
-  log(lines.length ? `UYARI: ${lines.length} taşma kaydı → logs/${id}/overflow.txt` : 'taşma yok ✓');
+  console.error(lines.length ? `UYARI: ${lines.length} taşma kaydı → logs/${id}/overflow.txt\n${lines.slice(0, 30).join('\n')}` : 'taşma yok ✓');
   writeJSON(join(ROOT, 'logs', id, `render-${preset.name}.json`), { ...r, file: out.replace(ROOT + '/', ''), at: new Date().toISOString() });
   console.log(out);
 }
