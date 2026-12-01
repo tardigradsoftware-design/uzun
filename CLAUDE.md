@@ -8,7 +8,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Render yalnızca GitHub Actions'ta. Kullanıcı taslağı onaylayana kadar render **en düşük kalitede** (`preset=draft`, dosya adı `TASLAK-…`); onaydan sonra **1080p60** final render: `.github/workflows/master.yml` (ids=VID_x,..; parts=8) — video 8 parçaya bölünüp paralel render edilir, ses tek parça; kayıpsız birleştirilir. Dosya adı `TASLAK-` öneki olmadan.
 - Hizalama: `.github/workflows/align.yml` (ids=stale|VID_x,..) paralel Whisper; sonuçları depoya işler.
 - Render yalnızca GitHub Actions'ta. Bu ortamda render / still alınmaz. Kullanıcıya sadece GitHub linki verilir.
-- Kullanıcıya her zaman kısa özet halinde yaz (madde madde, sadece önemli olanlar).
+- Kullanıcıya HER ZAMAN çok kısa ve öz yaz (en fazla 3–4 kısa madde; açıklama, liste dökümü yok). Kullanıcı bunu defalarca hatırlattı.
 
 ## Tema ve kadraj (kullanıcı talimatı)
 - Video HER ZAMAN AÇIK TEMA (`src/tempo/art.tsx` C paleti: açık zemin, `fg` koyu yazı, `hi` vurgu yazısı; `gold` yalnızca dolgu). Koyu zeminli çekim yok.
