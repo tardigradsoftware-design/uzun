@@ -5,7 +5,6 @@ import { clamp } from '../../core/timing';
 import { EASE } from '../../core/easing';
 import { BankCard, Bubble, Building, C, Calendar, Center, Coin, CoinFlow, Doc, F, Hourglass, IdCard, Lock, Mark, Office, Person, Phone, Pop, Sfx, Slam, SrcCard, Stack, Win, r } from '../../tempo/art';
 import { type Shot, type TempoMeta, useShot } from '../../tempo/engine';
-import { MascotPop } from '../../tempo/mascot';
 import { NextTag, chapter, checklist, form, login, midCta, search, subscribe, table } from '../../tempo/kits';
 
 export const META: TempoMeta = {
@@ -179,7 +178,6 @@ const Ask: React.FC = () => { const { t, T } = useShot(); const q = T('SGK'); co
     <Slam at={0} text="?" size={520} color={C.gold} style={{ left: 120, top: 40 }} />
     <div style={{ position: 'absolute', left: 520, top: 150, width: 1000, fontFamily: F.d, fontWeight: 850, fontSize: 76, lineHeight: 1.05, letterSpacing: '-0.03em', color: C.white, opacity: r(t, 4, 10) }}>Taramanda beklemediğin bir <span style={{ color: C.gold }}>SGK</span> veya <span style={{ color: C.gold }}>BES</span> bakiyesi çıktı mı?</div>
     {t >= q && <div style={{ position: 'absolute', left: 520, top: 420, display: 'flex', gap: 30 }}>{['SGK', 'BES'].map((x, i) => <div key={x} style={{ padding: '14px 34px', borderRadius: 18, background: i ? C.purple : C.edv, fontFamily: F.d, fontWeight: 900, fontSize: 54, color: '#fff', transform: `scale(${r(t, q + i * 6, 8, 'backOut')})` }}>{x} ₺ ?</div>)}</div>}
-    <MascotPop at={h - 6} x={1560} y={520} h={420} pose="pointDown" expr="happy" flip />
     {t >= h && <div style={{ position: 'absolute', left: 520, top: 620, width: 980, transform: `translateY(${(1 - r(t, h, 10, 'backOut')) * 80}px)`, opacity: r(t, h, 6) }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 24, background: C.white, borderRadius: 20, padding: '24px 30px', fontFamily: F.u, fontSize: 38, color: '#8A92A8' }}>Yorum ekle<span style={{ color: C.edv, opacity: Math.floor(t / 8) % 2 ? 0 : 1 }}>|</span></div>
       <div style={{ marginTop: 24, fontFamily: F.d, fontWeight: 900, fontSize: 64, color: C.gold, transform: `translateY(${Math.sin(t / 5) * 8}px)` }}>↓ AŞAĞIYA YAZ</div>
@@ -263,23 +261,23 @@ const PlanBTeaser: React.FC = () => { const { t } = useShot(); const blink = Mat
 
 export const SHOTS: Shot[] = [
   // ── giriş ──
-  { at: 'Şu an', C: Alarm, sfx: 'impact', shake: true },
-  { at: 'adına bekleyen', C: Vault, sfx: 'whoosh' },
-  { at: 'haberin', C: Dust },
-  { at: 'zamanaşımına', C: Sand, bg: '#1A1030', uses: [] },
-  { at: 'devlete', C: ToState, sfx: 'whoosh' },
-  { at: 'paran olabilir', C: Paran, sfx: 'impact', shake: true, flash: true, uses: ['olabilir'] },
-  { at: 'Üstelik', C: Crowd },
-  { at: 'tek bir', C: OneScreen, uses: ['çıktığı'] },
-  { at: 'asıl büyük', C: Burst, sfx: 'cash', flash: true },
-  { at: 'eski banka', C: OldBank },
-  { at: 'içeride', C: Locked, sfx: 'impact', shake: true },
-  { at: 'Şimdi üç', C: Three, bg: '#0D1530', sfx: null, uses: ['üç', 'farklı', 'kaynağı', 'tek seferde'] },
-  { at: 'bu paraları', C: ToIban, sfx: 'cash', uses: ['kendi'] },
-  { at: 'nasıl çekeceğine', C: Into, sfx: 'riser' },
+  { at: 'Şu an', C: Alarm, host: [{ g: 'stop', e: 'saskin' }], sfx: 'impact', shake: true },
+  { at: 'adına bekleyen', C: Vault, host: [{ g: 'point', e: 'mutlu' }], sfx: 'whoosh' },
+  { at: 'haberin', C: Dust, host: [{ g: 'shrug', e: 'suphe' }] },
+  { at: 'zamanaşımına', C: Sand, host: [{ g: 'facepalm', e: 'uzgun' }], bg: '#1A1030', uses: [] },
+  { at: 'devlete', C: ToState, host: [{ g: 'point', e: 'saskin' }], sfx: 'whoosh' },
+  { at: 'paran olabilir', C: Paran, host: [{ g: 'slam', e: 'ciddi', place: 'cornerL', flip: false }], sfx: 'impact', shake: true, flash: true, uses: ['olabilir'] },
+  { at: 'Üstelik', C: Crowd, host: [{ g: 'shrug', e: 'suphe' }] },
+  { at: 'tek bir', C: OneScreen, host: [{ g: 'facepalm', e: 'normal', place: 'cornerL', flip: false }], uses: ['çıktığı'] },
+  { at: 'asıl büyük', C: Burst, host: [{ g: 'celebrate', e: 'saskin' }], sfx: 'cash', flash: true },
+  { at: 'eski banka', C: OldBank, host: [{ g: 'point', e: 'suphe' }] },
+  { at: 'içeride', C: Locked, host: [{ g: 'stop', e: 'ciddi' }], sfx: 'impact', shake: true },
+  { at: 'Şimdi üç', C: Three, host: [{ g: 'explain', e: 'mutlu' }, { at: 'tek seferde', g: 'thumbs', e: 'mutlu' }], bg: '#0D1530', sfx: null, uses: ['üç', 'farklı', 'kaynağı', 'tek seferde'] },
+  { at: 'bu paraları', C: ToIban, host: [{ g: 'point', e: 'mutlu' }, { at: 'kendi', g: 'celebrate', e: 'mutlu' }], sfx: 'cash', uses: ['kendi'] },
+  { at: 'nasıl çekeceğine', C: Into, host: [{ g: 'wave', e: 'goz-kirp', flip: false }], sfx: 'riser' },
   // ── SGK şahıs ödemeleri ──
   chapter('İlk hamle', { kicker: 'İlk hamle', title: 'SGK şahıs ödemelerini kontrol et', titleAt: 'SGK' }),
-  { at: 'Tarayıcıdan', C: Devices, uses: ['mobil'] },
+  { at: 'Tarayıcıdan', C: Devices, host: [{ g: 'explain', place: 'cornerL', flip: false }], uses: ['mobil'] },
   login('e-Devlet’e T.C.', { id: 'T.C.', pass: 'şifrenle', submit: 'giriş' }),
   search('Üstteki arama', { query: 'Şahıs Ödemeleri Sorgulama', type: 'Şahıs', typeEnd: 'yaz', result: { title: 'Şahıs Ödemeleri Sorgulama', org: 'Sosyal Güvenlik Kurumu', at: 'Sosyal' }, click: 'tıkla' }),
   table('Açılan tabloda', {
@@ -297,7 +295,7 @@ export const SHOTS: Shot[] = [
   // ── otomatik BES ──
   chapter('Hemen ardından', { kicker: 'Hemen ardından', title: 'Eski işyerlerinden kalan otomatik BES birikimini tara', titleAt: 'eski' }),
   search('Tekrar arama', { query: 'Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim Sorgulama', type: 'Bireysel', typeEnd: 'yaz', result: { title: 'BES ve OKS Devlet Katkısı ve Birikim Sorgulama', org: 'Takasbank', at: 'Takasbank' }, click: 'aç' }),
-  { at: 'Geçmişte çalıştığın', C: OldJobs, bg: '#141030', uses: ['kesip', 'unuttuğun'] },
+  { at: 'Geçmişte çalıştığın', C: OldJobs, host: [{ g: 'point', e: 'saskin' }], bg: '#141030', uses: ['kesip', 'unuttuğun'] },
   table('otomatik BES fonlarını', {
     title: 'Otomatik Katılım Sözleşmeleri', columns: ['Emeklilik şirketi', 'Sözleşme', 'Birikim'], widths: [46, 27, 27],
     rows: [
@@ -306,14 +304,14 @@ export const SHOTS: Shot[] = [
     ],
     cols: [{ col: 0, at: 'şirket adını' }], focus: { row: 0, at: 'buradan' },
   }),
-  { at: 'şirket uygulamasından', C: BesOut, uses: ['şirket uygulamasından', 'çağrı', 'çıkış', 'IBAN’ına'] },
-  { at: 'Çoğu kişi benim', C: Myth, uses: ['açmadan', 'benim'] },
-  { at: 'oysa', C: Grow, sfx: 'swish', uses: ['yıllar', 'birikerek', 'binlerce', 'küçük'] },
-  { at: 'Şimdi üçüncü', C: ThirdBank, sfx: 'impact', uses: ['banka', 'en çok'] },
+  { at: 'şirket uygulamasından', C: BesOut, host: [{ g: 'explain' }, { at: 'IBAN’ına', g: 'thumbs', e: 'mutlu' }], uses: ['şirket uygulamasından', 'çağrı', 'çıkış', 'IBAN’ına'] },
+  { at: 'Çoğu kişi benim', C: Myth, host: [{ g: 'shrug', e: 'suphe' }, { at: 'açmadan', g: 'facepalm' }], uses: ['açmadan', 'benim'] },
+  { at: 'oysa', C: Grow, host: [{ g: 'think' }, { at: 'binlerce', g: 'celebrate', e: 'saskin' }], sfx: 'swish', uses: ['yıllar', 'birikerek', 'binlerce', 'küçük'] },
+  { at: 'Şimdi üçüncü', C: ThirdBank, host: [{ g: 'point' }], sfx: 'impact', uses: ['banka', 'en çok'] },
   // ── zamanaşımı banka hesapları ──
   chapter('Sıradaki hamle', { kicker: 'Sıradaki hamle', title: 'Zamanaşımına uğrayan banka hesaplarını kontrol et', titleAt: 'zamanaşımına' }),
   search('Arama çubuğuna Mevduat', { query: 'Mevduat ve Katılım Fonu Zamanaşımı Sorgulama', type: 'Mevduat', typeEnd: 'yaz', result: { title: 'Mevduat ve Katılım Fonu Zamanaşımı Sorgulama' } }),
-  { at: 'Son on', C: TenYears, sfx: 'impact', uses: ['on', 'işlem'] },
+  { at: 'Son on', C: TenYears, host: [{ g: 'shrug', e: 'saskin' }, { at: 'işlem', g: 'stop', e: 'ciddi' }], sfx: 'impact', uses: ['on', 'işlem'] },
   table('eski bir maaş', {
     title: 'Zamanaşımına Uğrayan Hesaplar', columns: ['Banka', 'Şube', 'Hesap', 'Durum'], widths: [27, 25, 24, 24],
     rows: [
@@ -322,8 +320,8 @@ export const SHOTS: Shot[] = [
     ],
     cols: [{ col: 1, at: 'banka şubesiyle' }], slam: { text: 'UNUTULAN PARA', at: 'unutulan' },
   }),
-  { at: 'haziran ayından', C: June, bg: '#1A1030', sfx: 'impact', shake: true, uses: ['kimliğinle', 'şubeye', 'geri'] },
-  { at: 'Senin e-Devlet', C: Ask, sfx: 'pop', uses: ['SGK', 'aşağıya', 'herkes'] },
+  { at: 'haziran ayından', C: June, host: [{ g: 'stop', e: 'ciddi' }, { at: 'geri', g: 'thumbs', e: 'mutlu' }], bg: '#1A1030', sfx: 'impact', shake: true, uses: ['kimliğinle', 'şubeye', 'geri'] },
+  { at: 'Senin e-Devlet', C: Ask, host: [{ g: 'think', e: 'suphe', place: 'side' }, { at: 'aşağıya', g: 'pointDown', e: 'mutlu', place: 'side' }], sfx: 'pop', uses: ['SGK', 'aşağıya', 'herkes'] },
   // ── IBAN tanımlama ──
   chapter('Atlamaman gereken', { kicker: 'Atlamaman gereken detay', title: 'SGK ödemelerini otomatik olarak banka hesabına bağla', titleAt: 'SGK', tone: 'red' }),
   search('Arama çubuğuna Şahıs', { query: 'Şahıs Ödemeleri Banka Hesabı Tanımlama', type: 'Şahıs', typeEnd: 'yaz', result: { title: 'Şahıs Ödemeleri Banka Hesabı Tanımlama', org: 'Sosyal Güvenlik Kurumu' } }),
@@ -332,8 +330,8 @@ export const SHOTS: Shot[] = [
     fields: [{ label: 'Hesap sahibi', value: 'A**** Y**** (kendi adına)', at: 'kendi' }, { label: 'Hesap türü', value: 'Vadesiz · TL', at: 'vadesiz' }, { label: 'IBAN', value: 'TR00 0000 •••• •••• •••• 00', at: 'IBAN' }],
     save: { label: 'Kaydet', at: 'kaydet' }, success: 'Hesap tanımlandı',
   }),
-  { at: 'Böylece PTT', C: NoQueue, uses: ['beklemeden', 'doğrudan', 'sıra'] },
-  { at: 'Çoğu rehber', C: MostGuides, uses: ['ama', 'tek kartta', 'asıl'] },
+  { at: 'Böylece PTT', C: NoQueue, host: [{ g: 'stop' }, { at: 'doğrudan', g: 'thumbs', e: 'mutlu' }], uses: ['beklemeden', 'doğrudan', 'sıra'] },
+  { at: 'Çoğu rehber', C: MostGuides, host: [{ g: 'shrug', e: 'suphe' }, { at: 'asıl', g: 'point', e: 'goz-kirp' }], uses: ['ama', 'tek kartta', 'asıl'] },
   checklist('Ekranda gördüğün', {
     title: 'KONTROL KARTI',
     items: [
@@ -347,9 +345,9 @@ export const SHOTS: Shot[] = [
   }),
   midCta('Hak kaybı', { at: 'abone', next: 'B PLANI', Teaser: PlanBTeaser }),
   // ── B planı ──
-  { at: 'Peki ekranda', C: Problem, uses: ['PTT’ye', 'kuruma', 'nasıl'] },
+  { at: 'Peki ekranda', C: Problem, host: [{ g: 'think', e: 'saskin' }, { at: 'nasıl', g: 'shrug', e: 'suphe' }], uses: ['PTT’ye', 'kuruma', 'nasıl'] },
   chapter('Son hamle', { kicker: 'Son hamle', title: 'B planı', titleAt: 'B' }),
-  { at: 'Ekranda ödemen', C: PlanB, uses: ['nüfus', 'kuruma döndüyse', 'dilekçe', 'yeniden'] },
-  { at: 'Süreç net', C: Timeline, uses: ['IBAN', 'güncellenir', '5', 'doğrudan'] },
+  { at: 'Ekranda ödemen', C: PlanB, host: [{ g: 'explain' }, { at: 'yeniden', g: 'thumbs', e: 'mutlu' }], uses: ['nüfus', 'kuruma döndüyse', 'dilekçe', 'yeniden'] },
+  { at: 'Süreç net', C: Timeline, host: [{ g: 'explain' }, { at: '5', g: 'point', e: 'mutlu' }], uses: ['IBAN', 'güncellenir', '5', 'doğrudan'] },
   subscribe('Haklarını koruyan', { text: 'Tek kuruşunu sistemde bırakma.', at: 'abone' }),
 ];

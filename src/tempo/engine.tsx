@@ -12,7 +12,7 @@ import { applySpeed, type SpeedPlan } from '../sync/speed';
 import { buildCues } from '../sync/captions';
 import { type Alignment, type Word, OUTRO_SEC, TAIL_SEC, findPhrase, totalSec } from '../sync/timeline';
 import { C, Coin, F, Sfx, type SfxName } from './art';
-import { MascotPop } from './mascot';
+import { Host, type HostCue, KalemPose, type TimedCue } from './host/actor';
 
 loadBrandFonts();
 
@@ -26,6 +26,8 @@ export type Shot = {
   caption?: boolean;
   /** abone çağrısı: 'final' büyük buton (yalnızca son çekimlerde), 'mid' köşede küçük + sıradakinin ön gösterimi */
   cta?: 'final' | 'mid';
+  /** sunucu (maskot) işaretleri; yoksa varsayılan: köşede anlatır */
+  host?: HostCue[];
 };
 export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'white' | 'gold' | 'red' }>; badge?: string };
 export type TempoMeta = { id: string; title: string; category: string; speed: SpeedPlan; thumb: ThumbSpec };
@@ -45,9 +47,24 @@ export function timeShots(al: Alignment, shots: Shot[]): TimedShot[] {
 export function checkShots(al: Alignment, timed: TimedShot[]): string[] {
   const errs: string[] = [];
   for (const s of timed) for (const p of s.uses ?? []) if (findPhrase(al.words, p, s.w0, s.w1 + 1) < 0) errs.push(`${s.id} "${s.at}": "${p}" çekim metninde yok → "${s.text.slice(0, 90)}…"`);
+  for (const s of timed) for (const c of s.host ?? []) if (c.at && findPhrase(al.words, c.at, s.w0, s.w1 + 1) < 0) errs.push(`${s.id} "${s.at}": sunucu ifadesi "${c.at}" çekim metninde yok`);
   // izleyici tutma: büyük abone kapanışı yalnızca videonun sonunda (ortada "video bitti" sanılmasın)
   timed.forEach((s, k) => { if (s.cta === 'final' && k < timed.length - 2) errs.push(`${s.id} "${s.at}": büyük abone çekimi ortada — ara çağrı için midCta kullan`); });
   return errs;
+}
+
+/** sunucu işaretlerini saniyeye çevir (ifade yoksa çekim başı); işaretsiz çekimde köşede anlatım */
+export function hostCues(al: Alignment, timed: TimedShot[]): TimedCue[] {
+  const out: TimedCue[] = [];
+  timed.forEach((s, k) => {
+    const cues: HostCue[] = s.host ?? [{ g: k % 3 === 0 ? 'point' : 'explain', e: 'normal', place: 'corner', flip: true }];
+    for (const c of cues) {
+      let sec = s.startSec;
+      if (c.at) { const i = findPhrase(al.words, c.at, s.w0, s.w1 + 1); if (i < 0) throw new Error(`[${s.id} "${s.at}"] sunucu ifadesi yok: ${c.at}`); sec = al.words[i].start; }
+      out.push({ sec, g: c.g, e: c.e ?? 'normal', place: c.place ?? 'corner', flip: c.flip ?? true });
+    }
+  });
+  return out.sort((a, b) => a.sec - b.sec);
 }
 
 type Ctx = { T: (phrase: string) => number; dur: number };
@@ -68,8 +85,8 @@ const ShotCam: React.FC<{ shot: TimedShot; k: number; children: React.ReactNode 
 };
 
 const Caption: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => (
-  <div style={{ position: 'absolute', left: 0, right: 0, bottom: 40, display: 'flex', justifyContent: 'center', pointerEvents: 'none' }}>
-    <div style={{ maxWidth: 1500, textAlign: 'center', background: 'rgba(5,7,13,0.82)', borderRadius: 12, padding: '10px 26px', fontFamily: F.u, fontWeight: 700, fontSize: 40, lineHeight: 1.25, color: C.white }}>
+  <div style={{ position: 'absolute', left: 0, right: 260, bottom: 40, display: 'flex', justifyContent: 'center', pointerEvents: 'none' }}>
+    <div style={{ maxWidth: 1380, textAlign: 'center', background: 'rgba(5,7,13,0.82)', borderRadius: 12, padding: '10px 26px', fontFamily: F.u, fontWeight: 700, fontSize: 40, lineHeight: 1.25, color: C.white }}>
       {words.map((w, i) => <span key={i} style={{ color: now >= w.start && now < w.end + 0.05 ? C.gold : C.white }}>{w.text}{i < words.length - 1 ? ' ' : ''}</span>)}
     </div>
   </div>
@@ -84,7 +101,7 @@ const EndScreen: React.FC = () => {
       <div style={{ position: 'absolute', left: 170, top: 200, fontFamily: F.d, fontWeight: 900, fontSize: 64, letterSpacing: '-0.03em', color: C.gold, opacity: p }}>SIRADAKİ REHBER</div>
       <div style={{ position: 'absolute', left: 170, top: 300, width: 922, height: 518, borderRadius: 18, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.94 + 0.06 * p})` }} />
       <div style={{ position: 'absolute', left: 1290, top: 338, width: 441, height: 441, borderRadius: 999, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.9 + 0.1 * p})` }} />
-      <MascotPop at={8} x={1112} y={560} h={340} pose="wave" expr="happy" />
+      <div style={{ position: 'absolute', left: 1100, top: 520, opacity: p }}><KalemPose g="wave" e="mutlu" size={190} t={t} mouth={0} /></div>
       <div style={{ position: 'absolute', left: 1290, width: 441, top: 820, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 44, color: C.red, opacity: p }}>ABONE OL</div>
     </AbsoluteFill>
   );
@@ -94,6 +111,7 @@ const r8 = (t: number) => EASE.expoOut(clamp(t / 14));
 export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
   const al = applySpeed(raw, meta.speed);
   const timed = timeShots(al, shots);
+  const cuesH = hostCues(al, timed);
   /** giriş (hook) altyazısız: ekrandaki iri kelimeler yeterli */
   const hi = findPhrase(al.words, meta.speed.hookEnd);
   const hookEnd = hi < 0 ? 0 : al.words[hi].end;
@@ -117,6 +135,7 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
             </Sequence>
           );
         })}
+        {now < narEnd && <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} />}
         {cue && now < narEnd && <Caption words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} />}
         <Sequence from={Math.round(narEnd * fps)} durationInFrames={Math.round(OUTRO_SEC * fps)}><EndScreen /></Sequence>
         <Audio src={staticFile(`voice/${meta.id}.mp3`)} />
