@@ -55,14 +55,14 @@ jobs:
             tools/whisper.cpp/build/bin
             tools/whisper.cpp/build/src
             tools/whisper.cpp/build/ggml
-          key: whisper-v1.9.6-${{ runner.os }}-v2
+          key: whisper-v1.9.6-${{ runner.os }}-portable-v3
       - uses: actions/cache@v4
         with: { path: tools/models/ggml-large-v3-turbo.bin, key: whisper-model-large-v3-turbo }
       - name: whisper.cpp + model
         run: |
           if [ ! -x tools/whisper.cpp/build/bin/whisper-cli ]; then
             rm -rf tools/whisper.cpp; git clone --depth 1 --branch v1.9.6 https://github.com/ggml-org/whisper.cpp tools/whisper.cpp
-            cmake -S tools/whisper.cpp -B tools/whisper.cpp/build -DCMAKE_BUILD_TYPE=Release -DWHISPER_BUILD_TESTS=OFF -DBUILD_SHARED_LIBS=OFF >/dev/null
+            cmake -S tools/whisper.cpp -B tools/whisper.cpp/build -DCMAKE_BUILD_TYPE=Release -DWHISPER_BUILD_TESTS=OFF -DBUILD_SHARED_LIBS=OFF -DGGML_NATIVE=OFF >/dev/null
             cmake --build tools/whisper.cpp/build -j"$(nproc)" --config Release --target whisper-cli >/dev/null
           fi
           mkdir -p tools/models; f=tools/models/ggml-large-v3-turbo.bin
