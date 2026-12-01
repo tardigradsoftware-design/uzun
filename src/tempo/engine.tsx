@@ -83,7 +83,8 @@ const ShotCam: React.FC<{ shot: TimedShot; k: number; children: React.ReactNode 
   const sh = shot.shake ? Math.max(0, 1 - t / 12) * 12 : 0; const dx = Math.sin(t * 2.7) * sh, dy = Math.cos(t * 3.1) * sh;
   useLayoutEffect(() => {
     const root = ref.current; if (!root) return;
-    const fr = root.getBoundingClientRect(); const k = fr.width / 1920; const tol = 2 * k;
+    const fr = root.getBoundingClientRect(); if (fr.width < 100 || document.fonts.status !== 'loaded') return; // yerleşim/yazı tipi hazır değilse ölçme
+    const k = fr.width / 1920; const tol = 2 * k;
     root.querySelectorAll<HTMLElement>('*').forEach((el) => {
       if (el.closest('[data-free]')) return;
       const own = Array.from(el.childNodes).some((n) => n.nodeType === 3 && (n.textContent ?? '').trim().length > 0); if (!own) return;
