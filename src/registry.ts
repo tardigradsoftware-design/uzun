@@ -2,10 +2,44 @@
 import V001 from './compositions/VID_001';
 import V002 from './compositions/VID_002';
 import V003 from './compositions/VID_003';
+import V004 from './compositions/VID_004';
+import V005 from './compositions/VID_005';
+import V006 from './compositions/VID_006';
+import V007 from './compositions/VID_007';
+import V008 from './compositions/VID_008';
+import V009 from './compositions/VID_009';
+import V010 from './compositions/VID_010';
+import V011 from './compositions/VID_011';
+import V012 from './compositions/VID_012';
+import V013 from './compositions/VID_013';
+import V014 from './compositions/VID_014';
+import V015 from './compositions/VID_015';
+import V016 from './compositions/VID_016';
+import V017 from './compositions/VID_017';
+import V018 from './compositions/VID_018';
+import V019 from './compositions/VID_019';
+import V020 from './compositions/VID_020';
 import type React from 'react';
 export type VideoEntry = { id: string; Component: React.FC; durationSec: number; thumb: any };
 export const VIDEOS: VideoEntry[] = [
   V001,
   V002,
   V003,
+  V004,
+  V005,
+  V006,
+  V007,
+  V008,
+  V009,
+  V010,
+  V011,
+  V012,
+  V013,
+  V014,
+  V015,
+  V016,
+  V017,
+  V018,
+  V019,
+  V020,
 ];

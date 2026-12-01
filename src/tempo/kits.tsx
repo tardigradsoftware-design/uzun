@@ -42,11 +42,11 @@ export const FocusCam: React.FC<{ keys: Key[]; children: React.ReactNode }> = ({
 export const WX = 310, WY = 150, WW = 1300, WH = 780, BODY = WY + 40 + 96; // pencere ve gövde üstü (sahne koordinatı)
 export type Key = { t: number; x: number; y: number; z: number };
 /** e-Devlet benzeri pencere (temsilî) + odak kamerası; çocuklar gövdeye (BODY'den itibaren) yerleşir */
-export const Screen: React.FC<{ keys: Key[]; head: string; children: React.ReactNode }> = ({ keys, head, children }) => (
+export const Screen: React.FC<{ keys: Key[]; head: string; brand?: string; children: React.ReactNode }> = ({ keys, head, brand = 'e-Devlet Kapısı', children }) => (
   <AbsoluteFill>
     <FocusCam keys={keys}>
       <Win w={WW} h={WH} style={{ left: WX, top: WY }}>
-        <div style={{ height: 96, background: C.edv, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 44px', fontFamily: F.u, fontWeight: 800, fontSize: 34, color: '#fff' }}><span>e-Devlet Kapısı</span><span style={{ fontWeight: 500, fontSize: 24, opacity: 0.85 }}>{head}</span></div>
+        <div style={{ height: 96, background: C.edv, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 44px', fontFamily: F.u, fontWeight: 800, fontSize: 34, color: '#fff' }}><span>{brand}</span><span style={{ fontWeight: 500, fontSize: 24, opacity: 0.85 }}>{head}</span></div>
         <div style={{ position: 'relative' }}>{children}</div>
       </Win>
     </FocusCam>
@@ -79,14 +79,14 @@ export function login(at: string, o: { id: string; pass: string; submit: string 
 }
 
 /* ── ARAMA: yazılır → sonuç → tıklanır ── */
-export function search(at: string, o: { query: string; type: string; typeEnd: string; result: { title: string; org?: string; at?: string }; click?: string }): Shot {
+export function search(at: string, o: { query: string; type: string; typeEnd: string; result: { title: string; org?: string; at?: string }; click?: string; brand?: string }): Shot {
   const Comp: React.FC = () => {
     const { t, T, dur } = useShot(); const a = T(o.type), y = T(o.typeEnd); const s = o.result.at ? T(o.result.at) : y + 8; const k = o.click ? T(o.click) : dur + 99;
     const keys = [{ t: 0, x: 960, y: 540, z: 1 }, { t: a, x: 900, y: BODY + 90, z: 1.55 }, { t: s, x: 900, y: BODY + 260, z: 1.3 }, ...(o.click ? [{ t: k, x: 900, y: BODY + 260, z: 1.6 }] : [])];
     const fs = o.query.length > 60 ? 30 : 40;
     return (
       <>
-        <Screen keys={keys} head="Arama">
+        <Screen keys={keys} head="Arama" brand={o.brand}>
           <div style={{ position: 'absolute', left: 80, top: 40, width: 1140, minHeight: 96, borderRadius: 48, border: `4px solid ${t >= a ? C.blue : '#D5D9E2'}`, display: 'flex', alignItems: 'center', padding: '10px 36px', fontFamily: F.u, fontWeight: 500, fontSize: fs, lineHeight: 1.2, color: C.ink }}>⌕&nbsp;&nbsp;<span>{typed(o.query, t, a, y + 4)}<span style={{ color: C.blue, opacity: Math.floor(t / 8) % 2 }}>|</span></span></div>
           {t >= s && <div style={{ position: 'absolute', left: 80, top: 200, width: 1140, padding: '30px 36px', borderRadius: 20, background: t >= k ? '#FDE8EA' : '#F3F5FA', border: `4px solid ${t >= k ? C.edv : 'transparent'}`, transform: `translateY(${(1 - r(t, s, 8, 'backOut')) * 40}px)`, opacity: r(t, s, 6) }}>
             <div style={{ fontFamily: F.u, fontWeight: 800, fontSize: 40, color: C.ink }}>{o.result.title}</div>
@@ -103,7 +103,7 @@ export function search(at: string, o: { query: string; type: string; typeEnd: st
 /* ── TABLO: satırlar söylendikçe düşer; sütun vurgusu; odak satırı ── */
 type Cell = string | { pill: string; tone: 'warn' | 'danger' | 'ok' | 'info' };
 const PILL = { warn: ['#FFF1CC', '#8A5A00'], danger: ['#FDE2E4', '#B3141F'], ok: ['#DDF6EE', '#0E6B55'], info: ['#E5ECFF', '#2846A8'] } as const;
-export function table(at: string, o: { title: string; columns: string[]; widths: number[]; rows: Array<{ cells: Cell[]; at: string }>; cols?: Array<{ col: number; at: string }>; focus?: { row: number; at: string }; slam?: { text: string; at: string } }): Shot {
+export function table(at: string, o: { brand?: string; title: string; columns: string[]; widths: number[]; rows: Array<{ cells: Cell[]; at: string }>; cols?: Array<{ col: number; at: string }>; focus?: { row: number; at: string }; slam?: { text: string; at: string } }): Shot {
   const ROW0 = 150, RH = 88;
   const Comp: React.FC = () => {
     const { t, T } = useShot(); const ra = o.rows.map((x) => T(x.at)); const ca = (o.cols ?? []).map((c) => ({ ...c, t: T(c.at) })); const fa = o.focus ? T(o.focus.at) : 1e9; const sa = o.slam ? T(o.slam.at) : 1e9;
@@ -112,7 +112,7 @@ export function table(at: string, o: { title: string; columns: string[]; widths:
     const xs = o.widths.map((_, i) => 60 + (o.widths.slice(0, i).reduce((a, b) => a + b, 0) / 100) * 1180);
     return (
       <>
-        <Screen keys={keys} head={o.title}>
+        <Screen keys={keys} head={o.title} brand={o.brand}>
           <div style={{ position: 'absolute', left: 60, top: 36, fontFamily: F.u, fontWeight: 800, fontSize: 40, color: C.ink }}>{o.title}</div>
           {o.columns.map((c, i) => <div key={c} style={{ position: 'absolute', left: xs[i], top: 106, width: (o.widths[i] / 100) * 1180 - 16, fontFamily: F.u, fontWeight: 700, fontSize: 24, letterSpacing: '0.04em', color: hl?.col === i ? C.edv : '#6B7490', textTransform: 'uppercase' }}>{c}</div>)}
           {hl && <div style={{ position: 'absolute', left: xs[hl.col] - 12, top: 96, width: (o.widths[hl.col] / 100) * 1180, height: 60 + RH * o.rows.length, borderRadius: 12, background: 'rgba(200,16,46,0.08)', border: `3px solid ${C.edv}` }} />}
@@ -134,14 +134,14 @@ export function table(at: string, o: { title: string; columns: string[]; widths:
 }
 
 /* ── FORM: buton → alanlar → kaydet → onay ── */
-export function form(at: string, o: { title: string; open?: { label: string; at: string }; fields: Array<{ label: string; value: string; at: string }>; save: { label: string; at: string }; success: string }): Shot {
+export function form(at: string, o: { brand?: string; title: string; open?: { label: string; at: string }; fields: Array<{ label: string; value: string; at: string }>; save: { label: string; at: string }; success: string }): Shot {
   const Comp: React.FC = () => {
     const { t, T } = useShot(); const oa = o.open ? T(o.open.at) : -1; const fa = o.fields.map((f) => T(f.at)); const sv = T(o.save.at);
     const top0 = o.open ? 150 : 40;
     const keys = [{ t: 0, x: 960, y: 540, z: 1 }, ...(o.open ? [{ t: oa - 6, x: 700, y: BODY + 70, z: 1.5 }] : []), ...fa.map((a, i) => ({ t: a, x: 760, y: BODY + top0 + i * 150 + 80, z: 1.5 })), { t: sv, x: 900, y: BODY + top0 + fa.length * 150 + 40, z: 1.2 }];
     return (
       <>
-        <Screen keys={keys} head={o.title}>
+        <Screen keys={keys} head={o.title} brand={o.brand}>
           {o.open && <div style={{ position: 'absolute', left: 120, top: 30 }}><div style={{ ...btn(t >= oa, t >= oa && t < oa + 5), background: t >= oa ? '#8E0B16' : C.blue }}>+ {o.open.label}</div></div>}
           {o.fields.map((f, i) => <div key={i} style={{ position: 'absolute', left: 120, top: top0 + i * 150, width: 900, opacity: o.open && t < oa ? 0.25 : 1 }}>
             <div style={{ fontFamily: F.u, fontWeight: 600, fontSize: 26, color: '#4A5268' }}>{f.label}</div>
