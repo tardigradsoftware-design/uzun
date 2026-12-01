@@ -21,7 +21,7 @@ import { qcVideo, writeQcReport } from './qc/qc';
 import { timeScenes, totalSec, TAIL_SEC, type Alignment } from '../src/sync/timeline';
 import { buildCues, toSrt, toVtt } from '../src/sync/captions';
 import { applySpeed, speedMap, type SpeedPlan } from '../src/sync/speed';
-import { checkShots, timeShots, type Shot, type TempoMeta } from '../src/tempo/engine';
+import { checkShots, endWindow, timeShots, type Shot, type TempoMeta } from '../src/tempo/engine';
 import { run } from './lib/exec';
 
 const [, , cmd, id, ...rest] = process.argv;
@@ -82,11 +82,11 @@ async function prepare(id: string) {
 const ensureVoice = (id: string) => prepare(id);
 
 async function stills(id: string) {
-  const { p, timed, al } = await load(id); await ensureVoice(id);
+  const { p, timed, al, meta } = await load(id); await ensureVoice(id);
   const fps = 30; const dir = join(p.previewDir, 'stills');
   const step = Math.max(1, Math.ceil(timed.length / 12));
   const frames = timed.filter((_, k) => k % step === 0).map((s) => Math.round(((s.startSec + s.endSec) / 2) * fps));
-  const end = al.durationSec + TAIL_SEC; frames.push(Math.round((end + 2.6) * fps), Math.round((end + 6.5) * fps));
+  const end = endWindow(meta, al).start; frames.push(Math.round((end + 2.6) * fps), Math.round((end + 6.5) * fps));
   const { files } = await renderStills({ compositionId: id.replace(/_/g, '-'), inputProps: { fps }, frames, outDir: dir, scale: Number(flags.scale ?? 0.5), prefix: 'f' });
   contactSheetFromImages(files, join(p.previewDir, 'contact.png'), 4, 480);
   log(`${files.length} kare → ${p.previewDir.replace(ROOT + '/', '')}`);
@@ -115,11 +115,11 @@ async function render(id: string) {
 }
 
 async function qc(id: string) {
-  const { p, al, timed } = await load(id);
+  const { p, al, timed, meta } = await load(id);
   const file = flags.file; if (!file) throw new Error('--file gerekli');
   const preset = PRESETS[flags.preset ?? '1080p30'];
   const scale = preset.scale ?? 1;
-  const spec = { durationSec: totalSec(al), width: 1920 * scale, height: 1080 * scale, fps: preset.fps, scenes: timed.map((s) => ({ id: s.id, startSec: s.startSec, endSec: s.endSec })), words: al.words };
+  const spec = { durationSec: endWindow(meta, al).total, width: 1920 * scale, height: 1080 * scale, fps: preset.fps, scenes: timed.map((s) => ({ id: s.id, startSec: s.startSec, endSec: s.endSec })), words: al.words };
   if (!existsSync(p.publicVoice)) await prepare(id);
   const res = qcVideo({ video: file, spec, sourceAudio: p.publicVoice, framesDir: join(p.work, 'qc-frames') });
   ensureDir(join(p.qcReport, '..'));

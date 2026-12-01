@@ -12,6 +12,7 @@ export const META: TempoMeta = {
   category: 'e-Devlet · MERSİS kilidi',
   speed: { hookEnd: 'açık bırakıyor', hook: 1.3, body: 1.1 },
   thumb: { kicker: 'e-DEVLET', lines: [{ text: 'ADINA ŞİRKET' }, { text: 'AÇILMASIN', tone: 'gold' }, { text: 'MERSİS KİLİDİ', tone: 'red' }], badge: '1 DAKİKA' },
+  endAt: 'Ekrandaki videoda',
 };
 
 /* ════════ GİRİŞ (1.3x) ════════ */
@@ -208,15 +209,6 @@ const NextUp: React.FC = () => { const { t, T } = useShot(); const k = T('kilitl
     </>}
     <Sfx at={u - 4} name="cash" volume={0.3} />
   </AbsoluteFill>; };
-const WatchNext: React.FC = () => { const { t, T } = useShot(); const u = T('üç');
-  return <AbsoluteFill>
-    <div style={{ position: 'absolute', left: 170, top: 300, width: 922, height: 518, borderRadius: 18, background: C.white, boxShadow: '0 24px 60px rgba(15,23,42,0.18)', display: 'grid', placeItems: 'center', transform: `scale(${0.7 + 0.3 * r(t, 0, 10)})`, opacity: r(t, 0, 6) }}>
-      <div style={{ textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 64, lineHeight: 1.05, color: C.fg }}>SIRADAKİ REHBER<div style={{ marginTop: 18, fontFamily: F.u, fontWeight: 700, fontSize: 36, color: C.dim }}>Unutulmuş paraları hesabına çek</div></div>
-    </div>
-    {t >= u && <div style={{ display: 'flex', gap: 24, position: 'absolute', left: 1180, top: 160 }}>{['SGK', 'BES', 'BANKA'].map((x, i) => <div key={x} style={{ padding: '14px 26px', borderRadius: 16, background: [C.edv, C.purple, C.green][i], fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff', transform: `scale(${r(t, u + i * 3, 8, 'backOut')})` }}>{x}</div>)}</div>}
-    <Slam at={T('oradan')} text="ORADAN DEVAM ET" size={64} color={C.hi} style={{ left: 1180, top: 270 }} />
-  </AbsoluteFill>; };
-
 export const SHOTS: Shot[] = [
   // ── giriş ──
   { at: 'Sızdırılan', C: Leak, sfx: 'impact', shake: true, host: [{ g: 'stop', e: 'saskin' }] },
@@ -268,5 +260,4 @@ export const SHOTS: Shot[] = [
   { at: 'Eğer şu an', C: Report, uses: ['indirip', 'Cumhuriyet', 'sahtecilik', 'MERSİS', 'aynı gün'], host: [{ g: 'stop', e: 'ciddi' }, { at: 'sahtecilik', g: 'slam', e: 'ciddi' }] },
   { at: 'İşlem takvimi', C: Instant, uses: ['saniye', 'kaldırana', 'hiçbir', 'anlıktır'], host: [{ g: 'explain' }, { at: 'hiçbir', g: 'stop', e: 'ciddi' }] },
   { at: 'Kimlik bilgilerini', C: NextUp, sfx: 'swish', uses: ['kilitledin', 'unutulmuş'], host: [{ g: 'celebrate', e: 'mutlu' }, { at: 'unutulmuş', g: 'point', e: 'saskin' }] },
-  { at: 'Ekrandaki videoda', C: WatchNext, uses: ['üç', 'oradan'], host: [{ g: 'pointDown', e: 'mutlu', place: 'side', flip: true }, { at: 'oradan', g: 'wave', e: 'mutlu', place: 'side', flip: false }] },
 ];

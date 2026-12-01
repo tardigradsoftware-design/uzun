@@ -10,7 +10,7 @@ import { clamp } from '../core/timing';
 import { EASE } from '../core/easing';
 import { applySpeed, type SpeedPlan } from '../sync/speed';
 import { buildCues } from '../sync/captions';
-import { type Alignment, type Word, OUTRO_SEC, TAIL_SEC, findPhrase, totalSec } from '../sync/timeline';
+import { type Alignment, type Word, OUTRO_SEC, TAIL_SEC, findPhrase } from '../sync/timeline';
 import { C, Coin, F, Sfx, type SfxName } from './art';
 import { Host, type HostCue, KalemPose, type TimedCue } from './host/actor';
 
@@ -30,7 +30,18 @@ export type Shot = {
   host?: HostCue[];
 };
 export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'white' | 'gold' | 'red' }>; badge?: string; /** konu parayla ilgiliyse süs paraları */ coins?: boolean };
-export type TempoMeta = { id: string; title: string; category: string; speed: SpeedPlan; thumb: ThumbSpec };
+export type TempoMeta = { id: string; title: string; category: string; speed: SpeedPlan; thumb: ThumbSpec;
+  /** seslendirme sonraki videoyu gösterdiği cümle ("Ekrandaki videoda…"): bitiş ekranı bu ifadede başlar */
+  endAt?: string };
+
+/** bitiş ekranı penceresi: başlangıç (sn) ve video toplam süresi. Bitiş ekranı her zaman son OUTRO_SEC saniyedir. */
+export function endWindow(meta: TempoMeta, al: Alignment) {
+  const narEnd = al.durationSec + TAIL_SEC;
+  if (!meta.endAt) return { start: narEnd, total: narEnd + OUTRO_SEC };
+  const i = findPhrase(al.words, meta.endAt); if (i < 0) throw new Error(`endAt ifadesi yok: ${meta.endAt}`);
+  const start = al.words[i].start - 0.05;
+  return { start, total: Math.max(start + OUTRO_SEC, narEnd) };
+}
 export type TimedShot = Shot & { id: string; w0: number; w1: number; startSec: number; endSec: number; text: string };
 
 /** çekim başlangıcı = ifadenin ilk kelimesi (40 ms önce); son çekim seslendirme sonuna + kuyruğa kadar */
@@ -129,13 +140,14 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
   const al = applySpeed(raw, meta.speed);
   const timed = timeShots(al, shots);
   const cuesH = hostCues(al, timed);
+  const win = endWindow(meta, al);
   /** giriş (hook) altyazısız: ekrandaki iri kelimeler yeterli */
   const hi = findPhrase(al.words, meta.speed.hookEnd);
   const hookEnd = hi < 0 ? 0 : al.words[hi].end;
   const Component: React.FC = () => {
     const { fps } = useVideoConfig(); const now = useCurrentFrame() / fps;
     const cues = useMemo(() => buildCues(al.words), []);
-    const narEnd = al.durationSec + TAIL_SEC;
+    const narEnd = win.start;
     const cur = timed.find((s) => now >= s.startSec && now < s.endSec);
     const cue = cur && cur.caption !== false && now >= hookEnd ? cues.find((q) => now >= q.start && now < q.end) : undefined;
     return (
@@ -154,10 +166,10 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
         })}
         {now < narEnd && <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} />}
         {cue && now < narEnd && <Caption words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} />}
-        <Sequence from={Math.round(narEnd * fps)} durationInFrames={Math.round(OUTRO_SEC * fps)}><EndScreen /></Sequence>
+        <Sequence from={Math.round(win.start * fps)} durationInFrames={Math.round((win.total - win.start) * fps)}><EndScreen /></Sequence>
         <Audio src={staticFile(`voice/${meta.id}.mp3`)} />
       </AbsoluteFill>
     );
   };
-  return { id: meta.id, Component, durationSec: totalSec(al), thumb: meta.thumb };
+  return { id: meta.id, Component, durationSec: win.total, thumb: meta.thumb };
 }
