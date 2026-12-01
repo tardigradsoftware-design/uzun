@@ -2,181 +2,229 @@
   "id": "VID_017",
   "title": "Gizli Abonelikler Nasıl İptal Edilir ve Para İadesi Alınır? (iPhone, Android ve Banka)",
   "category": "Dijital · Abonelikler",
-  "durationSec": 167.65524475524475,
+  "durationSec": 160.86571906354516,
   "shots": [
     {
       "id": "S01",
       "at": "Ücretsiz deneme",
       "startSec": 0,
-      "endSec": 2.037,
+      "endSec": 1.183,
       "chapter": null,
-      "narration": "Ücretsiz deneme diye başlatıp sildiğin uygulamalar,"
+      "narration": "Ücretsiz deneme diye başlatıp"
     },
     {
       "id": "S02",
-      "at": "her ay kredi",
+      "at": "sildiğin",
+      "startSec": 1.183,
+      "endSec": 2.037,
+      "chapter": null,
+      "narration": "sildiğin uygulamalar,"
+    },
+    {
+      "id": "S03",
+      "at": "her ay",
       "startSec": 2.037,
       "endSec": 5.629,
       "chapter": null,
       "narration": "her ay kredi kartından habersizce yüzlerce lira çekmeye devam ediyor olabilir."
     },
     {
-      "id": "S03",
+      "id": "S04",
       "at": "Çoğu kişi",
       "startSec": 5.629,
-      "endSec": 11.524,
+      "endSec": 8.86,
       "chapter": null,
-      "narration": "Çoğu kişi uygulamayı telefondan silince aboneliğin bittiğini sanıyor; oysa banka katmanını kapatmazsan o gizli çekimler kesilmez."
+      "narration": "Çoğu kişi uygulamayı telefondan silince aboneliğin bittiğini sanıyor; oysa"
     },
     {
-      "id": "S04",
+      "id": "S05",
+      "at": "banka katmanını",
+      "startSec": 8.86,
+      "endSec": 11.521,
+      "chapter": null,
+      "narration": "banka katmanını kapatmazsan o gizli çekimler kesilmez."
+    },
+    {
+      "id": "S06",
       "at": "İlk nokta",
-      "startSec": 11.524,
-      "endSec": 15.161,
+      "startSec": 11.521,
+      "endSec": 15,
       "chapter": "Uygulama mağazasından abonelikleri kapat",
       "narration": "İlk nokta, telefon uygulama mağazasından abonelikleri kapatmak."
     },
     {
-      "id": "S05",
+      "id": "S07",
       "at": "Sadece uygulamayı",
-      "startSec": 15.161,
-      "endSec": 29.57,
+      "startSec": 15,
+      "endSec": 18.478,
       "chapter": null,
-      "narration": "Sadece uygulamayı telefondan silmek aboneliği asla durdurmaz. iPhone’da Ayarlar, en üstte Apple Kimliğin ve Abonelikler menüsüne; Android’de Google Play Store, sağ üst profil simgesi, Ödemeler ve Abonelikler, ardından Abonelikler sekmesine gir."
+      "narration": "Sadece uygulamayı telefondan silmek aboneliği asla durdurmaz."
     },
     {
-      "id": "S06",
+      "id": "S08",
+      "at": "iPhone’da",
+      "startSec": 18.478,
+      "endSec": 28.782,
+      "chapter": null,
+      "narration": "iPhone’da Ayarlar, en üstte Apple Kimliğin ve Abonelikler menüsüne; Android’de Google Play Store, sağ üst profil simgesi, Ödemeler ve Abonelikler, ardından Abonelikler sekmesine gir."
+    },
+    {
+      "id": "S09",
       "at": "Aktif listedeki",
-      "startSec": 29.57,
-      "endSec": 36.033,
+      "startSec": 28.782,
+      "endSec": 34.965,
       "chapter": null,
       "narration": "Aktif listedeki kullanmadığın her uygulamanın içine girip Aboneliği İptal Et butonuna bas ve bitiş tarihini gör."
     },
     {
-      "id": "S07",
+      "id": "S10",
       "at": "İkinci nokta",
-      "startSec": 36.033,
-      "endSec": 40.415,
+      "startSec": 34.965,
+      "endSec": 39.156,
       "chapter": "Web sitelerinin kart çekimlerini bankadan kes",
       "narration": "İkinci nokta, doğrudan web sitelerinden yapılan kart çekimlerini bankadan kesmek."
     },
     {
-      "id": "S08",
+      "id": "S11",
       "at": "Uygulama mağazası dışındaki",
-      "startSec": 40.415,
-      "endSec": 53.515,
+      "startSec": 39.156,
+      "endSec": 45.017,
       "chapter": null,
-      "narration": "Uygulama mağazası dışındaki spor, tasarım veya yapay zeka sitelerinin çekimlerini görmek için mobil bankacılığa gir. Kartlarım, Kart Ayarları ve Abonelik veya Tekrarlayan Ödeme Yönetimi bölümünden tanımadığın tüm işyerlerinin çekim iznini kapat."
+      "narration": "Uygulama mağazası dışındaki spor, tasarım veya yapay zeka sitelerinin çekimlerini görmek için mobil bankacılığa gir."
     },
     {
-      "id": "S09",
+      "id": "S12",
+      "at": "Kartlarım",
+      "startSec": 45.017,
+      "endSec": 51.687,
+      "chapter": null,
+      "narration": "Kartlarım, Kart Ayarları ve Abonelik veya Tekrarlayan Ödeme Yönetimi bölümünden tanımadığın tüm işyerlerinin çekim iznini kapat."
+    },
+    {
+      "id": "S13",
       "at": "Dijital platform",
-      "startSec": 53.515,
-      "endSec": 70.07,
+      "startSec": 51.687,
+      "endSec": 65.374,
       "chapter": null,
-      "narration": "Dijital platform desteği sana deneme süresi bittiği için otomatik yenilendi, politikamız gereği iade yapmıyoruz derse vereceğin net cevap şu: Açık onayım olmadan yenilenen ve hiç kullanmadığım dönemin iadesini talep ediyorum, aksi halde bankamdan ters ibraz başlatacağım. Şimdi iade isteme adımına geçiyoruz."
+      "narration": "Dijital platform desteği sana deneme süresi bittiği için otomatik yenilendi, politikamız gereği iade yapmıyoruz derse vereceğin net cevap şu: Açık onayım olmadan yenilenen ve hiç kullanmadığım dönemin iadesini talep ediyorum, aksi halde bankamdan ters ibraz başlatacağım."
     },
     {
-      "id": "S10",
+      "id": "S14",
+      "at": "Şimdi iade",
+      "startSec": 65.374,
+      "endSec": 67.521,
+      "chapter": null,
+      "narration": "Şimdi iade isteme adımına geçiyoruz."
+    },
+    {
+      "id": "S15",
       "at": "Üçüncü nokta",
-      "startSec": 70.07,
-      "endSec": 73.024,
+      "startSec": 67.521,
+      "endSec": 70.347,
       "chapter": "Yeni yenilenen ödemeyi geri iste",
       "narration": "Üçüncü nokta, yeni yenilenen ödemeyi geri istemek."
     },
     {
-      "id": "S11",
-      "at": "Haberin olmadan son",
-      "startSec": 73.024,
-      "endSec": 89.052,
+      "id": "S16",
+      "at": "Haberin olmadan",
+      "startSec": 70.347,
+      "endSec": 80.469,
       "chapter": null,
-      "narration": "Haberin olmadan son 48 saat içinde para çekildiyse Apple için reportaproblem.apple.com adresine girip İade İste ve Aboneliği yenilemek istemedim seçeneğini işaretle. Google Play’de ise Ödemeler Geçmişi üzerinden Sorun Bildir ve İade Talep Et adımını tamamla."
+      "narration": "Haberin olmadan son 48 saat içinde para çekildiyse Apple için reportaproblem.apple.com adresine girip İade İste ve Aboneliği yenilemek istemedim seçeneğini işaretle."
     },
     {
-      "id": "S12",
+      "id": "S17",
+      "at": "Google Play’de",
+      "startSec": 80.469,
+      "endSec": 85.678,
+      "chapter": null,
+      "narration": "Google Play’de ise Ödemeler Geçmişi üzerinden Sorun Bildir ve İade Talep Et adımını tamamla."
+    },
+    {
+      "id": "S18",
       "at": "Senin kart ekstrende",
-      "startSec": 89.052,
-      "endSec": 97.652,
+      "startSec": 85.678,
+      "endSec": 93.904,
       "chapter": null,
       "narration": "Senin kart ekstrende de unuttuğun bir uygulama veya dijital üyelik yüzünden aylarca gizlice para çekildiği oldu mu? Ne kadar fark ettin, aşağıya yaz."
     },
     {
-      "id": "S13",
+      "id": "S19",
       "at": "Dördüncü nokta",
-      "startSec": 97.652,
-      "endSec": 101.515,
+      "startSec": 93.904,
+      "endSec": 97.6,
       "chapter": "Site iade etmezse banka itirazı",
       "narration": "Dördüncü nokta, site iade etmezse banka itirazı."
     },
     {
-      "id": "S14",
+      "id": "S20",
       "at": "Yabancı bir web",
-      "startSec": 101.515,
-      "endSec": 109.243,
+      "startSec": 97.6,
+      "endSec": 104.991,
       "chapter": null,
       "narration": "Yabancı bir web sitesi iptal ettiğin halde para çektiyse iptal ekran görüntünle bankanın Harcama İtirazı menüsünden ters ibraz başlat."
     },
     {
-      "id": "S15",
+      "id": "S21",
       "at": "Çoğu rehber",
-      "startSec": 109.243,
-      "endSec": 114.897,
+      "startSec": 104.991,
+      "endSec": 110.4,
       "chapter": null,
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
-      "id": "S16",
+      "id": "S22",
       "at": "Tüm iptal yollarını",
-      "startSec": 114.897,
-      "endSec": 120.643,
+      "startSec": 110.4,
+      "endSec": 115.895,
       "chapter": null,
       "narration": "Tüm iptal yollarını unutmamak için ekrandaki gizli abonelik temizleme kartının ekran görüntüsünü alabilirsin."
     },
     {
-      "id": "S17",
+      "id": "S23",
       "at": "Yarın karşına",
-      "startSec": 120.643,
-      "endSec": 125.77,
+      "startSec": 115.895,
+      "endSec": 120.8,
       "chapter": null,
       "narration": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
     },
     {
-      "id": "S18",
+      "id": "S24",
       "at": "Bir daha hiçbir",
-      "startSec": 125.77,
-      "endSec": 130.861,
+      "startSec": 120.8,
+      "endSec": 125.669,
       "chapter": null,
       "narration": "Bir daha hiçbir deneme üyeliğinde sürpriz çekim yaşamamak için hangi kalıcı kalkanı kurmalısın?"
     },
     {
-      "id": "S19",
+      "id": "S25",
       "at": "Son nokta",
-      "startSec": 130.861,
-      "endSec": 133.506,
+      "startSec": 125.669,
+      "endSec": 128.2,
       "chapter": "Kalıcı sanal kart kalkanı",
       "narration": "Son nokta, kalıcı sanal kart kalkanı."
     },
     {
-      "id": "S20",
+      "id": "S26",
       "at": "Bundan sonra hiçbir",
-      "startSec": 133.506,
-      "endSec": 141.624,
+      "startSec": 128.2,
+      "endSec": 135.965,
       "chapter": null,
       "narration": "Bundan sonra hiçbir deneme üyeliğine ana kartını girme; limitini sadece kullanacağın an açtığın sanal kart kullanarak sürpriz çekimleri tamamen bitir."
     },
     {
-      "id": "S21",
+      "id": "S27",
       "at": "Süreç takvimi",
-      "startSec": 141.624,
-      "endSec": 151.152,
+      "startSec": 135.965,
+      "endSec": 145.078,
       "chapter": null,
       "narration": "Süreç takvimi nettir: Uygulama mağazası iadeleri genellikle 3 ila 7 iş gününde kartına döner; banka harcama itirazları ise 30 ila 45 günde sonuçlanır."
     },
     {
-      "id": "S22",
+      "id": "S28",
       "at": "Unutulan dijital",
-      "startSec": 151.152,
-      "endSec": 168.455,
+      "startSec": 145.078,
+      "endSec": 161.666,
       "chapter": null,
       "narration": "Unutulan dijital abonelikleri kapatıp son ödemeyi geri istedin; eğer kart ekstrende hiç üye olmadığın bir yerden izinsiz çekim fark edersen normal iptal yetmez, bankadan ters ibraz başlatman gerekir. Ekrandaki videoda izinsiz kart çekimini kuruşuna kadar nasıl geri alacağını anlattım, hemen kontrol et."
     }
