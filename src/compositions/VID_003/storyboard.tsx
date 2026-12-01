@@ -148,9 +148,9 @@ const Written: React.FC = () => { const { t } = useShot();
   </AbsoluteFill>; };
 const NoCall: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill>
-    <Phone style={{ left: 760, top: 160, transform: `rotate(${Math.sin(t / 2) * 4}deg)` }}><Center><div style={{ textAlign: 'center' }}><div style={{ width: 150, height: 150, margin: '0 auto', borderRadius: 99, background: C.teal, display: 'grid', placeItems: 'center' }}><svg width="80" height="80" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.6 3.6a1 1 0 01-.25 1z" fill="#fff" /></svg></div><div style={{ marginTop: 20, fontFamily: F.u, fontWeight: 800, fontSize: 30, color: C.fg }}>Banka arıyor…</div></div></Center></Phone>
-    {t >= 6 && <Mark s={200} style={{ left: 850, top: 420, transform: `scale(${r(t, 6, 8, 'backOut')})` }} />}
-    <Slam at={2} text="TELEFONDA İKNA YOK" size={100} color={C.red} style={{ left: 170, top: 90 }} />
+    <Phone style={{ left: 1180, top: 220, transform: `scale(0.85) rotate(${Math.sin(t / 2) * 4}deg)` }}><Center><div style={{ textAlign: 'center' }}><div style={{ width: 150, height: 150, margin: '0 auto', borderRadius: 99, background: C.teal, display: 'grid', placeItems: 'center' }}><svg width="80" height="80" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.6 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.6 3.6a1 1 0 01-.25 1z" fill="#fff" /></svg></div><div style={{ marginTop: 20, fontFamily: F.u, fontWeight: 800, fontSize: 30, color: C.fg }}>Banka arıyor…</div></div></Center></Phone>
+    {t >= 6 && <Mark s={200} style={{ left: 1270, top: 480, transform: `scale(${r(t, 6, 8, 'backOut')})` }} />}
+    <Slam at={2} text="TELEFONDA İKNA YOK" size={100} color={C.red} style={{ left: 170, top: 420, width: 900, whiteSpace: 'normal' }} />
   </AbsoluteFill>; };
 const Channels: React.FC = () => { const { t, T } = useShot(); const p = T('Poliçe'); const e = T('e-posta'); const y = T('yazılı');
   return <AbsoluteFill>
