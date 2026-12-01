@@ -101,9 +101,9 @@ export const Kalem: React.FC<KProps> = ({ outfit = "yok", expr = "normal", mouth
           <text x={0} y={0} transform={`translate(200 660) scale(${mirror < 0 ? -1 : 1} 0.55)`} textAnchor="middle" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={40} letterSpacing={2} fill="rgba(15,23,42,0.42)">HUKUK NOTU</text>
         </> : <g transform={mirror < 0 ? 'translate(400 0) scale(-1 1)' : undefined}>
           {/* "U" biçiminde kıvrılan, daha büyük ve belirgin imza (gölge gibi kalemin altında) */}
-          <ellipse cx={200} cy={660} rx={150} ry={22} fill="rgba(15,23,42,0.10)" />
-          <path id="hnArc" d="M40 640 Q200 760 360 640" fill="none" />
-          <text fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={50} letterSpacing={3} fill="rgba(15,23,42,0.62)"><textPath href="#hnArc" startOffset="50%" textAnchor="middle">HUKUK NOTU</textPath></text>
+          <ellipse cx={200} cy={662} rx={160} ry={24} fill="rgba(15,23,42,0.12)" />
+          <path id="hnArc" d="M20 640 Q200 770 380 640" fill="none" />
+          <text fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={60} letterSpacing={3} fill="#0F172A" stroke="#FFC53D" strokeWidth={5} paintOrder="stroke" strokeLinejoin="round"><textPath href="#hnArc" startOffset="50%" textAnchor="middle">HUKUK NOTU</textPath></text>
         </g>}
         <path d={arm(SH_L, lh, -1)} stroke={OUT} strokeWidth={16} fill="none" strokeLinecap="round" />
         <path d={arm(SH_R, rh, 1)} stroke={OUT} strokeWidth={16} fill="none" strokeLinecap="round" />
