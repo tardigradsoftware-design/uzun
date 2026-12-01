@@ -1,7 +1,7 @@
 {
   "video": "VID_003",
-  "file": "outputs/test/VID_003 - Kredi Hayat Sigortası İptali ve Para İadesi Nasıl Alınır (Şubeye Gitmeden Adım Adım).mp4",
-  "preset": "draft",
+  "file": "outputs/uzun/VID_003 - Kredi Hayat Sigortası İptali ve Para İadesi Nasıl Alınır (Şubeye Gitmeden Adım Adım).mp4",
+  "preset": "1080p60",
   "checks": [
     {
       "name": "integrity",
@@ -16,22 +16,22 @@
     {
       "name": "resolution",
       "status": "pass",
-      "detail": "960x540 (expected 960x540)"
+      "detail": "1920x1080 (expected 1920x1080)"
     },
     {
       "name": "framerate",
       "status": "pass",
-      "detail": "30.000 fps (expected 30)"
+      "detail": "60.000 fps (expected 60)"
     },
     {
       "name": "duration",
       "status": "pass",
-      "detail": "199.445s vs planned 199.419s (Δ 26 ms)"
+      "detail": "199.433s vs planned 199.419s (Δ 15 ms)"
     },
     {
       "name": "audio-present",
       "status": "pass",
-      "detail": "aac 48000Hz 2ch 93kbps"
+      "detail": "aac 48000Hz 2ch 240kbps"
     },
     {
       "name": "audio-sync",
@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 1.21%)",
+      "detail": "content on screen throughout (min ink 1.22%)",
       "data": {
-        "inkMean": 0.11188626949317751
+        "inkMean": 0.11430681739069891
       }
     },
     {
@@ -82,8 +82,8 @@
     },
     {
       "name": "file-size",
-      "status": "warn",
-      "detail": "4.0 MB, 0.2 Mbit/s average"
+      "status": "pass",
+      "detail": "32.0 MB, 1.3 Mbit/s average"
     }
   ],
   "ok": true
