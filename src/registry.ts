@@ -19,6 +19,7 @@ import V017 from './compositions/VID_017';
 import V018 from './compositions/VID_018';
 import V019 from './compositions/VID_019';
 import V020 from './compositions/VID_020';
+import V021 from './compositions/VID_021';
 import type React from 'react';
 export type VideoEntry = { id: string; Component: React.FC; durationSec: number; thumb: any };
 export const VIDEOS: VideoEntry[] = [
@@ -42,4 +43,5 @@ export const VIDEOS: VideoEntry[] = [
   V018,
   V019,
   V020,
+  V021,
 ];
