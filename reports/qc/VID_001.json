@@ -1,7 +1,7 @@
 {
   "video": "VID_001",
-  "file": "outputs/uzun/VID_001 - e-Devlet'te Adına Biriken Unutulmuş Paralar Nasıl Sorgulanır ve Hesaba Çekilir (Adım Adım).mp4",
-  "preset": "1080p60",
+  "file": "outputs/test/VID_001 - e-Devlet'te Adına Biriken Unutulmuş Paralar Nasıl Sorgulanır ve Hesaba Çekilir (Adım Adım).mp4",
+  "preset": "draft",
   "checks": [
     {
       "name": "integrity",
@@ -16,22 +16,22 @@
     {
       "name": "resolution",
       "status": "pass",
-      "detail": "1920x1080 (expected 1920x1080)"
+      "detail": "960x540 (expected 960x540)"
     },
     {
       "name": "framerate",
       "status": "pass",
-      "detail": "60.000 fps (expected 60)"
+      "detail": "30.000 fps (expected 30)"
     },
     {
       "name": "duration",
       "status": "pass",
-      "detail": "187.733s vs planned 187.731s (Δ 2 ms)"
+      "detail": "187.733s vs planned 187.731s (Δ 3 ms)"
     },
     {
       "name": "audio-present",
       "status": "pass",
-      "detail": "aac 48000Hz 2ch 230kbps"
+      "detail": "aac 48000Hz 2ch 93kbps"
     },
     {
       "name": "audio-sync",
@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 1.34%)",
+      "detail": "content on screen throughout (min ink 1.63%)",
       "data": {
-        "inkMean": 0.16188669736647415
+        "inkMean": 0.16368591877496694
       }
     },
     {
@@ -82,8 +82,8 @@
     },
     {
       "name": "file-size",
-      "status": "pass",
-      "detail": "35.5 MB, 1.5 Mbit/s average"
+      "status": "warn",
+      "detail": "4.3 MB, 0.2 Mbit/s average"
     }
   ],
   "ok": true
