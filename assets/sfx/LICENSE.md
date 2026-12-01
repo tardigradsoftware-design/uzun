@@ -17,3 +17,4 @@ Tümü `scripts/gen-sfx.ts` ile kodla sentezlenmiştir (özgün). Üçüncü tar
 | riser.wav | gerilim yükselişi |
 | swish.wav | hızlı geçiş |
 | cash.wav | para |
+| sig.wav | Hukuk Notu imza sesi |
