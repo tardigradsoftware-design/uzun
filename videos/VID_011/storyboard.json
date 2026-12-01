@@ -8,28 +8,44 @@
       "id": "S01",
       "at": "Gün boyu",
       "startSec": 0,
-      "endSec": 3.514,
+      "endSec": 1.968,
       "chapter": null,
-      "narration": "Gün boyu susmayan reklam aramalarını ve izinsiz kampanya SMS’lerini"
+      "narration": "Gün boyu susmayan reklam aramalarını ve"
     },
     {
       "id": "S02",
-      "at": "telefonundan tek tek",
-      "startSec": 3.514,
-      "endSec": 5.575,
+      "at": "izinsiz kampanya",
+      "startSec": 1.968,
+      "endSec": 4.045,
       "chapter": null,
-      "narration": "telefonundan tek tek engelleyerek bitiremezsin."
+      "narration": "izinsiz kampanya SMS’lerini telefonundan"
     },
     {
       "id": "S03",
-      "at": "e-Devlet üzerinden",
-      "startSec": 5.575,
-      "endSec": 12.053,
+      "at": "tek tek",
+      "startSec": 4.045,
+      "endSec": 5.575,
       "chapter": null,
-      "narration": "e-Devlet üzerinden tüm ticari izinleri tek hamlede kapatabilir, yasağı delen şirketlere de doğrudan resmi ceza kestirebilirsin."
+      "narration": "tek tek engelleyerek bitiremezsin."
     },
     {
       "id": "S04",
+      "at": "e-Devlet üzerinden",
+      "startSec": 5.575,
+      "endSec": 8.683,
+      "chapter": null,
+      "narration": "e-Devlet üzerinden tüm ticari izinleri tek hamlede kapatabilir,"
+    },
+    {
+      "id": "S05",
+      "at": "yasağı delen",
+      "startSec": 8.683,
+      "endSec": 12.053,
+      "chapter": null,
+      "narration": "yasağı delen şirketlere de doğrudan resmi ceza kestirebilirsin."
+    },
+    {
+      "id": "S06",
       "at": "İlk nokta",
       "startSec": 12.053,
       "endSec": 15.317,
@@ -37,15 +53,23 @@
       "narration": "İlk nokta, İYS sistemine e-Devlet’ten girmek."
     },
     {
-      "id": "S05",
+      "id": "S07",
       "at": "turkiye.gov.tr adresine",
       "startSec": 15.317,
-      "endSec": 28.698,
+      "endSec": 23.917,
       "chapter": null,
-      "narration": "turkiye.gov.tr adresine giriş yap, arama çubuğuna Ticari Elektronik İleti Yönetim Sistemi yaz ve Ticaret Bakanlığı’na ait hizmete tıkla. Açılan sayfada Uygulamaya Git butonuna basarak İYS vatandaş paneline geç."
+      "narration": "turkiye.gov.tr adresine giriş yap, arama çubuğuna Ticari Elektronik İleti Yönetim Sistemi yaz ve Ticaret Bakanlığı’na ait hizmete tıkla."
     },
     {
-      "id": "S06",
+      "id": "S08",
+      "at": "Açılan sayfada",
+      "startSec": 23.917,
+      "endSec": 28.698,
+      "chapter": null,
+      "narration": "Açılan sayfada Uygulamaya Git butonuna basarak İYS vatandaş paneline geç."
+    },
+    {
+      "id": "S09",
       "at": "İkinci nokta",
       "startSec": 28.698,
       "endSec": 32.671,
@@ -53,7 +77,7 @@
       "narration": "İkinci nokta, numaranı ve e-postanı seçip tüm izinleri görmek."
     },
     {
-      "id": "S07",
+      "id": "S10",
       "at": "Üst menüden",
       "startSec": 32.671,
       "endSec": 43.589,
@@ -61,7 +85,7 @@
       "narration": "Üst menüden İletişim Adreslerim sekmesine gir, cep telefonu numaranın yanındaki İzinleri Yönet butonuna tıkla. Bugüne kadar alışveriş yaptığın veya bilgilerini paylaştığın tüm markalar burada listelenir."
     },
     {
-      "id": "S08",
+      "id": "S11",
       "at": "Çağrı merkezi sana",
       "startSec": 43.589,
       "endSec": 54.417,
@@ -69,7 +93,7 @@
       "narration": "Çağrı merkezi sana sistemimizden numaranızı sildik, bir daha aranmazsınız dese bile izin İYS ekranında açık kaldığı sürece aramalar kesilmez; sözlü söze değil doğrudan resmi ekrana güven."
     },
     {
-      "id": "S09",
+      "id": "S12",
       "at": "Şimdi tüm onayları",
       "startSec": 54.417,
       "endSec": 57.626,
@@ -77,7 +101,7 @@
       "narration": "Şimdi tüm onayları tek seferde RED konumuna çekiyoruz."
     },
     {
-      "id": "S10",
+      "id": "S13",
       "at": "Üçüncü nokta",
       "startSec": 57.626,
       "endSec": 60.453,
@@ -85,7 +109,7 @@
       "narration": "Üçüncü nokta, onayları RED konumuna çekmek."
     },
     {
-      "id": "S11",
+      "id": "S14",
       "at": "İstemediğin her",
       "startSec": 60.453,
       "endSec": 69.071,
@@ -93,15 +117,15 @@
       "narration": "İstemediğin her markanın üzerine tıkla; Arama, Mesaj ve varsa E-posta kutucuklarının tamamını ONAY durumundan RED durumuna çevirip Kaydet butonuna bas."
     },
     {
-      "id": "S12",
-      "at": "Yasal olarak şirketler",
+      "id": "S15",
+      "at": "Yasal olarak",
       "startSec": 69.071,
       "endSec": 74.935,
       "chapter": null,
       "narration": "Yasal olarak şirketler bu reddi en geç üç iş günü içinde sistemlerine uygulayıp sana ulaşmayı durdurmak zorundadır."
     },
     {
-      "id": "S13",
+      "id": "S16",
       "at": "Seni en çok",
       "startSec": 74.935,
       "endSec": 83.744,
@@ -109,7 +133,7 @@
       "narration": "Seni en çok hangi sektörden veya firmadan izinsiz reklam mesajları ve aramaları bunaltıyor? Aşağıya yaz, bu şikayet yolunun en çok nerede işe yaradığını görelim."
     },
     {
-      "id": "S14",
+      "id": "S17",
       "at": "Dördüncü nokta",
       "startSec": 83.744,
       "endSec": 88.435,
@@ -117,7 +141,7 @@
       "narration": "Dördüncü nokta, reddettiğin halde hala mesaj atan firmayı şikayet etmek."
     },
     {
-      "id": "S15",
+      "id": "S18",
       "at": "Üç iş günü geçtikten",
       "startSec": 88.435,
       "endSec": 97.035,
@@ -125,7 +149,7 @@
       "narration": "Üç iş günü geçtikten sonra aynı firmadan tekrar reklam gelirse mesajın tarihini, saatini ve gönderen başlığını gösteren ekran görüntüsü al."
     },
     {
-      "id": "S16",
+      "id": "S19",
       "at": "e-Devlet arama çubuğuna Ticari",
       "startSec": 97.035,
       "endSec": 101.989,
@@ -133,7 +157,7 @@
       "narration": "e-Devlet arama çubuğuna Ticari Elektronik İleti Şikayet Sistemi yaz, yeni şikayet oluştur,"
     },
     {
-      "id": "S17",
+      "id": "S20",
       "at": "firma bilgilerini",
       "startSec": 101.989,
       "endSec": 108.508,
@@ -141,7 +165,7 @@
       "narration": "firma bilgilerini ve ekran görüntüsünü yükleyip gönder; firmaya yüksek idari para cezası kesilir."
     },
     {
-      "id": "S18",
+      "id": "S21",
       "at": "Çoğu rehber",
       "startSec": 108.508,
       "endSec": 114.28,
@@ -149,7 +173,7 @@
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
-      "id": "S19",
+      "id": "S22",
       "at": "Şikayet sırasını",
       "startSec": 114.28,
       "endSec": 120.835,
@@ -157,7 +181,7 @@
       "narration": "Şikayet sırasını ve 3 iş günü kuralını unutmamak için ekrandaki İYS kontrol kartının ekran görüntüsünü alabilirsin."
     },
     {
-      "id": "S20",
+      "id": "S23",
       "at": "Hak kaybı",
       "startSec": 120.835,
       "endSec": 125.48,
@@ -165,7 +189,7 @@
       "narration": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
     },
     {
-      "id": "S21",
+      "id": "S24",
       "at": "İYS ekranında hiç",
       "startSec": 125.48,
       "endSec": 131.153,
@@ -173,7 +197,7 @@
       "narration": "İYS ekranında hiç görünmeyen yasa dışı bahis ve yabancı spam mesajları nasıl durduracaksın?"
     },
     {
-      "id": "S22",
+      "id": "S25",
       "at": "Son nokta",
       "startSec": 131.153,
       "endSec": 135.117,
@@ -181,7 +205,7 @@
       "narration": "Son nokta, yasa dışı bahis ve yabancı spam mesajlar için B planı."
     },
     {
-      "id": "S23",
+      "id": "S26",
       "at": "İYS’de çıkmayan",
       "startSec": 135.117,
       "endSec": 145.426,
@@ -189,7 +213,7 @@
       "narration": "İYS’de çıkmayan yasa dışı bahis SMS’lerini telefonundaki spam bildirimiyle engelleyip ekran görüntüsüyle BTK Tüketici Şikayet ekranından bildirerek ilgili hatların kapatılmasını sağla."
     },
     {
-      "id": "S24",
+      "id": "S27",
       "at": "Süreç takvimi",
       "startSec": 145.426,
       "endSec": 157.153,
@@ -197,7 +221,7 @@
       "narration": "Süreç takvimi nettir: İYS üzerinden reddettiğin izinler en geç 3 iş günü içinde tüm firmalar için hukuken bağlayıcı hale gelir; ihlal eden firmalara Ticaret Bakanlığı doğrudan idari ceza keser."
     },
     {
-      "id": "S25",
+      "id": "S28",
       "at": "Telefon numaranı",
       "startSec": 157.153,
       "endSec": 173.238,
