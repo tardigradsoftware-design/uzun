@@ -136,7 +136,7 @@ const OneMonth: React.FC = () => { const { t, T } = useShot(); const b = T('baş
   return <AbsoluteFill>
     <CalFlip t={t} at={0} labels={['1', '5', '10', '15', '20', '25', '30', '31']} every={1.6} head="TAHLİYE + 1 AY" style={{ left: 200, top: 280 }} />
     {t >= b && <Spring at={b} style={{ left: 760, top: 260 }}><div style={{ padding: '18px 30px', borderRadius: 16, background: '#F6F7FB', fontFamily: F.d, fontWeight: 900, fontSize: 40, color: C.dim }}>Takip / dava YOK ✕</div></Spring>}
-    {t >= g && <StrikeReplace t={t} at={g} from="TAAHHÜTNAME" to="HUKUKEN GEÇERSİZ" size={90} style={{ left: 760, top: 460 }} />}
+    {t >= g && <StrikeReplace t={t} at={g} from="TAAHHÜTNAME" to="HUKUKEN GEÇERSİZ" size={90} style={{ left: 600, top: 460 }} />}
   </AbsoluteFill>; };
 const SevenDays: React.FC = () => { const { t, T } = useShot(); const d = T('icra dairesine'); const left = Math.max(0, 7 - Math.floor(t / 4)); // DAT-33
   return <AbsoluteFill>

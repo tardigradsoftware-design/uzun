@@ -141,7 +141,7 @@ const Expert: React.FC = () => { const { t, T } = useShot(); const f = T('faizi'
     <div style={{ position: 'absolute', left: 180, top: 360, padding: '6px 16px', borderRadius: 10, background: C.purple, fontFamily: F.u, fontWeight: 800, fontSize: 22, color: '#fff' }}>BAĞIMSIZ EKSPER</div>
     <div style={{ position: 'absolute', left: 560, top: 320 }}><Pie p={1 / 3 + (2 / 3) * r(t, 6, 18)} size={360} color={C.green} /></div>
     {t >= f && <><div style={{ position: 'absolute', left: 1300, top: 620, transform: 'scale(0.55)', transformOrigin: '0 0' }}><BankCard glow style={{ position: 'relative' }} /></div><Flock t={t} at={f} from={[760, 500]} to={[1460, 700]} n={8} kind="note" every={1.1} dur={14} arc={180} /></>}
-    <Pop3 t={t} at={f} text="FARK + FAİZ + MASRAF" size={80} color={C.green} style={{ left: 1000, top: 200 }} />
+    <Pop3 t={t} at={f} text="FARK + FAİZ + MASRAF" size={72} color={C.green} style={{ left: 700, top: 150 }} />
     <Sfx at={f} name="cash" volume={0.4} />
   </AbsoluteFill>; };
 const Timeline: React.FC = () => { const { t, T } = useShot(); const a = T('15 iş günüdür'); const b = T('2 ila 4'); const p = t >= b ? 1 : t >= a ? 0.4 : 0;

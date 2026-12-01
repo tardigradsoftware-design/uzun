@@ -58,7 +58,7 @@ const FlyAway: React.FC = () => { const { t } = useShot();
     <Sfx at={0} name="whoosh" volume={0.3} />
   </AbsoluteFill>; };
 const OneRequest: React.FC = () => { const { t } = useShot(); const c = crash(t, 4);
-  return <AbsoluteFill style={{ transform: `translateX(${c.x}px)` }}><Spring at={0} style={{ left: 300, top: 320 }}><Doc title="DİLEKÇE" style={{ position: 'relative', transform: 'rotate(-4deg)' }} /></Spring><Spring at={4} style={{ left: 860, top: 360 }}><Lock s={1.2} style={{ position: 'relative' }} /></Spring><Pop3 t={t} at={4} text="BLOKE TALEBİ" size={110} color={C.red} style={{ left: 1100, top: 440 }} /><Sfx at={4} name="impact" volume={0.5} /></AbsoluteFill>; };
+  return <AbsoluteFill style={{ transform: `translateX(${c.x}px)` }}><Spring at={0} style={{ left: 300, top: 320 }}><Doc title="DİLEKÇE" style={{ position: 'relative', transform: 'rotate(-4deg)' }} /></Spring><Spring at={4} style={{ left: 860, top: 360 }}><Lock s={1.2} style={{ position: 'relative' }} /></Spring><Pop3 t={t} at={4} text="BLOKE TALEBİ" size={110} color={C.red} style={{ left: 170, top: 110 }} /><Sfx at={4} name="impact" volume={0.5} /></AbsoluteFill>; };
 
 /* ════════ GÖVDE ════════ */
 const Ivr: React.FC = () => { const { t, T } = useShot(); const m = T('dolandırıcılık menüsüne');
@@ -152,7 +152,7 @@ const Ad: React.FC<{ s?: number; style?: React.CSSProperties }> = ({ s = 1, styl
 const TrapTeaser: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill><Slam at={0} text="İKİNCİ TUZAK" size={120} color={C.hi} style={{ left: 140, top: 170 }} /><Bob amp={6} style={{ left: 200, top: 420 }}><Ad s={0.75} style={{ position: 'relative' }} /></Bob>{t >= 12 && <Spring at={12} style={{ left: 1040, top: 360 }}><div style={{ width: 540, height: 380, borderRadius: 36, background: C.panel2, border: `6px solid ${C.gold}`, display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 80, color: C.hi }}>REKLAM OYUNU</div></Spring>}</AbsoluteFill>; };
 const AdQuestion: React.FC = () => { const { t } = useShot();
-  return <AbsoluteFill><Ad style={{ left: 260, top: 330, transform: `rotate(${Math.sin(t / 8) * 2}deg)` }} /><Pop3 t={t} at={4} text="EN TEHLİKELİ OYUN?" size={90} color={C.hi} style={{ left: 1000, top: 460 }} /></AbsoluteFill>; };
+  return <AbsoluteFill><Ad style={{ left: 650, top: 400, transform: `rotate(${Math.sin(t / 8) * 2}deg)` }} /><Pop3 t={t} at={4} text="EN TEHLİKELİ OYUN?" size={100} color={C.hi} style={{ left: 170, top: 120 }} /></AbsoluteFill>; };
 const NoTrust: React.FC = () => { const { t, T } = useShot(); const g = T('asla güvenip'); const d = T('dosya numaranla');
   return <AbsoluteFill style={{ transform: `translateY(${jolt(t, g)}px)` }}>
     <Ad style={{ left: 200, top: 300, opacity: t >= g ? 0.5 : 1 }} />

@@ -127,7 +127,7 @@ const CardTip: React.FC = () => { const { t, T } = useShot(); const a = T('asıl
 const WhatTeaser: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill><Slam at={0} text="İTİRAZDAN SONRA?" size={110} color={C.hi} style={{ left: 140, top: 170 }} /><Bob amp={6} style={{ left: 260, top: 400 }}><StopSign /></Bob>{t >= 12 && <Spring at={12} style={{ left: 1040, top: 330 }}><div style={{ width: 540, height: 420, borderRadius: 36, background: C.panel2, border: `6px solid ${C.gold}`, display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 80, color: C.hi }}>TAKİP DURUR</div></Spring>}</AbsoluteFill>; };
 const WhatHappens: React.FC = () => { const { t } = useShot();
-  return <AbsoluteFill><Order style={{ left: 300, top: 300 }} /><Pop3 t={t} at={4} text="SANİYESİNDE NE OLUR?" size={90} color={C.hi} style={{ left: 1000, top: 440 }} /></AbsoluteFill>; };
+  return <AbsoluteFill><Order style={{ left: 650, top: 380 }} /><Pop3 t={t} at={4} text="SANİYESİNDE NE OLUR?" size={100} color={C.hi} style={{ left: 170, top: 120 }} /></AbsoluteFill>; };
 const Stopped: React.FC = () => { const { t, T } = useShot(); const h = T('haciz'); const d = T('dava açıp');
   return <AbsoluteFill>
     <Spring at={0} style={{ left: 200, top: 300 }}><StopSign s={1.3} /></Spring>
