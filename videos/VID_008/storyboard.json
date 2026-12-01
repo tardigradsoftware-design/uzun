@@ -24,20 +24,44 @@
       "id": "S03",
       "at": "6502 sayılı",
       "startSec": 5.345,
-      "endSec": 10.683,
+      "endSec": 7.868,
       "chapter": null,
-      "narration": "6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralı, ispat yükünü tamamen satıcının sırtına yüklüyor."
+      "narration": "6502 sayılı Tüketici Kanunu’nun ilk altı ay kuralı,"
     },
     {
       "id": "S04",
-      "at": "Tek kuruş",
-      "startSec": 10.683,
-      "endSec": 15.71,
+      "at": "ispat yükünü",
+      "startSec": 7.868,
+      "endSec": 10.683,
       "chapter": null,
-      "narration": "Tek kuruş tamir parası ödemeden cihazını sıfırıyla değiştirmenin veya paranı geri almanın yolu burada."
+      "narration": "ispat yükünü tamamen satıcının sırtına yüklüyor."
     },
     {
       "id": "S05",
+      "at": "Tek kuruş",
+      "startSec": 10.683,
+      "endSec": 11.906,
+      "chapter": null,
+      "narration": "Tek kuruş tamir parası ödemeden"
+    },
+    {
+      "id": "S06",
+      "at": "cihazını sıfırıyla",
+      "startSec": 11.906,
+      "endSec": 13.724,
+      "chapter": null,
+      "narration": "cihazını sıfırıyla değiştirmenin veya"
+    },
+    {
+      "id": "S07",
+      "at": "paranı geri",
+      "startSec": 13.724,
+      "endSec": 15.71,
+      "chapter": null,
+      "narration": "paranı geri almanın yolu burada."
+    },
+    {
+      "id": "S08",
       "at": "Öncelikle",
       "startSec": 15.71,
       "endSec": 18.901,
@@ -45,15 +69,23 @@
       "narration": "Öncelikle, ilk altı ay ispat yükü kuralını bilmek."
     },
     {
-      "id": "S06",
-      "at": "Ürünü teslim",
+      "id": "S09",
+      "at": "Ürünü teslim aldığın",
       "startSec": 18.901,
-      "endSec": 32.501,
+      "endSec": 26.41,
       "chapter": null,
-      "narration": "Ürünü teslim aldığın tarihten itibaren ilk altı ay içinde ortaya çıkan arızalarda kanun, kusurun satış anında var olduğunu kabul eder. Yani cihazı senin bozduğunu satıcı teknik olarak kanıtlamak zorundadır; ispat yükü tüketiciye yüklenemez."
+      "narration": "Ürünü teslim aldığın tarihten itibaren ilk altı ay içinde ortaya çıkan arızalarda kanun, kusurun satış anında var olduğunu kabul eder."
     },
     {
-      "id": "S07",
+      "id": "S10",
+      "at": "Yani cihazı",
+      "startSec": 26.41,
+      "endSec": 32.501,
+      "chapter": null,
+      "narration": "Yani cihazı senin bozduğunu satıcı teknik olarak kanıtlamak zorundadır; ispat yükü tüketiciye yüklenemez."
+    },
+    {
+      "id": "S11",
       "at": "Bunun yanında",
       "startSec": 32.501,
       "endSec": 36.564,
@@ -61,15 +93,23 @@
       "narration": "Bunun yanında, ücret onayı vermeden servis belgesini teslim almak."
     },
     {
-      "id": "S08",
+      "id": "S12",
       "at": "Servis senden",
       "startSec": 36.564,
-      "endSec": 51.491,
+      "endSec": 40.264,
       "chapter": null,
-      "narration": "Servis senden ücretli tamir onayı istediğinde kesinlikle onay verme. Ürünü teslim alırken üzerinde cihaz seri numarası, başvuru tarihi, arıza açıklaması ve Kullanıcı Hatası ifadesi yazılı imzalı teknik servis formunu ve alış faturanı mutlaka sakla."
+      "narration": "Servis senden ücretli tamir onayı istediğinde kesinlikle onay verme."
     },
     {
-      "id": "S09",
+      "id": "S13",
+      "at": "Ürünü teslim alırken",
+      "startSec": 40.264,
+      "endSec": 51.491,
+      "chapter": null,
+      "narration": "Ürünü teslim alırken üzerinde cihaz seri numarası, başvuru tarihi, arıza açıklaması ve Kullanıcı Hatası ifadesi yazılı imzalı teknik servis formunu ve alış faturanı mutlaka sakla."
+    },
+    {
+      "id": "S14",
       "at": "Yetkili servis sana",
       "startSec": 51.491,
       "endSec": 63.973,
@@ -77,7 +117,7 @@
       "narration": "Yetkili servis sana bu arıza kullanıcı hatası, tamir ücretini ödemeden cihazı yapmayız derse vereceğin net cevap şu: İlk altı ayda ispat yükü sizdedir, ücret onayı vermiyorum, kaşeli servis raporunuzu teslim edin."
     },
     {
-      "id": "S10",
+      "id": "S15",
       "at": "Şimdi kanunun",
       "startSec": 63.973,
       "endSec": 67.537,
@@ -85,7 +125,7 @@
       "narration": "Şimdi kanunun sana verdiği dört güçlü seçimlik hakka geçiyoruz."
     },
     {
-      "id": "S11",
+      "id": "S16",
       "at": "Gelelim asıl",
       "startSec": 67.537,
       "endSec": 71.573,
@@ -93,7 +133,7 @@
       "narration": "Gelelim asıl kısma, dört seçimlik hakkından en avantajlısını seçmek."
     },
     {
-      "id": "S12",
+      "id": "S17",
       "at": "Kanuna göre",
       "startSec": 71.573,
       "endSec": 81.246,
@@ -101,7 +141,7 @@
       "narration": "Kanuna göre sadece ücretsiz onarımı beklemek zorunda değilsin; ürünün ayıpsız sıfır misli ile değişimini ya da ödediğin fatura bedelinin iadesini doğrudan seçme hakkın vardır."
     },
     {
-      "id": "S13",
+      "id": "S18",
       "at": "Sana da garantili",
       "startSec": 81.246,
       "endSec": 90.555,
@@ -109,7 +149,7 @@
       "narration": "Sana da garantili telefon, bilgisayar veya beyaz eşya için kullanıcı hatası denilip yüksek tamir faturası çıkarıldı mı? Hangi markada yaşadığını aşağıya yaz, herkes bilsin."
     },
     {
-      "id": "S14",
+      "id": "S19",
       "at": "Bir diğer önemli",
       "startSec": 90.555,
       "endSec": 94.364,
@@ -117,7 +157,7 @@
       "narration": "Bir diğer önemli nokta, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak."
     },
     {
-      "id": "S15",
+      "id": "S20",
       "at": "e-Devlet’te Tüketici",
       "startSec": 94.364,
       "endSec": 99.437,
@@ -125,7 +165,7 @@
       "narration": "e-Devlet’te Tüketici Hakem Heyetlerine Başvuru yazıp uygulamaya gir, Yeni Başvuru’ya tıkla."
     },
     {
-      "id": "S16",
+      "id": "S21",
       "at": "Faturandaki satıcı",
       "startSec": 99.437,
       "endSec": 106.628,
@@ -133,7 +173,7 @@
       "narration": "Faturandaki satıcı vergi numarasını gir, tutarı yaz ve talep türü olarak Ayıpsız Misli ile Değişim veya Bedel İadesi seç."
     },
     {
-      "id": "S17",
+      "id": "S22",
       "at": "Açıklama kutusuna",
       "startSec": 106.628,
       "endSec": 116.955,
@@ -141,7 +181,7 @@
       "narration": "Açıklama kutusuna ürünün ilk altı ayda arızalandığını, 6502 sayılı kanun madde 10 gereği ispat yükünün satıcıda olduğunu yazıp fatura ve servis formunu PDF olarak yükle."
     },
     {
-      "id": "S18",
+      "id": "S23",
       "at": "Çoğu rehber",
       "startSec": 116.955,
       "endSec": 122.537,
@@ -149,7 +189,7 @@
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
-      "id": "S19",
+      "id": "S24",
       "at": "Başvuru belgelerini",
       "startSec": 122.537,
       "endSec": 128.901,
@@ -157,7 +197,7 @@
       "narration": "Başvuru belgelerini ve 6 ay kuralını unutmamak için ekrandaki garanti hakları özet kartının ekran görüntüsünü alabilirsin."
     },
     {
-      "id": "S20",
+      "id": "S25",
       "at": "Tek bir hak",
       "startSec": 128.901,
       "endSec": 133.991,
@@ -165,7 +205,7 @@
       "narration": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
     },
     {
-      "id": "S21",
+      "id": "S26",
       "at": "Peki hakem heyeti",
       "startSec": 133.991,
       "endSec": 139.501,
@@ -173,7 +213,7 @@
       "narration": "Peki hakem heyeti sürecinde bilirkişi ücretini kim öder ve karar sonrası satıcı direnirse ne yapılır?"
     },
     {
-      "id": "S22",
+      "id": "S27",
       "at": "Son olarak",
       "startSec": 139.501,
       "endSec": 142.691,
@@ -181,7 +221,7 @@
       "narration": "Son olarak, ücretsiz bilirkişi incelemesi ve icra."
     },
     {
-      "id": "S23",
+      "id": "S28",
       "at": "Heyet cihazı",
       "startSec": 142.691,
       "endSec": 151.21,
@@ -189,7 +229,7 @@
       "narration": "Heyet cihazı tarafsız bilirkişiye ücretsiz inceletir; lehine karar çıktığında satıcı uymazsa kararla birlikte doğrudan icra takibi başlatıp hakkını alırsın."
     },
     {
-      "id": "S24",
+      "id": "S29",
       "at": "Süreç takvimi",
       "startSec": 151.21,
       "endSec": 162.191,
@@ -197,7 +237,7 @@
       "narration": "Süreç takvimi nettir: e-Devlet TÜBİS başvurusu sonrası ücretsiz bilirkişi incelemesi yapılır ve ortalama 2 ila 4 ay içinde sıfır ürün değişimi veya tam para iadesi kararı kesinleşir."
     },
     {
-      "id": "S25",
+      "id": "S30",
       "at": "Yetkili servisin",
       "startSec": 162.191,
       "endSec": 181.013,
