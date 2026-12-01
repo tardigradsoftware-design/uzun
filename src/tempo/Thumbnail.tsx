@@ -4,6 +4,7 @@ import { AbsoluteFill, Img, staticFile } from 'remotion';
 import { loadBrandFonts } from '../themes/fonts';
 import { C, Coin, F } from './art';
 import { KalemPose } from './host/actor';
+import { BrandBadge } from './brand';
 import type { ThumbSpec } from './engine';
 
 loadBrandFonts();
@@ -39,6 +40,7 @@ const PhotoThumb: React.FC<{ spec: ThumbSpec }> = ({ spec }) => {
           <path d={p.arrow} fill="none" stroke={C.red} strokeWidth="18" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       )}
+      <BrandBadge />
     </AbsoluteFill>
   );
 };
@@ -52,5 +54,6 @@ export const Thumbnail: React.FC<{ spec: ThumbSpec; id?: string }> = ({ spec }) 
       {spec.lines.map((l, i) => <div key={i} style={{ fontFamily: F.d, fontWeight: 900, fontSize: 124, lineHeight: 1, letterSpacing: '-0.045em', color: TONE[l.tone ?? 'white'], textShadow: '0 6px 0 rgba(15,23,42,0.12)' }}>{l.text}</div>)}
     </div>
     {spec.badge && <div style={{ position: 'absolute', left: 110, bottom: 90, padding: '18px 36px', borderRadius: 999, background: C.gold, fontFamily: F.d, fontWeight: 900, fontSize: 60, color: C.ink }}>{spec.badge}</div>}
+    <BrandBadge />
   </AbsoluteFill>
 );

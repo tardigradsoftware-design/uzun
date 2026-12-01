@@ -3,6 +3,7 @@
  * motor kesme, vuruş yakınlaşması, kayma, sarsıntı, flaş, kesme sesi, altyazı, ses ve 10 sn bitiş ekranını ekler.
  */
 import React, { createContext, useContext, useLayoutEffect, useMemo, useRef } from 'react';
+import { Brand, CHANNEL } from './brand';
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { loadBrandFonts } from '../themes/fonts';
 import { TICK, useTick } from '../animations/motion';
@@ -147,6 +148,7 @@ const EndScreen: React.FC = () => {
       <div style={{ position: 'absolute', left: 170, top: 300, width: 922, height: 518, borderRadius: 18, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.94 + 0.06 * p})` }} />
       <div style={{ position: 'absolute', left: 1290, top: 338, width: 441, height: 441, borderRadius: 999, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.9 + 0.1 * p})` }} />
       <div style={{ position: 'absolute', left: 1100, top: 520, opacity: p }}><KalemPose g="wave" e="mutlu" size={190} t={t} mouth={0} /></div>
+      <div style={{ position: 'absolute', left: 1290, width: 441, top: 250, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 48, letterSpacing: '-0.02em', color: C.fg, opacity: p }}>{CHANNEL}</div>
       <div style={{ position: 'absolute', left: 1290, width: 441, top: 820, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 44, color: C.red, opacity: p }}>ABONE OL</div>
     </AbsoluteFill>
   );
@@ -182,6 +184,7 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
             </Sequence>
           );
         })}
+        {now < narEnd && <Brand t={now * TICK} />}
         {now < narEnd && <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} />}
         {cue && now < narEnd && <Caption words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} />}
         <Sequence from={Math.round(win.start * fps)} durationInFrames={Math.round((win.total - win.start) * fps)}><EndScreen /></Sequence>
