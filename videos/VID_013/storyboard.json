@@ -8,36 +8,44 @@
       "id": "S01",
       "at": "İnternetten aldığın",
       "startSec": 0,
-      "endSec": 3.614,
+      "endSec": 2.083,
       "chapter": null,
-      "narration": "İnternetten aldığın ürüne 'kutusu açıldı, jelatini söküldü, iade alamayız'"
+      "narration": "İnternetten aldığın ürüne 'kutusu açıldı,"
     },
     {
       "id": "S02",
-      "at": "diyen satıcı",
-      "startSec": 3.614,
-      "endSec": 5.968,
+      "at": "jelatini",
+      "startSec": 2.083,
+      "endSec": 4.622,
       "chapter": null,
-      "narration": "diyen satıcı açıkça kanunu çiğniyor."
+      "narration": "jelatini söküldü, iade alamayız' diyen satıcı açıkça"
     },
     {
       "id": "S03",
-      "at": "Mesafeli Satışlar",
-      "startSec": 5.968,
-      "endSec": 9.991,
+      "at": "kanunu çiğniyor",
+      "startSec": 4.622,
+      "endSec": 5.968,
       "chapter": null,
-      "narration": "Mesafeli Satışlar Yönetmeliği’ndeki 14 günlük koşulsuz cayma hakkını kullanırken"
+      "narration": "kanunu çiğniyor."
     },
     {
       "id": "S04",
-      "at": "satıcıların en sık",
-      "startSec": 9.991,
-      "endSec": 13.75,
+      "at": "Mesafeli Satışlar",
+      "startSec": 5.968,
+      "endSec": 11.352,
       "chapter": null,
-      "narration": "satıcıların en sık sığındığı hijyen istisnası tuzağını baştan bozalım."
+      "narration": "Mesafeli Satışlar Yönetmeliği’ndeki 14 günlük koşulsuz cayma hakkını kullanırken satıcıların en sık sığındığı"
     },
     {
       "id": "S05",
+      "at": "hijyen istisnası",
+      "startSec": 11.352,
+      "endSec": 13.75,
+      "chapter": null,
+      "narration": "hijyen istisnası tuzağını baştan bozalım."
+    },
+    {
+      "id": "S06",
       "at": "İlk hamle",
       "startSec": 13.75,
       "endSec": 17.241,
@@ -45,15 +53,23 @@
       "narration": "İlk hamle, cayma hakkının istisnalarını kontrol etmek."
     },
     {
-      "id": "S06",
+      "id": "S07",
       "at": "Ürünü teslim aldığın",
       "startSec": 17.241,
-      "endSec": 35.532,
+      "endSec": 22.696,
       "chapter": null,
-      "narration": "Ürünü teslim aldığın günden itibaren 14 gün içinde hiçbir sebep göstermeden iade edebilirsin. İç giyim, küpe, kulak içi kulaklık, tek kullanımlık kozmetik ve kişiye özel üretilen ürünler hariç; elektronik, giyim veya ev eşyasını kontrol etmek için kutusunu açmak iade hakkını asla bitirmez."
+      "narration": "Ürünü teslim aldığın günden itibaren 14 gün içinde hiçbir sebep göstermeden iade edebilirsin."
     },
     {
-      "id": "S07",
+      "id": "S08",
+      "at": "İç giyim",
+      "startSec": 22.696,
+      "endSec": 35.532,
+      "chapter": null,
+      "narration": "İç giyim, küpe, kulak içi kulaklık, tek kullanımlık kozmetik ve kişiye özel üretilen ürünler hariç; elektronik, giyim veya ev eşyasını kontrol etmek için kutusunu açmak iade hakkını asla bitirmez."
+    },
+    {
+      "id": "S09",
       "at": "Hemen ardından",
       "startSec": 35.532,
       "endSec": 40.123,
@@ -61,7 +77,7 @@
       "narration": "Hemen ardından, 14 gün dolmadan platform üzerinden resmi talep açmak."
     },
     {
-      "id": "S08",
+      "id": "S10",
       "at": "Süreyi kaçırmamak",
       "startSec": 40.123,
       "endSec": 48.568,
@@ -69,7 +85,7 @@
       "narration": "Süreyi kaçırmamak için alışveriş yaptığın e-ticaret sitesindeki Siparişlerim ekranından İade Talebi Oluştur butonuna bas ve kargo iade kodunu al."
     },
     {
-      "id": "S09",
+      "id": "S11",
       "at": "Ürünü kargoya",
       "startSec": 48.568,
       "endSec": 54.605,
@@ -77,15 +93,23 @@
       "narration": "Ürünü kargoya vermeden önce hasarsız olduğunu gösteren fotoğraf çek ve kargo teslim fişini sakla."
     },
     {
-      "id": "S10",
-      "at": "Satıcı sana",
+      "id": "S12",
+      "at": "Satıcı sana ürünün",
       "startSec": 54.605,
-      "endSec": 72.132,
+      "endSec": 69.605,
       "chapter": null,
-      "narration": "Satıcı sana ürünün kutusunu ve jelatinini açmışsınız, hijyen veya yeniden satılamaz gerekçesiyle iade alamayız derse vereceğin net cevap şu: Yasal inceleme hakkımı kullandım, 14 gün içinde koşulsuz cayma hakkım vardır, ret kararınızı yazılı iletin. Şimdi kanıt dosyasını hazırlamaya geçiyoruz."
+      "narration": "Satıcı sana ürünün kutusunu ve jelatinini açmışsınız, hijyen veya yeniden satılamaz gerekçesiyle iade alamayız derse vereceğin net cevap şu: Yasal inceleme hakkımı kullandım, 14 gün içinde koşulsuz cayma hakkım vardır, ret kararınızı yazılı iletin."
     },
     {
-      "id": "S11",
+      "id": "S13",
+      "at": "Şimdi kanıt dosyasını",
+      "startSec": 69.605,
+      "endSec": 72.132,
+      "chapter": null,
+      "narration": "Şimdi kanıt dosyasını hazırlamaya geçiyoruz."
+    },
+    {
+      "id": "S14",
       "at": "Sıradaki hamle",
       "startSec": 72.132,
       "endSec": 75.441,
@@ -93,7 +117,7 @@
       "narration": "Sıradaki hamle, satıcı reddederse kanıtları toplamak."
     },
     {
-      "id": "S12",
+      "id": "S15",
       "at": "Satıcı ambalaj",
       "startSec": 75.441,
       "endSec": 84.714,
@@ -101,7 +125,7 @@
       "narration": "Satıcı ambalaj açıldı bahanesiyle ürünü sana geri gönderirse, platformdaki ret mesajının, sipariş detayının ve e-faturanın ekran görüntülerini PDF yap."
     },
     {
-      "id": "S13",
+      "id": "S16",
       "at": "Senin de kutusunu",
       "startSec": 84.714,
       "endSec": 93.814,
@@ -109,7 +133,7 @@
       "narration": "Senin de kutusunu açtığın için iadesi reddedilen bir internet alışverişin oldu mu? Hangi sitede veya üründe yaşadığını aşağıya yaz, herkes satıcı bahanelerini görsün."
     },
     {
-      "id": "S14",
+      "id": "S17",
       "at": "Atlamaman gereken",
       "startSec": 93.814,
       "endSec": 98.059,
@@ -117,7 +141,7 @@
       "narration": "Atlamaman gereken detay, e-Devlet Tüketici Hakem Heyeti başvurusu yapmak."
     },
     {
-      "id": "S15",
+      "id": "S18",
       "at": "e-Devlet arama",
       "startSec": 98.059,
       "endSec": 104.068,
@@ -125,7 +149,7 @@
       "narration": "e-Devlet arama çubuğuna Tüketici Hakem Heyetlerine Başvuru yaz, Uygulamaya Git ve Yeni Başvuru’ya tıkla."
     },
     {
-      "id": "S16",
+      "id": "S19",
       "at": "Faturandaki satıcı",
       "startSec": 104.068,
       "endSec": 109.687,
@@ -133,7 +157,7 @@
       "narration": "Faturandaki satıcı vergi numarasını gir, uyuşmazlık tutarını yaz, talep türüne Bedel İadesi seç."
     },
     {
-      "id": "S17",
+      "id": "S20",
       "at": "Açıklamaya teslim",
       "startSec": 109.687,
       "endSec": 120.25,
@@ -141,7 +165,7 @@
       "narration": "Açıklamaya teslim tarihinden itibaren 14 gün içinde 6502 sayılı kanun gereği cayma hakkını kullandığını ve kutu açılımının inceleme amaçlı olduğunu yazıp tüm belgeleri yükle."
     },
     {
-      "id": "S18",
+      "id": "S21",
       "at": "Çoğu rehber",
       "startSec": 120.25,
       "endSec": 125.777,
@@ -149,7 +173,7 @@
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
-      "id": "S19",
+      "id": "S22",
       "at": "14 gün cayma",
       "startSec": 125.777,
       "endSec": 131.787,
@@ -157,7 +181,7 @@
       "narration": "14 gün cayma adımlarını ve istisnaları unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
     },
     {
-      "id": "S20",
+      "id": "S23",
       "at": "Tek bir hak",
       "startSec": 131.787,
       "endSec": 136.514,
@@ -165,7 +189,7 @@
       "narration": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
     },
     {
-      "id": "S21",
+      "id": "S24",
       "at": "Peki hakem heyeti",
       "startSec": 136.514,
       "endSec": 141.877,
@@ -173,7 +197,7 @@
       "narration": "Peki hakem heyeti lehine karar verdikten sonra satıcı hala paranı yatırmazsa ne yapacaksın?"
     },
     {
-      "id": "S22",
+      "id": "S25",
       "at": "Son aşamada",
       "startSec": 141.877,
       "endSec": 144.014,
@@ -181,7 +205,7 @@
       "narration": "Son aşamada, karar sonrası süreç."
     },
     {
-      "id": "S23",
+      "id": "S26",
       "at": "Başvuru tamamen",
       "startSec": 144.014,
       "endSec": 153.15,
@@ -189,7 +213,7 @@
       "narration": "Başvuru tamamen ücretsizdir; karar lehine çıktığında satıcı 15 gün içinde paranı iade etmezse kararla doğrudan icra takibi başlatıp faiziyle tahsil edersin."
     },
     {
-      "id": "S24",
+      "id": "S27",
       "at": "Süreç takvimi",
       "startSec": 153.15,
       "endSec": 163.932,
@@ -197,7 +221,7 @@
       "narration": "Süreç takvimi nettir: Satıcı cayma bildiriminden itibaren 14 gün içinde paranı iade etmek zorundadır; direnirse e-Devlet hakem heyeti ortalama 2 ila 4 ayda paranı kesin olarak geri aldırır."
     },
     {
-      "id": "S25",
+      "id": "S28",
       "at": "İnternet alışverişinde",
       "startSec": 163.932,
       "endSec": 183.517,

@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 1.31%)",
+      "detail": "content on screen throughout (min ink 1.34%)",
       "data": {
-        "inkMean": 0.10698941180833706
+        "inkMean": 0.12484794540869316
       }
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "blank-scenes",
       "status": "pass",
-      "detail": "25 scene midpoints have visual content",
+      "detail": "28 scene midpoints have visual content",
       "data": {
         "framesDir": "/home/runner/work/uzun/uzun/logs/VID_013/qc-frames"
       }
@@ -73,7 +73,7 @@
     {
       "name": "scene-timing",
       "status": "pass",
-      "detail": "25 contiguous scenes covering the narration"
+      "detail": "28 contiguous scenes covering the narration"
     },
     {
       "name": "subtitle-sync",
@@ -83,7 +83,7 @@
     {
       "name": "file-size",
       "status": "warn",
-      "detail": "3.7 MB, 0.2 Mbit/s average"
+      "detail": "3.9 MB, 0.2 Mbit/s average"
     }
   ],
   "ok": true
