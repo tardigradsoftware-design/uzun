@@ -29,7 +29,6 @@ export function chapter(at: string, o: { kicker: string; title: string; titleAt:
 }
 
 /* ── ekran iskeleti ── */
-type Key = { t: number; x: number; y: number; z: number };
 /** odak kamerası: anahtar karelerle (merkez x, y, yakınlık z) yumuşak geçiş */
 export const FocusCam: React.FC<{ keys: Key[]; children: React.ReactNode }> = ({ keys, children }) => {
   const { t } = useShot(); let k = keys[0];
@@ -37,8 +36,10 @@ export const FocusCam: React.FC<{ keys: Key[]; children: React.ReactNode }> = ({
   // kullanıcı tercihi: panelde derin yakınlaşma kalır (alan/odak satırı kadrajın ortasında); taşma denetimi bu kırpmayı saymaz (data-zoom)
   return <AbsoluteFill data-zoom style={{ transform: `translate(${960 - k.x * k.z}px, ${540 - k.y * k.z}px) scale(${k.z})`, transformOrigin: '0 0' }}>{children}</AbsoluteFill>;
 };
-const WX = 310, WY = 150, WW = 1300, WH = 780, BODY = WY + 40 + 96; // pencere ve gövde üstü (sahne koordinatı)
-const Screen: React.FC<{ keys: Key[]; head: string; children: React.ReactNode }> = ({ keys, head, children }) => (
+export const WX = 310, WY = 150, WW = 1300, WH = 780, BODY = WY + 40 + 96; // pencere ve gövde üstü (sahne koordinatı)
+export type Key = { t: number; x: number; y: number; z: number };
+/** e-Devlet benzeri pencere (temsilî) + odak kamerası; çocuklar gövdeye (BODY'den itibaren) yerleşir */
+export const Screen: React.FC<{ keys: Key[]; head: string; children: React.ReactNode }> = ({ keys, head, children }) => (
   <AbsoluteFill>
     <FocusCam keys={keys}>
       <Win w={WW} h={WH} style={{ left: WX, top: WY }}>
@@ -49,8 +50,8 @@ const Screen: React.FC<{ keys: Key[]; head: string; children: React.ReactNode }>
     <div style={{ position: 'absolute', left: WX, top: WY + WH + 14, fontFamily: F.u, fontWeight: 700, fontSize: 22, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI · kişisel bilgiler maskelidir</div>
   </AbsoluteFill>
 );
-const field = (on: boolean): React.CSSProperties => ({ marginTop: 10, height: 84, borderRadius: 14, border: `4px solid ${on ? C.blue : '#D5D9E2'}`, display: 'flex', alignItems: 'center', padding: '0 24px', fontFamily: F.m, fontSize: 38, letterSpacing: '0.06em', color: C.ink, background: '#fff' });
-const btn = (on: boolean, press: boolean): React.CSSProperties => ({ display: 'inline-grid', placeItems: 'center', height: 88, padding: '0 54px', borderRadius: 14, background: on ? '#8E0B16' : C.edv, fontFamily: F.u, fontWeight: 800, fontSize: 34, color: '#fff', transform: `scale(${press ? 0.94 : 1})` });
+export const field = (on: boolean): React.CSSProperties => ({ marginTop: 10, height: 84, borderRadius: 14, border: `4px solid ${on ? C.blue : '#D5D9E2'}`, display: 'flex', alignItems: 'center', padding: '0 24px', fontFamily: F.m, fontSize: 38, letterSpacing: '0.06em', color: C.ink, background: '#fff' });
+export const btn = (on: boolean, press: boolean): React.CSSProperties => ({ display: 'inline-grid', placeItems: 'center', height: 88, padding: '0 54px', borderRadius: 14, background: on ? '#8E0B16' : C.edv, fontFamily: F.u, fontWeight: 800, fontSize: 34, color: '#fff', transform: `scale(${press ? 0.94 : 1})` });
 
 /* ── GİRİŞ ── */
 export function login(at: string, o: { id: string; pass: string; submit: string }): Shot {

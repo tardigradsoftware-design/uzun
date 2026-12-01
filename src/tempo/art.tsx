@@ -147,3 +147,27 @@ export const Lock: React.FC<{ s?: number; style?: React.CSSProperties }> = ({ s 
     <div style={{ width: 200 * s, height: 150 * s, borderRadius: 24 * s, background: C.gold }} />
   </div>
 );
+
+export const House: React.FC<{ style?: React.CSSProperties; children?: React.ReactNode }> = ({ style, children }) => (
+  <div style={{ position: 'absolute', width: 520, height: 460, ...style }}>
+    <svg width="520" height="460" viewBox="0 0 520 460" style={{ position: 'absolute' }}>
+      <path d="M30 210 L260 30 L490 210" fill="none" stroke="#2A3352" strokeWidth="26" strokeLinejoin="round" strokeLinecap="round" />
+      <rect x="80" y="190" width="360" height="250" rx="16" fill="#FFFFFF" stroke="#2A3352" strokeWidth="12" />
+      <rect x="380" y="60" width="44" height="90" fill="#2A3352" />
+    </svg>
+    <div style={{ position: 'absolute', left: 80, top: 190, width: 360, height: 250 }}>{children}</div>
+  </div>
+);
+/** onay kutusu (işaretli / boş / hatalı) */
+export const Check: React.FC<{ on: boolean; label: string; bad?: boolean; s?: number; style?: React.CSSProperties }> = ({ on, label, bad, s = 1, style }) => (
+  <div style={{ display: 'flex', alignItems: 'center', gap: 22 * s, ...style }}>
+    <div style={{ width: 72 * s, height: 72 * s, borderRadius: 14 * s, border: `${6 * s}px solid ${bad ? C.red : on ? C.teal : '#8A93AD'}`, background: on ? C.teal : bad ? '#FDE2E4' : '#fff', display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 52 * s, color: '#fff' }}>{on ? '✓' : ''}</div>
+    <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 58 * s, color: bad ? C.red : C.fg }}>{label}</div>
+  </div>
+);
+export const Shield: React.FC<{ s?: number; style?: React.CSSProperties; ok?: boolean }> = ({ s = 1, style, ok = true }) => (
+  <svg width={260 * s} height={300 * s} viewBox="0 0 260 300" style={{ position: 'absolute', ...style }}>
+    <path d="M130 12 L240 52 V140 C240 214 190 262 130 288 C70 262 20 214 20 140 V52 Z" fill={ok ? C.teal : C.red} stroke="#fff" strokeWidth="10" />
+    <path d={ok ? 'M78 150 L118 190 L186 112' : 'M90 100 L170 200 M170 100 L90 200'} fill="none" stroke="#fff" strokeWidth="22" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
