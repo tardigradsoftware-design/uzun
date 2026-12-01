@@ -33,7 +33,7 @@ const Arm: React.FC<{ from: readonly [number, number]; to: [number, number]; ben
 export const Mascot: React.FC<{ h?: number; pose?: Pose; expr?: Expr; flip?: boolean; style?: React.CSSProperties }> = ({ h = 400, pose = 'idle', expr = 'happy', flip, style }) => {
   const t = useTick();
   const bob = Math.sin(t / 12) * 5, tilt = Math.sin(t / 22) * 2.5;
-  const blink = t % 96 < 4 ? 0.12 : 1;
+  const blink = (t + 60) % 96 < 4 ? 0.12 : 1; // ilk karede (küçük resim) gözler açık
   const wave = Math.sin(t / 3) * 16;
   const brow = expr === 'surprised' ? -10 : 0;
   const look = pose === 'point' ? 5 : pose === 'pointDown' ? 3 : 0, lookY = pose === 'pointDown' ? 5 : 0;
