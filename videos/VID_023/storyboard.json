@@ -1,0 +1,256 @@
+{
+  "id": "VID_023",
+  "title": "Elden Maaş ve Eksik SGK Primi Nasıl İspatlanır? Şikayet ve Tazminat Rehberi",
+  "category": "İş hukuku · Eksik prim",
+  "durationSec": 167.78795986622077,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Patronun maaşının",
+      "startSec": 0,
+      "endSec": 2.968,
+      "chapter": null,
+      "narration": "Patronun maaşının asgari ücret kısmını bankaya yatırıp"
+    },
+    {
+      "id": "S02",
+      "at": "kalanını elden",
+      "startSec": 2.968,
+      "endSec": 5.66,
+      "chapter": null,
+      "narration": "kalanını elden veriyorsa, sadece bugünkü gelirin değil"
+    },
+    {
+      "id": "S03",
+      "at": "kıdem tazminatın",
+      "startSec": 5.66,
+      "endSec": 7.175,
+      "chapter": null,
+      "narration": "kıdem tazminatın ve gelecekteki"
+    },
+    {
+      "id": "S04",
+      "at": "emekli maaşın",
+      "startSec": 7.175,
+      "endSec": 9.375,
+      "chapter": null,
+      "narration": "emekli maaşın da yarı yarıya eriyor. Üstelik"
+    },
+    {
+      "id": "S05",
+      "at": "işten atılma",
+      "startSec": 9.375,
+      "endSec": 11.922,
+      "chapter": null,
+      "narration": "işten atılma korkusu yaşamadan, kimliğini gizleyerek"
+    },
+    {
+      "id": "S06",
+      "at": "resmi müfettiş",
+      "startSec": 11.922,
+      "endSec": 14.652,
+      "chapter": null,
+      "narration": "resmi müfettiş denetimi başlatmanın yasal yolu var."
+    },
+    {
+      "id": "S07",
+      "at": "İlk nokta",
+      "startSec": 14.652,
+      "endSec": 18.122,
+      "chapter": "e-Devlet’ten gerçek prim matrahını kontrol et",
+      "narration": "İlk nokta, e-Devlet’ten gerçek prim matrahını kontrol etmek."
+    },
+    {
+      "id": "S08",
+      "at": "e-Devlet’e gir",
+      "startSec": 18.122,
+      "endSec": 24.148,
+      "chapter": null,
+      "narration": "e-Devlet’e gir, arama çubuğuna SGK Tescil ve Hizmet Dökümü yaz, Barkodlu Belge Oluştur butonuna bas."
+    },
+    {
+      "id": "S09",
+      "at": "Her ayın karşısındaki",
+      "startSec": 24.148,
+      "endSec": 31.8,
+      "chapter": null,
+      "narration": "Her ayın karşısındaki Prime Esas Kazanç sütunundaki brüt tutara bak; gerçek maaşından düşükse eksik sigorta bildirimi yapılıyor demektir."
+    },
+    {
+      "id": "S10",
+      "at": "İkinci nokta",
+      "startSec": 31.8,
+      "endSec": 37.713,
+      "chapter": "Elden ödemeyi ispatlayacak delilleri topla",
+      "narration": "İkinci nokta, elden ödemeyi ispatlayacak delilleri işten ayrılmadan toplamak. İşe girerken insan kaynaklarından gelen"
+    },
+    {
+      "id": "S11",
+      "at": "maaş teklifi",
+      "startSec": 37.713,
+      "endSec": 40.496,
+      "chapter": null,
+      "narration": "maaş teklifi e-postasını, elden ödeme günlerinde gelen"
+    },
+    {
+      "id": "S12",
+      "at": "WhatsApp mesajlarını",
+      "startSec": 40.496,
+      "endSec": 45.27,
+      "chapter": null,
+      "narration": "WhatsApp mesajlarını, o tarihlerde kendi banka hesabına bankamatikten yatırdığın düzenli"
+    },
+    {
+      "id": "S13",
+      "at": "nakit dekontlarını",
+      "startSec": 45.27,
+      "endSec": 47.478,
+      "chapter": null,
+      "narration": "nakit dekontlarını ve varsa şirket içi imzalı"
+    },
+    {
+      "id": "S14",
+      "at": "elden ödeme pusulalarının",
+      "startSec": 47.478,
+      "endSec": 50.487,
+      "chapter": null,
+      "narration": "elden ödeme pusulalarının fotoğrafını arşivle."
+    },
+    {
+      "id": "S15",
+      "at": "Patronun sana sigortanı",
+      "startSec": 50.487,
+      "endSec": 57.061,
+      "chapter": null,
+      "narration": "Patronun sana sigortanı yüksek gösterirsek eline daha az para geçer, bu senin iyiliğin için derse vereceğin net cevap şu:"
+    },
+    {
+      "id": "S16",
+      "at": "Eksik prim hem",
+      "startSec": 57.061,
+      "endSec": 63.504,
+      "chapter": null,
+      "narration": "Eksik prim hem kıdem tazminatımı hem emekli maaşımı yakıyor, maaşımın tamamının gerçek tutardan yatırılmasını istiyorum."
+    },
+    {
+      "id": "S17",
+      "at": "Şimdi kimliğini",
+      "startSec": 63.504,
+      "endSec": 66.983,
+      "chapter": null,
+      "narration": "Şimdi kimliğini gizleyerek resmi denetim başlatma adımına geçiyoruz."
+    },
+    {
+      "id": "S18",
+      "at": "Üçüncü nokta",
+      "startSec": 66.983,
+      "endSec": 70.557,
+      "chapter": "Kimliğini gizleyerek resmi denetim başlat",
+      "narration": "Üçüncü nokta, kimliğini gizleyerek resmi denetim başlatmak."
+    },
+    {
+      "id": "S19",
+      "at": "ALO 170",
+      "startSec": 70.557,
+      "endSec": 82.296,
+      "chapter": null,
+      "narration": "ALO 170 Çalışma Hayatım iletişim merkezini ara veya e-Devlet’te CİMER üzerinden Çalışma ve Sosyal Güvenlik Bakanlığı’nı seçerek eksik prim ihbarı yap; müfettiş incelemesinde ihbar eden işçinin kimliği gizli tutulur."
+    },
+    {
+      "id": "S20",
+      "at": "Senin çalıştığın",
+      "startSec": 82.296,
+      "endSec": 91.044,
+      "chapter": null,
+      "narration": "Senin çalıştığın veya daha önce çalıştığın işyerinde de maaşın asgari ücret kısmı bankaya, kalanı elden mi ödeniyordu? Aşağıya yaz, bu mağduriyetin boyutunu görelim."
+    },
+    {
+      "id": "S21",
+      "at": "Dördüncü nokta",
+      "startSec": 91.044,
+      "endSec": 94.931,
+      "chapter": "Haklı fesihle gerçek maaştan kıdem al",
+      "narration": "Dördüncü nokta, haklı fesihle gerçek maaştan kıdem tazminatı almak."
+    },
+    {
+      "id": "S22",
+      "at": "SGK priminin gerçek",
+      "startSec": 94.931,
+      "endSec": 101.278,
+      "chapter": null,
+      "narration": "SGK priminin gerçek ücret üzerinden yatırılmaması İş Kanunu madde 24/2 gereği kesin haklı fesih sebebidir."
+    },
+    {
+      "id": "S23",
+      "at": "Noterden bu gerekçeyle",
+      "startSec": 101.278,
+      "endSec": 110.757,
+      "chapter": null,
+      "narration": "Noterden bu gerekçeyle fesih ihtarnamesi çekip arabuluculuğa ve iş mahkemesine başvur; mahkeme meslek odalarından emsal ücret sorarak kıdem tazminatını gerçek maaşın üzerinden hesaplatır."
+    },
+    {
+      "id": "S24",
+      "at": "Çoğu rehber",
+      "startSec": 110.757,
+      "endSec": 115.904,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S25",
+      "at": "Delil listesini",
+      "startSec": 115.904,
+      "endSec": 121.331,
+      "chapter": null,
+      "narration": "Delil listesini ve ALO 170 adımını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S26",
+      "at": "Tek bir hak",
+      "startSec": 121.331,
+      "endSec": 126.061,
+      "chapter": null,
+      "narration": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "id": "S27",
+      "at": "Peki geçmiş yıllarda",
+      "startSec": 126.061,
+      "endSec": 131.078,
+      "chapter": null,
+      "narration": "Peki geçmiş yıllarda eksik yatan tüm sigorta primlerini işverene geriye dönük nasıl tamamlatacaksın?"
+    },
+    {
+      "id": "S28",
+      "at": "Son nokta",
+      "startSec": 131.078,
+      "endSec": 134.252,
+      "chapter": "Geriye dönük 5 yıllık hizmet tespit davası",
+      "narration": "Son nokta, geriye dönük 5 yıllık hizmet tespit davası."
+    },
+    {
+      "id": "S29",
+      "at": "İşten ayrıldıktan",
+      "startSec": 134.252,
+      "endSec": 141.165,
+      "chapter": null,
+      "narration": "İşten ayrıldıktan itibaren 5 yıl içinde prim düzeltme davası açarak eksik yatan tüm sigorta primlerini işverene faiziyle tamamlatabilirsin."
+    },
+    {
+      "id": "S30",
+      "at": "Süreç takvimi",
+      "startSec": 141.165,
+      "endSec": 152.861,
+      "chapter": null,
+      "narration": "Süreç takvimi şöyledir: ALO 170 denetimi işyerinde resmi tutanak oluşturur; haklı fesih sonrası arabuluculuk 3 ila 4 haftada biter ve 5 yıl geriye dönük primlerin işverenden tahsil edilir."
+    },
+    {
+      "id": "S31",
+      "at": "Elden maaş ve",
+      "startSec": 152.861,
+      "endSec": 168.588,
+      "chapter": null,
+      "narration": "Elden maaş ve eksik SGK primini nasıl ispatlayacağını öğrendin; bu durum sana aynı zamanda kendi isteğinle ayrılıp tüm kıdem tazminatını alma hakkı verir. Ekrandaki videoda haklı fesih noter ihtarnamesini hatasız nasıl çekeceğini adım adım gösteriyorum, oradan devam et."
+    }
+  ]
+}

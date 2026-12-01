@@ -1,0 +1,240 @@
+{
+  "id": "VID_026",
+  "title": "Haksız İcra Ödeme Emrine İtiraz Nasıl Yapılır? 7 Gün Kuralı ve UYAP Dilekçe Rehberi",
+  "category": "İcra hukuku · Ödeme emri",
+  "durationSec": 164.91454849498328,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Kapına hiç",
+      "startSec": 0,
+      "endSec": 2.86,
+      "chapter": null,
+      "narration": "Kapına hiç tanımadığın bir borçtan icra ödeme emri geldiyse"
+    },
+    {
+      "id": "S02",
+      "at": "tam 7",
+      "startSec": 2.86,
+      "endSec": 4.237,
+      "chapter": null,
+      "narration": "tam 7 günün var."
+    },
+    {
+      "id": "S03",
+      "at": "Sekizinci gün",
+      "startSec": 4.237,
+      "endSec": 6.714,
+      "chapter": null,
+      "narration": "Sekizinci gün borçlu olmasan bile takip kesinleşir ve"
+    },
+    {
+      "id": "S04",
+      "at": "maaşına haciz",
+      "startSec": 6.714,
+      "endSec": 8.214,
+      "chapter": null,
+      "narration": "maaşına haciz gelir."
+    },
+    {
+      "id": "S05",
+      "at": "Üstelik dilekçeye",
+      "startSec": 8.214,
+      "endSec": 12.398,
+      "chapter": null,
+      "narration": "Üstelik dilekçeye sadece 'borcum yoktur' yazmak yetmez; eksik kalan tek bir ifade yüzünden"
+    },
+    {
+      "id": "S06",
+      "at": "faiz ve masraflar",
+      "startSec": 12.398,
+      "endSec": 14.683,
+      "chapter": null,
+      "narration": "faiz ve masraflar kesinleşebilir."
+    },
+    {
+      "id": "S07",
+      "at": "Öncelikle",
+      "startSec": 14.683,
+      "endSec": 17.492,
+      "chapter": "Süreyi ve evrak türünü kontrol et",
+      "narration": "Öncelikle, süreyi ve evrak türünü kontrol etmek."
+    },
+    {
+      "id": "S08",
+      "at": "Ödeme emrinin sağ",
+      "startSec": 17.492,
+      "endSec": 27.066,
+      "chapter": null,
+      "narration": "Ödeme emrinin sağ üst köşesinde Örnek No 7 yazıyorsa bu ilamsız icradır ve tebligatı teslim aldığın günü izleyen günden itibaren tam 7 takvim günü süren vardır."
+    },
+    {
+      "id": "S09",
+      "at": "Evrakın üstündeki",
+      "startSec": 27.066,
+      "endSec": 32.857,
+      "chapter": null,
+      "narration": "Evrakın üstündeki icra dairesi adını, dosya esas numarasını ve alacaklı bilgisini hemen not et."
+    },
+    {
+      "id": "S10",
+      "at": "Bunun yanında",
+      "startSec": 32.857,
+      "endSec": 37.214,
+      "chapter": "İtiraz dilekçesinde atlanmayacak cümle",
+      "narration": "Bunun yanında, itiraz dilekçesinde asla atlanmaması gereken cümleyi yazmak."
+    },
+    {
+      "id": "S11",
+      "at": "Dilekçeye sadece",
+      "startSec": 37.214,
+      "endSec": 41.753,
+      "chapter": null,
+      "narration": "Dilekçeye sadece borcum yoktur yazmak yetmez; mutlaka şu tam cümleyi yaz:"
+    },
+    {
+      "id": "S12",
+      "at": "Yukarıda esas",
+      "startSec": 41.753,
+      "endSec": 50.996,
+      "chapter": null,
+      "narration": "Yukarıda esas numarası yazılı icra dosyasında borca, borcun tamamına, işlemiş ve işleyecek faize, faiz oranına ve tüm ferilerine açıkça itiraz ediyorum."
+    },
+    {
+      "id": "S13",
+      "at": "Eğer sahte",
+      "startSec": 50.996,
+      "endSec": 56.309,
+      "chapter": null,
+      "narration": "Eğer sahte bir sözleşme veya senede dayanıyorsa imzaya da açıkça itiraz ettiğini ayrıca belirt."
+    },
+    {
+      "id": "S14",
+      "at": "Alacaklı avukatı",
+      "startSec": 56.309,
+      "endSec": 63.866,
+      "chapter": null,
+      "narration": "Alacaklı avukatı seni arayıp itiraz edersen masrafların katlanır, hemen şu hesaba indirimli ödeme yap kapatalım derse vereceğin net cevap şu:"
+    },
+    {
+      "id": "S15",
+      "at": "Borç bana ait",
+      "startSec": 63.866,
+      "endSec": 68.562,
+      "chapter": null,
+      "narration": "Borç bana ait değil, 7 günlük yasal süremde resmi itiraz dilekçemi sunuyorum."
+    },
+    {
+      "id": "S16",
+      "at": "Şimdi e-imza",
+      "startSec": 68.562,
+      "endSec": 72.927,
+      "chapter": null,
+      "narration": "Şimdi e-imza veya mobil imzayla UYAP’tan anında durdurma adımına geçiyoruz."
+    },
+    {
+      "id": "S17",
+      "at": "Gelelim asıl",
+      "startSec": 72.927,
+      "endSec": 77.344,
+      "chapter": "e-İmzayla UYAP’tan gönder",
+      "narration": "Gelelim asıl kısma, e-imza veya mobil imzan varsa UYAP’tan göndermek."
+    },
+    {
+      "id": "S18",
+      "at": "vatandas.uyap",
+      "startSec": 77.344,
+      "endSec": 88.153,
+      "chapter": null,
+      "narration": "vatandas.uyap.gov.tr adresine giriş yap, Dosya İşlemleri menüsünden ilgili icra dosyasını seç, Evrak Gönder sekmesine tıkla, itiraz dilekçeni yükleyip e-imzayla onayla."
+    },
+    {
+      "id": "S19",
+      "at": "Sana da hiç",
+      "startSec": 88.153,
+      "endSec": 96.101,
+      "chapter": null,
+      "narration": "Sana da hiç haberin olmayan eski bir abonelik veya tanımadığın bir firma adına haksız icra ödeme emri geldi mi? Nasıl çözdüğünü aşağıya yaz, herkes bilsin."
+    },
+    {
+      "id": "S20",
+      "at": "Bir diğer önemli",
+      "startSec": 96.101,
+      "endSec": 99.866,
+      "chapter": "e-İmzan yoksa adliyeden ücretsiz ver",
+      "narration": "Bir diğer önemli nokta, e-imzan yoksa adliyeden ücretsiz vermek."
+    },
+    {
+      "id": "S21",
+      "at": "Kimliğin ve dilekçenle",
+      "startSec": 99.866,
+      "endSec": 109.562,
+      "chapter": null,
+      "narration": "Kimliğin ve dilekçenle takibin açıldığı icra dairesine, başka şehirdeyse bulunduğun adliyedeki Nöbetçi İcra Dairesi’ne gidip muhabere yoluyla gönderim yaptır ve tarihli alındı belgeni sakla."
+    },
+    {
+      "id": "S22",
+      "at": "Çoğu rehber",
+      "startSec": 109.562,
+      "endSec": 114.509,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S23",
+      "at": "7 gün kuralını",
+      "startSec": 114.509,
+      "endSec": 119.788,
+      "chapter": null,
+      "narration": "7 gün kuralını ve kilit itiraz cümlesini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S24",
+      "at": "Hak kaybı",
+      "startSec": 119.788,
+      "endSec": 123.77,
+      "chapter": null,
+      "narration": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
+    },
+    {
+      "id": "S25",
+      "at": "Peki itiraz dilekçen",
+      "startSec": 123.77,
+      "endSec": 128.179,
+      "chapter": null,
+      "narration": "Peki itiraz dilekçen sisteme işlendiği saniye icra dosyasına tam olarak ne olur?"
+    },
+    {
+      "id": "S26",
+      "at": "Son olarak",
+      "startSec": 128.179,
+      "endSec": 130.466,
+      "chapter": "Takip durduktan sonraki süreç",
+      "narration": "Son olarak, takip durduktan sonraki süreç."
+    },
+    {
+      "id": "S27",
+      "at": "İtirazın sisteme",
+      "startSec": 130.466,
+      "endSec": 138.901,
+      "chapter": null,
+      "narration": "İtirazın sisteme işlendiği saniye icra takibi kendiliğinden durur, haciz yapılamaz; alacaklı haklı olduğunu iddia ediyorsa mahkemede dava açıp borcu ispatlamak zorunda kalır."
+    },
+    {
+      "id": "S28",
+      "at": "Süreç takvimi",
+      "startSec": 138.901,
+      "endSec": 148.701,
+      "chapter": null,
+      "narration": "Süreç takvimi anlıktır: 7 gün içinde itiraz dilekçen sisteme işlendiği saniye icra takibi kesin olarak durur; karşı taraf 1 yıl içinde dava açıp borcu ispatlayamazsa dosya tamamen düşer."
+    },
+    {
+      "id": "S29",
+      "at": "Gelen haksız icra",
+      "startSec": 148.701,
+      "endSec": 165.715,
+      "chapter": null,
+      "narration": "Gelen haksız icra ödeme emrini 7 günde nasıl durduracağını öğrendin; ama asıl tehlike tebligatın eski adresine gidip senin hiç haberin olmadan o 7 günün geçmesidir. Ekrandaki videoda e-Devlet’ten gizli icra ve davaları ayda bir nasıl kontrol edeceğini gösteriyorum, hemen oradan devam et."
+    }
+  ]
+}

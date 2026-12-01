@@ -1,0 +1,224 @@
+{
+  "id": "VID_025",
+  "title": "Voltaj Dalgalanması Cihaz Hasarı Tazminatı Nasıl Alınır? Elektrik Şirketi Başvuru Rehberi",
+  "category": "Tüketici · Elektrik hasarı",
+  "durationSec": 171.29464882943145,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Elektrik gidip",
+      "startSec": 0,
+      "endSec": 1.545,
+      "chapter": null,
+      "narration": "Elektrik gidip geldiğinde"
+    },
+    {
+      "id": "S02",
+      "at": "kombin",
+      "startSec": 1.545,
+      "endSec": 4.098,
+      "chapter": null,
+      "narration": "kombin, buzdolabın veya televizyonun yandıysa"
+    },
+    {
+      "id": "S03",
+      "at": "tamir faturasını",
+      "startSec": 4.098,
+      "endSec": 5.66,
+      "chapter": null,
+      "narration": "tamir faturasını cebinden ödeme;"
+    },
+    {
+      "id": "S04",
+      "at": "EPDK",
+      "startSec": 5.66,
+      "endSec": 10.445,
+      "chapter": null,
+      "narration": "EPDK yönetmeliği tüm zararı dağıtım şirketine yüklüyor. Ancak servis raporuna yazdırman gereken"
+    },
+    {
+      "id": "S05",
+      "at": "tek bir teknik",
+      "startSec": 10.445,
+      "endSec": 11.591,
+      "chapter": null,
+      "narration": "tek bir teknik cümle eksikse"
+    },
+    {
+      "id": "S06",
+      "at": "dağıtım şirketi başvuruyu",
+      "startSec": 11.591,
+      "endSec": 14.333,
+      "chapter": null,
+      "narration": "dağıtım şirketi başvuruyu anında reddediyor."
+    },
+    {
+      "id": "S07",
+      "at": "İlk hamle",
+      "startSec": 14.333,
+      "endSec": 18.681,
+      "chapter": "Aynı gün 186’dan arıza kayıt numarası al",
+      "narration": "İlk hamle, aynı gün 186 hattından arıza kayıt numarası almak."
+    },
+    {
+      "id": "S08",
+      "at": "Cihazın bozulduğu",
+      "startSec": 18.681,
+      "endSec": 30.837,
+      "chapter": null,
+      "narration": "Cihazın bozulduğu gün hemen 186 Elektrik Arıza hattını ara, adresinde voltaj dalgalanması veya kesinti yaşandığını ve cihazının hasar gördüğünü bildirip mutlaka resmi arıza takip numarasını not et."
+    },
+    {
+      "id": "S09",
+      "at": "Hemen ardından",
+      "startSec": 30.837,
+      "endSec": 34.559,
+      "chapter": "Yetkili servisten kritik ibareli rapor al",
+      "narration": "Hemen ardından, yetkili servisten kritik ibareli rapor almak."
+    },
+    {
+      "id": "S10",
+      "at": "Cihazı mutlaka",
+      "startSec": 34.559,
+      "endSec": 48.246,
+      "chapter": null,
+      "narration": "Cihazı mutlaka markanın yetkili servisine göster. Servis teknisyeninin düzenleyeceği arıza tespit raporunda arızanın şebeke kaynaklı voltaj dalgalanmasından oluştuğunun açıkça yazmasını sağla ve tamir ya da parça değişim faturasını kendi adına kestir."
+    },
+    {
+      "id": "S11",
+      "at": "Dağıtım şirketi çağrı",
+      "startSec": 48.246,
+      "endSec": 56.55,
+      "chapter": null,
+      "narration": "Dağıtım şirketi çağrı merkezi sana o saatte bölgemizde voltaj sorunu görünmüyor, cihaz arızası sizden kaynaklı derse vereceğin net cevap şu:"
+    },
+    {
+      "id": "S12",
+      "at": "186 arıza kayıt numaram",
+      "startSec": 56.55,
+      "endSec": 64.324,
+      "chapter": null,
+      "narration": "186 arıza kayıt numaram ve yetkili servisin şebeke kaynaklı arıza raporu elimde, 30 günlük yasal süremde yazılı tazminat başvurumu açıyorum."
+    },
+    {
+      "id": "S13",
+      "at": "Şimdi online",
+      "startSec": 64.324,
+      "endSec": 66.611,
+      "chapter": null,
+      "narration": "Şimdi online başvuru adımına geçiyoruz."
+    },
+    {
+      "id": "S14",
+      "at": "Sıradaki hamle",
+      "startSec": 66.611,
+      "endSec": 70.837,
+      "chapter": "30 gün geçmeden tazminat başvurusu yap",
+      "narration": "Sıradaki hamle, 30 gün geçmeden dağıtım şirketine tazminat başvurusu yapmak."
+    },
+    {
+      "id": "S15",
+      "at": "Hasarın oluştuğu",
+      "startSec": 70.837,
+      "endSec": 80.289,
+      "chapter": null,
+      "narration": "Hasarın oluştuğu tarihten itibaren en geç 30 iş günü içinde bölgendeki elektrik dağıtım şirketinin internet sitesindeki Online İşlemler ve Hasar Tazminat Başvurusu menüsüne gir."
+    },
+    {
+      "id": "S16",
+      "at": "Elektrik faturanı",
+      "startSec": 80.289,
+      "endSec": 86.976,
+      "chapter": null,
+      "narration": "Elektrik faturanı, servis raporunu, tamir faturanı, 186 kayıt numaranı ve IBAN bilgini yükleyip başvuruyu onayla."
+    },
+    {
+      "id": "S17",
+      "at": "Senin evinde de",
+      "startSec": 86.976,
+      "endSec": 95.716,
+      "chapter": null,
+      "narration": "Senin evinde de ani elektrik kesintisi veya voltaj dalgalanması yüzünden kombi, buzdolabı ya da televizyon yandığı oldu mu? Paranı alabildin mi, aşağıya yaz."
+    },
+    {
+      "id": "S18",
+      "at": "Atlamaman gereken",
+      "startSec": 95.716,
+      "endSec": 99.142,
+      "chapter": "10 iş günü yasal inceleme süresi",
+      "narration": "Atlamaman gereken detay, 10 iş günü yasal inceleme süresi."
+    },
+    {
+      "id": "S19",
+      "at": "Dağıtım şirketi teknik",
+      "startSec": 99.142,
+      "endSec": 106.716,
+      "chapter": null,
+      "narration": "Dağıtım şirketi teknik incelemeyi en geç 10 iş günü içinde sonuçlandırıp haklı bulduğunda tamir tutarını doğrudan banka hesabına yatırmak zorundadır."
+    },
+    {
+      "id": "S20",
+      "at": "Çoğu rehber",
+      "startSec": 106.716,
+      "endSec": 112.829,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S21",
+      "at": "186 kaydı",
+      "startSec": 112.829,
+      "endSec": 118.785,
+      "chapter": null,
+      "narration": "186 kaydı, 30 gün ve 10 iş günü sürelerini unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S22",
+      "at": "Haklarını tek tek",
+      "startSec": 118.785,
+      "endSec": 123.055,
+      "chapter": null,
+      "narration": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
+    },
+    {
+      "id": "S23",
+      "at": "Peki dağıtım şirketi",
+      "startSec": 123.055,
+      "endSec": 128.35,
+      "chapter": null,
+      "narration": "Peki dağıtım şirketi şebekede dalgalanma yok bahanesiyle talebini reddederse paranı nasıl alacaksın?"
+    },
+    {
+      "id": "S24",
+      "at": "Son aşamada",
+      "startSec": 128.35,
+      "endSec": 131.029,
+      "chapter": "Şirket reddederse B planı",
+      "narration": "Son aşamada, şirket reddederse B planı."
+    },
+    {
+      "id": "S25",
+      "at": "Şirket şebekede",
+      "startSec": 131.029,
+      "endSec": 144.446,
+      "chapter": null,
+      "narration": "Şirket şebekede dalgalanma yok bahanesiyle ret verirse, elindeki servis raporu, fatura ve ret yazısıyla e-Devlet’te Tüketici Hakem Heyetlerine Başvuru ekranından ücretsiz şikayet aç. Heyet bilirkişisi seni haklı bulduğunda şirket tüm faturanı ödemek zorunda kalır."
+    },
+    {
+      "id": "S26",
+      "at": "Süreç takvimi",
+      "startSec": 144.446,
+      "endSec": 155.524,
+      "chapter": null,
+      "narration": "Süreç takvimi nettir: Online başvurudan sonra dağıtım şirketi 10 iş günü içinde incelemeyi bitirip ödemeyi yapar; haksız ret gelirse e-Devlet TÜBİS ortalama 2 ila 4 ayda tamir bedelini tahsil ettirir."
+    },
+    {
+      "id": "S27",
+      "at": "Voltaj dalgalanmasından",
+      "startSec": 155.524,
+      "endSec": 172.095,
+      "chapter": null,
+      "narration": "Voltaj dalgalanmasından yanan cihazın parasını elektrik şirketinden almayı öğrendin; cihazın normal kullanımda bozulduğunda yetkili servis 'kullanıcı hatası' deyip tamir parası isterse de aynı güçlü haklara sahipsin. Ekrandaki videoda 6 ay kuralıyla sıfır cihaz alma yolunu anlattım, hemen izle."
+    }
+  ]
+}
