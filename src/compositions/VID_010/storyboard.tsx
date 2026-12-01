@@ -172,8 +172,8 @@ const Bridge: React.FC = () => { const { t, T } = useShot(); const k = T('kimlik
   return <AbsoluteFill>
     <div style={{ position: 'absolute', left: 170, top: 330, transform: `scale(${0.75 - r(t, k, 10) * 0.2})`, transformOrigin: '0 0' }}><House style={{ position: 'relative' }}><Mark ok s={100} style={{ left: 130, top: 60 }} /></House></div>
     {t >= k && <div style={{ position: 'absolute', left: 620, top: 320, transform: `translateX(${g}px) scale(${0.7 * r(t, k, 8, 'backOut')})`, transformOrigin: '0 0' }}><IdCard style={{ position: 'relative' }} /></div>}
-    {t >= sr && <Building label="SAHTE ŞİRKET" color={C.red} style={{ left: 1140, top: 280, transform: `scale(${0.8 * r(t, sr, 8, 'backOut')})`, transformOrigin: '50% 100%' }} />}
-    <Stamp t={t} at={v} text="VERGİ BORCU" size={60} style={{ left: 1180, top: 700 }} />
+    {t >= sr && <Building label="ŞİRKET" color={C.red} style={{ left: 1140, top: 280, transform: `scale(${0.8 * r(t, sr, 8, 'backOut')})`, transformOrigin: '50% 100%' }} />}
+    <Stamp t={t} at={v} text="SAHTE · VERGİ BORCU" size={56} style={{ left: 900, top: 720 }} />
     <Slam at={k} text="SIRADA: ŞİRKET KİLİDİ" size={86} color={C.hi} style={{ left: 170, top: 110 }} />
     <Sfx at={k} name="alert" volume={0.3} /><Sfx at={v} name="stamp" volume={0.4} />
   </AbsoluteFill>; };

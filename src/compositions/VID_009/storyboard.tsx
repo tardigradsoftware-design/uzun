@@ -97,8 +97,8 @@ const TufeAvg: React.FC = () => { const { t, T } = useShot(); const ti = T('TÜ�
 const Ceiling: React.FC = () => { const { t, T } = useShot(); const s = T('sabit'); const y = T('yasal tavan'); const k = T('tek kuruş'); const up = r(t, y - 2, 12, 'cubicOut'); const bounce = t >= k ? Math.abs(Math.sin((t - k) / 3)) * 30 * Math.max(0, 1 - (t - k) / 30) : 0;
   return <AbsoluteFill>
     <div style={{ position: 'absolute', left: 170, top: 240 }}><Doc title="KİRA SÖZLEŞMESİ" style={{ position: 'relative' }} /></div>
-    {t >= s && <div style={{ position: 'absolute', left: 200, top: 520, padding: '10px 20px', borderRadius: 12, background: '#FDE2E4', fontFamily: F.d, fontWeight: 900, fontSize: 40, color: C.red }}>Sabit yüksek oran</div>}
-    {t >= y && <svg width="300" height="80" style={{ position: 'absolute', left: 190, top: 505 }}><path d="M10 40 L280 40" stroke={C.ink} strokeWidth="10" strokeLinecap="round" /></svg>}
+    {t >= s && <div style={{ position: 'absolute', left: 170, top: 690, padding: '10px 20px', borderRadius: 12, background: '#FDE2E4', fontFamily: F.d, fontWeight: 900, fontSize: 40, color: C.red }}>Sabit yüksek oran</div>}
+    {t >= y && <svg width="360" height="80" style={{ position: 'absolute', left: 170, top: 685 }}><path d="M10 40 L330 40" stroke={C.ink} strokeWidth="10" strokeLinecap="round" /></svg>}
     <div style={{ position: 'absolute', left: 760, top: 300, width: 900, height: 24, borderRadius: 12, background: C.hi }} />
     <div style={{ position: 'absolute', left: 760, top: 220, fontFamily: F.d, fontWeight: 900, fontSize: 56, color: C.hi }}>TÜFE TAVANI</div>
     <div style={{ position: 'absolute', left: 1080, top: 330 + (1 - up) * 400 + bounce, width: 220, height: 500 - (1 - up) * 400 - bounce, borderRadius: '20px 20px 0 0', background: C.teal }} />
