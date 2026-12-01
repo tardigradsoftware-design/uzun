@@ -9,6 +9,7 @@
  *   render <ID> [--preset 1080p30]  outputs/uzun/"ID - Başlık.mp4"                              (yalnızca CI)
  *   qc     <ID> --file <mp4>        teknik kalite kontrol → reports/qc/<ID>.md
  *   done   <ID> [--preset …]        bu video bu preset ile zaten bitmiş mi (CI devam/atla)
+ *   deneme <stil>                   stil denemesi (kolaj|izgara|telefon|tahta) → outputs/test/DENEME-<stil>.mp4 (yalnızca CI)
  */
 import { copyFileSync, existsSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
@@ -128,6 +129,14 @@ async function done(id: string) {
   console.log(existsSync(out) && existsSync(join(ROOT, 'logs', id, `render-${preset.name}.json`)) ? 'yes' : 'no');
 }
 
-const cmds: Record<string, (id: string) => Promise<void>> = { check, prepare, export: exportAll, thumb, stills, render, qc, done };
+/** Stil denemesi: DENEME-<stil> kompozisyonu (VID_001 ilk sahneleri) taslak kalitede → outputs/test/DENEME-<stil>.mp4 */
+async function deneme(style: string) {
+  await prepare('VID_001');
+  const out = join(ROOT, 'outputs', 'test', `DENEME-${style}.mp4`);
+  await renderVideo({ compositionId: `DENEME-${style}`, inputProps: {}, outFile: out, preset: PRESETS[flags.preset ?? 'draft'] });
+  console.log(out);
+}
+
+const cmds: Record<string, (id: string) => Promise<void>> = { check, prepare, export: exportAll, thumb, stills, render, qc, done, deneme };
 if (!cmds[cmd] || !id) { console.log(readFileSync(__filename, 'utf8').split('*/')[0]); process.exit(cmd ? 1 : 0); }
 cmds[cmd](id).catch((e) => { console.error(e); process.exit(1); });
