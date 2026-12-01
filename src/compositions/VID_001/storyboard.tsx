@@ -12,7 +12,7 @@ export const META: TempoMeta = {
   title: "e-Devlet'te Adına Biriken Unutulmuş Paralar Nasıl Sorgulanır ve Hesaba Çekilir? (Adım Adım)",
   category: 'e-Devlet · Unutulmuş paralar',
   speed: { hookEnd: 'geçiyoruz', hook: 1.3, body: 1.1 },
-  thumb: { kicker: 'e-DEVLET', lines: [{ text: 'ADINA BEKLEYEN' }, { text: 'UNUTULMUŞ PARA', tone: 'gold' }, { text: 'ZAMANAŞIMI YAKIN', tone: 'red' }], badge: '3 EKRAN' },
+  thumb: { kicker: 'e-DEVLET', lines: [{ text: 'ADINA BEKLEYEN' }, { text: 'UNUTULMUŞ PARA', tone: 'gold' }, { text: 'ZAMANAŞIMI YAKIN', tone: 'red' }], badge: '3 EKRAN', coins: true },
 };
 
 const SRC = [['SGK', 'Şahıs ödemeleri', C.edv], ['BES', 'Otomatik katılım', C.purple], ['BANKA', 'Zamanaşımı', C.green]] as const;

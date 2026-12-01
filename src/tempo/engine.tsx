@@ -29,7 +29,7 @@ export type Shot = {
   /** sunucu (maskot) işaretleri; yoksa varsayılan: köşede anlatır */
   host?: HostCue[];
 };
-export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'white' | 'gold' | 'red' }>; badge?: string };
+export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'white' | 'gold' | 'red' }>; badge?: string; /** konu parayla ilgiliyse süs paraları */ coins?: boolean };
 export type TempoMeta = { id: string; title: string; category: string; speed: SpeedPlan; thumb: ThumbSpec };
 export type TimedShot = Shot & { id: string; w0: number; w1: number; startSec: number; endSec: number; text: string };
 

@@ -6,7 +6,7 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { clamp } from '../core/timing';
 import { EASE } from '../core/easing';
-import { C, F, Person, SAFE, SHADOW, Sfx, Slam, Win, r } from './art';
+import { C, F, Person, SAFE, SHADOW, Sfx, Slam, Win, fitWidth, r } from './art';
 import { type Shot, useShot } from './engine';
 
 export const typed = (text: string, t: number, a: number, b: number) => text.slice(0, Math.round(clamp((t - a) / Math.max(1, b - a)) * text.length));
@@ -16,11 +16,14 @@ export function chapter(at: string, o: { kicker: string; title: string; titleAt:
   const col = o.tone === 'red' ? C.red : C.gold; const txt = o.tone === 'red' ? C.red : C.hi;
   const Comp: React.FC = () => {
     const { t, T } = useShot(); const s = T(o.titleAt); const strobe = t < 10 && Math.floor(t / 2) % 2 === 0;
+    // başlık, (gerekirse iki satıra bölünen) bölüm yazısının altından başlar — üst üste binmez
+    const ks = o.kicker.length > 14 ? 130 : o.kicker.length > 10 ? 170 : 230; const kw = fitWidth(o.kicker.toLocaleUpperCase('tr-TR'), ks); const lines = Math.max(1, Math.ceil(kw / 1250));
+    const titleTop = Math.max(500, 200 + lines * ks * 0.95 + 50);
     return (
       <AbsoluteFill style={{ background: strobe ? col : 'transparent' }}>
         <Slam at={0} text={o.kicker.toLocaleUpperCase('tr-TR')} size={o.kicker.length > 14 ? 130 : o.kicker.length > 10 ? 170 : 230} color={strobe ? C.ink : txt} style={{ left: 170, top: 200, width: 1250, whiteSpace: 'normal' }} />
-        {t >= s && <div style={{ position: 'absolute', left: 175, top: 500, width: 1240, fontFamily: F.d, fontWeight: 850, fontSize: 100, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.fg, clipPath: `inset(-10% ${(1 - r(t, s, 12)) * 100}% -10% 0)` }}>{o.title}</div>}
-        <div style={{ position: 'absolute', left: 175, top: 850, height: 14, width: 700 * r(t, s + 6, 14), background: C.red }} />
+        {t >= s && <div style={{ position: 'absolute', left: 175, top: titleTop, width: 1240, fontFamily: F.d, fontWeight: 850, fontSize: 100, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.fg, clipPath: `inset(-10% ${(1 - r(t, s, 12)) * 100}% -10% 0)` }}>{o.title}</div>}
+        <div style={{ position: 'absolute', left: 175, top: Math.min(1000, titleTop + 330), height: 14, width: 700 * r(t, s + 6, 14), background: C.red }} />
       </AbsoluteFill>
     );
   };

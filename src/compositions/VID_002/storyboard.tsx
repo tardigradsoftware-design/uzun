@@ -172,7 +172,7 @@ const TwoPaths: React.FC = () => { const { t, T } = useShot(); const h = T('habe
   </AbsoluteFill>; };
 const Unlock: React.FC = () => { const { t, T } = useShot(); const k = T('Kısıtlamayı'); const b = T('basarak'); const a = T('anında');
   return <>
-    <Screen head="MERSİS · Kısıtlama İşlemleri" keys={[{ t: 0, x: 960, y: 540, z: 1 }, { t: k - 6, x: 1300, y: BODY + 120, z: 1.5 }]}>
+    <Screen head="MERSİS · Kısıtlama İşlemleri" keys={[{ t: 0, x: 960, y: 540, z: 1 }, { t: k - 6, x: 980, y: BODY + 110, z: 1.35 }]}>
       <div style={{ position: 'absolute', left: 60, top: 40, display: 'flex', alignItems: 'center', gap: 18, padding: '18px 28px', borderRadius: 16, background: t >= b ? '#F3F5FA' : '#DDF6EE', fontFamily: F.u, fontWeight: 800, fontSize: 40, color: t >= b ? '#8A92A8' : '#0E6B55' }}>{t >= b ? 'Kısıtlama kaldırıldı' : '✓ Kısıtlama Aktif'}</div>
       <div style={{ position: 'absolute', right: 60, top: 120 }}><div style={{ ...btn(t >= b, t >= b && t < b + 5), background: t >= b ? '#8E0B16' : C.red }}>Kısıtlamayı Kaldır</div></div>
     </Screen>

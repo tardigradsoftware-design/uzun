@@ -32,6 +32,10 @@ export const Slam: React.FC<{ at: number; text: string; size?: number; color?: s
   const fs = fitSize(text, size, avail - (bg ? size * 0.36 : 0));
   return <div style={{ position: 'absolute', fontFamily: F.d, fontWeight: 900, fontSize: fs, lineHeight: 0.92, letterSpacing: '-0.045em', color, background: bg, padding: bg ? '0.06em 0.18em 0.12em' : 0, transform: `scale(${0.55 + 0.45 * p}) rotate(${rot}deg)`, transformOrigin: typeof style?.right === 'number' ? '100% 50%' : '0% 50%', opacity: clamp(p * 2), whiteSpace: 'nowrap', ...style }}>{text}</div>;
 };
+/** metnin tek satır genişliği (px) */
+export const fitWidth = (text: string, size: number, family = F.d, weight = '900') => {
+  try { return measureText({ text, fontFamily: family, fontSize: size, fontWeight: weight, letterSpacing: '-0.045em', validateFontIsLoaded: false }).width; } catch { return text.length * size * 0.62; }
+};
 /** tek satır metin `avail` px'e sığacak en büyük punto (≤ size) */
 export const fitSize = (text: string, size: number, avail: number, family = F.d, weight = '900') => {
   try { const w = measureText({ text, fontFamily: family, fontSize: size, fontWeight: weight, letterSpacing: '-0.045em', validateFontIsLoaded: false }).width; return w > avail ? Math.floor(size * (avail / w)) : size; } catch { return size; }
