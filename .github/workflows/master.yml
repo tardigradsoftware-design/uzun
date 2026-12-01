@@ -1,0 +1,107 @@
+name: Final render (parçalı)
+
+# Onaylanan videoların yüksek kalite master render'ı. Her video N parçaya bölünür; parçalar ve ses ayrı makinelerde
+# aynı anda render edilir, sonra kayıpsız birleştirilir (video yeniden sıkıştırılmaz; ses tek parça). MP4 → Release "uzun-videolar".
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Video ID'leri (VID_001,VID_002)"
+        required: true
+      preset:
+        description: 1080p60 (önerilen) | 1080p30 | 4k30
+        default: 1080p60
+      parts:
+        description: Video başına parça sayısı
+        default: '8'
+
+permissions:
+  contents: write
+
+env:
+  PRESET: ${{ inputs.preset || '1080p60' }}
+  PARTS: ${{ inputs.parts || '8' }}
+  RELEASE: uzun-videolar
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - id: p
+        run: |
+          ids=$(echo '${{ inputs.ids }}' | tr ',' ' ')
+          jobs=$(for v in $ids; do echo "{\"vid\":\"$v\",\"part\":\"audio\"}"; for i in $(seq 0 $((PARTS-1))); do echo "{\"vid\":\"$v\",\"part\":\"$i\"}"; done; done | jq -cs .)
+          echo "jobs=$jobs" >> $GITHUB_OUTPUT
+          echo "ids=$(printf '%s\n' $ids | jq -R . | jq -cs .)" >> $GITHUB_OUTPUT
+
+  part:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: true
+      max-parallel: 20
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm ci --no-audit --no-fund
+      - run: npx tsx scripts/sync-fonts.ts && npx tsx scripts/gen-sfx.ts && npx remotion browser ensure
+      - name: Render (${{ matrix.vid }} · ${{ matrix.part }})
+        run: |
+          if [ "${{ matrix.part }}" = audio ]; then npx tsx pipeline/cli.ts audio "${{ matrix.vid }}" --preset "$PRESET"
+          else npx tsx pipeline/cli.ts chunk "${{ matrix.vid }}" --preset "$PRESET" --part "${{ matrix.part }}" --parts "$PARTS"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.vid }}-${{ matrix.part }}
+          path: outputs/chunks/
+          retention-days: 2
+
+  merge:
+    needs: [plan, part]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        vid: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      VID: ${{ matrix.vid }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ${{ matrix.vid }}-*
+          path: outputs/chunks/
+          merge-multiple: true
+      - name: Birleştir
+        run: |
+          ls -la outputs/chunks/
+          f=$(npx tsx pipeline/cli.ts merge "$VID" --preset "$PRESET" --parts "$PARTS" | tail -1)
+          echo "OUT=$f" >> $GITHUB_ENV; ls -la "$f"
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate:format=duration -of compact "$f"
+      - name: Kalite kontrol
+        run: npx tsx pipeline/cli.ts prepare "$VID" && npx tsx pipeline/cli.ts qc "$VID" --file "$OUT" --preset "$PRESET" || echo "QC uyarıları raporda"
+      - name: Release'e yükle
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release view "$RELEASE" >/dev/null 2>&1 || gh release create "$RELEASE" --title "Uzun videolar" --notes "Otomatik üretilen uzun videolar (ID - başlık)." --target "${GITHUB_REF_NAME}" || true
+          name=$(node -e 'const p=require("path").basename(process.argv[1]);const m={"ç":"c","Ç":"C","ğ":"g","Ğ":"G","ı":"i","İ":"I","ö":"o","Ö":"O","ş":"s","Ş":"S","ü":"u","Ü":"U"};console.log(p.replace(/[çÇğĞıİöÖşŞüÜ]/g,c=>m[c]).replace(/[^A-Za-z0-9._-]+/g,"-").replace(/-+/g,"-"))' "$OUT")
+          cp "$OUT" "/tmp/$name"; gh release upload "$RELEASE" "/tmp/$name" --clobber
+          echo "https://github.com/${GITHUB_REPOSITORY}/releases/download/$RELEASE/$name" > "logs/$VID/release-url-$PRESET.txt"
+      - name: Commit (mp4 hariç)
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add -A reports/qc logs/"$VID"/render-*.json logs/"$VID"/release-url-*.txt 2>/dev/null || true
+          git diff --cached --quiet && exit 0; git commit -m "master: $VID ($PRESET) [skip ci]"
+          ok=0; for i in 1 2 3 4 5 6 7 8; do if git pull --rebase --autostash origin "${GITHUB_REF_NAME}"; then git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; else git rebase --abort || true; fi; sleep $((i*5)); done; [ "$ok" = 1 ] || { echo "push failed"; exit 1; }

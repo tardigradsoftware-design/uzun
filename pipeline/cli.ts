@@ -9,12 +9,15 @@
  *   render <ID> [--preset 1080p30]  outputs/uzun/"ID - Başlık.mp4"                              (yalnızca CI)
  *   qc     <ID> --file <mp4>        teknik kalite kontrol → reports/qc/<ID>.md
  *   done   <ID> [--preset …]        bu video bu preset ile zaten bitmiş mi (CI devam/atla)
+ *   chunk  <ID> --preset P --part i --parts n   parçalı render: i. kare aralığı, sessiz → outputs/chunks/<ID>-<i>.mp4 (yalnızca CI)
+ *   audio  <ID> --preset P                       tüm sesi tek seferde (WAV) → outputs/chunks/<ID>-audio.wav (yalnızca CI)
+ *   merge  <ID> --preset P --parts n             parçaları kayıpsız birleştir + ses → outputs/uzun/"ID - Başlık.mp4"
  */
 import { copyFileSync, existsSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, ensureDir, videoPaths } from './lib/paths';
 import { log } from './lib/exec';
-import { renderStills, renderVideo } from './render/render';
+import { renderAudio, renderStills, renderVideo } from './render/render';
 import { contactSheetFromImages } from './render/contactSheet';
 import { PRESETS } from './render/presets';
 import { qcVideo, writeQcReport } from './qc/qc';
@@ -134,6 +137,33 @@ async function done(id: string) {
   console.log(existsSync(out) && existsSync(join(ROOT, 'logs', id, `render-${preset.name}.json`)) ? 'yes' : 'no');
 }
 
-const cmds: Record<string, (id: string) => Promise<void>> = { check, prepare, export: exportAll, thumb, stills, render, qc, done };
+/** Parçalı final render. Kare aralıkları bitişik (atlama/tekrar yok); her parça aynı kodlayıcı ayarlarıyla, anahtar kareyle başlar. */
+const CHUNKS = join(ROOT, 'outputs', 'chunks');
+async function frameCount(id: string, fps: number) { const { al, meta } = await load(id); return Math.ceil(endWindow(meta, al).total * fps); }
+async function chunk(id: string) {
+  const preset = PRESETS[flags.preset ?? '1080p60']; const i = Number(flags.part), n = Number(flags.parts);
+  await ensureVoice(id); const N = await frameCount(id, preset.fps);
+  const a = Math.floor((i * N) / n), b = Math.floor(((i + 1) * N) / n) - 1;
+  const out = join(CHUNKS, `${id}-${String(i).padStart(2, '0')}.mp4`);
+  await renderVideo({ compositionId: id.replace(/_/g, '-'), inputProps: { fps: preset.fps }, outFile: out, preset, frameRange: [a, b], muted: true });
+  log(`${id} parça ${i + 1}/${n}: kare ${a}–${b} → ${out.replace(ROOT + '/', '')}`);
+}
+async function audio(id: string) {
+  const preset = PRESETS[flags.preset ?? '1080p60']; await ensureVoice(id);
+  await renderAudio({ compositionId: id.replace(/_/g, '-'), inputProps: { fps: preset.fps }, outFile: join(CHUNKS, `${id}-audio.wav`) });
+}
+async function merge(id: string) {
+  const { meta } = await load(id); const preset = PRESETS[flags.preset ?? '1080p60']; const n = Number(flags.parts);
+  const parts = Array.from({ length: n }, (_, i) => join(CHUNKS, `${id}-${String(i).padStart(2, '0')}.mp4`));
+  parts.forEach((f) => { if (!existsSync(f)) throw new Error(`parça yok: ${f}`); });
+  const list = join(CHUNKS, `${id}-list.txt`); writeFileSync(list, parts.map((f) => `file '${f}'`).join('\n') + '\n');
+  const out = join(ROOT, 'outputs', 'uzun', outName(meta)); ensureDir(join(out, '..'));
+  // video: yeniden sıkıştırma yok (-c:v copy); ses: kayıpsız WAV → AAC 320k; web için baştan oynatma (faststart)
+  run('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', join(CHUNKS, `${id}-audio.wav`), '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', preset.audioBitrate, '-ar', '48000', '-shortest', '-movflags', '+faststart', out]);
+  writeJSON(join(ROOT, 'logs', id, `render-${preset.name}.json`), { parts: n, file: out.replace(ROOT + '/', ''), fps: preset.fps, width: preset.width, height: preset.height, at: new Date().toISOString() });
+  console.log(out);
+}
+
+const cmds: Record<string, (id: string) => Promise<void>> = { check, prepare, export: exportAll, thumb, stills, render, qc, done, chunk, audio, merge };
 if (!cmds[cmd] || !id) { console.log(readFileSync(__filename, 'utf8').split('*/')[0]); process.exit(cmd ? 1 : 0); }
 cmds[cmd](id).catch((e) => { console.error(e); process.exit(1); });

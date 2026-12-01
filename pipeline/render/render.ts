@@ -62,3 +62,11 @@ export async function renderStills(opts: { compositionId?: string; inputProps?: 
   }
   return { files, composition };
 }
+
+/** Yalnızca ses (kayıpsız WAV): parçalı render'da ses bölünmez, tek seferde alınır. */
+export async function renderAudio(opts: { compositionId: string; inputProps?: Record<string, unknown>; outFile: string }) {
+  const { serveUrl, composition, exe } = await compose(opts.compositionId, opts.inputProps ?? {});
+  ensureDir(join(opts.outFile, '..'));
+  await renderMedia({ serveUrl, composition, outputLocation: opts.outFile, inputProps: opts.inputProps ?? {}, codec: 'wav', browserExecutable: exe, chromiumOptions, logLevel: 'error', timeoutInMilliseconds: 180000, concurrency: Math.max(1, cpus().length) });
+  log(`ses → ${opts.outFile}`);
+}

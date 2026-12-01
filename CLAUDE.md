@@ -5,7 +5,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 ## Görev sınırı (kullanıcı talimatı)
 - Mevcut TTS metni ve seslendirmeler değiştirilmez, yeniden üretilmez. Kısa metinlere dokunulmaz. Kaynak veri: Drive `tts metinleri/uzun_tts1.xlsx` + `uzun sesler/VID_xxx_uzun.mp3` (2026-12-01 temiz başlangıç: tüm türetilmiş çıktılar silindi, üretim VID_001'den sırayla).
 - Görseller seslendirmede söyleneni birebir gösterir (ekranda seslendirmeyle çelişen "doğrulama" uyarısı yok).
-- Render yalnızca GitHub Actions'ta. Kullanıcı taslağı onaylayana kadar render **en düşük kalitede** (`preset=draft`, dosya adı `TASLAK-…`); onaydan sonra 1080p30.
+- Render yalnızca GitHub Actions'ta. Kullanıcı taslağı onaylayana kadar render **en düşük kalitede** (`preset=draft`, dosya adı `TASLAK-…`); onaydan sonra **1080p60** final render: `.github/workflows/master.yml` (ids=VID_x,..; parts=8) — video 8 parçaya bölünüp paralel render edilir, ses tek parça; kayıpsız birleştirilir. Dosya adı `TASLAK-` öneki olmadan.
 - Hizalama: `.github/workflows/align.yml` (ids=stale|VID_x,..) paralel Whisper; sonuçları depoya işler.
 - Render yalnızca GitHub Actions'ta. Bu ortamda render / still alınmaz. Kullanıcıya sadece GitHub linki verilir.
 - Kullanıcıya her zaman kısa özet halinde yaz (madde madde, sadece önemli olanlar).
