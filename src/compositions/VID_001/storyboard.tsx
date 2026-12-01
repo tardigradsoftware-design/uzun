@@ -5,6 +5,7 @@ import { clamp } from '../../core/timing';
 import { EASE } from '../../core/easing';
 import { BankCard, Bubble, Building, C, Calendar, Center, Coin, CoinFlow, Doc, F, Hourglass, IdCard, Lock, Mark, Office, Person, Phone, Pop, Sfx, Slam, SrcCard, Stack, Win, r } from '../../tempo/art';
 import { type Shot, type TempoMeta, useShot } from '../../tempo/engine';
+import { MascotPop } from '../../tempo/mascot';
 import { NextTag, chapter, checklist, form, login, midCta, search, subscribe, table } from '../../tempo/kits';
 
 export const META: TempoMeta = {
@@ -176,9 +177,10 @@ const June: React.FC = () => { const { t, T } = useShot(); const k = T('kimliği
 const Ask: React.FC = () => { const { t, T } = useShot(); const q = T('SGK'); const h = T('aşağıya'); const all = T('herkes');
   return <AbsoluteFill>
     <Slam at={0} text="?" size={520} color={C.gold} style={{ left: 120, top: 40 }} />
-    <div style={{ position: 'absolute', left: 520, top: 150, width: 1260, fontFamily: F.d, fontWeight: 850, fontSize: 82, lineHeight: 1.05, letterSpacing: '-0.03em', color: C.white, opacity: r(t, 4, 10) }}>Taramanda beklemediğin bir <span style={{ color: C.gold }}>SGK</span> veya <span style={{ color: C.gold }}>BES</span> bakiyesi çıktı mı?</div>
+    <div style={{ position: 'absolute', left: 520, top: 150, width: 1000, fontFamily: F.d, fontWeight: 850, fontSize: 76, lineHeight: 1.05, letterSpacing: '-0.03em', color: C.white, opacity: r(t, 4, 10) }}>Taramanda beklemediğin bir <span style={{ color: C.gold }}>SGK</span> veya <span style={{ color: C.gold }}>BES</span> bakiyesi çıktı mı?</div>
     {t >= q && <div style={{ position: 'absolute', left: 520, top: 420, display: 'flex', gap: 30 }}>{['SGK', 'BES'].map((x, i) => <div key={x} style={{ padding: '14px 34px', borderRadius: 18, background: i ? C.purple : C.edv, fontFamily: F.d, fontWeight: 900, fontSize: 54, color: '#fff', transform: `scale(${r(t, q + i * 6, 8, 'backOut')})` }}>{x} ₺ ?</div>)}</div>}
-    {t >= h && <div style={{ position: 'absolute', left: 520, top: 620, width: 1200, transform: `translateY(${(1 - r(t, h, 10, 'backOut')) * 80}px)`, opacity: r(t, h, 6) }}>
+    <MascotPop at={h - 6} x={1560} y={520} h={420} pose="pointDown" expr="happy" flip />
+    {t >= h && <div style={{ position: 'absolute', left: 520, top: 620, width: 980, transform: `translateY(${(1 - r(t, h, 10, 'backOut')) * 80}px)`, opacity: r(t, h, 6) }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 24, background: C.white, borderRadius: 20, padding: '24px 30px', fontFamily: F.u, fontSize: 38, color: '#8A92A8' }}>Yorum ekle<span style={{ color: C.edv, opacity: Math.floor(t / 8) % 2 ? 0 : 1 }}>|</span></div>
       <div style={{ marginTop: 24, fontFamily: F.d, fontWeight: 900, fontSize: 64, color: C.gold, transform: `translateY(${Math.sin(t / 5) * 8}px)` }}>↓ AŞAĞIYA YAZ</div>
     </div>}

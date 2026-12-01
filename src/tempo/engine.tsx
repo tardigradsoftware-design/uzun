@@ -12,6 +12,7 @@ import { applySpeed, type SpeedPlan } from '../sync/speed';
 import { buildCues } from '../sync/captions';
 import { type Alignment, type Word, OUTRO_SEC, TAIL_SEC, findPhrase, totalSec } from '../sync/timeline';
 import { C, Coin, F, Sfx, type SfxName } from './art';
+import { MascotPop } from './mascot';
 
 loadBrandFonts();
 
@@ -83,6 +84,7 @@ const EndScreen: React.FC = () => {
       <div style={{ position: 'absolute', left: 170, top: 200, fontFamily: F.d, fontWeight: 900, fontSize: 64, letterSpacing: '-0.03em', color: C.gold, opacity: p }}>SIRADAKİ REHBER</div>
       <div style={{ position: 'absolute', left: 170, top: 300, width: 922, height: 518, borderRadius: 18, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.94 + 0.06 * p})` }} />
       <div style={{ position: 'absolute', left: 1290, top: 338, width: 441, height: 441, borderRadius: 999, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.9 + 0.1 * p})` }} />
+      <MascotPop at={8} x={1112} y={560} h={340} pose="wave" expr="happy" />
       <div style={{ position: 'absolute', left: 1290, width: 441, top: 820, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 44, color: C.red, opacity: p }}>ABONE OL</div>
     </AbsoluteFill>
   );

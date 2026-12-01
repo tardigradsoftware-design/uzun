@@ -8,6 +8,7 @@ import { clamp } from '../core/timing';
 import { EASE } from '../core/easing';
 import { C, F, Person, Sfx, Slam, Win, r } from './art';
 import { type Shot, useShot } from './engine';
+import { MascotPop } from './mascot';
 
 export const typed = (text: string, t: number, a: number, b: number) => text.slice(0, Math.round(clamp((t - a) / Math.max(1, b - a)) * text.length));
 
@@ -18,8 +19,9 @@ export function chapter(at: string, o: { kicker: string; title: string; titleAt:
     const { t, T } = useShot(); const s = T(o.titleAt); const strobe = t < 10 && Math.floor(t / 2) % 2 === 0;
     return (
       <AbsoluteFill style={{ background: strobe ? col : 'transparent' }}>
-        <Slam at={0} text={o.kicker.toLocaleUpperCase('tr-TR')} size={o.kicker.length > 14 ? 170 : 230} color={strobe ? C.ink : col} style={{ left: 170, top: 200 }} />
-        {t >= s && <div style={{ position: 'absolute', left: 175, top: 500, width: 1560, fontFamily: F.d, fontWeight: 850, fontSize: 100, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.white, clipPath: `inset(-10% ${(1 - r(t, s, 12)) * 100}% -10% 0)` }}>{o.title}</div>}
+        <Slam at={0} text={o.kicker.toLocaleUpperCase('tr-TR')} size={o.kicker.length > 14 ? 130 : o.kicker.length > 10 ? 170 : 230} color={strobe ? C.ink : col} style={{ left: 170, top: 200, width: 1250, whiteSpace: 'normal' }} />
+        <MascotPop at={Math.max(4, s - 2)} x={1460} y={330} h={560} pose={o.tone === 'red' ? 'warn' : 'point'} expr={o.tone === 'red' ? 'warn' : 'happy'} flip={o.tone !== 'red'} />
+        {t >= s && <div style={{ position: 'absolute', left: 175, top: 500, width: 1240, fontFamily: F.d, fontWeight: 850, fontSize: 100, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.white, clipPath: `inset(-10% ${(1 - r(t, s, 12)) * 100}% -10% 0)` }}>{o.title}</div>}
         <div style={{ position: 'absolute', left: 175, top: 850, height: 14, width: 700 * r(t, s + 6, 14), background: C.red }} />
       </AbsoluteFill>
     );
@@ -179,7 +181,8 @@ export function subscribe(at: string, o: { text: string; at: string }): Shot {
     const { t, T } = useShot(); const a = T(o.at); const press = t >= a && t < a + 6; const on = t >= a + 3;
     return (
       <AbsoluteFill>
-        <div style={{ position: 'absolute', left: 170, top: 190, width: 1500, fontFamily: F.d, fontWeight: 900, fontSize: 110, lineHeight: 0.98, letterSpacing: '-0.04em', color: C.white, opacity: r(t, 0, 8) }}>{o.text}</div>
+        <MascotPop at={2} x={1380} y={300} h={620} pose="wave" expr="happy" />
+        <div style={{ position: 'absolute', left: 170, top: 190, width: 1150, fontFamily: F.d, fontWeight: 900, fontSize: 110, lineHeight: 0.98, letterSpacing: '-0.04em', color: C.white, opacity: r(t, 0, 8) }}>{o.text}</div>
         <div style={{ position: 'absolute', left: 170, top: 560, display: 'flex', alignItems: 'center', gap: 40 }}>
           <div style={{ padding: '30px 70px', borderRadius: 24, background: on ? '#2A3352' : C.red, fontFamily: F.d, fontWeight: 900, fontSize: 84, color: '#fff', transform: `scale(${press ? 0.9 : 1 + (t < a ? Math.sin(t / 4) * 0.02 : 0)})`, boxShadow: on ? 'none' : '0 20px 60px rgba(255,59,71,0.5)' }}>{on ? 'ABONE OLUNDU' : 'ABONE OL'}</div>
           {on && <svg width="120" height="120" viewBox="0 0 24 24" style={{ transform: `rotate(${Math.sin((t - a) / 2) * 18 * Math.max(0, 1 - (t - a) / 30)}deg)` }}><path d="M6 16V11a6 6 0 1112 0v5l1.5 2h-15z" fill={C.gold} /><circle cx="12" cy="20.5" r="2" fill={C.gold} /></svg>}
@@ -237,6 +240,7 @@ export function midCta(at: string, o: { at: string; next: string; Teaser: React.
           <svg width="44" height="44" viewBox="0 0 24 24" style={{ transform: `rotate(${t >= a ? Math.sin((t - a) / 2) * 16 * Math.max(0, 1 - (t - a) / 24) : 0}deg)` }}><path d="M6 16V11a6 6 0 1112 0v5l1.5 2h-15z" fill="#fff" /><circle cx="12" cy="20.5" r="2" fill="#fff" /></svg>
           <span style={{ fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff' }}>ABONE OL</span>
         </div>
+        <MascotPop at={a - 14} x={1610} y={470} h={420} pose="pointDown" expr="happy" />
         <Sfx at={a} name="click" volume={0.3} />
       </AbsoluteFill>
     );
