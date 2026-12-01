@@ -184,7 +184,7 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
             </Sequence>
           );
         })}
-        {now < narEnd && <Brand t={now * TICK} />}
+        {now < narEnd && <Brand t={now * TICK} now={now} />}
         {now < narEnd && <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} />}
         {cue && now < narEnd && <Caption words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} />}
         <Sequence from={Math.round(win.start * fps)} durationInFrames={Math.round((win.total - win.start) * fps)}><EndScreen /></Sequence>

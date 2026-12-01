@@ -215,7 +215,7 @@ const Problem: React.FC = () => { const { t, T } = useShot(); const p = T('PTT�
         {t >= (at as number) && <span style={{ padding: '8px 22px', borderRadius: 99, background: '#FDE2E4', color: '#B3141F', fontWeight: 800, fontSize: 28, transform: `scale(${r(t, at as number, 8, 'backOut')})` }}>{pill}</span>}
       </div>)}
     </Win>
-    <div style={{ position: 'absolute', left: 310, top: 594, fontFamily: F.u, fontWeight: 700, fontSize: 22, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI · temsilî tutarlar</div>
+    <div style={{ position: 'absolute', left: 310, top: 594, fontFamily: F.u, fontWeight: 700, fontSize: 22, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI · HUKUK NOTU · temsilî tutarlar</div>
     <Slam at={n} text="PARANI NASIL KURTARACAKSIN?" size={96} color={C.hi} style={{ left: 200, top: 740 }} />
     <Sfx at={p} name="alert" volume={0.35} /><Sfx at={k} name="alert" volume={0.35} />
   </AbsoluteFill>; };
@@ -251,7 +251,7 @@ const PlanBTeaser: React.FC = () => { const { t } = useShot(); const blink = Mat
     <Slam at={0} text="HAK KAYBI" size={150} color={C.red} style={{ left: 140, top: 110 }} />
     <Pop at={6} style={{ left: 140, top: 340 }}><div style={{ width: 860, padding: '28px 34px', borderRadius: 20, background: C.white, display: 'flex', alignItems: 'center', gap: 30, fontFamily: F.u, fontWeight: 700, fontSize: 34, color: C.ink }}>
       Ödeme durumu <span style={{ padding: '8px 22px', borderRadius: 99, background: blink ? '#FDE2E4' : '#FFF', color: '#B3141F', fontWeight: 800, border: '3px solid #F4B4BA' }}>PTT’ye aktarıldı ?</span></div>
-      <div style={{ marginTop: 10, fontFamily: F.u, fontWeight: 700, fontSize: 20, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI</div></Pop>
+      <div style={{ marginTop: 10, fontFamily: F.u, fontWeight: 700, fontSize: 20, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI · HUKUK NOTU</div></Pop>
     <Pop at={12} style={{ left: 1100, top: 260 }}><div style={{ position: 'relative', width: 560, height: 520, borderRadius: 36, background: C.panel2, border: `6px solid ${C.gold}`, display: 'grid', placeItems: 'center', transform: `rotate(${Math.sin(t / 12) * 2}deg)` }}>
       <div style={{ position: 'absolute', top: 50, fontFamily: F.d, fontWeight: 900, fontSize: 92, color: C.hi }}>B PLANI</div>
       <div style={{ position: 'relative', width: 200, height: 240, marginTop: 90, transform: `scale(${1 + Math.max(0, Math.sin(t / 5)) * 0.05})` }}><Lock /></div>

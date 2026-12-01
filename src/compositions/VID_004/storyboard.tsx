@@ -293,7 +293,7 @@ const Bridge: React.FC = () => { const { t, T } = useShot(); const a = T('rapor'
       <div style={{ height: 80, background: C.edv, display: 'flex', alignItems: 'center', padding: '0 34px', fontFamily: F.u, fontWeight: 800, fontSize: 30, color: '#fff' }}>e-Devlet · SGK Şahıs Ödemeleri</div>
       {['Rapor parası', 'Sağlık iadesi'].map((x, i) => <div key={x} style={{ margin: '24px 34px 0', padding: '20px 26px', borderRadius: 14, background: '#F6F7FB', display: 'flex', justifyContent: 'space-between', fontFamily: F.u, fontWeight: 700, fontSize: 32, opacity: r(t, a + i * 8, 6) }}><span>{x}</span><span style={{ padding: '6px 18px', borderRadius: 99, background: '#FFF1CC', color: '#8A5A00' }}>Bekliyor</span></div>)}
     </Win>}
-    {t >= a && <div style={{ position: 'absolute', left: 360, top: 660, fontFamily: F.u, fontWeight: 700, fontSize: 22, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI</div>}
+    {t >= a && <div style={{ position: 'absolute', left: 360, top: 660, fontFamily: F.u, fontWeight: 700, fontSize: 22, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI · HUKUK NOTU</div>}
     <Slam at={T('adına')} text="ADINA BEKLEYEN TUTARLAR" size={80} color={C.hi} style={{ left: 360, top: 740 }} />
   </AbsoluteFill>; };
 

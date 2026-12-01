@@ -16,7 +16,7 @@ export const F = { d: "'Archivo Variable', sans-serif", u: "'Inter Variable', sa
 /** t anından itibaren d tikte 0→1 */
 export const r = (t: number, a: number, d = 8, e: keyof typeof EASE = 'expoOut') => EASE[e](clamp((t - a) / d));
 
-export type SfxName = 'click' | 'key' | 'whoosh' | 'pop' | 'success' | 'stamp' | 'paper' | 'impact' | 'swish' | 'notify' | 'riser' | 'cash' | 'alert';
+export type SfxName = 'click' | 'key' | 'whoosh' | 'pop' | 'success' | 'stamp' | 'paper' | 'impact' | 'swish' | 'notify' | 'riser' | 'cash' | 'alert' | 'sig';
 export const Sfx: React.FC<{ at: number; name: SfxName; volume?: number }> = ({ at, name, volume = 0.3 }) => {
   const { fps } = useVideoConfig();
   return <Sequence from={Math.max(0, Math.round((at * fps) / TICK))} durationInFrames={Math.round(fps * 1.6)} layout="none"><Audio src={staticFile(`sfx/${name}.wav`)} volume={volume} /></Sequence>;

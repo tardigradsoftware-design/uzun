@@ -199,7 +199,7 @@ const ResidenceProof: React.FC = () => { const { t, T } = useShot(); const i = T
       <div style={{ margin: '0 36px', height: 26, borderRadius: 13, background: '#E3E7EF', overflow: 'hidden' }}><div style={{ height: '100%', width: `${dl * 100}%`, background: C.teal }} /></div>
       {dl >= 1 && <div style={{ margin: 36, display: 'inline-flex', gap: 16, alignItems: 'center', padding: '14px 24px', borderRadius: 14, background: '#E5ECFF', fontFamily: F.u, fontWeight: 800, fontSize: 30, color: '#2846A8' }}>PDF indirildi ✓</div>}
     </Win>
-    <div style={{ position: 'absolute', left: 120, top: 740, fontFamily: F.u, fontWeight: 700, fontSize: 22, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI</div>
+    <div style={{ position: 'absolute', left: 120, top: 740, fontFamily: F.u, fontWeight: 700, fontSize: 22, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI · HUKUK NOTU</div>
     {t >= a && <Phone head="Operatör" style={{ left: 1080, top: 150, transform: `scale(${0.85 * r(t, a, 8, 'backOut')})`, transformOrigin: '50% 0' }}>
       <div style={{ padding: 26, fontFamily: F.u, fontWeight: 700, fontSize: 26, color: C.dim }}>Altyapı sorgulama</div>
       <div style={{ margin: '0 22px', padding: 22, borderRadius: 16, background: '#F6F7FB', fontFamily: F.m, fontSize: 24, color: C.fg }}>Yeni adres: ••••</div>

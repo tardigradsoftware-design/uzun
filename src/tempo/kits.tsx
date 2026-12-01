@@ -21,6 +21,8 @@ export function chapter(at: string, o: { kicker: string; title: string; titleAt:
     const titleTop = Math.max(500, 200 + lines * ks * 0.95 + 50);
     return (
       <AbsoluteFill style={{ background: strobe ? col : 'transparent' }}>
+        <div style={{ position: 'absolute', left: 175, top: 130, padding: '6px 18px', borderRadius: 999, background: strobe ? 'rgba(255,255,255,0.6)' : C.ink, fontFamily: F.u, fontWeight: 800, fontSize: 24, letterSpacing: '0.12em', color: strobe ? C.ink : '#fff' }}>HUKUK NOTU</div>
+        <Sfx at={0} name="sig" volume={0.35} />
         <Slam at={0} text={o.kicker.toLocaleUpperCase('tr-TR')} size={o.kicker.length > 14 ? 130 : o.kicker.length > 10 ? 170 : 230} color={strobe ? C.ink : txt} style={{ left: 170, top: 200, width: 1250, whiteSpace: 'normal' }} />
         {t >= s && <div style={{ position: 'absolute', left: 175, top: titleTop, width: 1240, fontFamily: F.d, fontWeight: 850, fontSize: 100, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.fg, clipPath: `inset(-10% ${(1 - r(t, s, 12)) * 100}% -10% 0)` }}>{o.title}</div>}
         <div style={{ position: 'absolute', left: 175, top: Math.min(1000, titleTop + 330), height: 14, width: 700 * r(t, s + 6, 14), background: C.red }} />
@@ -50,7 +52,7 @@ export const Screen: React.FC<{ keys: Key[]; head: string; brand?: string; child
         <div style={{ position: 'relative' }}>{children}</div>
       </Win>
     </FocusCam>
-    <div style={{ position: 'absolute', left: WX, top: WY + WH + 14, fontFamily: F.u, fontWeight: 700, fontSize: 22, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI · kişisel bilgiler maskelidir</div>
+    <div style={{ position: 'absolute', left: WX, top: WY + WH + 14, fontFamily: F.u, fontWeight: 700, fontSize: 22, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI · HUKUK NOTU · kişisel bilgiler maskelidir</div>
   </AbsoluteFill>
 );
 export const field = (on: boolean): React.CSSProperties => ({ marginTop: 10, height: 84, borderRadius: 14, border: `4px solid ${on ? C.blue : '#D5D9E2'}`, display: 'flex', alignItems: 'center', padding: '0 24px', fontFamily: F.m, fontSize: 38, letterSpacing: '0.06em', color: C.ink, background: '#fff' });
@@ -204,6 +206,7 @@ export function checklist(at: string, o: { title: string; items: Array<{ text: s
     return (
       <AbsoluteFill>
         <div style={{ position: 'absolute', left: 420, top: 90, width: 1080, borderRadius: 32, background: C.white, padding: '44px 56px', transform: `rotate(${-1.5 + r(t, 0, 12) * 1.5}deg) scale(${0.8 + 0.2 * r(t, 0, 10)})`, opacity: r(t, 0, 6), boxShadow: SHADOW }}>
+          <div style={{ fontFamily: F.u, fontWeight: 800, fontSize: 24, letterSpacing: '0.12em', color: C.hi, marginBottom: 6 }}>HUKUK NOTU</div>
           <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 56, letterSpacing: '-0.02em', color: C.ink }}>{o.title}</div>
           <div style={{ height: 8, width: 180, background: C.red, margin: '16px 0 20px' }} />
           {o.items.map((x, i) => { const on = t >= ia[i]; const p = r(t, ia[i], 8, 'backOut'); return (
