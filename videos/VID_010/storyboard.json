@@ -14,38 +14,62 @@
     },
     {
       "id": "S02",
-      "at": "sahte bir vekaletnameyle",
+      "at": "sahte bir",
       "startSec": 1.86,
-      "endSec": 5.183,
+      "endSec": 3.945,
       "chapter": null,
-      "narration": "sahte bir vekaletnameyle evin veya arsanın satış işlemi başlatılabilir."
+      "narration": "sahte bir vekaletnameyle evin veya arsanın"
     },
     {
       "id": "S03",
-      "at": "Web Tapu üzerinden",
-      "startSec": 5.183,
-      "endSec": 8.345,
+      "at": "satış işlemi",
+      "startSec": 3.945,
+      "endSec": 5.183,
       "chapter": null,
-      "narration": "Web Tapu üzerinden bir dakikada ücretsiz güvenlik kilidi koyabilirsin;"
+      "narration": "satış işlemi başlatılabilir."
     },
     {
       "id": "S04",
-      "at": "ama çoğu mülk",
+      "at": "Web Tapu üzerinden",
+      "startSec": 5.183,
+      "endSec": 6.383,
+      "chapter": null,
+      "narration": "Web Tapu üzerinden bir dakikada"
+    },
+    {
+      "id": "S05",
+      "at": "ücretsiz güvenlik",
+      "startSec": 6.383,
+      "endSec": 8.345,
+      "chapter": null,
+      "narration": "ücretsiz güvenlik kilidi koyabilirsin;"
+    },
+    {
+      "id": "S06",
+      "at": "ama çoğu",
       "startSec": 8.345,
       "endSec": 12.815,
       "chapter": null,
       "narration": "ama çoğu mülk sahibi yalnızca tek bir taşınmazı işaretleyip hisseli mülklerini açık bırakıyor."
     },
     {
-      "id": "S05",
+      "id": "S07",
       "at": "İlk kural",
       "startSec": 12.815,
-      "endSec": 20.333,
+      "endSec": 15.442,
       "chapter": "Web Tapu portalına giriş yap",
-      "narration": "İlk kural, Web Tapu portalına giriş yapmak. Tarayıcından webtapu.tkgm.gov.tr adresine gir."
+      "narration": "İlk kural, Web Tapu portalına giriş yapmak."
     },
     {
-      "id": "S06",
+      "id": "S08",
+      "at": "Tarayıcından",
+      "startSec": 15.442,
+      "endSec": 20.333,
+      "chapter": null,
+      "narration": "Tarayıcından webtapu.tkgm.gov.tr adresine gir."
+    },
+    {
+      "id": "S09",
       "at": "Ana ekranda",
       "startSec": 20.333,
       "endSec": 27.524,
@@ -53,7 +77,7 @@
       "narration": "Ana ekranda Bireysel Giriş sekmesine tıkla ve e-Devlet ile Giriş butonuna basarak T.C. kimlik numaran ve e-Devlet şifrenle oturum aç."
     },
     {
-      "id": "S07",
+      "id": "S10",
       "at": "İkinci kritik",
       "startSec": 27.524,
       "endSec": 30.587,
@@ -61,7 +85,7 @@
       "narration": "İkinci kritik nokta, Beyan İşlemleri menüsünü bulmak."
     },
     {
-      "id": "S08",
+      "id": "S11",
       "at": "Açılan panelin",
       "startSec": 30.587,
       "endSec": 39.605,
@@ -69,7 +93,7 @@
       "narration": "Açılan panelin sol tarafındaki ana menüde aşağı in ve Beyan İşlemleri başlığına tıkla. Altında açılan seçeneklerden İşlem Yapılmaz Beyan Tesisi sekmesine bas."
     },
     {
-      "id": "S09",
+      "id": "S12",
       "at": "Çoğu mülk sahibi",
       "startSec": 39.605,
       "endSec": 48.951,
@@ -77,15 +101,15 @@
       "narration": "Çoğu mülk sahibi tapu senedim kasamda duruyor, benden habersiz kimse satamaz diye düşünüyor; oysa sahte vekaletle yapılan satışlarda tapu senedinin elinde olması seni korumaz."
     },
     {
-      "id": "S10",
-      "at": "Şimdi koruma altına",
+      "id": "S13",
+      "at": "Şimdi koruma",
       "startSec": 48.951,
       "endSec": 52.496,
       "chapter": null,
       "narration": "Şimdi koruma altına alacağın tüm taşınmazları seçme adımına geçiyoruz."
     },
     {
-      "id": "S11",
+      "id": "S14",
       "at": "Üçüncü hamle",
       "startSec": 52.496,
       "endSec": 55.733,
@@ -93,7 +117,7 @@
       "narration": "Üçüncü hamle, koruma altına alacağın taşınmazları seçmek."
     },
     {
-      "id": "S12",
+      "id": "S15",
       "at": "Karşına Türkiye",
       "startSec": 55.733,
       "endSec": 68.869,
@@ -101,7 +125,7 @@
       "narration": "Karşına Türkiye genelinde adına kayıtlı tüm ev, dükkan, arsa ve hisseli tapuların listesi gelecek. Kilitlemek istediğin taşınmazın yanındaki kutucuğu işaretle; birden fazla mülkün varsa her biri için ayrı ayrı seçip Beyan Koy butonuna tıkla."
     },
     {
-      "id": "S13",
+      "id": "S16",
       "at": "Senin veya ailende",
       "startSec": 68.869,
       "endSec": 77.342,
@@ -109,7 +133,7 @@
       "narration": "Senin veya ailende tapu güvenlik kilidini daha önce açan var mı? Bu ayarı ilk kez duyuyorsan aşağıya yaz, ne kadar kişinin bu riskten habersiz olduğunu görelim."
     },
     {
-      "id": "S14",
+      "id": "S17",
       "at": "Dördüncü detay",
       "startSec": 77.342,
       "endSec": 81.087,
@@ -117,7 +141,7 @@
       "narration": "Dördüncü detay, SMS doğrulamasıyla kilidi mühürlemek."
     },
     {
-      "id": "S15",
+      "id": "S18",
       "at": "e-Devlet sisteminde",
       "startSec": 81.087,
       "endSec": 87.969,
@@ -125,7 +149,7 @@
       "narration": "e-Devlet sisteminde kayıtlı cep telefonuna gelen tek kullanımlık SMS doğrulama kodunu ekrandaki kutuya yazıp Onayla butonuna bas."
     },
     {
-      "id": "S16",
+      "id": "S19",
       "at": "Tapu kütüğüne",
       "startSec": 87.969,
       "endSec": 92.387,
@@ -133,7 +157,7 @@
       "narration": "Tapu kütüğüne İşlem Yapılmaz Beyanı anında ve tamamen ücretsiz işlenir."
     },
     {
-      "id": "S17",
+      "id": "S20",
       "at": "Çoğu rehber",
       "startSec": 92.387,
       "endSec": 97.896,
@@ -141,7 +165,7 @@
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
-      "id": "S18",
+      "id": "S21",
       "at": "Menü yolunu",
       "startSec": 97.896,
       "endSec": 103.415,
@@ -149,7 +173,7 @@
       "narration": "Menü yolunu unutmamak için ekrandaki Web Tapu güvenlik kilidi özet kartının ekran görüntüsünü alabilirsin."
     },
     {
-      "id": "S19",
+      "id": "S22",
       "at": "Haklarını tek tek",
       "startSec": 103.415,
       "endSec": 108.033,
@@ -157,7 +181,7 @@
       "narration": "Haklarını tek tek koruyan bu net rehberlerin devamını kaçırmamak için şimdi abone ol."
     },
     {
-      "id": "S20",
+      "id": "S23",
       "at": "Peki bu kilit",
       "startSec": 108.033,
       "endSec": 113.642,
@@ -165,7 +189,7 @@
       "narration": "Peki bu kilit aktifken ileride evini veya arsanı kendin satmak istediğinde kilidi nasıl kaldıracaksın?"
     },
     {
-      "id": "S21",
+      "id": "S24",
       "at": "Son hamle",
       "startSec": 113.642,
       "endSec": 117.569,
@@ -173,15 +197,23 @@
       "narration": "Son hamle, bu kilidin nasıl çalıştığını ve nasıl kaldırılacağını bilmek."
     },
     {
-      "id": "S22",
+      "id": "S25",
       "at": "Kilit aktifken",
       "startSec": 117.569,
-      "endSec": 132.769,
+      "endSec": 124.287,
       "chapter": null,
-      "narration": "Kilit aktifken noterden düzenlenmiş vekaletnameyle bile kimse senin adına satış, devir veya ipotek işlemi başlatamaz. İleride mülkünü kendin satacağın zaman tapu müdürlüğüne bizzat kimliğinle giderek veya Web Tapu’daki Beyan Kaldırma adımıyla kilidi dakikalar içinde kaldırabilirsin."
+      "narration": "Kilit aktifken noterden düzenlenmiş vekaletnameyle bile kimse senin adına satış, devir veya ipotek işlemi başlatamaz."
     },
     {
-      "id": "S23",
+      "id": "S26",
+      "at": "İleride mülkünü",
+      "startSec": 124.287,
+      "endSec": 132.769,
+      "chapter": null,
+      "narration": "İleride mülkünü kendin satacağın zaman tapu müdürlüğüne bizzat kimliğinle giderek veya Web Tapu’daki Beyan Kaldırma adımıyla kilidi dakikalar içinde kaldırabilirsin."
+    },
+    {
+      "id": "S27",
       "at": "İşlem takvimi",
       "startSec": 132.769,
       "endSec": 141.969,
@@ -189,7 +221,7 @@
       "narration": "İşlem takvimi anlıktır: SMS onayını girdiğin saniye tapu kütüğüne resmi şerh işlenir ve sen bizzat kaldırmadığın sürece hiçbir vekaletle satış işlemi başlatılamaz."
     },
     {
-      "id": "S24",
+      "id": "S28",
       "at": "Tapulu mülkünü",
       "startSec": 141.969,
       "endSec": 158.636,
