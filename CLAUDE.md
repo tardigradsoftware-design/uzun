@@ -3,7 +3,7 @@
 Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM_BELGESI.md). Önceki tasarım katmanı kaldırıldı; yalnızca teknik altyapı korunur.
 
 ## Görev sınırı (kullanıcı talimatı)
-- Mevcut TTS metni ve seslendirmeler değiştirilmez, yeniden üretilmez. YENİ uzun TTS metinlerini kullanıcının isteğiyle Claude kendi kurallarıyla yazar (docs/tts/YAZIM_KURALLARI.md); kısa metinlere şimdilik dokunulmaz.
+- Mevcut TTS metni ve seslendirmeler değiştirilmez, yeniden üretilmez. Kısa metinlere dokunulmaz. Kaynak veri: Drive `tts metinleri/uzun_tts1.xlsx` + `uzun sesler/VID_xxx_uzun.mp3` (2026-12-01 temiz başlangıç: tüm türetilmiş çıktılar silindi, üretim VID_001'den sırayla).
 - Görseller seslendirmede söyleneni birebir gösterir (ekranda seslendirmeyle çelişen "doğrulama" uyarısı yok).
 - Render yalnızca GitHub Actions'ta. Kullanıcı taslağı onaylayana kadar render **en düşük kalitede** (`preset=draft`, dosya adı `TASLAK-…`); onaydan sonra 1080p30.
 - Hizalama: `.github/workflows/align.yml` (ids=stale|VID_x,..) paralel Whisper; sonuçları depoya işler.
