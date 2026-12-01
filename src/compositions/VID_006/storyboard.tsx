@@ -59,7 +59,7 @@ const VaultDoor: React.FC = () => { const { t, T } = useShot(); const b = T('bı
   return <AbsoluteFill>
     <div style={{ position: 'absolute', left: 660, top: 220, width: 600, height: 600, borderRadius: 32, background: '#2A3352' }}>
       <div style={{ position: 'absolute', inset: 40, borderRadius: 20, background: '#3A4470' }}>{[0, 1, 2, 3, 4, 5].map((i) => <Coin key={i} s={110} style={{ left: 60 + (i % 3) * 140, top: 120 + Math.floor(i / 3) * 160 }} />)}</div>
-      <div style={{ position: 'absolute', left: 0, top: 0, width: 600, height: 600, borderRadius: 32, background: '#8A93AD', border: '14px solid #5E6A94', transformOrigin: '0 50%', transform: `perspective(1400px) rotateY(${-(1 - close) * 100}deg)` }}><div style={{ position: 'absolute', left: 220, top: 220, width: 160, height: 160, borderRadius: 99, border: '20px solid #5E6A94', transform: `rotate(${t * 6}deg)` }} /></div>
+      <div style={{ position: 'absolute', left: 0, top: 0, width: 600, height: 600, borderRadius: 32, background: '#8A93AD', border: '14px solid #5E6A94', transformOrigin: '0 50%', transform: `scaleX(${0.12 + 0.88 * close})` }}><div style={{ position: 'absolute', left: 220, top: 220, width: 160, height: 160, borderRadius: 99, border: '20px solid #5E6A94', transform: `rotate(${t * 6}deg)` }} /></div>
     </div>
     <Slam at={b} text="İÇERİDE BIRAKMA" size={120} color={C.red} style={{ left: 170, top: 100 }} />
     <Sfx at={b} name="impact" volume={0.45} />
@@ -82,12 +82,12 @@ const Rewind: React.FC = () => { const { t, T } = useShot(); const g = T('geriye
 const TenYears: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill>
     <Center><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 420, lineHeight: 1, color: C.hi, letterSpacing: '-0.05em', transform: `scale(${0.5 + 0.5 * r(t, 0, 8, 'backOut')})` }}>10 YIL</div></Center>
-    <div style={{ position: 'absolute', left: 160, right: 160, top: 840, display: 'flex', gap: 12 }}>{YEARS.map((y, i) => <div key={y} style={{ flex: 1, padding: '12px 0', borderRadius: 12, textAlign: 'center', background: t >= 4 + i * 1.2 ? C.gold : C.panel2, fontFamily: F.d, fontWeight: 900, fontSize: 34, color: C.ink }}>{y}</div>)}</div>
+    <div style={{ position: 'absolute', left: 160, right: 360, top: 840, display: 'flex', gap: 12 }}>{YEARS.map((y, i) => <div key={y} style={{ flex: 1, padding: '12px 0', borderRadius: 12, textAlign: 'center', background: t >= 4 + i * 1.2 ? C.gold : C.panel2, fontFamily: F.d, fontWeight: 900, fontSize: 34, color: C.ink }}>{y}</div>)}</div>
     <Sfx at={0} name="impact" volume={0.45} />
   </AbsoluteFill>; };
 const CashRain: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill>
-    {Array.from({ length: 12 }, (_, i) => { const y = ((t * 9 + i * 85) % 1100) - 150; return <Note key={i} style={{ left: 100 + (i * 157) % 1700, top: y, transform: `rotate(${(i % 2 ? 1 : -1) * (12 + t * 2)}deg) scale(0.8)` }} />; })}
+    {Array.from({ length: 12 }, (_, i) => { const y = 60 + ((t * 9 + i * 85) % 760); return <Note key={i} style={{ left: 100 + (i * 157) % 1500, top: y, opacity: Math.min(1, (y - 60) / 80, (820 - y) / 80), transform: `rotate(${(i % 2 ? 1 : -1) * (12 + t * 2)}deg) scale(0.8)` }} />; })}
     <div style={{ position: 'absolute', left: 660, top: 480, width: 600, height: 340, borderRadius: 40, background: '#8A5A12', boxShadow: '0 30px 80px rgba(15,23,42,0.25)' }}><div style={{ position: 'absolute', right: -20, top: 110, width: 180, height: 120, borderRadius: 26, background: '#6E470E' }} /></div>
     <Slam at={2} text="NAKİT GERİ" size={160} color={C.green} style={{ left: 170, top: 110 }} />
     <Sfx at={2} name="cash" volume={0.4} />
@@ -150,7 +150,7 @@ const HalfPoints: React.FC = () => { const { t, T } = useShot(); const y = T('ya
 const FreeCourt: React.FC = () => { const { t } = useShot(); const sw = Math.sin(t / 5) * 10;
   return <AbsoluteFill>
     <Building label="HAKEM HEYETİ" color={C.purple} style={{ left: 1100, top: 300, transform: `scale(${r(t, 0, 10, 'backOut')})`, transformOrigin: '50% 100%' }} />
-    <div style={{ position: 'absolute', left: 1080, top: 260, transformOrigin: '100% 0', transform: `rotate(${sw}deg) scale(${r(t, 6, 8, 'backOut')})` }}><div style={{ padding: '18px 34px', borderRadius: '14px 40px 40px 14px', background: C.gold, fontFamily: F.d, fontWeight: 900, fontSize: 70, color: C.ink }}>0 TL</div></div>
+    <div style={{ position: 'absolute', left: 780, top: 640, transformOrigin: '0 0', transform: `rotate(${sw}deg) scale(${r(t, 6, 8, 'backOut')})` }}><div style={{ padding: '18px 34px', borderRadius: '14px 40px 40px 14px', background: C.gold, fontFamily: F.d, fontWeight: 900, fontSize: 70, color: C.ink }}>0 TL</div></div>
     <Slam at={2} text="ÜCRETSİZ" size={170} color={C.green} style={{ left: 170, top: 380 }} />
     <Sfx at={6} name="pop" volume={0.35} />
   </AbsoluteFill>; };
@@ -168,7 +168,7 @@ const ExplainUpload: React.FC = () => { const { t, T } = useShot(); const lines 
     </div>
     {files.map(([l, a]) => <Sfx key={l} at={a} name="swish" volume={0.25} />)}<Sfx at={o} name="success" volume={0.3} />
   </AbsoluteFill>; };
-const Puzzle: React.FC = () => { const { t, T } = useShot(); const a = T('asıl'); const k = T('tek kartta'); const snap = r(t, k, 10, 'cubicInOut'); const pcs = [['EKSTRE PDF', C.blue, -500, -260], ['YAZILI NAKİT TALEBİ', C.purple, 500, -300], ['HAKEM HEYETİ ALANLARI', C.green, 0, 360]] as const;
+const Puzzle: React.FC = () => { const { t, T } = useShot(); const a = T('asıl'); const k = T('tek kartta'); const snap = r(t, k, 10, 'cubicInOut'); const pcs = [['EKSTRE PDF', C.blue, -200, -80], ['YAZILI NAKİT TALEBİ', C.purple, 200, -100], ['HAKEM HEYETİ ALANLARI', C.green, 0, 100]] as const;
   return <AbsoluteFill>
     <Slam at={a} text="ASIL FARK" size={130} color={C.hi} style={{ left: 170, top: 100 }} />
     {pcs.map(([l, c, dx, dy], i) => <div key={l} style={{ position: 'absolute', left: 560 + dx * (1 - snap), top: 300 + i * 150 + dy * (1 - snap), width: 800, padding: '30px 40px', borderRadius: i === 0 ? '28px 28px 6px 6px' : i === 2 ? '6px 6px 28px 28px' : 6, background: c, fontFamily: F.d, fontWeight: 900, fontSize: 48, color: '#fff', transform: `rotate(${(1 - snap) * (i - 1) * 10}deg) scale(${r(t, i * 3, 8, 'backOut')})`, boxShadow: snap >= 1 ? '0 0 0 6px #FFC53D' : 'none' }}>{i + 1}. {l}</div>)}
@@ -206,7 +206,7 @@ const Bridge: React.FC = () => { const { t, T } = useShot(); const loans = [['İ
     <div style={{ position: 'absolute', left: 140, top: 300, transform: `rotate(-6deg) scale(${0.6 - r(t, loans[0][1], 10) * 0.15})`, transformOrigin: '0 0' }}><BankCard glow style={{ position: 'relative' }} /></div>
     <Mark ok s={110} style={{ left: 420, top: 220 }} />
     <div style={{ position: 'absolute', left: 620, top: 320, display: 'flex', gap: 24 }}>{loans.map(([l, a, c]) => t < a ? null : <div key={l} style={{ padding: '20px 30px', borderRadius: 16, background: c, fontFamily: F.d, fontWeight: 900, fontSize: 48, color: '#fff', transform: `scale(${r(t, a, 8, 'backOut')})` }}>{l}</div>)}</div>
-    {t >= h && <div style={{ position: 'absolute', left: 640, top: 480, display: 'flex', gap: 30, alignItems: 'center', transform: `scale(${r(t, h, 8, 'backOut')})`, transformOrigin: '0 50%' }}><svg width="200" height="180" viewBox="0 0 120 104"><path d="M10 60 Q60 -10 110 60 Z" fill={C.red} /><path d="M60 60 V92 Q60 100 52 100" fill="none" stroke="#2A3352" strokeWidth="6" strokeLinecap="round" /></svg><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 80, color: C.hi }}>HAYAT SİGORTASI İADEN</div></div>}
+    {t >= h && <div style={{ position: 'absolute', left: 640, top: 480, display: 'flex', gap: 30, alignItems: 'center', transform: `scale(${r(t, h, 8, 'backOut')})`, transformOrigin: '0 50%' }}><svg width="200" height="180" viewBox="0 0 120 104"><path d="M10 60 Q60 -10 110 60 Z" fill={C.red} /><path d="M60 60 V92 Q60 100 52 100" fill="none" stroke="#2A3352" strokeWidth="6" strokeLinecap="round" /></svg><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 60, color: C.hi }}>HAYAT SİGORTASI İADEN</div></div>}
     {t >= h && <CoinFlow t={t} at={h + 6} from={[1300, 560]} to={[500, 860]} n={8} arc={160} />}
     <Sfx at={h} name="riser" volume={0.3} />
   </AbsoluteFill>; };

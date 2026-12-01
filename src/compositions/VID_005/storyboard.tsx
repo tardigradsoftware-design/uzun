@@ -71,7 +71,7 @@ const CancelTap: React.FC = () => { const { t, T } = useShot(); const k = T('kap
   </AbsoluteFill>; };
 const PenaltyBill: React.FC = () => { const { t } = useShot(); const drop = r(t, 0, 8, 'backOut'); const n = Math.round(4850 * r(t, 4, 16, 'cubicOut'));
   return <AbsoluteFill>
-    <div style={{ position: 'absolute', left: 1020, top: 160 - (1 - drop) * 600, transform: `rotate(${4 - drop * 4}deg)` }}>
+    <div style={{ position: 'absolute', left: 1020, top: 160, transform: `scale(${0.4 + 0.6 * drop}) rotate(${4 - drop * 4}deg)`, transformOrigin: '50% 50%' }}>
       <div style={{ width: 640, padding: '40px 46px', borderRadius: 20, background: '#fff', boxShadow: '0 30px 80px rgba(15,23,42,0.22)' }}>
         <div style={{ fontFamily: F.u, fontWeight: 800, fontSize: 30, color: C.dim }}>ERKEN İPTAL</div>
         <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 70, color: C.ink }}>CAYMA BEDELİ</div>
@@ -92,7 +92,7 @@ const StopSign: React.FC = () => { const { t } = useShot(); const p = r(t, 2, 8,
   </AbsoluteFill>; };
 const LawBook: React.FC = () => { const { t, T } = useShot(); const drop = r(t, 0, 7, 'cubicIn'); const g = T('Tüketici');
   return <AbsoluteFill>
-    <div style={{ position: 'absolute', left: 660, top: 200 - (1 - drop) * 700, width: 600, height: 720, borderRadius: 24, background: C.edv, boxShadow: `0 30px 80px rgba(15,23,42,0.25)${t >= g ? `, 0 0 0 ${10 * r(t, g, 8)}px ${C.gold}` : ''}`, padding: 50 }}>
+    <div style={{ position: 'absolute', left: 660, top: 200, transform: `scale(${0.4 + 0.6 * drop})`, width: 600, height: 720, borderRadius: 24, background: C.edv, boxShadow: `0 30px 80px rgba(15,23,42,0.25)${t >= g ? `, 0 0 0 ${10 * r(t, g, 8)}px ${C.gold}` : ''}`, padding: 50 }}>
       <div style={{ position: 'absolute', left: 30, top: 0, bottom: 0, width: 16, background: 'rgba(0,0,0,0.18)' }} />
       <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 200, color: '#fff', letterSpacing: '-0.04em', marginTop: 90, textAlign: 'center' }}>6502</div>
       <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 52, color: '#fff', textAlign: 'center', opacity: r(t, g, 6) }}>TÜKETİCİ KANUNU</div>
@@ -265,7 +265,7 @@ const ModemReturn: React.FC = () => { const { t, T } = useShot(); const b = T('y
       <div style={{ marginTop: 14, fontFamily: F.u, fontWeight: 700, fontSize: 26, color: C.dim }}>Teslim alan (imza):</div>
       <svg width="440" height="110" viewBox="0 0 440 110"><path d="M10 80 C60 10, 90 100, 140 50 S220 20, 250 70 S330 90, 420 30" fill="none" stroke="#1F3FA8" strokeWidth="7" strokeLinecap="round" strokeDasharray="700" strokeDashoffset={700 * (1 - r(t, isl, 16, 'cubicInOut'))} /></svg>
     </div>}
-    {t >= y && <div style={{ position: 'absolute', left: 1240, top: 640, opacity: 0.95, transform: `scale(${r(t, y, 8, 'backOut')})` }}><div style={{ padding: '22px 34px', borderRadius: 18, background: '#FDE2E4', border: `6px dashed ${C.red}`, fontFamily: F.d, fontWeight: 900, fontSize: 48, color: C.red }}>YOKSA: CİHAZ BEDELİ</div></div>}
+    {t >= y && <div style={{ position: 'absolute', left: 1140, top: 640, opacity: 0.95, transform: `scale(${r(t, y, 8, 'backOut')})` }}><div style={{ padding: '22px 34px', borderRadius: 18, background: '#FDE2E4', border: `6px dashed ${C.red}`, fontFamily: F.d, fontWeight: 900, fontSize: 42, color: C.red }}>YOKSA: CİHAZ BEDELİ</div></div>}
     <Sfx at={b} name="pop" volume={0.3} /><Sfx at={isl} name="paper" volume={0.3} /><Sfx at={y} name="alert" volume={0.35} />
   </AbsoluteFill>; };
 const Condense: React.FC = () => { const { t, T } = useShot(); const a = T('asıl'); const k = T('tek kartta'); const sq = r(t, 2, a - 2 > 6 ? a - 2 : 10, 'cubicInOut');

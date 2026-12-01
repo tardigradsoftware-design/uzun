@@ -71,21 +71,21 @@ const Counter: React.FC = () => { const { t } = useShot(); const up = r(t, 0, 8,
   </AbsoluteFill>; };
 const Receipt: React.FC = () => { const { t, T } = useShot(); const b = T('binlerce'); const len = r(t, 0, 26, 'cubicOut'); const total = Math.round(12480 * r(t, b, 22, 'cubicOut'));
   return <AbsoluteFill>
-    <div style={{ position: 'absolute', left: 660, top: 120, width: 600, height: 70, borderRadius: 14, background: '#2A3352' }} />
-    <div style={{ position: 'absolute', left: 700, top: 160, width: 520, height: 820 * len, overflow: 'hidden', background: '#fff', boxShadow: '0 20px 50px rgba(15,23,42,0.2)' }}>
+    <div style={{ position: 'absolute', left: 960, top: 120, width: 600, height: 70, borderRadius: 14, background: '#2A3352' }} />
+    <div style={{ position: 'absolute', left: 1000, top: 160, width: 520, height: 820 * len, overflow: 'hidden', background: '#fff', boxShadow: '0 20px 50px rgba(15,23,42,0.2)' }}>
       <div style={{ padding: '40px 36px', fontFamily: F.m, fontSize: 28, color: C.fg }}>
         <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 40 }}>FATURA</div>
         {['Muayene', 'Tahlil', 'Serum', 'Görüntüleme', 'Hizmet bedeli'].map((x, i) => <div key={x} style={{ marginTop: 22, display: 'flex', justifyContent: 'space-between' }}><span>{x}</span><span>•••,••</span></div>)}
-        <div style={{ marginTop: 40, borderTop: '4px dashed #C9CFDF', paddingTop: 24, display: 'flex', justifyContent: 'space-between', fontFamily: F.d, fontWeight: 900, fontSize: 52, color: C.red }}><span>TOPLAM</span><span>{total.toLocaleString('tr-TR')} TL</span></div>
+        <div style={{ marginTop: 40, borderTop: '4px dashed #C9CFDF', paddingTop: 24, display: 'flex', justifyContent: 'space-between', fontFamily: F.d, fontWeight: 900, fontSize: 40, color: C.red }}><span>TOPLAM</span><span>{total.toLocaleString('tr-TR')} TL</span></div>
         <div style={{ marginTop: 6, fontSize: 20, color: C.dim, textAlign: 'right' }}>temsilî</div>
       </div>
     </div>
-    <Slam at={b} text="BİNLERCE LİRA" size={110} color={C.red} style={{ left: 120, top: 380 }} rot={-4} />
+    <Slam at={b} text="BİNLERCE LİRA" size={100} color={C.red} style={{ left: 120, top: 380 }} rot={-4} />
     <Sfx at={0} name="paper" volume={0.3} /><Sfx at={b} name="cash" volume={0.35} />
   </AbsoluteFill>; };
 const RuleBook: React.FC = () => { const { t } = useShot(); const drop = r(t, 0, 7, 'cubicIn'); const hit = t >= 7;
   return <AbsoluteFill>
-    <div style={{ position: 'absolute', left: 620, top: 160 + (1 - drop) * -500, transform: `rotate(${(1 - drop) * -14}deg)` }}><Doc title="SAĞLIK UYGULAMA TEBLİĞİ" style={{ position: 'relative', transform: 'scale(1.3)', transformOrigin: '0 0' }} /></div>
+    <div style={{ position: 'absolute', left: 620, top: 160, transform: `scale(${0.4 + 0.6 * drop}) rotate(${(1 - drop) * -8}deg)`, transformOrigin: '50% 50%' }}><Doc title="SAĞLIK UYGULAMA TEBLİĞİ" style={{ position: 'relative', transform: 'scale(1.3)', transformOrigin: '0 0' }} /></div>
     {hit && <div style={{ position: 'absolute', left: 1120, top: 520, border: `14px solid ${C.green}`, borderRadius: 16, padding: '6px 30px', fontFamily: F.d, fontWeight: 900, fontSize: 90, color: C.green, background: 'rgba(255,255,255,0.9)', transform: `rotate(-8deg) scale(${0.6 + 0.4 * r(t, 7, 6)})` }}>TEBLİĞ</div>}
     <Sfx at={7} name="impact" volume={0.4} />
   </AbsoluteFill>; };
@@ -110,7 +110,7 @@ const Forbidden: React.FC = () => { const { t, T } = useShot(); const il = T('il
   return <AbsoluteFill>
     <div style={{ position: 'absolute', left: 860, top: 380 - Math.abs(Math.sin(t / 7)) * 120, width: 200, height: 200, transform: `scaleX(${flip})` }}><Coin s={200} style={{ left: 0, top: 0 }} /></div>
     {t >= il && <div style={{ position: 'absolute', left: 1100, top: 360, padding: '18px 30px', borderRadius: 18, background: C.gold, fontFamily: F.d, fontWeight: 900, fontSize: 60, color: C.ink, transform: `rotate(8deg) scale(${r(t, il, 8, 'backOut')})` }}>+ İLAVE ÜCRET</div>}
-    {t >= y && <svg width="620" height="620" viewBox="0 0 100 100" style={{ position: 'absolute', left: 650, top: 160, transform: `scale(${1.6 - 0.6 * r(t, y, 6)})`, opacity: r(t, y, 4) }}><circle cx="50" cy="50" r="42" fill="none" stroke={C.red} strokeWidth="9" /><path d="M20 20 L80 80" stroke={C.red} strokeWidth="9" /></svg>}
+    {t >= y && <svg width="620" height="620" viewBox="0 0 100 100" style={{ position: 'absolute', left: 650, top: 160, transform: `scale(${1.2 - 0.2 * r(t, y, 6)})`, opacity: r(t, y, 4) }}><circle cx="50" cy="50" r="42" fill="none" stroke={C.red} strokeWidth="9" /><path d="M20 20 L80 80" stroke={C.red} strokeWidth="9" /></svg>}
     <Slam at={y} text="YASAK" size={170} color={C.red} style={{ left: 170, top: 760 }} />
     <Sfx at={y} name="impact" volume={0.45} />
   </AbsoluteFill>; };
@@ -179,7 +179,7 @@ const MedicalRecordRight: React.FC = () => { const { t, T } = useShot(); const k
         {[0, 1, 2].map((i) => <div key={i} style={{ marginTop: 26, height: 16, width: `${90 - i * 14}%`, borderRadius: 8, background: '#D5DBE7' }} />)}
         {t >= tb && <div style={{ marginTop: 34, padding: '16px 20px', borderRadius: 12, fontFamily: F.u, fontWeight: 800, fontSize: 40, color: C.fg, background: `linear-gradient(90deg, rgba(255,197,61,0.7) ${r(t, tb, 14) * 100}%, transparent 0)` }}>Tıbbi kayıt örneği almak yasal hakkın</div>}
       </div>
-      <div style={{ position: 'absolute', inset: 0, borderRadius: 18, background: C.edv, transformOrigin: '0% 50%', transform: `rotateY(${-open * 170}deg)`, backfaceVisibility: 'hidden', display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 60, color: '#fff' }}>YÖNETMELİK</div>
+      <div style={{ position: 'absolute', inset: 0, borderRadius: 18, background: C.edv, transformOrigin: '0% 50%', transform: `scaleX(${1 - open})`, opacity: 1 - open, display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 60, color: '#fff' }}>YÖNETMELİK</div>
     </div>
     <Sfx at={h} name="paper" volume={0.35} />
   </AbsoluteFill>; };
@@ -248,7 +248,7 @@ const Dial184: React.FC = () => { const { t, T } = useShot(); const f = T('fatur
   </AbsoluteFill>; };
 const OneCard: React.FC = () => { const { t, T } = useShot(); const a = T('ama'); const k = T('tek kartta');
   return <AbsoluteFill>
-    {[0, 1, 2, 3, 4].map((i) => { const g = r(t, a + i * 2, 14, 'cubicIn'); return <div key={i} style={{ position: 'absolute', left: 200 + i * 60, top: 260 + i * 40 - g * 400, width: 420, height: 540, borderRadius: 18, background: C.panel2, transform: `rotate(${(i - 2) * 6 + g * 40}deg)`, opacity: 1 - g }}><div style={{ margin: 30, fontFamily: F.d, fontWeight: 900, fontSize: 36, color: C.dim }}>REHBER</div></div>; })}
+    {[0, 1, 2, 3, 4].map((i) => { const g = r(t, a + i * 2, 14, 'cubicIn'); return <div key={i} style={{ position: 'absolute', left: 200 + i * 60, top: 260 + i * 40, width: 420, height: 540, borderRadius: 18, background: C.panel2, transform: `rotate(${(i - 2) * 6}deg) scale(${1 - g * 0.6})`, opacity: 1 - g }}><div style={{ margin: 30, fontFamily: F.d, fontWeight: 900, fontSize: 36, color: C.dim }}>REHBER</div></div>; })}
     <Slam at={T('asıl')} text="ASIL FARK" size={140} color={C.hi} style={{ left: 840, top: 140 }} />
     {t >= k && <div style={{ position: 'absolute', left: 880, top: 360, width: 700, borderRadius: 28, background: '#fff', padding: 44, boxShadow: '0 30px 80px rgba(15,23,42,0.2)', transform: `scale(${r(t, k, 10, 'backOut')}) rotate(${2 - 2 * r(t, k, 10)}deg)` }}>
       <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 48, color: C.ink }}>ACİL ÜCRETİ KARTI</div>
