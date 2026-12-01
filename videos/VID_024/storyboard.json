@@ -1,0 +1,240 @@
+{
+  "id": "VID_024",
+  "title": "Araç Değer Kaybı Tazminatı Nasıl Alınır? Komisyonsuz Sigorta ve Tahkim Başvuru Rehberi",
+  "category": "Sigorta · Değer kaybı",
+  "durationSec": 173.97341137123746,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Kusursuz olduğun",
+      "startSec": 0,
+      "endSec": 2.222,
+      "chapter": null,
+      "narration": "Kusursuz olduğun bir kazadan sonra sigorta arabanı"
+    },
+    {
+      "id": "S02",
+      "at": "tamir ettirse",
+      "startSec": 2.222,
+      "endSec": 3.175,
+      "chapter": null,
+      "narration": "tamir ettirse bile,"
+    },
+    {
+      "id": "S03",
+      "at": "hasar kaydı",
+      "startSec": 3.175,
+      "endSec": 4.475,
+      "chapter": null,
+      "narration": "hasar kaydı yüzünden aracının"
+    },
+    {
+      "id": "S04",
+      "at": "piyasa değeri",
+      "startSec": 4.475,
+      "endSec": 6.314,
+      "chapter": null,
+      "narration": "piyasa değeri sert düşer. Aracı"
+    },
+    {
+      "id": "S05",
+      "at": "komisyonculara",
+      "startSec": 6.314,
+      "endSec": 11.829,
+      "chapter": null,
+      "narration": "komisyonculara yüzde 20-30 pay kaptırmadan değer kaybını kendin alabilirsin; ama sigortalar ilk başvuruda gerçek zararın"
+    },
+    {
+      "id": "S06",
+      "at": "üçte birini",
+      "startSec": 11.829,
+      "endSec": 14.473,
+      "chapter": null,
+      "narration": "üçte birini yatırıp kapatmaya çalışıyor."
+    },
+    {
+      "id": "S07",
+      "at": "İlk aşamada",
+      "startSec": 14.473,
+      "endSec": 17.012,
+      "chapter": "İki temel şartı kontrol et",
+      "narration": "İlk aşamada, iki temel şartı kontrol etmek."
+    },
+    {
+      "id": "S08",
+      "at": "Kaza tarihinin",
+      "startSec": 17.012,
+      "endSec": 22.655,
+      "chapter": null,
+      "narration": "Kaza tarihinin üzerinden en fazla 2 yıl geçmiş olmalı ve kazada yüzde yüz kusurlu olmamalısın."
+    },
+    {
+      "id": "S09",
+      "at": "Anayasa Mahkemesi",
+      "startSec": 22.655,
+      "endSec": 30.925,
+      "chapter": null,
+      "narration": "Anayasa Mahkemesi ve güncel yönetmelik gereği araç yaşı veya kilometre sınırı yoktur; değişen ve boyanan kaporta parçaları için değer kaybı talep edilebilir."
+    },
+    {
+      "id": "S10",
+      "at": "Ardından",
+      "startSec": 30.925,
+      "endSec": 33.759,
+      "chapter": "Başvuru dosyanı tek klasörde hazırla",
+      "narration": "Ardından, başvuru dosyanı tek klasörde hazırlamak."
+    },
+    {
+      "id": "S11",
+      "at": "Kaza tespit",
+      "startSec": 33.759,
+      "endSec": 47.116,
+      "chapter": null,
+      "narration": "Kaza tespit tutanağını, e-Devlet’ten veya SBM’den alacağın kesinleşmiş kusur oranı çıktısını, kaza anı ve tamir aşaması fotoğraflarını, servis onarım faturasını, araç ruhsat fotokopisini ve kendi adına IBAN bilgini tek PDF’te birleştir."
+    },
+    {
+      "id": "S12",
+      "at": "Kaza sonrası seni",
+      "startSec": 47.116,
+      "endSec": 54.803,
+      "chapter": null,
+      "narration": "Kaza sonrası seni arayan hasar takipçisi sana bu işi biz olmadan alamazsın, yüzde 30 vekalet ver hemen çözelim derse vereceğin net cevap şu:"
+    },
+    {
+      "id": "S13",
+      "at": "Komisyon vermiyorum",
+      "startSec": 54.803,
+      "endSec": 60.177,
+      "chapter": null,
+      "narration": "Komisyon vermiyorum, başvurumu doğrudan karşı sigorta şirketine ve Sigorta Tahkim’e kendim yapıyorum."
+    },
+    {
+      "id": "S14",
+      "at": "Şimdi doğrudan",
+      "startSec": 60.177,
+      "endSec": 62.899,
+      "chapter": null,
+      "narration": "Şimdi doğrudan sigortaya başvuru adımına geçiyoruz."
+    },
+    {
+      "id": "S15",
+      "at": "Hemen peşinden",
+      "startSec": 62.899,
+      "endSec": 66.594,
+      "chapter": "Karşı tarafın trafik sigortasına doğrudan başvur",
+      "narration": "Hemen peşinden, karşı tarafın trafik sigortasına doğrudan başvurmak."
+    },
+    {
+      "id": "S16",
+      "at": "Kusurlu aracın",
+      "startSec": 66.594,
+      "endSec": 74.786,
+      "chapter": null,
+      "narration": "Kusurlu aracın zorunlu trafik sigortasını yapan şirketin web sitesindeki Hasar ve Değer Kaybı Başvuru ekranından ya da iadeli taahhütlü postayla yazılı başvuru yap."
+    },
+    {
+      "id": "S17",
+      "at": "Dilekçeye plakanı",
+      "startSec": 74.786,
+      "endSec": 83.22,
+      "chapter": null,
+      "narration": "Dilekçeye plakanı, kaza tarihini, kusur oranını ve gerçek piyasa değer kaybının 15 iş günü içinde IBAN’ına ödenmesini talep ettiğini yaz."
+    },
+    {
+      "id": "S18",
+      "at": "Senin de kazadan",
+      "startSec": 83.22,
+      "endSec": 91.559,
+      "chapter": null,
+      "narration": "Senin de kazadan hemen sonra telefon numaranı bulup arayan hasar danışmanları oldu mu? Sigortadan kendi başına değer kaybı alabildin mi, aşağıya yaz."
+    },
+    {
+      "id": "S19",
+      "at": "Kritik kontrol",
+      "startSec": 91.559,
+      "endSec": 96.899,
+      "chapter": "Eksik ödeme ya da ret gelirse Tahkim’e git",
+      "narration": "Kritik kontrol, 15 iş günü sonunda eksik ödeme veya ret gelirse Tahkim’e git."
+    },
+    {
+      "id": "S20",
+      "at": "Sigorta şirketleri genellikle",
+      "startSec": 96.899,
+      "endSec": 101.142,
+      "chapter": null,
+      "narration": "Sigorta şirketleri genellikle ya cevap vermez ya da çok düşük rakam yatırır."
+    },
+    {
+      "id": "S21",
+      "at": "15 iş günü dolduğunda",
+      "startSec": 101.142,
+      "endSec": 110.133,
+      "chapter": null,
+      "narration": "15 iş günü dolduğunda sigortatahkim.org adresine gir, Online Başvuru sekmesinden evraklarını ve düşük ödeme dekontunu yükleyip başvuru ücretini yatır."
+    },
+    {
+      "id": "S22",
+      "at": "Çoğu rehber",
+      "startSec": 110.133,
+      "endSec": 115.673,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S23",
+      "at": "Gerekli belgeleri",
+      "startSec": 115.673,
+      "endSec": 121.673,
+      "chapter": null,
+      "narration": "Gerekli belgeleri ve 15 iş günü kuralını unutmamak için ekrandaki değer kaybı kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S24",
+      "at": "Bu tür acil",
+      "startSec": 121.673,
+      "endSec": 126.594,
+      "chapter": null,
+      "narration": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "id": "S25",
+      "at": "Sigorta şirketi 15",
+      "startSec": 126.594,
+      "endSec": 132.786,
+      "chapter": null,
+      "narration": "Sigorta şirketi 15 iş günü içinde eksik ödeme yaparsa gerçek piyasa kaybını hangi bağımsız kurumdan alacaksın?"
+    },
+    {
+      "id": "S26",
+      "at": "Ve son olarak",
+      "startSec": 132.786,
+      "endSec": 135.977,
+      "chapter": "Bağımsız eksper raporu ve tahsilat",
+      "narration": "Ve son olarak, bağımsız eksper raporu ve tahsilat."
+    },
+    {
+      "id": "S27",
+      "at": "Tahkim Komisyonu’nun",
+      "startSec": 135.977,
+      "endSec": 145.716,
+      "chapter": null,
+      "narration": "Tahkim Komisyonu’nun atadığı bağımsız eksper gerçek değer kaybını hesaplar ve sigorta şirketi aradaki tüm farkı yasal faizi ve başvuru masrafıyla birlikte hesabına yatırmak zorunda kalır."
+    },
+    {
+      "id": "S28",
+      "at": "Süreç takvimi",
+      "startSec": 145.716,
+      "endSec": 156.246,
+      "chapter": null,
+      "narration": "Süreç takvimi nettir: Karşı sigorta şirketinin yasal ödeme süresi 15 iş günüdür; eksik yatarsa Sigorta Tahkim Komisyonu ortalama 2 ila 4 ayda kalan gerçek değer kaybını hesabına aktarır."
+    },
+    {
+      "id": "S29",
+      "at": "Kaza sonrası araç",
+      "startSec": 156.246,
+      "endSec": 174.773,
+      "chapter": null,
+      "narration": "Kaza sonrası araç değer kaybını aracı komisyonculara pay vermeden almayı öğrendin; trafikte sürücülerin en sık para kaybettiği bir diğer alan ise levhasız radar ve hatalı trafik cezalarıdır. Ekrandaki videoda adliyeye gitmeden UYAP’tan 15 günde ceza iptalini gösteriyorum, oradan devam et."
+    }
+  ]
+}
