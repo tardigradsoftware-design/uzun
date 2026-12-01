@@ -7,7 +7,7 @@ export type HandShape = "acik" | "yumruk" | "basparmak" | "isaret";
 export type Hand = { x: number; y: number; r?: number; s?: HandShape };
 export type KProps = {
   outfit?: Outfit; expr?: KExpr; mouth?: number; blink?: number; tilt?: number; size?: number; bust?: boolean;
-  wave?: number; mirror?: number; L?: Hand; R?: Hand; look?: { x: number; y: number }; brow?: number; squash?: number;
+  wave?: number; mirror?: number; brand?: 'flat' | 'arc'; L?: Hand; R?: Hand; look?: { x: number; y: number }; brow?: number; squash?: number;
 };
 
 const OUT = "#0A0A0C";
@@ -51,7 +51,7 @@ const arm = (sh: { x: number; y: number }, h: Hand, side: -1 | 1) => {
   return `M${sh.x} ${sh.y} Q${mx} ${my} ${h.x} ${h.y + 22}`;
 };
 
-export const Kalem: React.FC<KProps> = ({ outfit = "yok", expr = "normal", mouth = 0, blink = 0, tilt = 8, size = 400, bust = false, wave = 0, L, R, look = { x: 0, y: 0 }, brow = 0, squash = 0, mirror = 1 }) => {
+export const Kalem: React.FC<KProps> = ({ outfit = "yok", expr = "normal", mouth = 0, blink = 0, tilt = 8, size = 400, bust = false, wave = 0, L, R, look = { x: 0, y: 0 }, brow = 0, squash = 0, mirror = 1, brand = 'flat' }) => {
   const cx = 200, ey = 148;
   const lh: Hand = L ?? { x: 84 - wave * 20, y: 420 - wave * 240, r: -14 + wave * 6, s: wave > 0.5 ? "acik" : "yumruk" };
   const rh: Hand = R ?? { x: 300, y: 412, r: 10, s: "yumruk" };
@@ -96,8 +96,15 @@ export const Kalem: React.FC<KProps> = ({ outfit = "yok", expr = "normal", mouth
       </defs>
       <g transform={`rotate(${tilt} 200 330) translate(200 634) scale(${sx} ${sq}) translate(-200 -634)`}>
         {/* kanal imzası: kalemin altında gölgesiymiş gibi duran "HUKUK NOTU" — maskotla hareket eder */}
-        <ellipse cx={200} cy={652} rx={118} ry={14} fill="rgba(15,23,42,0.10)" />
-        <text x={0} y={0} transform={`translate(200 660) scale(${mirror < 0 ? -1 : 1} 0.55)`} textAnchor="middle" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={40} letterSpacing={2} fill="rgba(15,23,42,0.42)">HUKUK NOTU</text>
+        {brand === 'flat' ? <>
+          <ellipse cx={200} cy={652} rx={118} ry={14} fill="rgba(15,23,42,0.10)" />
+          <text x={0} y={0} transform={`translate(200 660) scale(${mirror < 0 ? -1 : 1} 0.55)`} textAnchor="middle" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={40} letterSpacing={2} fill="rgba(15,23,42,0.42)">HUKUK NOTU</text>
+        </> : <g transform={mirror < 0 ? 'translate(400 0) scale(-1 1)' : undefined}>
+          {/* "U" biçiminde kıvrılan, daha büyük ve belirgin imza (gölge gibi kalemin altında) */}
+          <ellipse cx={200} cy={660} rx={150} ry={22} fill="rgba(15,23,42,0.10)" />
+          <path id="hnArc" d="M40 640 Q200 760 360 640" fill="none" />
+          <text fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={50} letterSpacing={3} fill="rgba(15,23,42,0.62)"><textPath href="#hnArc" startOffset="50%" textAnchor="middle">HUKUK NOTU</textPath></text>
+        </g>}
         <path d={arm(SH_L, lh, -1)} stroke={OUT} strokeWidth={16} fill="none" strokeLinecap="round" />
         <path d={arm(SH_R, rh, 1)} stroke={OUT} strokeWidth={16} fill="none" strokeLinecap="round" />
         <path d="M160 520 Q158 572 200 634 Q242 572 240 520 Z" fill="url(#kSilver)" stroke={OUT} strokeWidth={5} strokeLinejoin="round" />
