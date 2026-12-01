@@ -25,7 +25,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Seslendirme sonraki videoyu gösteriyorsa ("Ekrandaki videoda…"), `META.endAt` o ifade: bitiş ekranı o anda başlar, video 10 sn sonra biter (anlatım bitiş ekranının üstünde sürer).
 - Bitiş ekranı yalnızca son 10 sn: boş YouTube alanları (video 922×518 @170,300; abone dairesi 441 @1290,338).
 - Kanal: "Hukuk Notu" (logo = Kalem maskotu). İmza kalemin ALTINDA gölgesiymiş gibi duran "HUKUK NOTU" yazısı — VID_011+ U kıvrımlı, düz koyu siyah (META.brand varsayılan 'arc'; VID_001–010 'flat' sabit) (`Kalem.tsx`, maskotla hareket eder; kullanıcı fikri). `src/tempo/brand.tsx`: ~40 sn’de bir ortada çok soluk dev imza; bölüm geçişlerinde "HUKUK NOTU" etiketi + imza sesi (`sfx/sig.wav`); kontrol kartı başlığında "HUKUK NOTU"; temsili ekran etiketi "… · HUKUK NOTU"; bitiş ekranında kanal adı; kapakta rozet. Girişe logo/karşılama eklenmez.
-- VID_011+ (kullanıcı talimatı): animasyonlar ve grafikler daha hareketli/canlı; 1–10'a dokunulmaz.
+- VID_011+ (kullanıcı talimatı): animasyonlar ve grafikler daha hareketli/canlı; 1–10'a dokunulmaz. Kütüphane: `src/tempo/fx.tsx` — Flock (kanat çırpan banknot/para sürüsü, 1. videodaki "para kuş"un gelişmişi), Burst, Rings, Reveal (dairesel geçiş), Bob (sürekli süzülme), Spring (elastik giriş), Shine, Trail, Pop3 (harf harf), jolt. Her çekimde en az bir sürekli hareket + bir olay hareketi.
 - Maskot paketi (başka yapay zekâ için): `maskot-paketi/` (kod + tarif); Kalem/actor değişirse güncelle.
 - Sahte kazanç vaadi yok (temsilî tutar etiketli); telifli öğe/logo yok.
 - Çıktılar: `storyboards/<ID>.chapters.txt` (chapter çekimlerinden), `previews/<ID>/thumbnail.png` (META.thumb). Dosya adı Excel'deki uzun video başlığıdır.
