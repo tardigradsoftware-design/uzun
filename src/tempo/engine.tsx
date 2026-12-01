@@ -18,6 +18,8 @@ import { Host, type HostCue, KalemPose, type TimedCue } from './host/actor';
 loadBrandFonts();
 
 export type Shot = {
+  /** e-Devlet/uygulama paneli (orta tempo); diğer çekimler VID_021+ çok yüksek tempo */
+  panel?: boolean;
   at: string; C: React.FC;
   /** çekim içinde T('…') ile kullanılan ifadeler (statik kontrol) */
   uses?: string[];
@@ -36,6 +38,8 @@ export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'w
 export type TempoMeta = { id: string; title: string; category: string; speed: SpeedPlan; thumb: ThumbSpec;
   /** seslendirme sonraki videoyu gösterdiği cümle ("Ekrandaki videoda…"): bitiş ekranı bu ifadede başlar */
   endAt?: string;
+  /** 'high' (VID_021+ varsayılanı): panel dışı çekimlerde iç kamera vuruşu ~1.5 sn, panellerde ~2.5 sn; 'normal': 3.5 sn */
+  tempo?: 'high' | 'normal';
   /** maskot altındaki kanal imzası: 'flat' (VID_001–010) | 'arc' (U kıvrımlı, varsayılan; VID_011+) */
   brand?: 'flat' | 'arc' };
 
@@ -94,12 +98,13 @@ export function useShot() { const c = useContext(ShotCtx); if (!c) throw new Err
  * (render günlüğünden logs/<ID>/overflow.txt; CI raporu). Dekoratif öğeler `data-free` ile hariç.
  */
 /** uzun çekimlerde iç vuruşlar: cümle/virgül sonrasında ~3.5 sn'de bir (çekim sonuna 1.5 sn kala durur) — tik, çekim başına göre */
-export function innerBeats(al: Alignment, s: TimedShot): number[] {
+export function innerBeats(al: Alignment, s: TimedShot, tempo: 'high' | 'normal' = 'normal'): number[] {
   const out: number[] = []; let last = s.startSec;
+  const [soft, hard] = tempo === 'high' ? (s.panel ? [2.5, 3.5] : [1.4, 2.2]) : [3.5, 5.5];
   for (let i = s.w0 + 1; i <= s.w1; i++) {
     const w = al.words[i], prev = al.words[i - 1];
     const boundary = /[.,;:!?]$/.test(prev.text) || w.start - prev.end > 0.35;
-    if ((boundary && w.start - last >= 3.5) || w.start - last >= 5.5) { if (s.endSec - w.start < 1.5) break; out.push((w.start - s.startSec) * TICK); last = w.start; }
+    if ((boundary && w.start - last >= soft) || w.start - last >= hard) { if (s.endSec - w.start < (tempo === 'high' ? 0.8 : 1.5)) break; out.push((w.start - s.startSec) * TICK); last = w.start; }
   }
   return out;
 }
@@ -161,7 +166,8 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
   const al = applySpeed(raw, meta.speed);
   const timed = timeShots(al, shots);
   const cuesH = hostCues(al, timed);
-  const beatsBy = timed.map((s) => innerBeats(al, s));
+  const tempo = meta.tempo ?? (Number(meta.id.slice(4)) >= 21 ? 'high' : 'normal');
+  const beatsBy = timed.map((s) => innerBeats(al, s, tempo));
   const win = endWindow(meta, al);
   /** giriş (hook) altyazısız: ekrandaki iri kelimeler yeterli */
   const hi = findPhrase(al.words, meta.speed.hookEnd);

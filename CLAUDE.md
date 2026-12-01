@@ -16,6 +16,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 
 ## Stil: "Tempo" (kullanıcı onayı, 2026-12-01; önceki stiller geçersiz)
 - Video = seslendirmedeki ifadelere bağlı ÇEKİM listesi (`src/compositions/<ID>/storyboard.tsx` → META + SHOTS). Motor: `src/tempo/` (engine: zamanlama/kamera/ses/altyazı/bitiş; art: kodla çizilmiş nesneler; kits: hazır çekim kalıpları — chapter, login, search, table, form, ask, subscribe, checklist).
+- Tempo (VID_021+, kullanıcı talimatı): panel (e-Devlet/uygulama ekranı: search/table/form/login, `panel: true`) DIŞINDAKİ her sahnede ÇOK YÜKSEK tempo — sert kesmeler serbest, gövdede de ≈2 sn'de bir yeni çekim/görüntü değişimi, iç kamera vuruşu ~1.5 sn; panellerde orta tempo (~2.5 sn). Motor: META.tempo (VID_021+ varsayılan 'high').
 - Hız (atempo, ton korunur): hook 1.3x; hook sonrası VID_001–010 1.1x, VID_011+ 1.15x (kullanıcı talimatı).
 - Giriş (hook) yüksek tempo: ≈1 sn'de bir kesme, her vurgulu kelimede yeni görüntü; yazı değil hareketli nesne (para, kasa, kum saati, bina, kart…), ekranda en fazla 1–3 iri kelime. Hook'ta altyazı yok.
 - Her kesmede vuruş yakınlaşması + kayma; vurgu anlarında sarsıntı/flaş; her kesmede ses vuruşu (whoosh/impact/cash/riser). Müzik yok.

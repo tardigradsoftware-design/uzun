@@ -77,7 +77,7 @@ export function login(at: string, o: { id: string; pass: string; submit: string 
       </>
     );
   };
-  return { at, C: Comp, uses: [o.id, o.pass, o.submit], host: [{ g: 'point', place: 'corner' }, { at: o.submit, g: 'thumbs', e: 'mutlu' }] };
+  return { at, C: Comp, panel: true, uses: [o.id, o.pass, o.submit], host: [{ g: 'point', place: 'corner' }, { at: o.submit, g: 'thumbs', e: 'mutlu' }] };
 }
 
 /* ── ARAMA: yazılır → sonuç → tıklanır ── */
@@ -99,7 +99,7 @@ export function search(at: string, o: { query: string; type: string; typeEnd: st
       </>
     );
   };
-  return { at, C: Comp, uses: [o.type, o.typeEnd, ...(o.result.at ? [o.result.at] : []), ...(o.click ? [o.click] : [])], host: [{ g: 'explain' }, ...(o.click ? [{ at: o.click, g: 'thumbs' as const, e: 'mutlu' as const }] : [])] };
+  return { at, C: Comp, panel: true, uses: [o.type, o.typeEnd, ...(o.result.at ? [o.result.at] : []), ...(o.click ? [o.click] : [])], host: [{ g: 'explain' }, ...(o.click ? [{ at: o.click, g: 'thumbs' as const, e: 'mutlu' as const }] : [])] };
 }
 
 /* ── TABLO: satırlar söylendikçe düşer; sütun vurgusu; odak satırı ── */
@@ -132,7 +132,7 @@ export function table(at: string, o: { brand?: string; title: string; columns: s
       </>
     );
   };
-  return { at, C: Comp, uses: [...o.rows.map((x) => x.at), ...(o.cols ?? []).map((c) => c.at), ...(o.focus ? [o.focus.at] : []), ...(o.slam ? [o.slam.at] : [])], host: [{ g: 'point' }, ...(o.focus ? [{ at: o.focus.at, g: 'point' as const, e: 'saskin' as const }] : []), ...(o.slam ? [{ at: o.slam.at, g: 'slam' as const, e: 'mutlu' as const }] : [])] };
+  return { at, C: Comp, panel: true, uses: [...o.rows.map((x) => x.at), ...(o.cols ?? []).map((c) => c.at), ...(o.focus ? [o.focus.at] : []), ...(o.slam ? [o.slam.at] : [])], host: [{ g: 'point' }, ...(o.focus ? [{ at: o.focus.at, g: 'point' as const, e: 'saskin' as const }] : []), ...(o.slam ? [{ at: o.slam.at, g: 'slam' as const, e: 'mutlu' as const }] : [])] };
 }
 
 /* ── FORM: buton → alanlar → kaydet → onay ── */
@@ -156,7 +156,7 @@ export function form(at: string, o: { brand?: string; title: string; open?: { la
       </>
     );
   };
-  return { at, C: Comp, uses: [...(o.open ? [o.open.at] : []), ...o.fields.map((f) => f.at), o.save.at], host: [{ g: 'explain' }, { at: o.save.at, g: 'thumbs', e: 'mutlu' }] };
+  return { at, C: Comp, panel: true, uses: [...(o.open ? [o.open.at] : []), ...o.fields.map((f) => f.at), o.save.at], host: [{ g: 'explain' }, { at: o.save.at, g: 'thumbs', e: 'mutlu' }] };
 }
 
 /* ── YORUM ÇAĞRISI: soru + boş yorum alanı (sahte yorum yok) ── */
