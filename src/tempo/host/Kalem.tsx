@@ -1,4 +1,4 @@
-/** Kalem maskotu (kullanıcının kendi tasarımı; kaynak: tardigradsoftware-design/hukuknotu src/mascot/Kalem.tsx, birebir taşındı). */
+/** Kalem maskotu (kullanıcının kendi tasarımı; kaynak: tardigradsoftware-design/hukuknotu src/mascot/Kalem.tsx). Değişiklik: konuşurken ağız daha büyük ve beyaz dış hatlı (küçük boyutta okunsun). */
 import React from "react";
 
 export type KExpr = "normal" | "saskin" | "goz-kirp" | "ciddi" | "mutlu" | "suphe" | "uzgun";
@@ -76,9 +76,9 @@ export const Kalem: React.FC<KProps> = ({ outfit = "yok", expr = "normal", mouth
     );
   const mouthEl = open > 0.05 ? (
     <g>
-      <path d={`M${cx - 34} 192 Q${cx} ${218 + open * 34} ${cx + 34} 192 Q${cx} ${197 + open * 4} ${cx - 34} 192 Z`} fill="#7A1E24" stroke={OUT} strokeWidth={5} strokeLinejoin="round" />
+      <path d={`M${cx - 38} 190 Q${cx} ${214 + open * 52} ${cx + 38} 190 Q${cx} ${195 + open * 4} ${cx - 38} 190 Z`} fill="#5E0F16" stroke="#fff" strokeWidth={5} strokeLinejoin="round" />
       <path d={`M${cx - 24} 194 Q${cx} ${199 + open * 3} ${cx + 24} 194`} stroke="#fff" strokeWidth={7} fill="none" strokeLinecap="round" />
-      <ellipse cx={cx + 2} cy={206 + open * 18} rx={15} ry={5 + open * 6} fill="#F0606E" />
+      <ellipse cx={cx + 2} cy={204 + open * 30} rx={17} ry={5 + open * 8} fill="#F0606E" />
     </g>
   ) : expr === "uzgun" ? (
     <path d={`M${cx - 26} 210 Q${cx} 190 ${cx + 26} 210`} stroke="#fff" strokeWidth={9} fill="none" strokeLinecap="round" />

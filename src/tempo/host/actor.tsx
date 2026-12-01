@@ -35,8 +35,8 @@ const POSES: Record<Gesture, (t: number) => Pose> = {
 };
 /** konum: sol üst köşe (px) + Kalem genişliği (yükseklik = 1.6 × genişlik) */
 const PLACES: Record<Place, { x: number; y: number; s: number }> = {
-  corner: { x: 1690, y: 730, s: 210 },
-  cornerL: { x: 20, y: 735, s: 210 },
+  corner: { x: 1640, y: 640, s: 260 },
+  cornerL: { x: 10, y: 640, s: 260 },
   side: { x: 1470, y: 420, s: 360 },
   sideL: { x: 60, y: 420, s: 360 },
   stage: { x: 1360, y: 330, s: 430 },
@@ -49,7 +49,7 @@ const lerpH = (a: Hand, b: Hand, p: number): Hand => ({ x: lerp(a.x, b.x, p), y:
 /** konuşma: aktif kelimede hece hızında ağız */
 const mouthAt = (words: Word[], now: number) => {
   let lo = 0, hi = words.length - 1;
-  while (lo <= hi) { const m = (lo + hi) >> 1; if (words[m].end < now) lo = m + 1; else if (words[m].start > now) hi = m - 1; else { const w = words[m]; return 0.25 + 0.6 * Math.abs(Math.sin((now - w.start) * Math.PI * 6.5)); } }
+  while (lo <= hi) { const m = (lo + hi) >> 1; if (words[m].end < now) lo = m + 1; else if (words[m].start > now) hi = m - 1; else { const w = words[m]; const ph = (now - w.start) * Math.PI * 7; return Math.min(1, 0.4 + 0.6 * Math.abs(Math.sin(ph)) * (0.75 + 0.25 * Math.abs(Math.sin(ph * 0.37 + m)))); } }
   return 0;
 };
 

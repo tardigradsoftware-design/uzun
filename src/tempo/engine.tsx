@@ -86,7 +86,7 @@ const ShotCam: React.FC<{ shot: TimedShot; k: number; children: React.ReactNode 
     const fr = root.getBoundingClientRect(); if (fr.width < 100 || document.fonts.status !== 'loaded') return; // yerleşim/yazı tipi hazır değilse ölçme
     const k = fr.width / 1920; const tol = 2 * k;
     root.querySelectorAll<HTMLElement>('*').forEach((el) => {
-      if (el.closest('[data-free]')) return;
+      if (el.closest('[data-free]') || el.closest('[data-zoom]')) return;
       const own = Array.from(el.childNodes).some((n) => n.nodeType === 3 && (n.textContent ?? '').trim().length > 0); if (!own) return;
       const b = el.getBoundingClientRect(); if (b.width === 0 || b.height === 0) return;
       if (b.left < fr.left - tol || b.right > fr.right + tol || b.top < fr.top - tol || b.bottom > fr.bottom + tol)

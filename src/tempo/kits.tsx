@@ -34,12 +34,8 @@ type Key = { t: number; x: number; y: number; z: number };
 export const FocusCam: React.FC<{ keys: Key[]; children: React.ReactNode }> = ({ keys, children }) => {
   const { t } = useShot(); let k = keys[0];
   for (let i = 1; i < keys.length; i++) { const a = keys[i - 1], b = keys[i]; if (t >= b.t - 10) { const p = EASE.cubicInOut(clamp((t - b.t + 10) / 14)); k = { t: 0, x: a.x + (b.x - a.x) * p, y: a.y + (b.y - a.y) * p, z: a.z + (b.z - a.z) * p }; } }
-  // güvenlik: yakınlık ve kaydırma, pencere + etiket (WX..WX+WW, WY..WY+WH+50) her an tamamen kadrajda kalacak şekilde sınırlanır
-  const zMax = Math.min((1920 - 2 * SAFE) / WW, (1080 - 2 * SAFE) / (WH + 50)); const z = Math.min(k.z, zMax);
-  const cx = (a: number, lo: number, hi: number) => (lo > hi ? (lo + hi) / 2 : Math.max(lo, Math.min(hi, a)));
-  let tx = 960 - k.x * z, ty = 540 - k.y * z;
-  tx = cx(tx, 1920 - SAFE - (WX + WW) * z, SAFE - WX * z); ty = cx(ty, 1080 - SAFE - (WY + WH + 50) * z, SAFE - WY * z);
-  return <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${z})`, transformOrigin: '0 0' }}>{children}</AbsoluteFill>;
+  // kullanıcı tercihi: panelde derin yakınlaşma kalır (alan/odak satırı kadrajın ortasında); taşma denetimi bu kırpmayı saymaz (data-zoom)
+  return <AbsoluteFill data-zoom style={{ transform: `translate(${960 - k.x * k.z}px, ${540 - k.y * k.z}px) scale(${k.z})`, transformOrigin: '0 0' }}>{children}</AbsoluteFill>;
 };
 const WX = 310, WY = 150, WW = 1300, WH = 780, BODY = WY + 40 + 96; // pencere ve gövde üstü (sahne koordinatı)
 const Screen: React.FC<{ keys: Key[]; head: string; children: React.ReactNode }> = ({ keys, head, children }) => (

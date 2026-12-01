@@ -12,7 +12,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 
 ## Tema ve kadraj (kullanıcı talimatı)
 - Video HER ZAMAN AÇIK TEMA (`src/tempo/art.tsx` C paleti: açık zemin, `fg` koyu yazı, `hi` vurgu yazısı; `gold` yalnızca dolgu). Koyu zeminli çekim yok.
-- HİÇBİR ŞEY EKRAN DIŞINA TAŞAMAZ: kamera 1'den büyük ölçeklemez; odak kamerası pencereyi tamamen kadrajda tutar; `Slam` puntoyu sığdırır; girişler kenardan kayarak değil yerinde büyüyerek olur. Render, taşan yazıları `logs/<ID>/overflow.txt`'ye yazar — her taslaktan sonra kontrol et, boş değilse düzelt.
+- HİÇBİR ŞEY EKRAN DIŞINA TAŞAMAZ: kamera 1'den büyük ölçeklemez (istisna: e-Devlet panelindeki odak yakınlaşması kullanıcı tercihiyle derin kalır — panel kırpılır ama odaklanan alan kadrajın ortasındadır); `Slam` puntoyu sığdırır; girişler kenardan kayarak değil yerinde büyüyerek olur. Render, taşan yazıları `logs/<ID>/overflow.txt`'ye yazar — her taslaktan sonra kontrol et, boş değilse düzelt.
 
 ## Stil: "Tempo" (kullanıcı onayı, 2026-12-01; önceki stiller geçersiz)
 - Video = seslendirmedeki ifadelere bağlı ÇEKİM listesi (`src/compositions/<ID>/storyboard.tsx` → META + SHOTS). Motor: `src/tempo/` (engine: zamanlama/kamera/ses/altyazı/bitiş; art: kodla çizilmiş nesneler; kits: hazır çekim kalıpları — chapter, login, search, table, form, ask, subscribe, checklist).
