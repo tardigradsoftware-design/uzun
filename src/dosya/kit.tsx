@@ -80,7 +80,7 @@ export const Count: React.FC<{ to: number; at: number; decimals?: number; dur?: 
   return <>{v.toLocaleString('tr-TR', { minimumFractionDigits: decimals, maximumFractionDigits: decimals })}</>;
 };
 
-export const Sfx: React.FC<{ at: number; name: 'click' | 'key' | 'whoosh' | 'pop' | 'success' | 'stamp' | 'paper' | 'impact' | 'swish' | 'notify'; volume?: number }> = ({ at, name, volume = 0.3 }) => {
+export const Sfx: React.FC<{ at: number; name: 'click' | 'key' | 'whoosh' | 'pop' | 'success' | 'stamp' | 'paper' | 'impact' | 'swish' | 'notify' | 'riser' | 'cash' | 'alert'; volume?: number }> = ({ at, name, volume = 0.3 }) => {
   const { fps } = useVideoConfig();
   return <Sequence from={Math.max(0, Math.round((at * fps) / TICK))} durationInFrames={fps} layout="none"><Audio src={staticFile(`sfx/${name}.wav`)} volume={volume} /></Sequence>;
 };
