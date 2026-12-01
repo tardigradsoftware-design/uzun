@@ -16,28 +16,52 @@
       "id": "S02",
       "at": "ev sahibin çevredeki",
       "startSec": 1.237,
-      "endSec": 5.037,
+      "endSec": 3.66,
       "chapter": null,
-      "narration": "ev sahibin çevredeki ilanları gösterip yasal oranın iki katı zam istiyor."
+      "narration": "ev sahibin çevredeki ilanları gösterip yasal oranın"
     },
     {
       "id": "S03",
-      "at": "Türk Borçlar Kanunu",
-      "startSec": 5.037,
-      "endSec": 8.391,
+      "at": "iki katı",
+      "startSec": 3.66,
+      "endSec": 5.037,
       "chapter": null,
-      "narration": "Türk Borçlar Kanunu madde 344 bu sınırları çok net çizer;"
+      "narration": "iki katı zam istiyor."
     },
     {
       "id": "S04",
-      "at": "ama bazı ev",
-      "startSec": 8.391,
-      "endSec": 14.165,
+      "at": "Türk Borçlar",
+      "startSec": 5.037,
+      "endSec": 9.406,
       "chapter": null,
-      "narration": "ama bazı ev sahipleri kiracıyı temerrüde düşürmek için banka hesabını bile kapatıyor. O tahliye tuzağını baştan bozalım."
+      "narration": "Türk Borçlar Kanunu madde 344 bu sınırları çok net çizer; ama bazı ev sahipleri kiracıyı"
     },
     {
       "id": "S05",
+      "at": "temerrüde",
+      "startSec": 9.406,
+      "endSec": 10.483,
+      "chapter": null,
+      "narration": "temerrüde düşürmek için"
+    },
+    {
+      "id": "S06",
+      "at": "banka hesabını",
+      "startSec": 10.483,
+      "endSec": 12.422,
+      "chapter": null,
+      "narration": "banka hesabını bile kapatıyor. O"
+    },
+    {
+      "id": "S07",
+      "at": "tahliye tuzağını",
+      "startSec": 12.422,
+      "endSec": 14.165,
+      "chapter": null,
+      "narration": "tahliye tuzağını baştan bozalım."
+    },
+    {
+      "id": "S08",
       "at": "Başlangıçta",
       "startSec": 14.165,
       "endSec": 17.51,
@@ -45,15 +69,23 @@
       "narration": "Başlangıçta, kesin yasal tavanı doğru yerden hesaplamak."
     },
     {
-      "id": "S06",
+      "id": "S09",
       "at": "Sözleşme yenileme",
       "startSec": 17.51,
-      "endSec": 30.529,
+      "endSec": 22.201,
       "chapter": null,
-      "narration": "Sözleşme yenileme ayının başında TÜİK’in açıkladığı 12 aylık TÜFE ortalamasına bak. Kira sözleşmende sabit yüksek bir oran yazsa bile konut kiralarında yasal tavan bu 12 aylık TÜFE ortalamasıdır ve tek kuruş üstüne çıkılamaz."
+      "narration": "Sözleşme yenileme ayının başında TÜİK’in açıkladığı 12 aylık TÜFE ortalamasına bak."
     },
     {
-      "id": "S07",
+      "id": "S10",
+      "at": "Kira sözleşmende",
+      "startSec": 22.201,
+      "endSec": 30.529,
+      "chapter": null,
+      "narration": "Kira sözleşmende sabit yüksek bir oran yazsa bile konut kiralarında yasal tavan bu 12 aylık TÜFE ortalamasıdır ve tek kuruş üstüne çıkılamaz."
+    },
+    {
+      "id": "S11",
       "at": "Devamında",
       "startSec": 30.529,
       "endSec": 35.165,
@@ -61,7 +93,7 @@
       "narration": "Devamında, beş yıl dolmadan tahliye ve tespit davası açılamayacağını bilmek."
     },
     {
-      "id": "S08",
+      "id": "S12",
       "at": "Aynı evde",
       "startSec": 35.165,
       "endSec": 44.683,
@@ -69,7 +101,7 @@
       "narration": "Aynı evde beşinci kira yılını doldurmadığın sürece ev sahibi emsal kira tespit davası açamaz ve yasal TÜFE zammını düzenli ödediğin için seni asla tahliye edemez."
     },
     {
-      "id": "S09",
+      "id": "S13",
       "at": "Ev sahibin sana",
       "startSec": 44.683,
       "endSec": 57.274,
@@ -77,7 +109,7 @@
       "narration": "Ev sahibin sana çevrede kiralar iki katına çıktı, yasal zammı kabul etmiyorum, ya bu rakamı öde ya çık derse vereceğin net cevap şu: Türk Borçlar Kanunu kapsamındaki yasal TÜFE tavanını gününde banka hesabına yatırıyorum."
     },
     {
-      "id": "S10",
+      "id": "S14",
       "at": "Şimdi mahkemede",
       "startSec": 57.274,
       "endSec": 61.565,
@@ -85,7 +117,7 @@
       "narration": "Şimdi mahkemede seni tamamen koruyacak EFT açıklamasına geçiyoruz."
     },
     {
-      "id": "S11",
+      "id": "S15",
       "at": "Bundan sonra",
       "startSec": 61.565,
       "endSec": 64.638,
@@ -93,7 +125,7 @@
       "narration": "Bundan sonra, kirayı zamanında ve açıklamalı yatırmak."
     },
     {
-      "id": "S12",
+      "id": "S16",
       "at": "Ev sahibi telefonda",
       "startSec": 64.638,
       "endSec": 73.692,
@@ -101,7 +133,7 @@
       "narration": "Ev sahibi telefonda bu rakamı kabul etmiyorum dese bile sen eski kiranı yasal TÜFE oranıyla çarpıp çıkan net tutarı tam gününde ev sahibinin banka hesabına gönder."
     },
     {
-      "id": "S13",
+      "id": "S17",
       "at": "EFT veya FAST",
       "startSec": 73.692,
       "endSec": 82.101,
@@ -109,7 +141,7 @@
       "narration": "EFT veya FAST açıklama kısmına mutlaka şu ifadeyi yaz: 2026 yılı Kasım ayı yasal 12 aylık TÜFE artışlı kira bedeli."
     },
     {
-      "id": "S14",
+      "id": "S18",
       "at": "Senin ev sahibin",
       "startSec": 82.101,
       "endSec": 91.738,
@@ -117,7 +149,7 @@
       "narration": "Senin ev sahibin de yasal 12 aylık TÜFE sınırının üstünde kira zammı dayattı mı? Nasıl bir çözüm bulduğunu aşağıya yaz, benzer durumdaki kiracılar da tecrübenden faydalansın."
     },
     {
-      "id": "S15",
+      "id": "S19",
       "at": "Unutmaman gereken",
       "startSec": 91.738,
       "endSec": 95.829,
@@ -125,15 +157,23 @@
       "narration": "Unutmaman gereken nokta, ev sahibi hesabı kapatırsa B planı."
     },
     {
-      "id": "S16",
-      "at": "Ev sahibi seni temerrüde",
+      "id": "S20",
+      "at": "Ev sahibi seni",
       "startSec": 95.829,
-      "endSec": 114.892,
+      "endSec": 103.319,
       "chapter": null,
-      "narration": "Ev sahibi seni temerrüde düşürüp icra çekebilmek için banka hesabını kapatır veya parayı geri gönderirse asla ödemeden bekleme. Hemen PTT şubesine gidip ev sahibinin adresine Konutta Ödemeli olarak gönder ya da Sulh Hukuk Mahkemesi’ne başvurup Tevdi Mahalli yani resmi ödeme yeri tayini isteyerek parayı mahkeme hesabına yatır."
+      "narration": "Ev sahibi seni temerrüde düşürüp icra çekebilmek için banka hesabını kapatır veya parayı geri gönderirse asla ödemeden bekleme."
     },
     {
-      "id": "S17",
+      "id": "S21",
+      "at": "Hemen PTT",
+      "startSec": 103.319,
+      "endSec": 114.892,
+      "chapter": null,
+      "narration": "Hemen PTT şubesine gidip ev sahibinin adresine Konutta Ödemeli olarak gönder ya da Sulh Hukuk Mahkemesi’ne başvurup Tevdi Mahalli yani resmi ödeme yeri tayini isteyerek parayı mahkeme hesabına yatır."
+    },
+    {
+      "id": "S22",
       "at": "Çoğu rehber",
       "startSec": 114.892,
       "endSec": 120.438,
@@ -141,7 +181,7 @@
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
-      "id": "S18",
+      "id": "S23",
       "at": "Yasal kira ödemesi",
       "startSec": 120.438,
       "endSec": 127.21,
@@ -149,7 +189,7 @@
       "narration": "Yasal kira ödemesi ve PTT B planını unutmamak için ekrandaki kiracı koruma kartının ekran görüntüsünü alabilirsin."
     },
     {
-      "id": "S19",
+      "id": "S24",
       "at": "Bu tür acil",
       "startSec": 127.21,
       "endSec": 132.101,
@@ -157,7 +197,7 @@
       "narration": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
     },
     {
-      "id": "S20",
+      "id": "S25",
       "at": "Süreci hukuken",
       "startSec": 132.101,
       "endSec": 136.747,
@@ -165,7 +205,7 @@
       "narration": "Süreci hukuken tamamen zırhlamak için iletişimde hangi kurala uymalısın?"
     },
     {
-      "id": "S21",
+      "id": "S26",
       "at": "Kapanışta",
       "startSec": 136.747,
       "endSec": 138.701,
@@ -173,7 +213,7 @@
       "narration": "Kapanışta, yazılı iletişim kuralı."
     },
     {
-      "id": "S22",
+      "id": "S27",
       "at": "Ev sahibiyle zam",
       "startSec": 138.701,
       "endSec": 145.083,
@@ -181,7 +221,7 @@
       "narration": "Ev sahibiyle zam konuşmalarını telefon yerine yazılı mesajla yapıp yasal oranda ödeme iradeni belge altında tut."
     },
     {
-      "id": "S23",
+      "id": "S28",
       "at": "Süreç takvimi",
       "startSec": 145.083,
       "endSec": 155.256,
@@ -189,7 +229,7 @@
       "narration": "Süreç takvimi açıktır: Yasal TÜFE artışlı kira her ay gününde ve doğru açıklamayla yattığı sürece ev sahibi 5 yıl dolmadan hiçbir zam veya tahliye davasından sonuç alamaz."
     },
     {
-      "id": "S24",
+      "id": "S29",
       "at": "Kira artışında",
       "startSec": 155.256,
       "endSec": 172.132,
