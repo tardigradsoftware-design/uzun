@@ -118,7 +118,7 @@ const CallBack: React.FC = () => { const { t, T } = useShot(); const r1 = T('reh
       {['Ahmet', 'Annem', 'Ayşe', 'Burak'].map((x, i) => <div key={x} style={{ margin: '16px 20px 0', padding: 18, borderRadius: 14, background: i === 1 && t >= g ? '#DDF6EE' : '#F6F7FB', fontFamily: F.u, fontWeight: 800, fontSize: 26, color: C.fg, display: 'flex', justifyContent: 'space-between' }}><span>{x}</span>{i === 1 && <span style={{ color: C.green }}>kayıtlı</span>}</div>)}
     </Phone></Spring>}
     {t >= g && <Trail t={t} at={g} d="M1080 380 Q1260 240 1420 420" color={C.green} w={10} dur={14} />}
-    {t >= d && <Spring at={d} style={{ left: 1380, top: 440 }}><div style={{ padding: '18px 34px', borderRadius: 999, background: C.green, fontFamily: F.d, fontWeight: 900, fontSize: 52, color: '#fff' }}>DOĞRULANDI ✓</div></Spring>}
+    {t >= d && <Spring at={d} style={{ left: 1240, top: 440 }}><div style={{ padding: '18px 34px', borderRadius: 999, background: C.green, fontFamily: F.d, fontWeight: 900, fontSize: 52, color: '#fff' }}>DOĞRULANDI ✓</div></Spring>}
     <Burst t={t} at={d} x={1560} y={480} n={14} colors={[C.teal, C.gold]} />
     <Sfx at={g} name="click" volume={0.4} /><Sfx at={d} name="success" volume={0.3} />
   </AbsoluteFill>; };

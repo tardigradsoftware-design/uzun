@@ -40,7 +40,7 @@ const Sleeping: React.FC = () => { const { t } = useShot();
     <div style={{ position: 'absolute', left: 300, top: 600, width: 600, height: 90, borderRadius: 30, background: '#BFD3F2' }} />
     <Person s={1.1} style={{ left: 380, top: 470, transform: 'rotate(-80deg)', transformOrigin: '50% 100%' }} />
     {[0, 1, 2].map((i) => { const y = ((t * 3 + i * 30) % 90); return <div key={i} data-free style={{ position: 'absolute', left: 620 + i * 40 + y * 0.6, top: 440 - y * 2, fontFamily: F.d, fontWeight: 900, fontSize: 40 + i * 12, color: C.blue, opacity: 1 - y / 90 }}>Z</div>; })}
-    <div style={{ position: 'absolute', left: 1100, top: 300 }}><SevenDays t={t} at={2} /></div>
+    <div style={{ position: 'absolute', left: 980, top: 300, transform: 'scale(0.85)', transformOrigin: '0 0' }}><SevenDays t={t} at={2} /></div>
     <Pop3 t={t} at={1} text="HABERİN YOK" size={110} color={C.fg} style={{ left: 170, top: 100 }} />
   </AbsoluteFill>; };
 const Enforced: React.FC = () => { const { t } = useShot(); const hit = r(t, 0, 6, 'cubicIn');
@@ -66,7 +66,7 @@ const MorningBlock: React.FC = () => { const { t } = useShot(); const sun = r(t,
 const Shield3: React.FC = () => { const { t, T } = useShot(); const s = T('SMS');
   return <AbsoluteFill>
     {['DAVA', 'İCRA', 'VERGİ'].map((l, i) => <Spring key={l} at={2 + i * 3} style={{ left: 200 + i * 300, top: 330 }}><div style={{ width: 260, height: 320, borderRadius: 22, background: '#fff', boxShadow: '0 20px 50px rgba(15,23,42,0.16)', transform: `rotate(${(i - 1) * 6}deg)`, overflow: 'hidden' }}><div style={{ height: 60, background: C.edv }} /><div style={{ padding: 22, fontFamily: F.d, fontWeight: 900, fontSize: 44, color: C.ink }}>{l}</div></div></Spring>)}
-    {t >= s && <Spring at={s} style={{ left: 1200, top: 260 }}><Shield s={1.3} style={{ position: 'relative' }} /><div style={{ marginTop: 360, padding: '10px 24px', borderRadius: 999, background: C.green, fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff', whiteSpace: 'nowrap' }}>ÜCRETSİZ SMS</div></Spring>}
+    {t >= s && <Spring at={s} style={{ left: 1100, top: 240 }}><Shield s={1.3} style={{ position: 'relative' }} /><div style={{ marginTop: 360, padding: '10px 24px', borderRadius: 999, background: C.green, fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff', whiteSpace: 'nowrap' }}>ÜCRETSİZ SMS</div></Spring>}
     <Pop3 t={t} at={1} text="AYDA BİR KONTROL" size={100} color={C.hi} style={{ left: 170, top: 100 }} />
     <Sfx at={s} name="notify" volume={0.35} />
   </AbsoluteFill>; };
@@ -153,7 +153,7 @@ const ThreeMin: React.FC = () => { const { t, T } = useShot(); const d = T('3 da
   return <AbsoluteFill>
     {t >= d && <Spring at={d} style={{ left: 200, top: 300 }}><div style={{ width: 380, height: 380, borderRadius: 999, background: '#fff', border: `16px solid ${C.teal}`, display: 'grid', placeItems: 'center', fontFamily: F.m, fontWeight: 700, fontSize: 90, color: C.ink }}>{Math.floor(Math.max(0, sec) / 60)}:{String(Math.max(0, sec) % 60).padStart(2, '0')}</div></Spring>}
     {['DAVA ✓', 'İCRA ✓', 'VERGİ ✓'].map((l, i) => <Spring key={l} at={d + 4 + i * 4} style={{ left: 700, top: 280 + i * 120 }}><div style={{ padding: '16px 30px', borderRadius: 14, background: '#DDF6EE', fontFamily: F.d, fontWeight: 900, fontSize: 44, color: C.green }}>{l}</div></Spring>)}
-    {t >= u && <Spring at={u} style={{ left: 1200, top: 300 }}><Shield s={1.2} style={{ position: 'relative' }} /><div style={{ marginTop: 340, fontFamily: F.d, fontWeight: 900, fontSize: 44, color: C.green, whiteSpace: 'nowrap' }}>AYNI SANİYE SMS</div></Spring>}
+    {t >= u && <Spring at={u} style={{ left: 1060, top: 280 }}><Shield s={1.2} style={{ position: 'relative' }} /><div style={{ marginTop: 340, fontFamily: F.d, fontWeight: 900, fontSize: 44, color: C.green, whiteSpace: 'nowrap' }}>AYNI SANİYE SMS</div></Spring>}
     <Pop3 t={t} at={0} text="TOPLAM 3 DAKİKA" size={100} color={C.hi} style={{ left: 170, top: 100 }} />
   </AbsoluteFill>; };
 const Bridge: React.FC = () => { const { t, T } = useShot(); const p = T('paravan'); const m = T('MERSİS');

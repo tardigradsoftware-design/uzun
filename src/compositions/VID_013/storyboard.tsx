@@ -197,7 +197,7 @@ const Bridge: React.FC = () => { const { t, T } = useShot(); const b = T('bozulu
     <Spring at={0} style={{ left: 170, top: 380 }}><Parcel s={0.8} open={1} /></Spring>
     {t >= b && <Spring at={b} style={{ left: 760, top: 260 }}><div style={{ width: 280, height: 500, borderRadius: 40, background: '#2A3352', padding: 14 }}><div style={{ width: '100%', height: '100%', borderRadius: 28, background: '#1A2036', position: 'relative', overflow: 'hidden' }}><svg width="100%" height="100%" viewBox="0 0 100 180" preserveAspectRatio="none"><path d="M50 60 L30 20 M50 60 L80 30 M50 60 L20 110 M50 60 L70 150" stroke="#fff" strokeWidth="1.6" fill="none" /></svg></div></div></Spring>}
     {t >= b && Array.from({ length: 3 }, (_, i) => { const p = ((t - b) / 24 + i / 3) % 1; return <div key={i} data-free style={{ position: 'absolute', left: 860 + i * 30, top: 240 - p * 150, width: 50, height: 50, borderRadius: 99, background: 'rgba(138,147,173,0.5)', opacity: 1 - p }} />; })}
-    {t >= s && <Spring at={s} style={{ left: 1100, top: 400 }}><Shield s={1} style={{ position: 'relative' }} /><div style={{ marginTop: 290, fontFamily: F.d, fontWeight: 900, fontSize: 54, color: C.green, whiteSpace: 'nowrap' }}>6 AY KURALI</div></Spring>}
+    {t >= s && <Spring at={s} style={{ left: 980, top: 380 }}><Shield s={1} style={{ position: 'relative' }} /><div style={{ marginTop: 290, fontFamily: F.d, fontWeight: 900, fontSize: 54, color: C.green, whiteSpace: 'nowrap' }}>6 AY KURALI</div></Spring>}
     <Sfx at={s} name="pop" volume={0.35} />
   </AbsoluteFill>; };
 

@@ -104,7 +104,7 @@ const WinLose: React.FC = () => { const { t, T } = useShot(); const k = T('kaybe
     <Wallet style={{ left: 380, top: 520 }} />
     <Flock t={t} at={2} from={[900, 100]} to={[520, 600]} n={7} kind="note" every={1.4} dur={18} arc={120} />
     <div style={{ position: 'absolute', left: 1000, top: 160, width: 780, height: 700, borderRadius: 30, background: '#FFF1CC', opacity: t >= k ? 1 : 0.4 }}><div style={{ margin: 34, fontFamily: F.d, fontWeight: 900, fontSize: 60, color: C.hi }}>KAYBEDERSEN</div></div>
-    {t >= k && <Spring at={k} style={{ left: 1230, top: 360 }}><Shield s={1} style={{ position: 'relative' }} /><div style={{ marginTop: 320, fontFamily: F.d, fontWeight: 900, fontSize: 56, color: C.green, whiteSpace: 'nowrap' }}>FAİZ YOK</div></Spring>}
+    {t >= k && <Spring at={k} style={{ left: 1160, top: 330 }}><Shield s={1} style={{ position: 'relative' }} /><div style={{ marginTop: 320, fontFamily: F.d, fontWeight: 900, fontSize: 56, color: C.green, whiteSpace: 'nowrap' }}>FAİZ YOK</div></Spring>}
     <Sfx at={2} name="cash" volume={0.3} /><Sfx at={k} name="pop" volume={0.3} />
   </AbsoluteFill>; };
 const Grounds: React.FC = () => { const { t, T } = useShot(); const g = [['FOTOĞRAF YOK', T('fotoğraf'), <Ticket key="a" photo={false} s={0.35} />], ['LEVHA YOK', T('levhası'), <NoSign key="b" s={0.8} />], ['PLAKA BAŞKA', T('plaka'), <Plate key="c" text="34•87" s={0.34} bad />], ['10 İŞ GÜNÜ GEÇTİ', T('10 iş günü'), <div key="d" style={{ fontFamily: F.d, fontWeight: 900, fontSize: 80, color: C.red }}>10+</div>]] as const; const h = T('çok yüksek');
