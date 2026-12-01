@@ -52,7 +52,7 @@ export const Odometer: React.FC<{ t: number; at: number; value: number; size?: n
   return <div style={{ position: 'absolute', display: 'flex', alignItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: size, color, fontVariantNumeric: 'tabular-nums', ...style }}>{[...str].map((ch, i) => {
     if (!/\d/.test(ch)) return <span key={i}>{ch}</span>;
     const target = Number(ch) + 10 * (2 + (str.length - i)); const pos = target * clamp(p * (1 + (str.length - i) * 0.04));
-    return <span key={i} style={{ display: 'inline-block', height: size * 1.05, overflow: 'hidden' }}><span style={{ display: 'block', transform: `translateY(${-(pos % 10) * size * 1.05}px)` }}>{Array.from({ length: 11 }, (_, k) => <div key={k} style={{ height: size * 1.05, lineHeight: `${size * 1.05}px` }}>{k % 10}</div>)}</span></span>;
+    return <span key={i} style={{ display: 'inline-block', height: size * 1.05, overflow: 'hidden' }}><span data-free style={{ display: 'block', transform: `translateY(${-(pos % 10) * size * 1.05}px)` }}>{Array.from({ length: 11 }, (_, k) => <div key={k} style={{ height: size * 1.05, lineHeight: `${size * 1.05}px` }}>{k % 10}</div>)}</span></span>;
   })}<span style={{ marginLeft: size * 0.2 }}>{suffix}</span></div>;
 };
 /** DAT-33 · Dairesel ilerleme halkası */

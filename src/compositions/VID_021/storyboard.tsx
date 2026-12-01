@@ -156,7 +156,7 @@ const NoReason: React.FC = () => { const { t } = useShot(); // TYP-59 Stamp + CA
   return <AbsoluteFill style={{ transform: `translate(${Math.sin(t * 1.7) * 2}px, ${Math.cos(t * 2.1) * 2}px)` }}>
     <House style={{ left: 300, top: 280 }} />
     <Spring at={2} style={{ left: 420, top: 220 }}><Lock s={0.9} style={{ position: 'relative' }} /></Spring>
-    <Stamp t={t} at={6} text="BAŞKASINA KİRALAYAMAZ" size={64} style={{ left: 820, top: 460 }} />
+    <Stamp t={t} at={6} text="BAŞKASINA KİRALAYAMAZ" size={58} style={{ left: 700, top: 460 }} />
     <Sfx at={6} name="stamp" volume={0.45} />
   </AbsoluteFill>; };
 const Excuses: React.FC = () => { const { t, T } = useShot(); const a = [T('oğlum'), T('ekonomik'), T('kime')]; // UI-30 Typing cascade
@@ -186,7 +186,7 @@ const ListingScroll: React.FC = () => { const { t } = useShot(); const sc = r(t,
   return <AbsoluteFill>
     <Win w={1200} h={720} style={{ left: 360, top: 170 }}>
       <div style={{ height: 70, background: C.hi, display: 'flex', alignItems: 'center', padding: '0 30px', fontFamily: F.u, fontWeight: 800, fontSize: 28, color: '#fff' }}>İlan sitesi · Kiralık (temsilî)</div>
-      <div style={{ position: 'relative', height: 610, overflow: 'hidden' }}><div style={{ transform: `translateY(${-sc}px)`, padding: 30, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 30 }}>{Array.from({ length: 6 }, (_, i) => <div key={i} style={{ height: 300, borderRadius: 16, background: i === 4 ? '#FFF1CC' : '#F6F7FB', border: i === 4 ? `6px solid ${C.red}` : 'none', display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 34, color: i === 4 ? C.red : '#9AA6C0' }}>{i === 4 ? 'ESKİ EVİN!' : 'İlan'}</div>)}</div></div>
+      <div style={{ position: 'relative', height: 610, overflow: 'hidden' }}><div data-free style={{ transform: `translateY(${-sc}px)`, padding: 30, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 30 }}>{Array.from({ length: 6 }, (_, i) => <div key={i} style={{ height: 300, borderRadius: 16, background: i === 4 ? '#FFF1CC' : '#F6F7FB', border: i === 4 ? `6px solid ${C.red}` : 'none', display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 34, color: i === 4 ? C.red : '#9AA6C0' }}>{i === 4 ? 'ESKİ EVİN!' : 'İlan'}</div>)}</div></div>
     </Win>
     <Sfx at={2} name="swish" volume={0.3} />
   </AbsoluteFill>; };
@@ -306,7 +306,7 @@ const Bridge1: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill>
     <Spring at={0} style={{ left: 300, top: 320 }}><House style={{ position: 'relative', transform: 'scale(0.8)', transformOrigin: '0 0' }} /></Spring>
     <Spring at={4} style={{ left: 760, top: 300 }}><Shield s={1.1} style={{ position: 'relative' }} /></Spring>
-    <Pop3 t={t} at={6} text="1 YIL KİRA HAKKIN" size={96} color={C.green} style={{ left: 1100, top: 440 }} />
+    <Pop3 t={t} at={6} text="1 YIL KİRA HAKKIN" size={72} color={C.green} style={{ left: 1060, top: 460 }} />
     <Burst t={t} at={6} x={900} y={460} n={14} colors={[C.teal, C.gold]} />
   </AbsoluteFill>; };
 const Bridge2: React.FC = () => { const { t } = useShot(); // DAT-31 TÜFE tavanı
