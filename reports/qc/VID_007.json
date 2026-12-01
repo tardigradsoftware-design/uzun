@@ -1,7 +1,7 @@
 {
   "video": "VID_007",
-  "file": "outputs/test/VID_007 - İstifa Eden İşçi Kıdem Tazminatı Nasıl Alır Haklı Fesih ve Noter İhtarname Rehberi.mp4",
-  "preset": "draft",
+  "file": "outputs/uzun/VID_007 - İstifa Eden İşçi Kıdem Tazminatı Nasıl Alır Haklı Fesih ve Noter İhtarname Rehberi.mp4",
+  "preset": "1080p60",
   "checks": [
     {
       "name": "integrity",
@@ -16,22 +16,22 @@
     {
       "name": "resolution",
       "status": "pass",
-      "detail": "960x540 (expected 960x540)"
+      "detail": "1920x1080 (expected 1920x1080)"
     },
     {
       "name": "framerate",
       "status": "pass",
-      "detail": "30.000 fps (expected 30)"
+      "detail": "60.000 fps (expected 60)"
     },
     {
       "name": "duration",
       "status": "pass",
-      "detail": "193.920s vs planned 193.895s (Δ 25 ms)"
+      "detail": "193.900s vs planned 193.895s (Δ 5 ms)"
     },
     {
       "name": "audio-present",
       "status": "pass",
-      "detail": "aac 48000Hz 2ch 93kbps"
+      "detail": "aac 48000Hz 2ch 240kbps"
     },
     {
       "name": "audio-sync",
@@ -41,7 +41,7 @@
     {
       "name": "audio-fidelity",
       "status": "warn",
-      "detail": "source -19.6 LUFS (mono, +3.01 LU as dual-mono) → output -19.5 LUFS (Δ 2.91 LU), true peak -4.2 dBFS"
+      "detail": "source -19.6 LUFS (mono, +3.01 LU as dual-mono) → output -19.5 LUFS (Δ 2.91 LU), true peak -4.1 dBFS"
     },
     {
       "name": "black-frames",
@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 1.26%)",
+      "detail": "content on screen throughout (min ink 1.35%)",
       "data": {
-        "inkMean": 0.11396629796678127
+        "inkMean": 0.11732878275343653
       }
     },
     {
@@ -82,8 +82,8 @@
     },
     {
       "name": "file-size",
-      "status": "warn",
-      "detail": "3.9 MB, 0.2 Mbit/s average"
+      "status": "pass",
+      "detail": "32.1 MB, 1.3 Mbit/s average"
     }
   ],
   "ok": true
