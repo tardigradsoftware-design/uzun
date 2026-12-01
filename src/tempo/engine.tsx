@@ -11,7 +11,7 @@ import { EASE } from '../core/easing';
 import { applySpeed, type SpeedPlan } from '../sync/speed';
 import { buildCues } from '../sync/captions';
 import { type Alignment, type Word, OUTRO_SEC, TAIL_SEC, findPhrase, totalSec } from '../sync/timeline';
-import { C, F, Sfx, type SfxName } from './art';
+import { C, Coin, F, Sfx, type SfxName } from './art';
 
 loadBrandFonts();
 
@@ -23,6 +23,8 @@ export type Shot = {
   /** YouTube bölümü başlığı */
   chapter?: string;
   caption?: boolean;
+  /** abone çağrısı: 'final' büyük buton (yalnızca son çekimlerde), 'mid' köşede küçük + sıradakinin ön gösterimi */
+  cta?: 'final' | 'mid';
 };
 export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'white' | 'gold' | 'red' }>; badge?: string };
 export type TempoMeta = { id: string; title: string; category: string; speed: SpeedPlan; thumb: ThumbSpec };
@@ -42,6 +44,8 @@ export function timeShots(al: Alignment, shots: Shot[]): TimedShot[] {
 export function checkShots(al: Alignment, timed: TimedShot[]): string[] {
   const errs: string[] = [];
   for (const s of timed) for (const p of s.uses ?? []) if (findPhrase(al.words, p, s.w0, s.w1 + 1) < 0) errs.push(`${s.id} "${s.at}": "${p}" çekim metninde yok → "${s.text.slice(0, 90)}…"`);
+  // izleyici tutma: büyük abone kapanışı yalnızca videonun sonunda (ortada "video bitti" sanılmasın)
+  timed.forEach((s, k) => { if (s.cta === 'final' && k < timed.length - 2) errs.push(`${s.id} "${s.at}": büyük abone çekimi ortada — ara çağrı için midCta kullan`); });
   return errs;
 }
 
@@ -74,7 +78,8 @@ const Caption: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => (
 const EndScreen: React.FC = () => {
   const t = useTick(); const p = r8(t);
   return (
-    <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 45%, ${C.bg2}, ${C.bg} 70%)` }}>
+    <AbsoluteFill style={{ background: `radial-gradient(ellipse at ${50 + Math.sin(t / 60) * 12}% ${45 + Math.cos(t / 70) * 8}%, ${C.bg2}, ${C.bg} 70%)` }}>
+      {Array.from({ length: 10 }, (_, i) => { const y = ((i * 137 + t * (0.6 + (i % 3) * 0.25)) % 1300) - 120; return <Coin key={i} s={40 + (i % 3) * 16} style={{ left: 60 + i * 190, top: 1080 - y, opacity: 0.16, transform: `rotate(${t * 2 + i * 40}deg)` }} />; })}
       <div style={{ position: 'absolute', left: 170, top: 200, fontFamily: F.d, fontWeight: 900, fontSize: 64, letterSpacing: '-0.03em', color: C.gold, opacity: p }}>SIRADAKİ REHBER</div>
       <div style={{ position: 'absolute', left: 170, top: 300, width: 922, height: 518, borderRadius: 18, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.94 + 0.06 * p})` }} />
       <div style={{ position: 'absolute', left: 1290, top: 338, width: 441, height: 441, borderRadius: 999, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.9 + 0.1 * p})` }} />

@@ -173,7 +173,7 @@ export function ask(at: string, o: { question: string; hintAt: string }): Shot {
   return { at, C: Comp, uses: [o.hintAt], sfx: 'pop' };
 }
 
-/* ── ABONE: büyük kırmızı buton basılır + zil ── */
+/* ── ABONE (yalnızca KAPANIŞ): büyük kırmızı buton basılır + zil. Video ortasında kullanma → midCta ── */
 export function subscribe(at: string, o: { text: string; at: string }): Shot {
   const Comp: React.FC = () => {
     const { t, T } = useShot(); const a = T(o.at); const press = t >= a && t < a + 6; const on = t >= a + 3;
@@ -188,11 +188,11 @@ export function subscribe(at: string, o: { text: string; at: string }): Shot {
       </AbsoluteFill>
     );
   };
-  return { at, C: Comp, uses: [o.at], sfx: 'swish' };
+  return { at, C: Comp, uses: [o.at], sfx: 'swish', cta: 'final' };
 }
 
 /* ── KONTROL KARTI: maddeler söylendikçe işaretlenir; isteğe bağlı ekran görüntüsü flaşı ── */
-export function checklist(at: string, o: { title: string; items: Array<{ text: string; sub?: string; at: string }>; shotAt?: string }): Shot {
+export function checklist(at: string, o: { title: string; items: Array<{ text: string; sub?: string; at: string }>; shotAt?: string; next?: string }): Shot {
   const Comp: React.FC = () => {
     const { t, T } = useShot(); const ia = o.items.map((x) => T(x.at)); const sa = o.shotAt ? T(o.shotAt) : 1e9;
     return (
@@ -208,9 +208,38 @@ export function checklist(at: string, o: { title: string; items: Array<{ text: s
         </div>
         {t >= sa && t < sa + 6 && <AbsoluteFill style={{ background: '#fff', opacity: 1 - (t - sa) / 6 }} />}
         {t >= sa && <div style={{ position: 'absolute', inset: 40, border: `8px solid ${C.gold}`, borderRadius: 30, opacity: Math.max(0, 1 - (t - sa) / 30) }} />}
+        {o.next && t >= ia[0] && <NextTag text={o.next} t={t - ia[0]} />}
         {ia.map((a, i) => <Sfx key={i} at={a} name="pop" volume={0.2} />)}{o.shotAt && <Sfx at={sa} name="click" volume={0.4} />}
       </AbsoluteFill>
     );
   };
   return { at, C: Comp, uses: [...o.items.map((x) => x.at), ...(o.shotAt ? [o.shotAt] : [])] };
+}
+
+/** köşede nabız atan "SIRADA" etiketi: içerik bitmedi sinyali */
+export const NextTag: React.FC<{ text: string; t: number; style?: React.CSSProperties }> = ({ text, t, style }) => (
+  <div style={{ position: 'absolute', right: 60, top: 60, display: 'flex', alignItems: 'center', gap: 16, padding: '14px 26px', borderRadius: 999, background: C.ink, border: `3px solid ${C.gold}`, transform: `translateX(${(1 - r(t, 0, 10, 'backOut')) * 400}px) scale(${1 + Math.max(0, Math.sin(t / 6)) * 0.04})`, ...style }}>
+    <div style={{ width: 18, height: 18, borderRadius: 99, background: C.red, opacity: Math.floor(t / 8) % 2 ? 0.35 : 1 }} />
+    <span style={{ fontFamily: F.u, fontWeight: 700, fontSize: 26, letterSpacing: '0.08em', color: C.dim }}>SIRADA</span>
+    <span style={{ fontFamily: F.d, fontWeight: 900, fontSize: 34, color: C.gold }}>{text}</span>
+  </div>
+);
+
+/** ARA ABONE ÇAĞRISI: büyük ekran sıradaki içeriğin ön gösterimi (Teaser) — abone butonu köşede küçük; "abone olundu"/başarı sesi YOK (kapanış hissi vermez). */
+export function midCta(at: string, o: { at: string; next: string; Teaser: React.FC; uses?: string[] }): Shot {
+  const Comp: React.FC = () => {
+    const { t, T } = useShot(); const a = T(o.at); const press = t >= a && t < a + 6;
+    return (
+      <AbsoluteFill>
+        <o.Teaser />
+        <NextTag text={o.next} t={t} />
+        <div style={{ position: 'absolute', right: 60, bottom: 60, display: 'flex', alignItems: 'center', gap: 18, padding: '16px 30px', borderRadius: 18, background: C.red, boxShadow: '0 16px 40px rgba(255,59,71,0.45)', transform: `translateY(${(1 - r(t, a - 12, 10, 'backOut')) * 200}px) scale(${press ? 0.9 : 1})` }}>
+          <svg width="44" height="44" viewBox="0 0 24 24" style={{ transform: `rotate(${t >= a ? Math.sin((t - a) / 2) * 16 * Math.max(0, 1 - (t - a) / 24) : 0}deg)` }}><path d="M6 16V11a6 6 0 1112 0v5l1.5 2h-15z" fill="#fff" /><circle cx="12" cy="20.5" r="2" fill="#fff" /></svg>
+          <span style={{ fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff' }}>ABONE OL</span>
+        </div>
+        <Sfx at={a} name="click" volume={0.3} />
+      </AbsoluteFill>
+    );
+  };
+  return { at, C: Comp, uses: [o.at, ...(o.uses ?? [])], cta: 'mid', sfx: 'whoosh' };
 }

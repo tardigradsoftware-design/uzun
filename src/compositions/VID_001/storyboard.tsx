@@ -5,7 +5,7 @@ import { clamp } from '../../core/timing';
 import { EASE } from '../../core/easing';
 import { BankCard, Bubble, Building, C, Calendar, Center, Coin, CoinFlow, Doc, F, Hourglass, IdCard, Lock, Mark, Office, Person, Phone, Pop, Sfx, Slam, SrcCard, Stack, Win, r } from '../../tempo/art';
 import { type Shot, type TempoMeta, useShot } from '../../tempo/engine';
-import { chapter, checklist, form, login, search, subscribe, table } from '../../tempo/kits';
+import { NextTag, chapter, checklist, form, login, midCta, search, subscribe, table } from '../../tempo/kits';
 
 export const META: TempoMeta = {
   id: 'VID_001',
@@ -183,6 +183,7 @@ const Ask: React.FC = () => { const { t, T } = useShot(); const q = T('SGK'); co
       <div style={{ marginTop: 24, fontFamily: F.d, fontWeight: 900, fontSize: 64, color: C.gold, transform: `translateY(${Math.sin(t / 5) * 8}px)` }}>↓ AŞAĞIYA YAZ</div>
     </div>}
     {t >= all && <div style={{ position: 'absolute', left: 140, top: 760 }}>{Array.from({ length: 7 }, (_, i) => <Person key={i} s={0.6} color={i === 3 ? C.gold : '#5E6A94'} style={{ left: i * 52, top: 0, opacity: r(t, all + i * 1.5, 6) }} />)}</div>}
+    {t >= h && <NextTag text="KRİTİK DETAY" t={t - h} />}
     <Sfx at={h} name="notify" volume={0.3} />
   </AbsoluteFill>; };
 const NoQueue: React.FC = () => { const { t, T } = useShot(); const b = T('beklemeden'); const d = T('doğrudan');
@@ -197,7 +198,7 @@ const NoQueue: React.FC = () => { const { t, T } = useShot(); const b = T('bekle
 const MostGuides: React.FC = () => { const { t, T } = useShot(); const a = T('ama'); const k = T('tek kartta'); const tear = r(t, a, 10);
   return <AbsoluteFill>
     <div style={{ position: 'absolute', left: 220, top: 200, width: 700, height: 680, borderRadius: 20, background: '#2A3352', transform: `translate(${-tear * 900}px, ${tear * 100}px) rotate(${-tear * 25}deg)`, padding: 50 }}>
-      <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 70, color: C.dim }}>ÇOĞU REHBER</div><div style={{ marginTop: 30, fontFamily: F.d, fontWeight: 900, fontSize: 110, color: C.white }}>SON.</div>
+      <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 70, color: C.dim }}>ÇOĞU REHBER</div>{[0, 1, 2, 3, 4].map((i) => <div key={i} style={{ marginTop: 34, height: 22, width: `${90 - (i % 3) * 18}%`, borderRadius: 11, background: '#3A4470' }} />)}
     </div>
     <Slam at={T('asıl')} text="ASIL FARK" size={150} color={C.gold} style={{ left: 820, top: 160 }} />
     {t >= k && <div style={{ position: 'absolute', left: 860, top: 380, width: 720, height: 460, borderRadius: 28, background: C.white, padding: 44, transform: `rotate(${3 - 3 * r(t, k, 10)}deg) scale(${r(t, k, 10, 'backOut')})`, boxShadow: '0 40px 100px rgba(0,0,0,0.55)' }}>
@@ -241,6 +242,21 @@ const Timeline: React.FC = () => { const { t, T } = useShot(); const d0 = T('IBA
     {t >= f && <div style={{ position: 'absolute', left: 1240, top: 470, fontFamily: F.u, fontWeight: 700, fontSize: 28, color: C.dim }}>genellikle</div>}
     {t >= b && <div style={{ position: 'absolute', left: 1240, top: 620, transform: `scale(${0.6 * r(t, b, 8, 'backOut')})`, transformOrigin: '0 0' }}><BankCard glow /></div>}
     <CoinFlow t={t} at={b - 6} from={[700, 700]} to={[1400, 720]} n={8} arc={150} />
+  </AbsoluteFill>; };
+
+/** ara abone anında ön gösterim: sırada B planı var (kilitli kart + yanıp sönen sorunlu durum) */
+const PlanBTeaser: React.FC = () => { const { t } = useShot(); const blink = Math.floor(t / 6) % 2;
+  return <AbsoluteFill>
+    {Array.from({ length: 8 }, (_, i) => <Coin key={i} s={50} style={{ left: 120 + i * 230, top: 980 - ((t * (1 + (i % 3) * 0.4) + i * 90) % 1100), opacity: 0.18 }} />)}
+    <Slam at={0} text="HAK KAYBI" size={150} color={C.red} style={{ left: 140, top: 110 }} />
+    <Pop at={6} style={{ left: 140, top: 340 }}><div style={{ width: 860, padding: '28px 34px', borderRadius: 20, background: C.white, display: 'flex', alignItems: 'center', gap: 30, fontFamily: F.u, fontWeight: 700, fontSize: 34, color: C.ink }}>
+      Ödeme durumu <span style={{ padding: '8px 22px', borderRadius: 99, background: blink ? '#FDE2E4' : '#FFF', color: '#B3141F', fontWeight: 800, border: '3px solid #F4B4BA' }}>PTT’ye aktarıldı ?</span></div>
+      <div style={{ marginTop: 10, fontFamily: F.u, fontWeight: 700, fontSize: 20, letterSpacing: '0.08em', color: C.dim }}>TEMSİLİ EĞİTİM EKRANI</div></Pop>
+    <Pop at={12} style={{ left: 1100, top: 260 }}><div style={{ position: 'relative', width: 560, height: 520, borderRadius: 36, background: C.panel2, border: `6px solid ${C.gold}`, display: 'grid', placeItems: 'center', transform: `rotate(${Math.sin(t / 12) * 2}deg)` }}>
+      <div style={{ position: 'absolute', top: 50, fontFamily: F.d, fontWeight: 900, fontSize: 92, color: C.gold }}>B PLANI</div>
+      <div style={{ position: 'relative', width: 200, height: 240, marginTop: 90, transform: `scale(${1 + Math.max(0, Math.sin(t / 5)) * 0.05})` }}><Lock /></div>
+    </div></Pop>
+    <Sfx at={6} name="alert" volume={0.25} /><Sfx at={12} name="pop" volume={0.25} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [
@@ -317,7 +333,7 @@ export const SHOTS: Shot[] = [
   { at: 'Böylece PTT', C: NoQueue, uses: ['beklemeden', 'doğrudan', 'sıra'] },
   { at: 'Çoğu rehber', C: MostGuides, uses: ['ama', 'tek kartta', 'asıl'] },
   checklist('Ekranda gördüğün', {
-    title: 'ÖZET KONTROL KARTI',
+    title: 'KONTROL KARTI',
     items: [
       { text: 'Şahıs Ödemeleri Sorgulama', sub: 'SGK', at: 'üç' },
       { text: 'BES ve OKS Birikim Sorgulama', sub: 'Takasbank', at: 'sorgulama' },
@@ -325,9 +341,9 @@ export const SHOTS: Shot[] = [
       { text: 'Banka Hesabı (IBAN) Tanımlama', sub: 'SGK', at: 'IBAN tanımlama' },
       { text: 'Yılda bir kez kontrol et', at: 'yılda' },
     ],
-    shotAt: 'ekran görüntüsünü',
+    shotAt: 'ekran görüntüsünü', next: 'B PLANI',
   }),
-  subscribe('Hak kaybı', { text: 'Bu rehberi tekrar aramak zorunda kalma.', at: 'abone' }),
+  midCta('Hak kaybı', { at: 'abone', next: 'B PLANI', Teaser: PlanBTeaser }),
   // ── B planı ──
   { at: 'Peki ekranda', C: Problem, uses: ['PTT’ye', 'kuruma', 'nasıl'] },
   chapter('Son hamle', { kicker: 'Son hamle', title: 'B planı', titleAt: 'B' }),

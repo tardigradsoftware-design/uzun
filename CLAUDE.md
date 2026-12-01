@@ -16,6 +16,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Her kesmede vuruş yakınlaşması + kayma; vurgu anlarında sarsıntı/flaş; her kesmede ses vuruşu (whoosh/impact/cash/riser). Müzik yok.
 - Gövde: e-Devlet ekranlarında odak kamerası (doldurulan alana yakınlaşma), ekranlar arasında hızlı çizim araları; 9 sn'den uzun durağan çekim yok. Bölüm geçişi = anlatıdaki ifade ("İlk hamle", "Hemen ardından"…) dev yazı + flaş; numaralandırma yok.
 - Her senaryo kendine özel çekim listesi alır; aynı giriş tekrarlanmaz. Görseller söyleneni gösterir.
+- İzleyici tutma (kullanıcı talimatı: seyirci düşüşü olmamalı): video ortasında "bitti" hissi veren hiçbir şey yok — büyük abone butonu/"abone olundu"/başarı sesi yalnızca kapanışta (`subscribe`, cta 'final'; `cli check` ortada kullanımı hata sayar). Ara abone çağrısı `midCta`: köşede küçük buton + ana ekranda sıradaki içeriğin ön gösterimi + "SIRADA" etiketi. Özet/kontrol kartı ve yorum çağrısı gibi ara anlarda `NextTag` ("SIRADA: …"). Ekranda "SON", "bitti" gibi kapanış kelimesi yok.
 - Bitiş ekranı yalnızca son 10 sn: boş YouTube alanları (video 922×518 @170,300; abone dairesi 441 @1290,338).
 - Sahte kazanç vaadi yok (temsilî tutar etiketli); telifli öğe/logo yok.
 - Çıktılar: `storyboards/<ID>.chapters.txt` (chapter çekimlerinden), `previews/<ID>/thumbnail.png` (META.thumb). Dosya adı Excel'deki uzun video başlığıdır.
