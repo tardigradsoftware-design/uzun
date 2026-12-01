@@ -183,7 +183,7 @@ export function subscribe(at: string, o: { text: string; at: string }): Shot {
       <AbsoluteFill>
         <div style={{ position: 'absolute', left: 170, top: 190, width: 1150, fontFamily: F.d, fontWeight: 900, fontSize: 110, lineHeight: 0.98, letterSpacing: '-0.04em', color: C.fg, opacity: r(t, 0, 8) }}>{o.text}</div>
         <div style={{ position: 'absolute', left: 170, top: 560, display: 'flex', alignItems: 'center', gap: 40 }}>
-          <div style={{ padding: '30px 70px', borderRadius: 24, background: on ? '#8A93AD' : C.red, fontFamily: F.d, fontWeight: 900, fontSize: 84, color: '#fff', transform: `scale(${press ? 0.9 : 1 + (t < a ? Math.sin(t / 4) * 0.02 : 0)})`, boxShadow: on ? 'none' : '0 20px 60px rgba(255,59,71,0.5)' }}>{on ? 'ABONE OLUNDU' : 'ABONE OL'}</div>
+          <div style={{ padding: '30px 70px', borderRadius: 24, background: on ? '#8A93AD' : C.red, fontFamily: F.d, fontWeight: 900, fontSize: 84, color: '#fff', transform: `scale(${press ? 0.9 : 0.5 + 0.5 * r(t, a - 8, 6, 'backOut')})`, opacity: clamp((t - a + 8) / 3), boxShadow: on ? 'none' : '0 20px 60px rgba(255,59,71,0.5)' }}>{on ? 'ABONE OLUNDU' : 'ABONE OL'}</div>
           {on && <svg width="120" height="120" viewBox="0 0 24 24" style={{ transform: `rotate(${Math.sin((t - a) / 2) * 18 * Math.max(0, 1 - (t - a) / 30)}deg)` }}><path d="M6 16V11a6 6 0 1112 0v5l1.5 2h-15z" fill={C.gold} /><circle cx="12" cy="20.5" r="2" fill={C.gold} /></svg>}
         </div>
         <Sfx at={a} name="click" volume={0.4} /><Sfx at={a + 4} name="success" volume={0.25} />
