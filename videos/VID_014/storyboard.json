@@ -2,7 +2,7 @@
   "id": "VID_014",
   "title": "Kredi Kartı İzinsiz Çekim ve Chargeback (Ters İbraz) Nasıl Yapılır? Adım Adım İade",
   "category": "Bankacılık · Ters ibraz",
-  "durationSec": 181.0146853146853,
+  "durationSec": 173.8670568561873,
   "shots": [
     {
       "id": "S01",
@@ -40,175 +40,175 @@
       "id": "S05",
       "at": "Özellikle 3D Secure",
       "startSec": 12.575,
-      "endSec": 16.911,
+      "endSec": 16.897,
       "chapter": null,
       "narration": "Özellikle 3D Secure kuralını dilekçeye işleyenler parayı çok daha hızlı geri alıyor."
     },
     {
       "id": "S06",
       "at": "Öncelikle",
-      "startSec": 16.911,
-      "endSec": 20.175,
+      "startSec": 16.897,
+      "endSec": 20.018,
       "chapter": "Kartı saniyeler içinde kalıcı kapat",
       "narration": "Öncelikle, kartı saniyeler içinde kalıcı kapatmak."
     },
     {
       "id": "S07",
       "at": "Bilgin dışında",
-      "startSec": 20.175,
-      "endSec": 31.957,
+      "startSec": 20.018,
+      "endSec": 31.288,
       "chapter": null,
       "narration": "Bilgin dışında harcama SMS’i geldiği an mobil bankacılığa gir, Kartlarım ve Kart Ayarları menüsünden kartı sadece internete kapatmakla kalma, Kayıp veya Çalıntı seçeneğiyle kalıcı iptal edip yeni kart talep et;"
     },
     {
       "id": "S08",
       "at": "böylece art arda",
-      "startSec": 31.957,
-      "endSec": 34.82,
+      "startSec": 31.288,
+      "endSec": 34.027,
       "chapter": null,
       "narration": "böylece art arda çekimleri kesersin."
     },
     {
       "id": "S09",
       "at": "Bunun yanında",
-      "startSec": 34.82,
-      "endSec": 38.538,
+      "startSec": 34.027,
+      "endSec": 37.584,
       "chapter": "İşlem dönem içine düşünce itiraz formu aç",
       "narration": "Bunun yanında, işlemin dönem içine düşmesini bekle ve itiraz formu aç."
     },
     {
       "id": "S10",
       "at": "Harcama provizyondan",
-      "startSec": 38.538,
-      "endSec": 51.22,
+      "startSec": 37.584,
+      "endSec": 49.714,
       "chapter": null,
       "narration": "Harcama provizyondan çıkıp Dönem İçi Hareketler ekranına düştüğünde bankanın uygulamasındaki Harcama İtirazı menüsüne gir veya bankanın resmi harcama itiraz dilekçesini doldurup imzalayarak destek e-postasına gönder."
     },
     {
       "id": "S11",
       "at": "Gerekçe kutusunda",
-      "startSec": 51.22,
-      "endSec": 60.247,
+      "startSec": 49.714,
+      "endSec": 58.349,
       "chapter": null,
       "narration": "Gerekçe kutusunda haberin olmayan işlemse Kart bilgim dışında harcama yapıldı, ürün gelmediyse Mal veya hizmet teslim edilmedi seçeneğini işaretle."
     },
     {
       "id": "S12",
       "at": "Banka temsilcisi",
-      "startSec": 60.247,
-      "endSec": 74.157,
+      "startSec": 58.349,
+      "endSec": 71.653,
       "chapter": null,
       "narration": "Banka temsilcisi sana kart şifrenizle işlem yapılmış, bu harcama sizin sorumluluğunuzda, iade çıkmaz derse vereceğin net cevap şu: İşlem 3D Secure SMS onayım olmadan gerçekleşmiştir, harcama itirazımı yazılı olarak kayıt altına alın."
     },
     {
       "id": "S13",
       "at": "Şimdi dilekçeye",
-      "startSec": 74.157,
-      "endSec": 77.211,
+      "startSec": 71.653,
+      "endSec": 74.575,
       "chapter": null,
       "narration": "Şimdi dilekçeye mutlaka yazacağın o kritik kurala geçiyoruz."
     },
     {
       "id": "S14",
       "at": "Gelelim asıl",
-      "startSec": 77.211,
-      "endSec": 82.12,
+      "startSec": 74.575,
+      "endSec": 79.271,
       "chapter": "3D Secure kuralını dilekçeye mutlaka yaz",
       "narration": "Gelelim asıl kısma, 3D Secure kuralını dilekçeye mutlaka yazmak."
     },
     {
       "id": "S15",
       "at": "Telefonuna 3D Secure",
-      "startSec": 82.12,
-      "endSec": 94.866,
+      "startSec": 79.271,
+      "endSec": 91.462,
       "chapter": null,
       "narration": "Telefonuna 3D Secure tek kullanımlık şifre gelmeden kartından para çekildiyse, Yargıtay kararlarına göre güvenlik zaafı bankaya aittir; dilekçende 3D Secure onayı olmadan işlem yapıldığını açıkça vurgula."
     },
     {
       "id": "S16",
       "at": "Senin veya bir",
-      "startSec": 94.866,
-      "endSec": 104.22,
+      "startSec": 91.462,
+      "endSec": 100.41,
       "chapter": null,
       "narration": "Senin veya bir yakınının kartından haberin olmadan internet alışverişi çekildiği oldu mu? Banka ne kadar sürede iade yaptı, aşağıya yaz ki herkes süreci bilsin."
     },
     {
       "id": "S17",
       "at": "Bir diğer önemli",
-      "startSec": 104.22,
-      "endSec": 106.784,
+      "startSec": 100.41,
+      "endSec": 102.862,
       "chapter": "Süreyi kaçırma",
       "narration": "Bir diğer önemli nokta, süreyi kaçırma."
     },
     {
       "id": "S18",
       "at": "Ters ibraz başvurusu",
-      "startSec": 106.784,
-      "endSec": 117.266,
+      "startSec": 102.862,
+      "endSec": 112.888,
       "chapter": null,
       "narration": "Ters ibraz başvurusu işlem tarihinden itibaren uluslararası kart kurallarına göre genellikle 120 güne kadar yapılabilir; ancak ilk 30 gün içinde başvurmak süreci çok hızlandırır."
     },
     {
       "id": "S19",
       "at": "Çoğu rehber",
-      "startSec": 117.266,
-      "endSec": 122.957,
+      "startSec": 112.888,
+      "endSec": 118.331,
       "chapter": null,
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
       "id": "S20",
       "at": "Acil müdahale",
-      "startSec": 122.957,
-      "endSec": 128.638,
+      "startSec": 118.331,
+      "endSec": 123.766,
       "chapter": null,
       "narration": "Acil müdahale sırasını unutmamak için ekrandaki ters ibraz kontrol kartının ekran görüntüsünü alabilirsin."
     },
     {
       "id": "S21",
       "at": "Bu tür acil",
-      "startSec": 128.638,
-      "endSec": 133.52,
+      "startSec": 123.766,
+      "endSec": 128.436,
       "chapter": null,
       "narration": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
     },
     {
       "id": "S22",
       "at": "Peki banka harcama",
-      "startSec": 133.52,
-      "endSec": 138.511,
+      "startSec": 128.436,
+      "endSec": 133.21,
       "chapter": null,
       "narration": "Peki banka harcama itirazını reddederse hangi ücretsiz üst hakem heyetine gideceksin?"
     },
     {
       "id": "S23",
       "at": "Son olarak",
-      "startSec": 138.511,
-      "endSec": 141.102,
+      "startSec": 133.21,
+      "endSec": 135.688,
       "chapter": "Banka reddederse B planı",
       "narration": "Son olarak, banka reddederse B planı."
     },
     {
       "id": "S24",
       "at": "Banka itirazına",
-      "startSec": 141.102,
-      "endSec": 152.411,
+      "startSec": 135.688,
+      "endSec": 146.505,
       "chapter": null,
       "narration": "Banka itirazına olumsuz dönerse elindeki itiraz formu, ekstre ve varsa savcılık tutanağıyla e-Devlet’ten Türkiye Bankalar Birliği Bireysel Müşteri Hakem Heyeti’ne ücretsiz başvurarak paranı geri alırsın."
     },
     {
       "id": "S25",
       "at": "Süreç takvimi",
-      "startSec": 152.411,
-      "endSec": 164.393,
+      "startSec": 146.505,
+      "endSec": 157.966,
       "chapter": null,
       "narration": "Süreç takvimi şöyledir: Bankalar ters ibraz incelemesini genellikle 30 ila 45 gün içinde tamamlar; haksız ret gelirse TBB Hakem Heyeti ortalama 60 ila 90 günde ücretsiz ve bağlayıcı karar verir."
     },
     {
       "id": "S26",
       "at": "Kredi kartındaki izinsiz",
-      "startSec": 164.393,
-      "endSec": 181.815,
+      "startSec": 157.966,
+      "endSec": 174.667,
       "chapter": null,
       "narration": "Kredi kartındaki izinsiz çekimi ters ibrazla nasıl geri alacağını artık biliyorsun; kart ekstreni açmışken bankanın her yıl kestiği yıllık üyelik aidatlarını da geriye dönük 10 yıla kadar nakit geri alabilirsin. Ekrandaki videoda tam e-Devlet başvuru adımlarını gösteriyorum, hemen oradan devam et."
     }
