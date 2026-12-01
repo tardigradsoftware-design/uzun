@@ -53,19 +53,14 @@
       "status": "pass",
       "detail": "content on screen throughout (min ink 0.00%)",
       "data": {
-        "inkMean": 0.27608189081225026
+        "inkMean": 0.2808177060216008
       }
     },
     {
       "name": "static-frames",
-      "status": "warn",
-      "detail": "static ≥2.5s at 178.0-186.1s (motion should never fully stop)",
-      "data": [
-        {
-          "start": 178.033333,
-          "end": 186.1
-        }
-      ]
+      "status": "pass",
+      "detail": "motion present throughout",
+      "data": []
     },
     {
       "name": "blank-scenes",
