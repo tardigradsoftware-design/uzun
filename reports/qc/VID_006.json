@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 1.57%)",
+      "detail": "content on screen throughout (min ink 1.94%)",
       "data": {
-        "inkMean": 0.14392079115662276
+        "inkMean": 0.14519283584431886
       }
     },
     {
@@ -83,7 +83,7 @@
     {
       "name": "file-size",
       "status": "pass",
-      "detail": "31.2 MB, 1.4 Mbit/s average"
+      "detail": "32.4 MB, 1.5 Mbit/s average"
     }
   ],
   "ok": true
