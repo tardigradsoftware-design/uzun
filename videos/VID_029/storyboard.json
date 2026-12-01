@@ -1,0 +1,232 @@
+{
+  "id": "VID_029",
+  "title": "Dolandırıcılık Sonrası İlk 24 Saatte Ne Yapılmalı? Hesap Bloke ve Para Kurtarma Rehberi",
+  "category": "Bilişim suçları · Dolandırıcılık",
+  "durationSec": 171.5516722408027,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Sahte bir alışveriş",
+      "startSec": 0,
+      "endSec": 5.498,
+      "chapter": null,
+      "narration": "Sahte bir alışveriş sitesine, yatırım uygulamasına ya da kendini polis-savcı tanıtan dolandırıcılara para gönderdiysen"
+    },
+    {
+      "id": "S02",
+      "at": "ilk 24 saat",
+      "startSec": 5.498,
+      "endSec": 7.529,
+      "chapter": null,
+      "narration": "ilk 24 saat her şeydir."
+    },
+    {
+      "id": "S03",
+      "at": "Çoğu mağdur",
+      "startSec": 7.529,
+      "endSec": 9.514,
+      "chapter": null,
+      "narration": "Çoğu mağdur karakolda sıraya girip saat kaybettiği için"
+    },
+    {
+      "id": "S04",
+      "at": "para başka hesaplara",
+      "startSec": 9.514,
+      "endSec": 12.314,
+      "chapter": null,
+      "narration": "para başka hesaplara uçuyor; oysa dilekçeye ekleyeceğin"
+    },
+    {
+      "id": "S05",
+      "at": "tek bir bloke",
+      "startSec": 12.314,
+      "endSec": 15.138,
+      "chapter": null,
+      "narration": "tek bir bloke talebi her şeyi değiştirebilir."
+    },
+    {
+      "id": "S06",
+      "at": "İlk nokta",
+      "startSec": 15.138,
+      "endSec": 18.346,
+      "chapter": "İlk 5 dakikada bankayı ara",
+      "narration": "İlk nokta, ilk beş dakikada banka dolandırıcılık masasını aramak."
+    },
+    {
+      "id": "S07",
+      "at": "Ödemeyi yaptığın",
+      "startSec": 18.346,
+      "endSec": 24.851,
+      "chapter": null,
+      "narration": "Ödemeyi yaptığın bankanın çağrı merkezini hemen ara, sesli yanıtta kayıp-çalıntı veya dolandırıcılık menüsüne bağlan."
+    },
+    {
+      "id": "S08",
+      "at": "EFT veya FAST",
+      "startSec": 24.851,
+      "endSec": 30.364,
+      "chapter": null,
+      "narration": "EFT veya FAST yaptıysan karşı bankaya acil şüpheli işlem ve bloke uyarısı geçilmesini iste."
+    },
+    {
+      "id": "S09",
+      "at": "Kredi kartıyla",
+      "startSec": 30.364,
+      "endSec": 36.486,
+      "chapter": null,
+      "narration": "Kredi kartıyla ödeme yaptıysan aynı telefonda kartını iptal ettirip harcama itirazı yani chargeback kaydı açtır."
+    },
+    {
+      "id": "S10",
+      "at": "İkinci nokta",
+      "startSec": 36.486,
+      "endSec": 40.225,
+      "chapter": "Dijital delilleri dondur",
+      "narration": "İkinci nokta, dolandırıcı silmeden tüm dijital delilleri dondurmak."
+    },
+    {
+      "id": "S11",
+      "at": "Dolandırıcılar parayı",
+      "startSec": 40.225,
+      "endSec": 44.442,
+      "chapter": null,
+      "narration": "Dolandırıcılar parayı aldıktan kısa süre sonra mesajları ve sahte sayfayı siler."
+    },
+    {
+      "id": "S12",
+      "at": "WhatsApp ve Telegram",
+      "startSec": 44.442,
+      "endSec": 55.425,
+      "chapter": null,
+      "narration": "WhatsApp ve Telegram sohbetlerini baştan sona ekran videosuna al, sahte sitenin tam web adresini, arayan numaraları, parayı attığın IBAN ile hesap sahibinin adını ve banka dekontu PDF’lerini tek klasöre kaydet."
+    },
+    {
+      "id": "S13",
+      "at": "Dolandırıcı seni tekrar",
+      "startSec": 55.425,
+      "endSec": 65.042,
+      "chapter": null,
+      "narration": "Dolandırıcı seni tekrar arayıp işleminiz askıda kaldı, parayı kurtarmak için şu kodu söyleyin derse telefonu anında kapat; ikinci kez para kurtarma vaadi her zaman ikinci soygundur."
+    },
+    {
+      "id": "S14",
+      "at": "Şimdi karakolda",
+      "startSec": 65.042,
+      "endSec": 69.581,
+      "chapter": null,
+      "narration": "Şimdi karakolda zaman kaybetmeden doğrudan doğru resmi mercie başvurma adımına geçiyoruz."
+    },
+    {
+      "id": "S15",
+      "at": "Üçüncü nokta",
+      "startSec": 69.581,
+      "endSec": 73.686,
+      "chapter": "Doğrudan Savcılık ya da Siber Suçlar",
+      "narration": "Üçüncü nokta, karakol yerine doğrudan Savcılığa veya Siber Suçlara gitmek."
+    },
+    {
+      "id": "S16",
+      "at": "Aynı gün tüm",
+      "startSec": 73.686,
+      "endSec": 81.955,
+      "chapter": null,
+      "narration": "Aynı gün tüm çıktılar ve USB ya da CD’deki kayıtlarla en yakın Cumhuriyet Başsavcılığı’na veya emniyetin Siber Suçlarla Mücadele Şubesi’ne git."
+    },
+    {
+      "id": "S17",
+      "at": "Senin veya çevrendeki",
+      "startSec": 81.955,
+      "endSec": 90.346,
+      "chapter": null,
+      "narration": "Senin veya çevrendeki birinin karşısına en çok hangi dolandırıcılık yöntemi çıktı? Aşağıya yaz, diğer izleyiciler de bu yeni tuzakları önceden tanısın."
+    },
+    {
+      "id": "S18",
+      "at": "Dördüncü nokta",
+      "startSec": 90.346,
+      "endSec": 94.486,
+      "chapter": "Dilekçede acil bloke talebi",
+      "narration": "Dördüncü nokta, dilekçende acil bloke talebini mutlaka yazmak."
+    },
+    {
+      "id": "S19",
+      "at": "Suç duyurusu dilekçende",
+      "startSec": 94.486,
+      "endSec": 98.868,
+      "chapter": null,
+      "narration": "Suç duyurusu dilekçende paranın aktarıldığı IBAN numaralarını tek tek yazıp"
+    },
+    {
+      "id": "S20",
+      "at": "Paranın başka hesaplara aktarılmasını",
+      "startSec": 98.868,
+      "endSec": 107.277,
+      "chapter": null,
+      "narration": "Paranın başka hesaplara aktarılmasını önlemek için ilgili banka hesaplarına ivedi şekilde tedbiren bloke konulmasını talep ediyorum cümlesini mutlaka ekle."
+    },
+    {
+      "id": "S21",
+      "at": "Çoğu rehber",
+      "startSec": 107.277,
+      "endSec": 112.868,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S22",
+      "at": "İlk 24 saat acil",
+      "startSec": 112.868,
+      "endSec": 118.633,
+      "chapter": null,
+      "narration": "İlk 24 saat acil eylem sırasını unutmamak için ekrandaki kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S23",
+      "at": "Bu tür acil",
+      "startSec": 118.633,
+      "endSec": 123.633,
+      "chapter": null,
+      "narration": "Bu tür acil anlarda elinin altında net bir rehber arşivi olması için şimdi abone ol."
+    },
+    {
+      "id": "S24",
+      "at": "Olaydan sonra",
+      "startSec": 123.633,
+      "endSec": 128.503,
+      "chapter": null,
+      "narration": "Olaydan sonra mağdurları ikinci kez tuzağa düşüren en tehlikeli reklam oyunu nedir?"
+    },
+    {
+      "id": "S25",
+      "at": "Son nokta",
+      "startSec": 128.503,
+      "endSec": 132.007,
+      "chapter": "İkinci tuzağa düşme",
+      "narration": "Son nokta, ikinci dolandırıcılık tuzağına sakın düşmemek."
+    },
+    {
+      "id": "S26",
+      "at": "İnternette dolandırılan",
+      "startSec": 132.007,
+      "endSec": 143.094,
+      "chapter": null,
+      "narration": "İnternette dolandırılan paranızı 24 saatte kurtarırız diyen sahte hacker veya sahte hukuk reklamlarına asla güvenip yeniden para gönderme; süreci yalnızca savcılık dosya numaranla UYAP’tan takip et."
+    },
+    {
+      "id": "S27",
+      "at": "Süreç takvimi",
+      "startSec": 143.094,
+      "endSec": 154.251,
+      "chapter": null,
+      "narration": "Süreç takvimi saatlerle ölçülür: İlk 24 saat içinde bankaya uyarı ve savcılığa tedbirli bloke talebi verildiğinde, karşı hesaptaki para çekilmeden dondurulma ihtimali en yüksek seviyeye çıkar."
+    },
+    {
+      "id": "S28",
+      "at": "Dolandırıcılık sonrası ilk",
+      "startSec": 154.251,
+      "endSec": 172.352,
+      "chapter": null,
+      "narration": "Dolandırıcılık sonrası ilk 24 saatte paranı kurtarma planını artık biliyorsun; yeni nesil dolandırıcılar ise artık sadece sahte site kurmuyor, yapay zeka ile yakınlarının sesini 3 saniyede klonlayıp acil para istiyor. Ekrandaki videoda aileni koruyacak tek güvenlik protokolünü anlattım, mutlaka izle."
+    }
+  ]
+}
