@@ -8,12 +8,20 @@
       "id": "S01",
       "at": "Market rafında",
       "startSec": 0,
-      "endSec": 2.775,
+      "endSec": 1.429,
       "chapter": null,
-      "narration": "Market rafında ucuz görünen ürün kasada pahalı çıktı,"
+      "narration": "Market rafında ucuz görünen ürün"
     },
     {
       "id": "S02",
+      "at": "kasada pahalı",
+      "startSec": 1.429,
+      "endSec": 2.775,
+      "chapter": null,
+      "narration": "kasada pahalı çıktı,"
+    },
+    {
+      "id": "S03",
       "at": "kasiyer de",
       "startSec": 2.775,
       "endSec": 5.829,
@@ -21,15 +29,23 @@
       "narration": "kasiyer de 'etiket eski kalmış, sistem ne diyorsa o' dedi."
     },
     {
-      "id": "S03",
+      "id": "S04",
       "at": "6502 sayılı",
       "startSec": 5.829,
-      "endSec": 11.145,
+      "endSec": 8.422,
       "chapter": null,
-      "narration": "6502 sayılı Tüketici Kanunu madde 54 açık: Tüketici lehine olan düşük fiyat geçerlidir."
+      "narration": "6502 sayılı Tüketici Kanunu madde 54 açık:"
     },
     {
-      "id": "S04",
+      "id": "S05",
+      "at": "Tüketici lehine",
+      "startSec": 8.422,
+      "endSec": 11.145,
+      "chapter": null,
+      "narration": "Tüketici lehine olan düşük fiyat geçerlidir."
+    },
+    {
+      "id": "S06",
       "at": "Kasada direnirlerse",
       "startSec": 11.145,
       "endSec": 15.759,
@@ -37,7 +53,7 @@
       "narration": "Kasada direnirlerse hem farkı geri almanın hem mağazaya ceza kestirmenin yoluna hemen bakalım."
     },
     {
-      "id": "S05",
+      "id": "S07",
       "at": "İlk aşamada",
       "startSec": 15.759,
       "endSec": 18.986,
@@ -45,7 +61,7 @@
       "narration": "İlk aşamada, raftan ayrılmadan kanıt fotoğrafı çekmek."
     },
     {
-      "id": "S06",
+      "id": "S08",
       "at": "Farkı gördüğün",
       "startSec": 18.986,
       "endSec": 27.204,
@@ -53,7 +69,7 @@
       "narration": "Farkı gördüğün an hemen rafa dön; ürünün adı, gramajı, barkod numarası ve düşük fiyatı aynı karede net okunacak şekilde fotoğraf çek."
     },
     {
-      "id": "S07",
+      "id": "S09",
       "at": "Ardından",
       "startSec": 27.204,
       "endSec": 31.059,
@@ -61,15 +77,23 @@
       "narration": "Ardından, mağaza sorumlusuna kanunu hatırlatmak ve fişi almak."
     },
     {
-      "id": "S08",
+      "id": "S10",
       "at": "Mağaza müdürüne",
       "startSec": 31.059,
-      "endSec": 47.713,
+      "endSec": 39.459,
       "chapter": null,
-      "narration": "Mağaza müdürüne 6502 sayılı kanun gereği etiket ile kasa arasında fark varsa düşük fiyatın uygulanmak zorunda olduğunu sakin şekilde söyle. Düşük fiyattan satmayı reddederlerse ve ürünü aldıysan kasa fişini kesinlikle atma; barkodun fişle eşleşmesi en güçlü kanıttır."
+      "narration": "Mağaza müdürüne 6502 sayılı kanun gereği etiket ile kasa arasında fark varsa düşük fiyatın uygulanmak zorunda olduğunu sakin şekilde söyle."
     },
     {
-      "id": "S09",
+      "id": "S11",
+      "at": "Düşük fiyattan satmayı",
+      "startSec": 39.459,
+      "endSec": 47.713,
+      "chapter": null,
+      "narration": "Düşük fiyattan satmayı reddederlerse ve ürünü aldıysan kasa fişini kesinlikle atma; barkodun fişle eşleşmesi en güçlü kanıttır."
+    },
+    {
+      "id": "S12",
       "at": "Kasiyer veya mağaza",
       "startSec": 47.713,
       "endSec": 61.55,
@@ -77,7 +101,7 @@
       "narration": "Kasiyer veya mağaza sorumlusu sana raf etiketi eski kalmış, sistemde yeni fiyat geçiyor, bu fiyattan geçmek zorundayız derse vereceğin net cevap şu: Fiyat Etiketi Yönetmeliği gereği tüketici lehine olan düşük raf fiyatını uygulamak zorundasınız, faturamı kesin."
     },
     {
-      "id": "S10",
+      "id": "S13",
       "at": "Şimdi ceza bildirimine",
       "startSec": 61.55,
       "endSec": 63.313,
@@ -85,7 +109,7 @@
       "narration": "Şimdi ceza bildirimine geçiyoruz."
     },
     {
-      "id": "S11",
+      "id": "S14",
       "at": "Hemen peşinden",
       "startSec": 63.313,
       "endSec": 68.359,
@@ -93,7 +117,7 @@
       "narration": "Hemen peşinden, Ticaret Bakanlığı HFA Mobil veya e-Devlet şikayeti açmak."
     },
     {
-      "id": "S12",
+      "id": "S15",
       "at": "Telefonuna Haksız",
       "startSec": 68.359,
       "endSec": 76.568,
@@ -101,7 +125,7 @@
       "narration": "Telefonuna Haksız Fiyat Artışı Bildirimi yani HFA Mobil uygulamasını indir veya e-Devlet’te Haksız Fiyat Artışı Şikayet Bildirimi ekranını aç."
     },
     {
-      "id": "S13",
+      "id": "S16",
       "at": "Şikayet türü",
       "startSec": 76.568,
       "endSec": 86.095,
@@ -109,7 +133,7 @@
       "narration": "Şikayet türü olarak Etiket ve Kasa Fiyat Farkı seçeneğini işaretle; marketin tam şube adını, açık adresini yazıp raf etiketi fotoğrafı ile kasa fişini yükleyerek gönder."
     },
     {
-      "id": "S14",
+      "id": "S17",
       "at": "Ticaret müdürlüğü",
       "startSec": 86.095,
       "endSec": 90.904,
@@ -117,7 +141,7 @@
       "narration": "Ticaret müdürlüğü denetiminde mağazaya etiket ihlalinden idari para cezası kesilir."
     },
     {
-      "id": "S15",
+      "id": "S18",
       "at": "Senin de başına",
       "startSec": 90.904,
       "endSec": 100.213,
@@ -125,7 +149,7 @@
       "narration": "Senin de başına markette rafta ucuz görünüp kasada yüksek fiyat çıkması geldi mi? Hangi zincirde veya üründe yaşadığını aşağıya yaz, tüketiciler dikkatli olsun."
     },
     {
-      "id": "S16",
+      "id": "S19",
       "at": "Kritik kontrol",
       "startSec": 100.213,
       "endSec": 103.377,
@@ -133,7 +157,7 @@
       "narration": "Kritik kontrol, fazla ödediğin farkı geri almak."
     },
     {
-      "id": "S17",
+      "id": "S20",
       "at": "Sadece ceza kestirmekle",
       "startSec": 103.377,
       "endSec": 114.55,
@@ -141,7 +165,7 @@
       "narration": "Sadece ceza kestirmekle kalma; aradaki farkı geri almak için aynı fiş ve etiket fotoğrafını e-Devlet’ten Tüketici Hakem Heyetlerine Başvuru ekranına yükleyip ücretsiz bedel iadesi talebi oluştur."
     },
     {
-      "id": "S18",
+      "id": "S21",
       "at": "Çoğu rehber",
       "startSec": 114.55,
       "endSec": 120.377,
@@ -149,7 +173,7 @@
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
-      "id": "S19",
+      "id": "S22",
       "at": "Kasa başında",
       "startSec": 120.377,
       "endSec": 126.959,
@@ -157,7 +181,7 @@
       "narration": "Kasa başında atman gereken adımları unutmamak için ekrandaki etiket hakları özet kartının ekran görüntüsünü alabilirsin."
     },
     {
-      "id": "S20",
+      "id": "S23",
       "at": "Yarın karşına",
       "startSec": 126.959,
       "endSec": 132.104,
@@ -165,7 +189,7 @@
       "narration": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
     },
     {
-      "id": "S21",
+      "id": "S24",
       "at": "Peki fiyat farkı",
       "startSec": 132.104,
       "endSec": 137.095,
@@ -173,7 +197,7 @@
       "narration": "Peki fiyat farkı dışında reyonlarda en sık yapılan gizli gramaj oyununu nasıl yakalarsın?"
     },
     {
-      "id": "S22",
+      "id": "S25",
       "at": "Ve son olarak",
       "startSec": 137.095,
       "endSec": 140.586,
@@ -181,7 +205,7 @@
       "narration": "Ve son olarak, gramaj ve gizli zam kontrolü."
     },
     {
-      "id": "S23",
+      "id": "S26",
       "at": "Etikette birim",
       "startSec": 140.586,
       "endSec": 148.513,
@@ -189,7 +213,7 @@
       "narration": "Etikette birim fiyatın yani kilo veya litre fiyatının yazması da zorunludur; birim fiyatı gizleyen reyonları da aynı ekrandan bildirebilirsin."
     },
     {
-      "id": "S24",
+      "id": "S27",
       "at": "Süreç takvimi",
       "startSec": 148.513,
       "endSec": 161.295,
@@ -197,7 +221,7 @@
       "narration": "Süreç takvimi nettir: HFA Mobil bildirimiyle ticaret müfettişleri aynı hafta denetime çıkar ve aykırı her ürün etiketi için mağazaya ayrı idari para cezası kesilir; fark iaden ise hakem heyetinden kesin alınır."
     },
     {
-      "id": "S25",
+      "id": "S28",
       "at": "Market kasasında",
       "startSec": 161.295,
       "endSec": 179.371,
