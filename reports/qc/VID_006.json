@@ -1,7 +1,7 @@
 {
   "video": "VID_006",
-  "file": "outputs/test/VID_006 - Kredi Kartı Aidatı Nasıl Geri Alınır 10 Yıla Kadar Geriye Dönük e-Devlet İade Rehberi.mp4",
-  "preset": "draft",
+  "file": "outputs/uzun/VID_006 - Kredi Kartı Aidatı Nasıl Geri Alınır 10 Yıla Kadar Geriye Dönük e-Devlet İade Rehberi.mp4",
+  "preset": "1080p60",
   "checks": [
     {
       "name": "integrity",
@@ -16,22 +16,22 @@
     {
       "name": "resolution",
       "status": "pass",
-      "detail": "960x540 (expected 960x540)"
+      "detail": "1920x1080 (expected 1920x1080)"
     },
     {
       "name": "framerate",
       "status": "pass",
-      "detail": "30.000 fps (expected 30)"
+      "detail": "60.000 fps (expected 60)"
     },
     {
       "name": "duration",
       "status": "pass",
-      "detail": "177.152s vs planned 177.103s (Δ 49 ms)"
+      "detail": "177.117s vs planned 177.103s (Δ 14 ms)"
     },
     {
       "name": "audio-present",
       "status": "pass",
-      "detail": "aac 48000Hz 2ch 93kbps"
+      "detail": "aac 48000Hz 2ch 239kbps"
     },
     {
       "name": "audio-sync",
@@ -41,7 +41,7 @@
     {
       "name": "audio-fidelity",
       "status": "warn",
-      "detail": "source -19.6 LUFS (mono, +3.01 LU as dual-mono) → output -19.6 LUFS (Δ 3.01 LU), true peak -4.8 dBFS"
+      "detail": "source -19.6 LUFS (mono, +3.01 LU as dual-mono) → output -19.6 LUFS (Δ 3.01 LU), true peak -4.7 dBFS"
     },
     {
       "name": "black-frames",
@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 0.00%)",
+      "detail": "content on screen throughout (min ink 1.57%)",
       "data": {
-        "inkMean": 0.14284521430810224
+        "inkMean": 0.14392079115662276
       }
     },
     {
@@ -82,8 +82,8 @@
     },
     {
       "name": "file-size",
-      "status": "warn",
-      "detail": "3.8 MB, 0.2 Mbit/s average"
+      "status": "pass",
+      "detail": "31.2 MB, 1.4 Mbit/s average"
     }
   ],
   "ok": true
