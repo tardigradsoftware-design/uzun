@@ -6,7 +6,7 @@
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { clamp } from '../core/timing';
-import { BankCard, Bubble, Building, C, Calendar, Check, CoinFlow, Doc, F, House, IdCard, Lock, Mark, Office, Person, Phone, Shield, Sfx, type SfxName, Slam, SrcCard, Stack, r } from './art';
+import { BankCard, Bubble, Building, C, fitSize, Calendar, Check, CoinFlow, Doc, F, House, IdCard, Lock, Mark, Office, Person, Phone, Shield, Sfx, type SfxName, Slam, SrcCard, Stack, r } from './art';
 import { type Shot, useShot } from './engine';
 import type { HostCue } from './host/actor';
 
@@ -100,10 +100,10 @@ export function teaser(slam: string, question: string, locked: string): React.FC
   const Comp: React.FC = () => {
     const { t } = useShot();
     return <AbsoluteFill>
-      <Slam at={0} text={slam} size={130} color={C.red} style={{ left: 140, top: 110 }} />
+      <Slam at={0} text={slam} size={120} color={C.red} style={{ left: 140, top: 170 }} />
       {t >= 8 && <div style={{ position: 'absolute', left: 160, top: 380, width: 780, padding: '30px 36px', borderRadius: 24, background: '#FDE2E4', fontFamily: F.d, fontWeight: 900, fontSize: 50, lineHeight: 1.1, color: C.red, transform: `scale(${r(t, 8, 9, 'backOut')})`, transformOrigin: '0 0' }}>{question}</div>}
       {t >= 14 && <div style={{ position: 'absolute', left: 1040, top: 300, width: 540, height: 480, borderRadius: 36, background: C.panel2, border: `6px solid ${C.gold}`, display: 'grid', placeItems: 'center', transform: `scale(${r(t, 14, 9, 'backOut')}) rotate(${Math.sin(t / 12) * 2}deg)` }}>
-        <div style={{ position: 'absolute', top: 50, fontFamily: F.d, fontWeight: 900, fontSize: 80, color: C.hi }}>{locked}</div>
+        <div style={{ position: 'absolute', top: 50, fontFamily: F.d, fontWeight: 900, fontSize: fitSize(locked, 80, 470), whiteSpace: 'nowrap', color: C.hi }}>{locked}</div>
         <div style={{ position: 'relative', width: 200, height: 240, marginTop: 90 }}><Lock /></div>
       </div>}
     </AbsoluteFill>;

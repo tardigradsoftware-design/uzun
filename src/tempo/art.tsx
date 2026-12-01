@@ -84,7 +84,7 @@ export const Building: React.FC<{ style?: React.CSSProperties; color?: string; l
       {[60, 140, 220, 300].map((x) => <rect key={x} x={x} y="160" width="40" height="180" rx="6" fill={color} />)}
       <rect x="10" y="345" width="400" height="34" fill={color} />
     </svg>
-    {label && <div style={{ position: 'absolute', left: 0, right: 0, top: 70, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 40, color: isLight(color) ? C.ink : '#fff' }}>{label}</div>}
+    {label && <div style={{ position: 'absolute', left: 0, right: 0, top: 70, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: fitSize(label, 40, 300), whiteSpace: 'nowrap', color: isLight(color) ? C.ink : '#fff' }}>{label}</div>}
   </div>
 );
 /** açık renk mi (etiket yazı rengi için) */

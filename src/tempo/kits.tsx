@@ -6,7 +6,7 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { clamp } from '../core/timing';
 import { EASE } from '../core/easing';
-import { C, F, Person, SAFE, SHADOW, Sfx, Slam, Win, fitWidth, r } from './art';
+import { C, F, Person, SAFE, SHADOW, Sfx, Slam, Win, fitSize, fitWidth, r } from './art';
 import { type Shot, useShot } from './engine';
 
 export const typed = (text: string, t: number, a: number, b: number) => text.slice(0, Math.round(clamp((t - a) / Math.max(1, b - a)) * text.length));
@@ -145,7 +145,7 @@ export function form(at: string, o: { brand?: string; title: string; open?: { la
           {o.open && <div style={{ position: 'absolute', left: 120, top: 30 }}><div style={{ ...btn(t >= oa, t >= oa && t < oa + 5), background: t >= oa ? '#8E0B16' : C.blue }}>+ {o.open.label}</div></div>}
           {o.fields.map((f, i) => <div key={i} style={{ position: 'absolute', left: 120, top: top0 + i * 150, width: 900, opacity: o.open && t < oa ? 0.25 : 1 }}>
             <div style={{ fontFamily: F.u, fontWeight: 600, fontSize: 26, color: '#4A5268' }}>{f.label}</div>
-            <div style={{ ...field(t >= fa[i]), height: 74 }}>{typed(f.value, t, fa[i], fa[i] + 16)}</div>
+            <div style={{ ...field(t >= fa[i]), height: 74, whiteSpace: 'nowrap', fontSize: fitSize(f.value, 38, 840, F.m, '500') }}>{typed(f.value, t, fa[i], fa[i] + 16)}</div>
           </div>)}
           <div style={{ position: 'absolute', left: 120, top: top0 + o.fields.length * 150 + 10 }}><div style={btn(t >= sv, t >= sv && t < sv + 5)}>{o.save.label}</div></div>
           {t >= sv + 6 && <div style={{ position: 'absolute', left: 560, top: top0 + o.fields.length * 150 + 10, height: 88, display: 'flex', alignItems: 'center', gap: 16, padding: '0 30px', borderRadius: 14, background: '#DDF6EE', color: '#0E6B55', fontFamily: F.u, fontWeight: 800, fontSize: 32, transform: `scale(${r(t, sv + 6, 8, 'backOut')})` }}>✓ {o.success}</div>}

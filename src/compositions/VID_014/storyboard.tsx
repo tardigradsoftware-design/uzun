@@ -16,7 +16,7 @@ export const META: TempoMeta = {
 export const SHOTS: Shot[] = [
   // ── giriş ──
   beat('Telefonuna bir bildirim', [
-    { k: 'obj', o: 'phone', head: 'Bildirim', text: 'Kartınızdan harcama yapıldı', x: 760, y: 160, s: 0.85 },
+    { k: 'obj', o: 'phone', head: 'Bildirim', text: 'Kartınızdan harcama yapıldı', x: 1150, y: 160, s: 0.85 },
     { k: 'slam', text: 'BİLDİRİM!', x: 170, y: 120, size: 150, color: C.red },
   ], { sfx: 'notify', host: [{ g: 'stop', e: 'saskin' }] }),
   beat('Hiç girmediğin', [
