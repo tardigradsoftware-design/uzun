@@ -1,0 +1,232 @@
+{
+  "id": "VID_028",
+  "title": "Yanlış IBAN'a EFT ve FAST İle Giden Para Nasıl Geri Alınır? TCK 160 ve İcra Rehberi",
+  "category": "Bankacılık · Hatalı transfer",
+  "durationSec": 157.73996655518397,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Tek bir rakam",
+      "startSec": 0,
+      "endSec": 2.575,
+      "chapter": null,
+      "narration": "Tek bir rakam hatasıyla yanlış IBAN’a para gönderdin ve"
+    },
+    {
+      "id": "S02",
+      "at": "karşı taraf",
+      "startSec": 2.575,
+      "endSec": 4.575,
+      "chapter": null,
+      "narration": "karşı taraf 'harcadım, vermiyorum' diyorsa"
+    },
+    {
+      "id": "S03",
+      "at": "paran yanmadı",
+      "startSec": 4.575,
+      "endSec": 5.652,
+      "chapter": null,
+      "narration": "paran yanmadı."
+    },
+    {
+      "id": "S04",
+      "at": "Banka parayı",
+      "startSec": 5.652,
+      "endSec": 7.268,
+      "chapter": null,
+      "narration": "Banka parayı tek başına geri çekemez ama"
+    },
+    {
+      "id": "S05",
+      "at": "Türk Ceza",
+      "startSec": 7.268,
+      "endSec": 10.768,
+      "chapter": null,
+      "narration": "Türk Ceza Kanunu’ndaki hapis cezalı suç maddesini devreye soktuğunda"
+    },
+    {
+      "id": "S06",
+      "at": "karşı tarafı hızla",
+      "startSec": 10.768,
+      "endSec": 12.622,
+      "chapter": null,
+      "narration": "karşı tarafı hızla masaya oturtursun."
+    },
+    {
+      "id": "S07",
+      "at": "İlk kural",
+      "startSec": 12.622,
+      "endSec": 16.656,
+      "chapter": "İlk saatte hatalı transfer kaydı",
+      "narration": "İlk kural, ilk saatte bankana resmi hatalı transfer kaydı açtırmak."
+    },
+    {
+      "id": "S08",
+      "at": "Kendi bankanın",
+      "startSec": 16.656,
+      "endSec": 26.943,
+      "chapter": null,
+      "narration": "Kendi bankanın çağrı merkezini ara veya mobil uygulamadaki Destek bölümünden Hatalı Transfer İade Talebi oluştur. Transfer dekontunu PDF olarak indir ve bankanın verdiği kayıt numarasını not et."
+    },
+    {
+      "id": "S09",
+      "at": "Bankan, alıcı",
+      "startSec": 26.943,
+      "endSec": 33.248,
+      "chapter": null,
+      "narration": "Bankan, alıcı bankaya resmi iade mesajı iletir; ancak alıcı onay vermezse banka hesaptan zorla para çekemez."
+    },
+    {
+      "id": "S10",
+      "at": "İkinci kritik",
+      "startSec": 33.248,
+      "endSec": 36.517,
+      "chapter": "Karşı tarafın işlediği suç",
+      "narration": "İkinci kritik nokta, karşı tarafın işlediği suçu bilmek."
+    },
+    {
+      "id": "S11",
+      "at": "Hesabına yanlışlıkla",
+      "startSec": 36.517,
+      "endSec": 49.178,
+      "chapter": null,
+      "narration": "Hesabına yanlışlıkla gelen parayı iade etmeyen veya harcayan kişi sadece borçlu olmaz; Türk Ceza Kanunu madde 160 gereği Hata Sonucu Ele Geçmiş Eşya Üzerinde Tasarruf suçunu işlemiş olur ve hapis ya da adli para cezasıyla yargılanır."
+    },
+    {
+      "id": "S12",
+      "at": "Paranın yanlış",
+      "startSec": 49.178,
+      "endSec": 55.456,
+      "chapter": null,
+      "narration": "Paranın yanlış gittiği kişi sana ben senden para istemedim, kendi hatan, harcadım veremem derse vereceğin net cevap şu:"
+    },
+    {
+      "id": "S13",
+      "at": "Hata ile ele",
+      "startSec": 55.456,
+      "endSec": 62.691,
+      "chapter": null,
+      "narration": "Hata ile ele geçen parayı iade etmemek TCK madde 160 kapsamında hapis cezalı suçtur, bankamın kaydıyla savcılığa başvuruyorum."
+    },
+    {
+      "id": "S14",
+      "at": "Şimdi bankadan",
+      "startSec": 62.691,
+      "endSec": 66.535,
+      "chapter": null,
+      "narration": "Şimdi bankadan resmi olumsuz dönüş yazısını alma adımına geçiyoruz."
+    },
+    {
+      "id": "S15",
+      "at": "Üçüncü hamle",
+      "startSec": 66.535,
+      "endSec": 69.343,
+      "chapter": "Bankadan olumsuz dönüş yazısı",
+      "narration": "Üçüncü hamle, bankadan olumsuz dönüş yazısını almak."
+    },
+    {
+      "id": "S16",
+      "at": "Alıcı iadeyi",
+      "startSec": 69.343,
+      "endSec": 76.552,
+      "chapter": null,
+      "narration": "Alıcı iadeyi reddeder veya bankaya dönüş yapmazsa, bankandan iade talebinin sonuçsuz kaldığına dair yazılı e-posta veya belge iste."
+    },
+    {
+      "id": "S17",
+      "at": "Senin veya bir",
+      "startSec": 76.552,
+      "endSec": 83.735,
+      "chapter": null,
+      "narration": "Senin veya bir yakınının yanlış IBAN’a FAST veya EFT gönderdiği oldu mu? Karşı taraf parayı gönüllü iade etti mi, aşağıya yaz."
+    },
+    {
+      "id": "S18",
+      "at": "Dördüncü detay",
+      "startSec": 83.735,
+      "endSec": 87.213,
+      "chapter": "Başsavcılığa suç duyurusu",
+      "narration": "Dördüncü detay, Cumhuriyet Başsavcılığı’na suç duyurusu yapmak."
+    },
+    {
+      "id": "S19",
+      "at": "Dekontun, kimlik",
+      "startSec": 87.213,
+      "endSec": 95.796,
+      "chapter": null,
+      "narration": "Dekontun, kimlik fotokopin ve bankanın yazılı dönüşüyle en yakın adliyedeki Cumhuriyet Başsavcılığı’na gidip TCK 160 kapsamında şikayet dilekçesi ver."
+    },
+    {
+      "id": "S20",
+      "at": "Alıcı ifadeye",
+      "startSec": 95.796,
+      "endSec": 101.361,
+      "chapter": null,
+      "narration": "Alıcı ifadeye çağrıldığında sabıka riski nedeniyle çoğu zaman parayı derhal iade edip uzlaşmak ister."
+    },
+    {
+      "id": "S21",
+      "at": "Çoğu rehber",
+      "startSec": 101.361,
+      "endSec": 106.665,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S22",
+      "at": "TCK 160 ve banka",
+      "startSec": 106.665,
+      "endSec": 112.056,
+      "chapter": null,
+      "narration": "TCK 160 ve banka adımlarını unutmamak için ekrandaki özet kartın ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S23",
+      "at": "Tek bir hak kaybında",
+      "startSec": 112.056,
+      "endSec": 117.126,
+      "chapter": null,
+      "narration": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "id": "S24",
+      "at": "Savcılık sürecine",
+      "startSec": 117.126,
+      "endSec": 121.717,
+      "chapter": null,
+      "narration": "Savcılık sürecine paralel olarak paranı yasal faiziyle tahsil etmenin ikinci yolu nedir?"
+    },
+    {
+      "id": "S25",
+      "at": "Son hamle",
+      "startSec": 121.717,
+      "endSec": 124.935,
+      "chapter": "Eş zamanlı ilamsız icra takibi",
+      "narration": "Son hamle, eş zamanlı ilamsız icra takibi başlatmak."
+    },
+    {
+      "id": "S26",
+      "at": "Türk Borçlar",
+      "startSec": 124.935,
+      "endSec": 133.326,
+      "chapter": null,
+      "narration": "Türk Borçlar Kanunu Sebepsiz Zenginleşme hükümlerine dayanarak dekontunla icra takibi başlatıp paranı yasal faizi ve tüm takip masraflarıyla birlikte tahsil edebilirsin."
+    },
+    {
+      "id": "S27",
+      "at": "Süreç takvimi",
+      "startSec": 133.326,
+      "endSec": 143.248,
+      "chapter": null,
+      "narration": "Süreç takvimi şöyledir: Banka karşı tarafa genellikle 3 ila 7 iş gününde ulaşır; iade olmazsa savcılık soruşturması ve ilamsız icra takibiyle para yasal faiziyle tahsil edilir."
+    },
+    {
+      "id": "S28",
+      "at": "Yanlış IBAN’a giden",
+      "startSec": 143.248,
+      "endSec": 158.54,
+      "chapter": null,
+      "narration": "Yanlış IBAN’a giden EFT veya FAST parasını yasal yolla nasıl geri alacağını öğrendin; eğer para transferi değil de kredi kartından haberin olmadan internet alışverişi çekildiyse çok daha hızlı çalışan ters ibraz hakkın var. Ekrandaki videoda chargeback sürecini adım adım anlattım, hemen incele."
+    }
+  ]
+}
