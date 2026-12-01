@@ -102,8 +102,8 @@ export const Kalem: React.FC<KProps> = ({ outfit = "yok", expr = "normal", mouth
         </> : <g transform={mirror < 0 ? 'translate(400 0) scale(-1 1)' : undefined}>
           {/* "U" biçiminde kıvrılan, daha büyük ve belirgin imza (gölge gibi kalemin altında) */}
           <ellipse cx={200} cy={662} rx={160} ry={24} fill="rgba(15,23,42,0.12)" />
-          <path id="hnArc" d="M24 585 Q200 800 376 585" fill="none" />
-          <text fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={60} letterSpacing={3} fill="#0B0D12"><textPath href="#hnArc" startOffset="50%" textAnchor="middle">HUKUK NOTU</textPath></text>
+          <path id="hnArc" d="M-60 520 Q200 860 460 520" fill="none" />
+          <text fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={54} letterSpacing={2} fill="#0B0D12"><textPath href="#hnArc" startOffset="50%" textAnchor="middle">HUKUK NOTU</textPath></text>
         </g>}
         <path d={arm(SH_L, lh, -1)} stroke={OUT} strokeWidth={16} fill="none" strokeLinecap="round" />
         <path d={arm(SH_R, rh, 1)} stroke={OUT} strokeWidth={16} fill="none" strokeLinecap="round" />

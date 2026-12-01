@@ -53,7 +53,7 @@ const SmsSwarm: React.FC = () => { const { t } = useShot(); const msgs = ['%50 �
 const EndlessBlock: React.FC = () => { const { t } = useShot(); const scroll = t * 9;
   return <AbsoluteFill>
     <Phone head="Engellenenler" style={{ left: 760, top: 150, transform: 'scale(0.9)', transformOrigin: '50% 0' }}>
-      <div style={{ position: 'relative', height: 640, overflow: 'hidden' }}>{Array.from({ length: 30 }, (_, i) => <div key={i} style={{ position: 'absolute', left: 20, right: 20, top: i * 86 - (scroll % 86) - Math.floor(scroll / 86) * 0, height: 72, borderRadius: 14, background: '#F6F7FB', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 18px', fontFamily: F.m, fontSize: 22, color: C.fg }}><span>0850 ••• •• {String((i * 37) % 100).padStart(2, '0')}</span><span style={{ padding: '6px 14px', borderRadius: 10, background: C.red, color: '#fff', fontFamily: F.u, fontWeight: 800, fontSize: 18 }}>Engelle</span></div>)}</div>
+      <div style={{ position: 'relative', height: 640, overflow: 'hidden' }}>{Array.from({ length: 8 }, (_, k) => { const i = Math.floor(scroll / 86) + k; return <div key={i} style={{ position: 'absolute', left: 20, right: 20, top: k * 86 - (scroll % 86), height: 72, borderRadius: 14, background: '#F6F7FB', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 18px', fontFamily: F.m, fontSize: 22, color: C.fg }}><span>0850 ••• •• {String((i * 37) % 100).padStart(2, '0')}</span><span style={{ padding: '6px 14px', borderRadius: 10, background: C.red, color: '#fff', fontFamily: F.u, fontWeight: 800, fontSize: 18 }}>Engelle</span></div>; })}</div>
     </Phone>
     <Count2 t={t} />
     <Slam at={10} text="BİTMEZ" size={170} color={C.red} style={{ left: 170, top: 380 }} />
@@ -62,7 +62,7 @@ const EndlessBlock: React.FC = () => { const { t } = useShot(); const scroll = t
 const Count2: React.FC<{ t: number }> = ({ t }) => <div style={{ position: 'absolute', left: 1240, top: 250, fontFamily: F.d, fontWeight: 900, fontSize: 100, color: C.fg }}>{Math.floor(t * 1.4)}<span style={{ fontSize: 40, color: C.dim }}> numara</span></div>;
 const MasterSwitch: React.FC = () => { const { t, T } = useShot(); const h = T('tek hamlede'); const ws = (i: number) => h + 2 + i * 0.8;
   return <AbsoluteFill>
-    <Spring at={0} style={{ left: 170, top: 300 }}><div style={{ width: 340, height: 340, borderRadius: 40, background: C.edv, display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 64, color: '#fff', boxShadow: '0 30px 80px rgba(200,16,46,0.35)' }}>e-DEVLET</div></Spring>
+    <Spring at={0} style={{ left: 170, top: 300 }}><div style={{ width: 340, height: 340, borderRadius: 40, background: C.edv, display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 54, whiteSpace: 'nowrap', color: '#fff', boxShadow: '0 30px 80px rgba(200,16,46,0.35)' }}>e-DEVLET</div></Spring>
     <Shine t={t} at={6} w={340} h={340} r={40} />
     <div style={{ position: 'absolute', left: 640, top: 220, display: 'grid', gridTemplateColumns: 'repeat(4, 220px)', gap: 30 }}>{Array.from({ length: 12 }, (_, i) => <div key={i} style={{ display: 'grid', placeItems: 'center', transform: `scale(${t >= ws(i) && t < ws(i) + 5 ? 1.12 : 1})` }}><Toggle on={t < ws(i)} s={1.4} /></div>)}</div>
     <Pop3 t={t} at={h} text="TEK HAMLEDE" size={110} color={C.hi} style={{ left: 640, top: 760 }} />
@@ -107,7 +107,7 @@ const DontTrust: React.FC = () => { const { t, T } = useShot(); const k = T('kes
       <div style={{ marginTop: 24, display: 'flex', alignItems: 'center', gap: 30 }}><Toggle on s={1.5} /><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 56, color: C.teal }}>ONAY AÇIK</div></div>
     </div>
     <Rings t={t} x={1150} y={390} color={C.teal} max={180} from={k} />
-    <Stamp t={t} at={g} text="RESMİ EKRANA GÜVEN" color={C.green} size={58} rot={-4} style={{ left: 1060, top: 600 }} />
+    <Stamp t={t} at={g} text="RESMİ EKRANA GÜVEN" color={C.green} size={50} rot={-4} style={{ left: 960, top: 600 }} />
     <Sfx at={k} name="alert" volume={0.35} /><Sfx at={g} name="stamp" volume={0.4} />
   </AbsoluteFill>; };
 const Domino: React.FC = () => { const { t } = useShot(); const ws = (i: number) => 6 + i * 1.4;
@@ -209,7 +209,7 @@ const Bridge: React.FC = () => { const { t, T } = useShot(); const s = T('sızd�
     <Burst t={t} at={2} x={340} y={560} n={12} colors={[C.teal, C.gold]} reach={200} />
     {t >= s && <Spring at={s} style={{ left: 640, top: 340 }}><IdCard style={{ position: 'relative', transform: 'scale(0.75)', transformOrigin: '0 0' }} /></Spring>}
     {t >= s && Array.from({ length: 10 }, (_, i) => { const p = ((t - s) / 30 + i / 10) % 1; return <div key={i} data-free style={{ position: 'absolute', left: 980 + p * 260, top: 420 + Math.sin(p * 6 + i) * 60, fontFamily: F.m, fontWeight: 700, fontSize: 26, color: C.red, opacity: 1 - p }}>{['1', '0', '•'][i % 3]}</div>; })}
-    {t >= m && <Spring at={m} style={{ left: 1300, top: 280 }}><Shield s={1.2} style={{ position: 'relative' }} /><div style={{ marginTop: 330, fontFamily: F.d, fontWeight: 900, fontSize: 46, color: C.green, whiteSpace: 'nowrap' }}>ŞİRKET KİLİDİ</div></Spring>}
+    {t >= m && <Spring at={m} style={{ left: 1240, top: 260 }}><Shield s={1.2} style={{ position: 'relative' }} /><div style={{ marginTop: 330, fontFamily: F.d, fontWeight: 900, fontSize: 46, color: C.green, whiteSpace: 'nowrap' }}>ŞİRKET KİLİDİ</div></Spring>}
     <Slam at={m} text="DAHA KRİTİK KALKAN" size={86} color={C.hi} style={{ left: 170, top: 110 }} />
     <Sfx at={s} name="alert" volume={0.3} /><Sfx at={m} name="pop" volume={0.35} />
   </AbsoluteFill>; };
