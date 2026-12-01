@@ -1,0 +1,120 @@
+/**
+ * Tempo motoru: video = seslendirmedeki ifadelere bağlı çekimler listesi. Her çekim kendi bileşenini çizer;
+ * motor kesme, vuruş yakınlaşması, kayma, sarsıntı, flaş, kesme sesi, altyazı, ses ve 10 sn bitiş ekranını ekler.
+ */
+import React, { createContext, useContext, useMemo } from 'react';
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { loadBrandFonts } from '../themes/fonts';
+import { TICK, useTick } from '../animations/motion';
+import { clamp } from '../core/timing';
+import { EASE } from '../core/easing';
+import { applySpeed, type SpeedPlan } from '../sync/speed';
+import { buildCues } from '../sync/captions';
+import { type Alignment, type Word, OUTRO_SEC, TAIL_SEC, findPhrase, totalSec } from '../sync/timeline';
+import { C, F, Sfx, type SfxName } from './art';
+
+loadBrandFonts();
+
+export type Shot = {
+  at: string; C: React.FC;
+  /** çekim içinde T('…') ile kullanılan ifadeler (statik kontrol) */
+  uses?: string[];
+  bg?: string; sfx?: SfxName | null; shake?: boolean; flash?: boolean;
+  /** YouTube bölümü başlığı */
+  chapter?: string;
+  caption?: boolean;
+};
+export type ThumbSpec = { kicker: string; lines: Array<{ text: string; tone?: 'white' | 'gold' | 'red' }>; badge?: string };
+export type TempoMeta = { id: string; title: string; category: string; speed: SpeedPlan; thumb: ThumbSpec };
+export type TimedShot = Shot & { id: string; w0: number; w1: number; startSec: number; endSec: number; text: string };
+
+/** çekim başlangıcı = ifadenin ilk kelimesi (40 ms önce); son çekim seslendirme sonuna + kuyruğa kadar */
+export function timeShots(al: Alignment, shots: Shot[]): TimedShot[] {
+  let cur = 0;
+  const idx = shots.map((s) => { const i = findPhrase(al.words, s.at, cur); if (i < 0) throw new Error(`çekim ifadesi bulunamadı (kelime ${cur} sonrası): "${s.at}"`); cur = i + 1; return i; });
+  if (idx[0] !== 0) throw new Error('İlk çekim ilk kelimeye bağlanmalı');
+  const st = (i: number) => (i === 0 ? 0 : Math.max(0, al.words[i].start - 0.04));
+  return shots.map((s, k) => {
+    const w1 = (idx[k + 1] ?? al.words.length) - 1;
+    return { ...s, id: `S${String(k + 1).padStart(2, '0')}`, w0: idx[k], w1, startSec: st(idx[k]), endSec: k + 1 < idx.length ? st(idx[k + 1]) : al.durationSec + TAIL_SEC, text: al.words.slice(idx[k], w1 + 1).map((w) => w.text).join(' ') };
+  });
+}
+export function checkShots(al: Alignment, timed: TimedShot[]): string[] {
+  const errs: string[] = [];
+  for (const s of timed) for (const p of s.uses ?? []) if (findPhrase(al.words, p, s.w0, s.w1 + 1) < 0) errs.push(`${s.id} "${s.at}": "${p}" çekim metninde yok → "${s.text.slice(0, 90)}…"`);
+  return errs;
+}
+
+type Ctx = { T: (phrase: string) => number; dur: number };
+const ShotCtx = createContext<Ctx | null>(null);
+/** çekim içi zaman: t = çekim başından tik; T('ifade') = ifadenin söylendiği tik; dur = çekim süresi (tik) */
+export function useShot() { const c = useContext(ShotCtx); if (!c) throw new Error('useShot çekim dışında'); return { ...c, t: useTick() }; }
+
+/** vuruş yakınlaşması + yavaş kayma + sarsıntı + flaş */
+const ShotCam: React.FC<{ shot: TimedShot; k: number; children: React.ReactNode }> = ({ shot, k, children }) => {
+  const t = useTick(); const punch = 1 + 0.12 * (1 - EASE.expoOut(clamp(t / 8))); const drift = 1 + t * 0.001;
+  const sh = shot.shake ? Math.max(0, 1 - t / 12) * 22 : 0; const dx = Math.sin(t * 2.7) * sh, dy = Math.cos(t * 3.1) * sh;
+  return (
+    <AbsoluteFill style={{ background: shot.bg ?? `radial-gradient(ellipse at 50% 45%, ${C.bg2}, ${C.bg} 70%)`, overflow: 'hidden' }}>
+      <AbsoluteFill style={{ transform: `translate(${dx + (k % 2 ? 1 : -1) * t * 0.2}px, ${dy}px) scale(${punch * drift})` }}>{children}</AbsoluteFill>
+      {shot.flash && t < 4 && <AbsoluteFill style={{ background: '#fff', opacity: 1 - t / 4 }} />}
+    </AbsoluteFill>
+  );
+};
+
+const Caption: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => (
+  <div style={{ position: 'absolute', left: 0, right: 0, bottom: 40, display: 'flex', justifyContent: 'center', pointerEvents: 'none' }}>
+    <div style={{ maxWidth: 1500, textAlign: 'center', background: 'rgba(5,7,13,0.82)', borderRadius: 12, padding: '10px 26px', fontFamily: F.u, fontWeight: 700, fontSize: 40, lineHeight: 1.25, color: C.white }}>
+      {words.map((w, i) => <span key={i} style={{ color: now >= w.start && now < w.end + 0.05 ? C.gold : C.white }}>{w.text}{i < words.length - 1 ? ' ' : ''}</span>)}
+    </div>
+  </div>
+);
+
+/** son 10 sn: yalnızca YouTube bitiş ekranı alanları (boş; YouTube doldurur) */
+const EndScreen: React.FC = () => {
+  const t = useTick(); const p = r8(t);
+  return (
+    <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 45%, ${C.bg2}, ${C.bg} 70%)` }}>
+      <div style={{ position: 'absolute', left: 170, top: 200, fontFamily: F.d, fontWeight: 900, fontSize: 64, letterSpacing: '-0.03em', color: C.gold, opacity: p }}>SIRADAKİ REHBER</div>
+      <div style={{ position: 'absolute', left: 170, top: 300, width: 922, height: 518, borderRadius: 18, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.94 + 0.06 * p})` }} />
+      <div style={{ position: 'absolute', left: 1290, top: 338, width: 441, height: 441, borderRadius: 999, border: `4px dashed ${C.dim}`, opacity: p, transform: `scale(${0.9 + 0.1 * p})` }} />
+      <div style={{ position: 'absolute', left: 1290, width: 441, top: 820, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 44, color: C.red, opacity: p }}>ABONE OL</div>
+    </AbsoluteFill>
+  );
+};
+const r8 = (t: number) => EASE.expoOut(clamp(t / 14));
+
+export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
+  const al = applySpeed(raw, meta.speed);
+  const timed = timeShots(al, shots);
+  /** giriş (hook) altyazısız: ekrandaki iri kelimeler yeterli */
+  const hi = findPhrase(al.words, meta.speed.hookEnd);
+  const hookEnd = hi < 0 ? 0 : al.words[hi].end;
+  const Component: React.FC = () => {
+    const { fps } = useVideoConfig(); const now = useCurrentFrame() / fps;
+    const cues = useMemo(() => buildCues(al.words), []);
+    const narEnd = al.durationSec + TAIL_SEC;
+    const cur = timed.find((s) => now >= s.startSec && now < s.endSec);
+    const cue = cur && cur.caption !== false && now >= hookEnd ? cues.find((q) => now >= q.start && now < q.end) : undefined;
+    return (
+      <AbsoluteFill lang="tr" style={{ background: C.bg }}>
+        {timed.map((s, k) => {
+          const from = Math.round(s.startSec * fps); const to = Math.round(s.endSec * fps);
+          const T = (p: string) => { const i = findPhrase(al.words, p, s.w0, s.w1 + 1); if (i < 0) throw new Error(`[${s.id} "${s.at}"] ifade yok: ${p}`); return (al.words[i].start - from / fps) * TICK; };
+          return (
+            <Sequence key={s.id} name={`${s.id} · ${s.at}`} from={from} durationInFrames={Math.max(1, to - from)}>
+              <ShotCtx.Provider value={{ T, dur: ((to - from) / fps) * TICK }}>
+                <ShotCam shot={s} k={k}><s.C /></ShotCam>
+                {s.sfx !== null && <Sfx at={0} name={s.sfx ?? (k % 2 ? 'whoosh' : 'swish')} volume={s.sfx === 'impact' ? 0.4 : s.sfx === 'riser' ? 0.3 : 0.2} />}
+              </ShotCtx.Provider>
+            </Sequence>
+          );
+        })}
+        {cue && now < narEnd && <Caption words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} />}
+        <Sequence from={Math.round(narEnd * fps)} durationInFrames={Math.round(OUTRO_SEC * fps)}><EndScreen /></Sequence>
+        <Audio src={staticFile(`voice/${meta.id}.mp3`)} />
+      </AbsoluteFill>
+    );
+  };
+  return { id: meta.id, Component, durationSec: totalSec(al), thumb: meta.thumb };
+}

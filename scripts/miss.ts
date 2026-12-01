@@ -1,20 +1,16 @@
-/** Storyboard çapalarından yeni metinde bulunmayanları listeler: npx tsx scripts/miss.ts VID_001 [...] */
-import { readFileSync, existsSync } from 'node:fs';
+/** Çekim ifadelerinden seslendirme METNİNDE bulunmayanları listeler (hizalama gerekmez): npx tsx scripts/miss.ts VID_001 [...] */
+import { readFileSync } from 'node:fs';
 import { findPhrase, type Word } from '../src/sync/timeline';
-import { collectPhrases } from '../src/dosya/board';
-const recs = JSON.parse(readFileSync('storyboards/scripts.json', 'utf8')) as any[];
+import type { Shot } from '../src/tempo/engine';
+const recs = JSON.parse(readFileSync('storyboards/scripts.json', 'utf8')) as Array<{ id: string; longTts: string }>;
 (async () => {
   for (const id of process.argv.slice(2)) {
-    const text = recs.find((r) => r.id === id).longTts as string;
-    const words: Word[] = text.split(/\s+/).map((t) => ({ text: t, start: 0, end: 0 }));
-    const { META, BOARD } = await import(`../src/compositions/${id}/storyboard.ts`);
+    const words: Word[] = recs.find((r) => r.id === id)!.longTts.split(/\s+/).map((t) => ({ text: t, start: 0, end: 0 }));
+    const { META, SHOTS } = (await import(`../src/compositions/${id}/storyboard.tsx`)) as { META: { speed: { hookEnd: string } }; SHOTS: Shot[] };
     const out: string[] = [];
     if (findPhrase(words, META.speed.hookEnd) < 0) out.push(`hookEnd "${META.speed.hookEnd}"`);
-    if (META.teaser) for (const k of ['from', 'unlock']) if (findPhrase(words, META.teaser[k]) < 0) out.push(`teaser.${k} "${META.teaser[k]}"`);
-    let cur = 0; const idx: number[] = [];
-    for (const b of BOARD) { const i = findPhrase(words, b.from, cur); if (i < 0) out.push(`${b.id} from "${b.from}"`); else cur = i + 1; idx.push(i < 0 ? cur : i); }
-    BOARD.forEach((b: any, k: number) => { const end = (idx.slice(k + 1).find((x) => x >= 0) ?? words.length) + 1;
-      for (const ph of collectPhrases(b.props)) if (findPhrase(words, ph, Math.max(0, idx[k]), end) < 0) out.push(`${b.id}.at "${ph}"`); });
+    let cur = 0; const idx = SHOTS.map((s, k) => { const i = findPhrase(words, s.at, cur); if (i < 0) out.push(`#${k + 1} at "${s.at}"`); else cur = i + 1; return i < 0 ? cur : i; });
+    SHOTS.forEach((s, k) => { const end = idx[k + 1] ?? words.length; for (const p of s.uses ?? []) if (findPhrase(words, p, idx[k], end) < 0) out.push(`#${k + 1} "${s.at}" → "${p}"`); });
     console.log(`${id}: ${out.length ? out.join(' | ') : 'OK'}`);
   }
 })();

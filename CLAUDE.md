@@ -10,20 +10,20 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Render yalnızca GitHub Actions'ta. Bu ortamda render / still alınmaz. Kullanıcıya sadece GitHub linki verilir.
 - Kullanıcıya her zaman kısa özet halinde yaz (madde madde, sadece önemli olanlar).
 
-## Stil: "Vaka Dosyası" (kullanıcı seçimi, 2026-12-01; önceki tasarım kuralları geçersiz)
-- Krem kâğıt zemin, siyah editoryal yazı (Archivo / Instrument Serif / IBM Plex), tek kırmızı vurgu, fosforlu kalem, mühür, dosya sekmesi. Kod: `src/dosya/` (theme, kit, scenes, screens, board, video, Thumbnail).
-- Sahne tipleri: Kapak (giriş kancası), Bolum (anlatıdaki geçiş cümlesi kicker olur: "İlk hamle", "Hemen ardından"…), Not, Madde, Cevap, Yanilgi, Rakam, Akis, Liste, Soru, Abone, Sonraki, Ekran (arama | tablo | form).
-- YOK: "ADIM n/5" numaralandırma, ilerleme çubuğu, rozet/konfeti, kilitli sır kartı, Montage, müzik, sahte yorum/video kartı, "tamamladın" mesajı.
-- Her senaryo farklıdır: storyboard metnin kendi yapısından kurulur; şablon kalıbı dayatılmaz.
-- Seslendirme hızı: giriş **1.3x** (META.speed.hookEnd'e kadar), sonrası **1.1x** (`cli prepare`; orijinal değişmez).
-- Altyazı altta mürekkep şerit (Kapak/Bolum/Cevap/Madde'de kapalı). Üstte dosya künyesi: Dosya № · § bölüm · kategori.
+## Stil: "Tempo" (kullanıcı onayı, 2026-12-01; önceki stiller geçersiz)
+- Video = seslendirmedeki ifadelere bağlı ÇEKİM listesi (`src/compositions/<ID>/storyboard.tsx` → META + SHOTS). Motor: `src/tempo/` (engine: zamanlama/kamera/ses/altyazı/bitiş; art: kodla çizilmiş nesneler; kits: hazır çekim kalıpları — chapter, login, search, table, form, ask, subscribe, checklist).
+- Giriş (hook) yüksek tempo: ≈1 sn'de bir kesme, her vurgulu kelimede yeni görüntü; yazı değil hareketli nesne (para, kasa, kum saati, bina, kart…), ekranda en fazla 1–3 iri kelime. Hook'ta altyazı yok.
+- Her kesmede vuruş yakınlaşması + kayma; vurgu anlarında sarsıntı/flaş; her kesmede ses vuruşu (whoosh/impact/cash/riser). Müzik yok.
+- Gövde: e-Devlet ekranlarında odak kamerası (doldurulan alana yakınlaşma), ekranlar arasında hızlı çizim araları; 9 sn'den uzun durağan çekim yok. Bölüm geçişi = anlatıdaki ifade ("İlk hamle", "Hemen ardından"…) dev yazı + flaş; numaralandırma yok.
+- Her senaryo kendine özel çekim listesi alır; aynı giriş tekrarlanmaz. Görseller söyleneni gösterir.
 - Bitiş ekranı yalnızca son 10 sn: boş YouTube alanları (video 922×518 @170,300; abone dairesi 441 @1290,338).
-- Sahte kazanç vaadi yok (temsilî tutar etiketli); telifli öğe yok.
-- Çıktılar: `storyboards/<ID>.chapters.txt` (Bolum sahnelerinden), `previews/<ID>/thumbnail.png` (META.thumb). Dosya adı Excel'deki uzun video başlığıdır.
+- Sahte kazanç vaadi yok (temsilî tutar etiketli); telifli öğe/logo yok.
+- Çıktılar: `storyboards/<ID>.chapters.txt` (chapter çekimlerinden), `previews/<ID>/thumbnail.png` (META.thumb). Dosya adı Excel'deki uzun video başlığıdır.
+- Yazım: `npx tsx scripts/miss.ts <ID>` (metin kontrolü) → `cli check <ID>` (hizalama ile).
 
 ## Kurallar
 - Excel (`input/uzun_tts.xlsx`) salt okunur.
-- Her video: `videos/<ID>/` (analysis.json, alignment.json, storyboard.json) + `src/compositions/<ID>/` (storyboard.ts + sahneler), ayrı composition.
+- Her video: `videos/<ID>/` (analysis.json, alignment.json, storyboard.json) + `src/compositions/<ID>/` (storyboard.tsx + index.tsx), ayrı composition.
 - Giriş gerektiren ekranlar "Temsili eğitim ekranı" etiketiyle; kişisel veri maskeli; örnek tutarlar "temsilî".
 - Çıktı: `outputs/uzun/<ID> - <Başlık>.mp4`, `subtitles/<ID>.srt|vtt`, `storyboards/<ID>.md`, `previews/<ID>/`, `reports/qc/<ID>.md`.
 
