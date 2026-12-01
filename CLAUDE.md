@@ -29,6 +29,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - VID_011+ (kullanıcı talimatı): animasyonlar ve grafikler daha hareketli/canlı; 1–10'a dokunulmaz. Kütüphane: `src/tempo/fx.tsx` — Flock (kanat çırpan banknot/para sürüsü, 1. videodaki "para kuş"un gelişmişi), Burst, Rings, Reveal (dairesel geçiş), Bob (sürekli süzülme), Spring (elastik giriş), Shine, Trail, Pop3 (harf harf), jolt. Her çekimde en az bir sürekli hareket + bir olay hareketi.
 - Maskot paketi (başka yapay zekâ için): `maskot-paketi/` (kod + tarif); Kalem/actor değişirse güncelle.
 - Sahte kazanç vaadi yok (temsilî tutar etiketli); telifli öğe/logo yok.
+- VID_021+ (kullanıcı talimatı): adı geçen platform/kurum ekranları kendi kurumsal rengiyle (e-Devlet kırmızısı, Google mavi-yeşil, Apple siyah-gri, Instagram mor-turuncu gradyan, TikTok siyah-camgöbeği-pembe vb.). Logo: birebir kopya YOK (marka ihlali riski); renk + sade, logoyu çağrıştıran genel simge kullanılır.
 - Çıktılar: `storyboards/<ID>.chapters.txt` (chapter çekimlerinden), `previews/<ID>/thumbnail.png` (META.thumb). Dosya adı Excel'deki uzun video başlığıdır.
 - Yazım: `npx tsx scripts/miss.ts <ID>` (metin kontrolü) → `cli check <ID>` (hizalama ile).
 
