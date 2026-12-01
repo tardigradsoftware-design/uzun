@@ -1,0 +1,288 @@
+{
+  "id": "VID_002",
+  "title": "e-Devlet MERSİS Güvenlik Kilidi Nasıl Açılır? Adına Şirket Açılmasını Önleme Rehberi",
+  "category": "e-Devlet · MERSİS kilidi",
+  "durationSec": 188.97342657342656,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Sızdırılan",
+      "startSec": 0,
+      "endSec": 2.098,
+      "chapter": null,
+      "narration": "Sızdırılan tek bir kimlik görüntüsüyle,"
+    },
+    {
+      "id": "S02",
+      "at": "sen evinde",
+      "startSec": 2.098,
+      "endSec": 3.329,
+      "chapter": null,
+      "narration": "sen evinde otururken"
+    },
+    {
+      "id": "S03",
+      "at": "adına şirket",
+      "startSec": 3.329,
+      "endSec": 4.429,
+      "chapter": null,
+      "narration": "adına şirket kurulabilir"
+    },
+    {
+      "id": "S04",
+      "at": "ya da borçlu",
+      "startSec": 4.429,
+      "endSec": 6.752,
+      "chapter": null,
+      "narration": "ya da borçlu bir firmaya müdür atanabilirsin."
+    },
+    {
+      "id": "S05",
+      "at": "e-Devlet’ten bu",
+      "startSec": 6.752,
+      "endSec": 9.452,
+      "chapter": null,
+      "narration": "e-Devlet’ten bu riski bir dakikada tamamen kilitlemek mümkün;"
+    },
+    {
+      "id": "S06",
+      "at": "ama tek",
+      "startSec": 9.452,
+      "endSec": 11.445,
+      "chapter": null,
+      "narration": "ama tek bir kutucuğu eksik işaretleyenler"
+    },
+    {
+      "id": "S07",
+      "at": "şirket müdürü yapılma",
+      "startSec": 11.445,
+      "endSec": 15.133,
+      "chapter": null,
+      "narration": "şirket müdürü yapılma kapısını farkında olmadan açık bırakıyor."
+    },
+    {
+      "id": "S08",
+      "at": "Öncelikle",
+      "startSec": 15.133,
+      "endSec": 18.279,
+      "chapter": "e-Devlet’e güvenli giriş yap",
+      "narration": "Öncelikle, e-Devlet’e güvenli giriş yapmak."
+    },
+    {
+      "id": "S09",
+      "at": "T.C. kimlik",
+      "startSec": 18.279,
+      "endSec": 24.506,
+      "chapter": null,
+      "narration": "T.C. kimlik numaran ve şifrenle turkiye.gov.tr veya e-Devlet mobil uygulamasına giriş yap."
+    },
+    {
+      "id": "S10",
+      "at": "Bunun yanında",
+      "startSec": 24.506,
+      "endSec": 27.715,
+      "chapter": "MERSİS kısıtlama hizmetini aç",
+      "narration": "Bunun yanında, MERSİS kısıtlama hizmetini açmak."
+    },
+    {
+      "id": "S11",
+      "at": "Ana sayfadaki",
+      "startSec": 27.715,
+      "endSec": 39.452,
+      "chapter": null,
+      "narration": "Ana sayfadaki arama çubuğuna Ortak Yetkili Kısıtlama yaz. Çıkan sonuçlardan Ticaret Bakanlığı’na ait Ortak veya Yetkili Olunmasına Yönelik Kısıtlama İşlemleri yani MERSİS seçeneğine tıkla."
+    },
+    {
+      "id": "S12",
+      "at": "Ekranda daha önce",
+      "startSec": 39.452,
+      "endSec": 43.315,
+      "chapter": null,
+      "narration": "Ekranda daha önce koyduğun bir kısıtlama yoksa boş liste görünür."
+    },
+    {
+      "id": "S13",
+      "at": "Birçok kişi",
+      "startSec": 43.315,
+      "endSec": 48.533,
+      "chapter": null,
+      "narration": "Birçok kişi kimliğim bende duruyor, haberim olmadan kimse şirket açamaz diye kendini avutuyor;"
+    },
+    {
+      "id": "S14",
+      "at": "oysa",
+      "startSec": 48.533,
+      "endSec": 53.933,
+      "chapter": null,
+      "narration": "oysa sızdırılan tek bir kimlik görüntüsüyle adına milyonluk vergi borcu çıkarılabilir."
+    },
+    {
+      "id": "S15",
+      "at": "Şimdi asıl",
+      "startSec": 53.933,
+      "endSec": 58.706,
+      "chapter": null,
+      "narration": "Şimdi asıl kritik olan iki kutucuğu doğru işaretleme adımına geçiyoruz."
+    },
+    {
+      "id": "S16",
+      "at": "Gelelim asıl",
+      "startSec": 58.706,
+      "endSec": 62.006,
+      "chapter": "İki kutucuğu birden işaretle",
+      "narration": "Gelelim asıl kısma, iki kutucuğu birden işaretlemek."
+    },
+    {
+      "id": "S17",
+      "at": "Sağ üst",
+      "startSec": 62.006,
+      "endSec": 65.152,
+      "chapter": null,
+      "narration": "Sağ üst köşedeki Yeni Başvuru butonuna bas."
+    },
+    {
+      "id": "S18",
+      "at": "Karşına Kısıtlama",
+      "startSec": 65.152,
+      "endSec": 70.143,
+      "chapter": null,
+      "narration": "Karşına Kısıtlama Türü altında Ortak ve Yetkili şeklinde iki ayrı kutucuk çıkacak."
+    },
+    {
+      "id": "S19",
+      "at": "Burada en sık",
+      "startSec": 70.143,
+      "endSec": 76.933,
+      "chapter": null,
+      "narration": "Burada en sık yapılan hata sadece birini seçmektir; yalnızca Ortak seçersen seni şirket müdürü yapabilirler."
+    },
+    {
+      "id": "S20",
+      "at": "Tam kalkan",
+      "startSec": 76.933,
+      "endSec": 83.879,
+      "chapter": null,
+      "narration": "Tam kalkan için mutlaka hem Ortak hem de Yetkili kutularının ikisini birden işaretle ve Devam Et butonuna bas."
+    },
+    {
+      "id": "S21",
+      "at": "Sen de daha önce",
+      "startSec": 83.879,
+      "endSec": 94.988,
+      "chapter": null,
+      "narration": "Sen de daha önce otel, spor salonu veya kargo gibi yerlere üzerine not düşmeden kimlik fotokopisi verdin mi? Aşağıya yaz, bu kilidi kimlerin hemen açması gerektiğini birlikte görelim."
+    },
+    {
+      "id": "S22",
+      "at": "Bir diğer",
+      "startSec": 94.988,
+      "endSec": 98.988,
+      "chapter": "Bilgilendirmeyi onayla, kilidi aktif et",
+      "narration": "Bir diğer önemli nokta, bilgilendirmeyi onaylayıp kilidi aktif etmek."
+    },
+    {
+      "id": "S23",
+      "at": "Açılan son",
+      "startSec": 98.988,
+      "endSec": 105.506,
+      "chapter": null,
+      "narration": "Açılan son ekranda bilgilendirme metnini okudum onaylıyorum kutusunu işaretle ve Başvuruyu Tamamla butonuna tıkla."
+    },
+    {
+      "id": "S24",
+      "at": "Ekranda yeşil",
+      "startSec": 105.506,
+      "endSec": 109.133,
+      "chapter": null,
+      "narration": "Ekranda yeşil renkli Kısıtlama Aktif ve işlem numaranı gördüğün an"
+    },
+    {
+      "id": "S25",
+      "at": "koruma saniyesinde",
+      "startSec": 109.133,
+      "endSec": 115.943,
+      "chapter": null,
+      "narration": "koruma saniyesinde devreye girer; artık Türkiye’deki hiçbir ticaret sicil müdürlüğünde adına işlem yapılamaz."
+    },
+    {
+      "id": "S26",
+      "at": "Çoğu rehber",
+      "startSec": 115.943,
+      "endSec": 121.906,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S27",
+      "at": "İşlem adımlarını",
+      "startSec": 121.906,
+      "endSec": 128.052,
+      "chapter": null,
+      "narration": "İşlem adımlarını unutmamak için şu an ekranda duran MERSİS güvenlik kontrol kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S28",
+      "at": "Yarın karşına",
+      "startSec": 128.052,
+      "endSec": 133.233,
+      "chapter": null,
+      "narration": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
+    },
+    {
+      "id": "S29",
+      "at": "Peki ileride",
+      "startSec": 133.233,
+      "endSec": 140.361,
+      "chapter": null,
+      "narration": "Peki ileride kendi şirketini kurmak istediğinde veya şu an adına zaten habersiz bir şirket açılmışsa hangi hamleyi yapacaksın?"
+    },
+    {
+      "id": "S30",
+      "at": "Son olarak",
+      "startSec": 140.361,
+      "endSec": 145.979,
+      "chapter": "Kendi şirketini kurarsan ya da adın bir şirkette çıktıysa",
+      "narration": "Son olarak, ileride kendi şirketini kurarsan veya zaten bir şirkette adın çıktıysa ne yapacaksın?"
+    },
+    {
+      "id": "S31",
+      "at": "Kendi işini",
+      "startSec": 145.979,
+      "endSec": 152.443,
+      "chapter": null,
+      "narration": "Kendi işini açacağın gün aynı MERSİS ekranına girip Kısıtlamayı Kaldır butonuna basarak kilidi anında açabilirsin."
+    },
+    {
+      "id": "S32",
+      "at": "Eğer şu an",
+      "startSec": 152.443,
+      "endSec": 162.015,
+      "chapter": null,
+      "narration": "Eğer şu an adına habersiz açılmış bir şirket görürsen e-Devlet’ten MERSİS Şirket Bilgileri ekranını indirip aynı gün Cumhuriyet Başsavcılığı’na sahtecilik suç duyurusu yap."
+    },
+    {
+      "id": "S33",
+      "at": "İşlem takvimi",
+      "startSec": 162.015,
+      "endSec": 171.279,
+      "chapter": null,
+      "narration": "İşlem takvimi anlıktır: Onay verdiğin saniye MERSİS kilidi devreye girer ve sen kendi şifrenle kaldırana kadar adına hiçbir şirket veya yetki kaydı açılamaz."
+    },
+    {
+      "id": "S34",
+      "at": "Kimlik bilgilerini",
+      "startSec": 171.279,
+      "endSec": 183.043,
+      "chapter": null,
+      "narration": "Kimlik bilgilerini şirket açılışına karşı tamamen kilitledin; şimdi aynı e-Devlet ekranından çıkmadan adına birikmiş ama zamanaşımına uğramak üzere olan unutulmuş devlet ve BES paralarını kontrol etmen gerekiyor."
+    },
+    {
+      "id": "S35",
+      "at": "Ekrandaki videoda",
+      "startSec": 183.043,
+      "endSec": 189.773,
+      "chapter": null,
+      "narration": "Ekrandaki videoda üç kritik ekrandan paranı nasıl hesabına çekeceğini adım adım gösteriyorum, oradan devam et."
+    }
+  ]
+}
