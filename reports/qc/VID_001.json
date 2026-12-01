@@ -51,16 +51,21 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 2.25%)",
+      "detail": "content on screen throughout (min ink 0.14%)",
       "data": {
-        "inkMean": 0.13041141903388076
+        "inkMean": 0.16423460848498253
       }
     },
     {
       "name": "static-frames",
-      "status": "pass",
-      "detail": "motion present throughout",
-      "data": []
+      "status": "warn",
+      "detail": "static ≥2.5s at 177.7-183.7s (motion should never fully stop)",
+      "data": [
+        {
+          "start": 177.733333,
+          "end": 183.733333
+        }
+      ]
     },
     {
       "name": "blank-scenes",
@@ -83,7 +88,7 @@
     {
       "name": "file-size",
       "status": "warn",
-      "detail": "4.4 MB, 0.2 Mbit/s average"
+      "detail": "3.3 MB, 0.1 Mbit/s average"
     }
   ],
   "ok": true

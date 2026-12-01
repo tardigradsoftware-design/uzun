@@ -3,419 +3,267 @@
   "title": "e-Devlet'te Adına Biriken Unutulmuş Paralar Nasıl Sorgulanır ve Hesaba Çekilir? (Adım Adım)",
   "category": "e-Devlet · Unutulmuş paralar",
   "durationSec": 176.93076923076924,
-  "steps": [
-    "SGK şahıs ödemeleri",
-    "Unutulmuş BES birikimi",
-    "Zamanaşımı banka hesapları",
-    "IBAN tanımlama",
-    "B planı"
-  ],
   "scenes": [
     {
       "id": "S01",
-      "title": "Cold open",
+      "title": "Kanca",
       "startSec": 0,
       "endSec": 5.954,
-      "transition": "fade",
-      "step": null,
-      "narration": "Şu an e-Devlet’te adına bekleyen ama haberin olmadığı için zamanaşımına uğrayıp devlete devredilmek üzere olan paran olabilir.",
-      "purpose": "",
-      "visual": "Montage",
-      "components": [
-        "Montage"
-      ]
+      "type": "Kapak",
+      "enter": "cut",
+      "narration": "Şu an e-Devlet’te adına bekleyen ama haberin olmadığı için zamanaşımına uğrayıp devlete devredilmek üzere olan paran olabilir."
     },
     {
       "id": "S02",
-      "title": "Kanca · yanılgı",
+      "title": "Yanılgı",
       "startSec": 5.954,
       "endSec": 11.738,
-      "transition": "smear",
-      "step": null,
-      "narration": "Üstelik çoğu kişi sadece tek bir ekrana bakıp çıktığı için asıl büyük birikimleri ve eski banka hesaplarını içeride bırakıyor.",
-      "purpose": "",
-      "visual": "Hook",
-      "components": [
-        "Hook"
-      ]
+      "type": "Kapak",
+      "enter": "slide",
+      "narration": "Üstelik çoğu kişi sadece tek bir ekrana bakıp çıktığı için asıl büyük birikimleri ve eski banka hesaplarını içeride bırakıyor."
     },
     {
       "id": "S03",
-      "title": "Kanca · vaat",
+      "title": "Vaat",
       "startSec": 11.738,
       "endSec": 16.692,
-      "transition": "smear",
-      "step": null,
-      "narration": "Şimdi üç farklı kaynağı tek seferde tarayıp bu paraları doğrudan kendi IBAN’ına nasıl çekeceğine geçiyoruz.",
-      "purpose": "",
-      "visual": "Hook",
-      "components": [
-        "Hook"
-      ]
+      "type": "Kapak",
+      "enter": "slide",
+      "narration": "Şimdi üç farklı kaynağı tek seferde tarayıp bu paraları doğrudan kendi IBAN’ına nasıl çekeceğine geçiyoruz."
     },
     {
       "id": "S04",
-      "title": "ADIM 1",
+      "title": "Bölüm",
       "startSec": 16.692,
       "endSec": 19.822,
-      "transition": "smear",
-      "step": 0,
-      "narration": "İlk hamle, SGK şahıs ödemelerini kontrol etmek.",
-      "purpose": "",
-      "visual": "Step",
-      "components": [
-        "Step"
-      ]
+      "type": "Bolum",
+      "enter": "page",
+      "narration": "İlk hamle, SGK şahıs ödemelerini kontrol etmek."
     },
     {
       "id": "S05",
       "title": "Giriş",
       "startSec": 19.822,
       "endSec": 24.672,
-      "transition": "slide",
-      "step": 0,
-      "narration": "Tarayıcıdan veya mobil uygulamadan e-Devlet’e T.C. kimlik numaran ve şifrenle giriş yap.",
-      "purpose": "",
-      "visual": "Form",
-      "components": [
-        "Form"
-      ]
+      "type": "Ekran",
+      "enter": "slide",
+      "narration": "Tarayıcıdan veya mobil uygulamadan e-Devlet’e T.C. kimlik numaran ve şifrenle giriş yap."
     },
     {
       "id": "S06",
       "title": "Arama",
       "startSec": 24.672,
       "endSec": 30.085,
-      "transition": "wipe",
-      "step": 0,
-      "narration": "Üstteki arama çubuğuna Şahıs Ödemeleri Sorgulama yaz ve Sosyal Güvenlik Kurumu’na ait hizmete tıkla.",
-      "purpose": "",
-      "visual": "Search",
-      "components": [
-        "Search"
-      ]
+      "type": "Ekran",
+      "enter": "slide",
+      "narration": "Üstteki arama çubuğuna Şahıs Ödemeleri Sorgulama yaz ve Sosyal Güvenlik Kurumu’na ait hizmete tıkla."
     },
     {
       "id": "S07",
       "title": "Ödeme tablosu",
       "startSec": 30.085,
       "endSec": 40.972,
-      "transition": "slide",
-      "step": 0,
-      "narration": "Açılan tabloda rapor parası, emzirme ödeneği, yol gideri, cenaze yardımı veya fazla prim iadesi gibi adına bekleyen bir ödeme varsa tutarı, tarihi ve durumu kuruşu kuruşuna görünür.",
-      "purpose": "",
-      "visual": "Table",
-      "components": [
-        "Table"
-      ]
+      "type": "Ekran",
+      "enter": "slide",
+      "narration": "Açılan tabloda rapor parası, emzirme ödeneği, yol gideri, cenaze yardımı veya fazla prim iadesi gibi adına bekleyen bir ödeme varsa tutarı, tarihi ve durumu kuruşu kuruşuna görünür."
     },
     {
       "id": "S08",
-      "title": "ADIM 2",
+      "title": "Bölüm",
       "startSec": 40.972,
       "endSec": 45.713,
-      "transition": "flash",
-      "step": 1,
-      "narration": "Hemen ardından, eski işyerlerinden kalan otomatik bireysel emeklilik birikimlerini taramak.",
-      "purpose": "",
-      "visual": "Step",
-      "components": [
-        "Step"
-      ]
+      "type": "Bolum",
+      "enter": "page",
+      "narration": "Hemen ardından, eski işyerlerinden kalan otomatik bireysel emeklilik birikimlerini taramak."
     },
     {
       "id": "S09",
       "title": "Arama",
       "startSec": 45.713,
       "endSec": 53.167,
-      "transition": "wipe",
-      "step": 1,
-      "narration": "Tekrar arama çubuğuna dön, Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim Sorgulama yaz ve Takasbank ekranını aç.",
-      "purpose": "",
-      "visual": "Search",
-      "components": [
-        "Search"
-      ]
+      "type": "Ekran",
+      "enter": "slide",
+      "narration": "Tekrar arama çubuğuna dön, Bireysel Emeklilik ve Otomatik Katılım Sistemlerinde Devlet Katkısı ve Birikim Sorgulama yaz ve Takasbank ekranını aç."
     },
     {
       "id": "S10",
       "title": "BES tablosu",
       "startSec": 53.167,
       "endSec": 58.658,
-      "transition": "slide",
-      "step": 1,
-      "narration": "Geçmişte çalıştığın firmaların senin adına kesip unuttuğun otomatik BES fonlarını ve şirket adını buradan gör;",
-      "purpose": "",
-      "visual": "Table",
-      "components": [
-        "Table"
-      ]
+      "type": "Ekran",
+      "enter": "slide",
+      "narration": "Geçmişte çalıştığın firmaların senin adına kesip unuttuğun otomatik BES fonlarını ve şirket adını buradan gör;"
     },
     {
       "id": "S11",
-      "title": "Talimat akışı",
+      "title": "Talimat",
       "startSec": 58.658,
       "endSec": 64.085,
-      "transition": "smear",
-      "step": 1,
-      "narration": "şirket uygulamasından veya çağrı merkezinden çıkış ya da birleştirme talimatı vererek birikimini IBAN’ına çek.",
-      "purpose": "",
-      "visual": "Flow",
-      "components": [
-        "Flow"
-      ]
+      "type": "Akis",
+      "enter": "slide",
+      "narration": "şirket uygulamasından veya çağrı merkezinden çıkış ya da birleştirme talimatı vererek birikimini IBAN’ına çek."
     },
     {
       "id": "S12",
       "title": "Yanılgı",
       "startSec": 64.085,
       "endSec": 73.553,
-      "transition": "whip",
-      "step": 1,
-      "narration": "Çoğu kişi benim adıma ne para kalmış olabilir ki deyip bu iki ekranı açmadan kapatıyor; oysa yıllar önce değişen işyerlerinden kalan küçük kesintiler birikerek binlerce liraya ulaşabiliyor.",
-      "purpose": "",
-      "visual": "Compare",
-      "components": [
-        "Compare"
-      ]
+      "type": "Yanilgi",
+      "enter": "slide",
+      "narration": "Çoğu kişi benim adıma ne para kalmış olabilir ki deyip bu iki ekranı açmadan kapatıyor; oysa yıllar önce değişen işyerlerinden kalan küçük kesintiler birikerek binlerce liraya ulaşabiliyor."
     },
     {
       "id": "S13",
-      "title": "Geçiş",
+      "title": "Üçüncü kaynak",
       "startSec": 73.553,
       "endSec": 76.917,
-      "transition": "smear",
-      "step": 1,
-      "narration": "Şimdi üçüncü ve en çok unutulan banka ekranına geçiyoruz.",
-      "purpose": "",
-      "visual": "Poster",
-      "components": [
-        "Poster"
-      ]
+      "type": "Not",
+      "enter": "slide",
+      "narration": "Şimdi üçüncü ve en çok unutulan banka ekranına geçiyoruz."
     },
     {
       "id": "S14",
-      "title": "ADIM 3",
+      "title": "Bölüm",
       "startSec": 76.917,
       "endSec": 81.163,
-      "transition": "flash",
-      "step": 2,
-      "narration": "Sıradaki hamle, zamanaşımına uğrayan banka hesaplarını kontrol etmek.",
-      "purpose": "",
-      "visual": "Step",
-      "components": [
-        "Step"
-      ]
+      "type": "Bolum",
+      "enter": "page",
+      "narration": "Sıradaki hamle, zamanaşımına uğrayan banka hesaplarını kontrol etmek."
     },
     {
       "id": "S15",
       "title": "Arama",
       "startSec": 81.163,
       "endSec": 85.363,
-      "transition": "fade",
-      "step": 2,
-      "narration": "Arama çubuğuna Mevduat ve Katılım Fonu Zamanaşımı Sorgulama yaz.",
-      "purpose": "",
-      "visual": "Search",
-      "components": [
-        "Search"
-      ]
+      "type": "Ekran",
+      "enter": "slide",
+      "narration": "Arama çubuğuna Mevduat ve Katılım Fonu Zamanaşımı Sorgulama yaz."
     },
     {
       "id": "S16",
       "title": "Zamanaşımı listesi",
       "startSec": 85.363,
       "endSec": 92.553,
-      "transition": "fade",
-      "step": 2,
-      "narration": "Son on yıldır işlem yapmadığın eski bir maaş ya da öğrenci hesabında unutulan para varsa banka şubesiyle birlikte listelenir;",
-      "purpose": "",
-      "visual": "Table",
-      "components": [
-        "Table"
-      ]
+      "type": "Ekran",
+      "enter": "slide",
+      "narration": "Son on yıldır işlem yapmadığın eski bir maaş ya da öğrenci hesabında unutulan para varsa banka şubesiyle birlikte listelenir;"
     },
     {
       "id": "S17",
       "title": "Son tarih",
       "startSec": 92.553,
       "endSec": 96.59,
-      "transition": "smear",
-      "step": 2,
-      "narration": "haziran ayından önce kimliğinle ilgili şubeye gidip paranı geri alabilirsin.",
-      "purpose": "",
-      "visual": "Statement",
-      "components": [
-        "Statement"
-      ]
+      "type": "Not",
+      "enter": "slide",
+      "narration": "haziran ayından önce kimliğinle ilgili şubeye gidip paranı geri alabilirsin."
     },
     {
       "id": "S18",
-      "title": "Yorum",
+      "title": "Soru",
       "startSec": 96.59,
       "endSec": 105.335,
-      "transition": "flash",
-      "step": 2,
-      "narration": "Senin e-Devlet taramanda hiç beklemediğin bir SGK veya BES bakiyesi çıktı mı? Çıktıysa aşağıya yaz, herkes kontrol etmenin ne kadar kritik olduğunu görsün.",
-      "purpose": "",
-      "visual": "Question",
-      "components": [
-        "Question"
-      ]
+      "type": "Soru",
+      "enter": "slide",
+      "narration": "Senin e-Devlet taramanda hiç beklemediğin bir SGK veya BES bakiyesi çıktı mı? Çıktıysa aşağıya yaz, herkes kontrol etmenin ne kadar kritik olduğunu görsün."
     },
     {
       "id": "S19",
-      "title": "ADIM 4",
+      "title": "Bölüm",
       "startSec": 105.335,
       "endSec": 110.258,
-      "transition": "flash",
-      "step": 3,
-      "narration": "Atlamaman gereken detay, SGK ödemelerini otomatik olarak banka hesabına bağlamak.",
-      "purpose": "",
-      "visual": "Step",
-      "components": [
-        "Step"
-      ]
+      "type": "Bolum",
+      "enter": "page",
+      "narration": "Atlamaman gereken detay, SGK ödemelerini otomatik olarak banka hesabına bağlamak."
     },
     {
       "id": "S20",
       "title": "Arama",
       "startSec": 110.258,
       "endSec": 113.767,
-      "transition": "fade",
-      "step": 3,
-      "narration": "Arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz,",
-      "purpose": "",
-      "visual": "Search",
-      "components": [
-        "Search"
-      ]
+      "type": "Ekran",
+      "enter": "slide",
+      "narration": "Arama çubuğuna Şahıs Ödemeleri Banka Hesabı Tanımlama yaz,"
     },
     {
       "id": "S21",
       "title": "IBAN formu",
       "startSec": 113.767,
       "endSec": 119.426,
-      "transition": "slide",
-      "step": 3,
-      "narration": "Yeni Hesap Ekle butonuna bas, sadece kendi adına açılmış vadesiz TL IBAN numaranı girip kaydet.",
-      "purpose": "",
-      "visual": "Form",
-      "components": [
-        "Form"
-      ]
+      "type": "Ekran",
+      "enter": "slide",
+      "narration": "Yeni Hesap Ekle butonuna bas, sadece kendi adına açılmış vadesiz TL IBAN numaranı girip kaydet."
     },
     {
       "id": "S22",
       "title": "Sonuç",
       "startSec": 119.426,
       "endSec": 124.676,
-      "transition": "zoomThrough",
-      "step": 3,
-      "narration": "Böylece PTT şubelerinde sıra beklemeden biriken tüm ödemeler doğrudan hesabına aktarılır.",
-      "purpose": "",
-      "visual": "Statement",
-      "components": [
-        "Statement"
-      ]
+      "type": "Not",
+      "enter": "slide",
+      "narration": "Böylece PTT şubelerinde sıra beklemeden biriken tüm ödemeler doğrudan hesabına aktarılır."
     },
     {
       "id": "S23",
       "title": "Özet kart",
       "startSec": 124.676,
       "endSec": 137.331,
-      "transition": "zoomThrough",
-      "step": 3,
-      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Ekranda gördüğün üç sorgulama ekranı ve IBAN tanımlama özet kartının ekran görüntüsünü alıp yılda bir kontrol listesi olarak saklayabilirsin.",
-      "purpose": "",
-      "visual": "Checklist",
-      "components": [
-        "Checklist"
-      ]
+      "type": "Liste",
+      "enter": "slide",
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım. Ekranda gördüğün üç sorgulama ekranı ve IBAN tanımlama özet kartının ekran görüntüsünü alıp yılda bir kontrol listesi olarak saklayabilirsin."
     },
     {
       "id": "S24",
       "title": "Abone",
       "startSec": 137.331,
       "endSec": 142.085,
-      "transition": "whip",
-      "step": 3,
-      "narration": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol.",
-      "purpose": "",
-      "visual": "Cta",
-      "components": [
-        "Cta"
-      ]
+      "type": "Abone",
+      "enter": "slide",
+      "narration": "Hak kaybı yaşadığın an bu rehberi tekrar aramak zorunda kalmamak için şimdi abone ol."
     },
     {
       "id": "S25",
       "title": "Soru",
       "startSec": 142.085,
       "endSec": 148.467,
-      "transition": "smear",
-      "step": 3,
-      "narration": "Peki ekranda ödeme görünüyor ama PTT’ye aktarıldı ya da kuruma iade edildi yazıyorsa paranı nasıl kurtaracaksın?",
-      "purpose": "",
-      "visual": "Statement",
-      "components": [
-        "Statement"
-      ]
+      "type": "Not",
+      "enter": "slide",
+      "narration": "Peki ekranda ödeme görünüyor ama PTT’ye aktarıldı ya da kuruma iade edildi yazıyorsa paranı nasıl kurtaracaksın?"
     },
     {
       "id": "S26",
-      "title": "ADIM 5",
+      "title": "Bölüm",
       "startSec": 148.467,
       "endSec": 150.435,
-      "transition": "flash",
-      "step": 4,
-      "narration": "Son hamle, B planı.",
-      "purpose": "",
-      "visual": "Step",
-      "components": [
-        "Step"
-      ]
+      "type": "Bolum",
+      "enter": "page",
+      "narration": "Son hamle, B planı."
     },
     {
       "id": "S27",
-      "title": "B planı akışı",
+      "title": "B planı",
       "startSec": 150.435,
       "endSec": 162.131,
-      "transition": "flash",
-      "step": 4,
-      "narration": "Ekranda ödemen PTT’ye aktarıldı veya kuruma iade edildi görünüyorsa, nüfus cüzdanınla PTT şubesine gidip sorgulatabilir; kuruma döndüyse bağlı olduğun SGK merkezine dilekçe vererek yeniden hesabına yatırtabilirsin.",
-      "purpose": "",
-      "visual": "Flow",
-      "components": [
-        "Flow"
-      ]
+      "type": "Akis",
+      "enter": "slide",
+      "narration": "Ekranda ödemen PTT’ye aktarıldı veya kuruma iade edildi görünüyorsa, nüfus cüzdanınla PTT şubesine gidip sorgulatabilir; kuruma döndüyse bağlı olduğun SGK merkezine dilekçe vererek yeniden hesabına yatırtabilirsin."
     },
     {
       "id": "S28",
       "title": "Süreç",
       "startSec": 162.131,
       "endSec": 171.349,
-      "transition": "whip",
-      "step": 4,
-      "narration": "Süreç net işler: IBAN tanımladığın gün sistem güncellenir, mevcut şahıs ödemeleri genellikle 5 ila 15 iş günü içinde doğrudan banka hesabına aktarılır.",
-      "purpose": "",
-      "visual": "Timeline",
-      "components": [
-        "Timeline"
-      ]
+      "type": "Akis",
+      "enter": "slide",
+      "narration": "Süreç net işler: IBAN tanımladığın gün sistem güncellenir, mevcut şahıs ödemeleri genellikle 5 ila 15 iş günü içinde doğrudan banka hesabına aktarılır."
     },
     {
       "id": "S29",
-      "title": "Kapanış",
+      "title": "Abone",
       "startSec": 171.349,
       "endSec": 177.731,
-      "transition": "smear",
-      "step": 4,
-      "narration": "Haklarını koruyan ve tek kuruşunu sistemde bırakmayan yeni rehberler için abone olmayı unutma.",
-      "purpose": "",
-      "visual": "Cta",
-      "components": [
-        "Cta"
-      ]
+      "type": "Abone",
+      "enter": "slide",
+      "narration": "Haklarını koruyan ve tek kuruşunu sistemde bırakmayan yeni rehberler için abone olmayı unutma."
     }
   ]
 }
