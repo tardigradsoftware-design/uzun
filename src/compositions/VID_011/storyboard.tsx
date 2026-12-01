@@ -46,7 +46,7 @@ export const SHOTS: Shot[] = [
   beat('Çağrı merkezi sana', [
     { k: 'obj', o: 'bubble', text: '“Numaranızı sildik, bir daha aranmazsınız.”', w: 820, x: 200, y: 140 },
     { k: 'card', title: 'İYS’de izin AÇIK kaldıkça aramalar sürer', at: 'açık', x: 200, y: 480, w: 1000, accent: C.red },
-    { k: 'obj', o: 'stamp', text: 'RESMİ EKRANA GÜVEN', color: C.green, at: 'resmi', x: 1100, y: 720, rot: -6, sfx: 'stamp' },
+    { k: 'obj', o: 'stamp', text: 'RESMİ EKRANA GÜVEN', color: C.green, at: 'resmi', x: 600, y: 720, rot: -6, sfx: 'stamp' },
   ], { host: [{ g: 'shrug', e: 'suphe' }, { at: 'resmi', g: 'point', e: 'ciddi' }] }),
   beat('Şimdi tüm onayları', [
     { k: 'slam', text: 'HEPSİ → RED', x: 200, y: 400, size: 170, color: C.red, at: 2 },
