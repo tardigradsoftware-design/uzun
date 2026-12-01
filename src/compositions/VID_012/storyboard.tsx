@@ -20,7 +20,7 @@ export const META: TempoMeta = {
 const Tag: React.FC<{ price: string; unit?: string; color?: string; s?: number; name?: string }> = ({ price, unit, color = C.gold, s = 1, name = 'Örnek Ürün 500 g' }) => (
   <div style={{ width: 300 * s, borderRadius: 14 * s, background: color, padding: `${14 * s}px ${20 * s}px`, boxShadow: '0 10px 24px rgba(15,23,42,0.18)' }}>
     <div style={{ fontFamily: F.u, fontWeight: 800, fontSize: 20 * s, color: C.ink }}>{name}</div>
-    <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 64 * s, color: C.ink, letterSpacing: '-0.03em' }}>{price}</div>
+    <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 54 * s, color: C.ink, letterSpacing: '-0.03em', whiteSpace: 'nowrap' }}>{price}</div>
     {unit && <div style={{ fontFamily: F.u, fontWeight: 700, fontSize: 18 * s, color: C.ink }}>{unit}</div>}
     <div style={{ marginTop: 6 * s, display: 'flex', gap: 2 * s, height: 26 * s }}>{Array.from({ length: 28 }, (_, i) => <div key={i} style={{ width: ((i * 7) % 3 + 1) * s, background: C.ink }} />)}</div>
   </div>

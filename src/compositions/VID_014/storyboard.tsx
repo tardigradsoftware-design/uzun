@@ -132,7 +132,7 @@ const NoOtp: React.FC = () => { const { t, T } = useShot(); const y = T('Yargıt
 const Window120: React.FC = () => { const { t, T } = useShot(); const d = T('120'); const f = T('30'); const fill = r(t, d - 2, 20, 'cubicOut');
   return <AbsoluteFill>
     <div style={{ position: 'absolute', left: 200, top: 440, width: 1500, height: 90, borderRadius: 45, background: C.panel2, overflow: 'hidden' }}><div style={{ height: '100%', width: `${fill * 100}%`, background: 'linear-gradient(90deg, #0FAF93 0%, #0FAF93 25%, #9AA6C0 25%)' }} /></div>
-    {t >= d && <Spring at={d} style={{ left: 1500, top: 300 }}><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 90, color: C.fg }}>120 GÜN</div></Spring>}
+    {t >= d && <Spring at={d} style={{ left: 1340, top: 300 }}><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 90, color: C.fg }}>120 GÜN</div></Spring>}
     {t >= f && <><Spring at={f} style={{ left: 260, top: 280 }}><div style={{ padding: '16px 30px', borderRadius: 999, background: C.green, fontFamily: F.d, fontWeight: 900, fontSize: 50, color: '#fff' }}>İLK 30 GÜN = HIZLI</div></Spring><Rings t={t} x={575} y={485} color={C.green} max={160} from={f} /></>}
     <Pop3 t={t} at={1} text="SÜREYİ KAÇIRMA" size={110} color={C.red} style={{ left: 170, top: 100 }} />
     <div style={{ position: 'absolute', left: 200, top: 560, fontFamily: F.u, fontWeight: 700, fontSize: 30, color: C.dim }}>Uluslararası kart kurallarına göre genellikle</div>
@@ -163,7 +163,7 @@ const Ladder: React.FC = () => { const { t, T } = useShot(); const u = T('ücret
     <Stamp t={t} at={3} text="RET" size={70} style={{ left: 250, top: 560 }} />
     <svg data-free width="500" height="560" viewBox="0 0 500 560" style={{ position: 'absolute', left: 680, top: 300 }}><path d="M80 560 L260 0 M220 560 L400 0" stroke="#8A93AD" strokeWidth="14" />{Array.from({ length: 6 }, (_, i) => <path key={i} d={`M${80 + i * 30 + 10} ${520 - i * 90} L${220 + i * 30 + 10} ${520 - i * 90}`} stroke="#8A93AD" strokeWidth="12" opacity={r(t, 4 + i * 2, 6)} />)}</svg>
     <Bob amp={5} style={{ left: 1260, top: 200 }}><Building label="ÜST HAKEM" color={C.purple} style={{ position: 'relative', transform: 'scale(0.8)', transformOrigin: '0 0' }} /></Bob>
-    <Slam at={u} text="ÜCRETSİZ?" size={110} color={C.hi} style={{ left: 1200, top: 600 }} />
+    <Slam at={u} text="ÜCRETSİZ?" size={110} color={C.hi} style={{ left: 960, top: 760 }} />
   </AbsoluteFill>; };
 const ToTbb: React.FC = () => { const { t, T } = useShot(); const d = [['İTİRAZ FORMU', T('itiraz formu')], ['EKSTRE', T('ekstre')], ['SAVCILIK TUTANAĞI', T('savcılık')]] as const; const tb = T('Türkiye'); const p = T('paranı geri');
   return <AbsoluteFill>
