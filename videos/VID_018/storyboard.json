@@ -1,0 +1,184 @@
+{
+  "id": "VID_018",
+  "title": "e-Devlet'ten Adıma Kayıtlı Telefon Hatları Nasıl Sorgulanır ve İzinsiz Hat Nasıl Kapatılır?",
+  "category": "e-Devlet · Hat güvenliği",
+  "durationSec": 172.17132867132867,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Sızdırılan kimlik",
+      "startSec": 0,
+      "endSec": 4.16,
+      "chapter": null,
+      "narration": "Sızdırılan kimlik bilgilerinle haberin olmadan adına açılan tek bir telefon hattı,"
+    },
+    {
+      "id": "S02",
+      "at": "seni bir sabah",
+      "startSec": 4.16,
+      "endSec": 7.76,
+      "chapter": null,
+      "narration": "seni bir sabah dolandırıcılık ya da yasa dışı bahis dosyasında şüpheli yapabilir."
+    },
+    {
+      "id": "S03",
+      "at": "Üstelik tanımadığın",
+      "startSec": 7.76,
+      "endSec": 14.295,
+      "chapter": null,
+      "narration": "Üstelik tanımadığın hattı sadece bayiden kapattırmak yetmez; kendini geçmiş suçlamalardan aklayacak hukuki hamleyi de yapman şart."
+    },
+    {
+      "id": "S04",
+      "at": "İlk aşamada",
+      "startSec": 14.295,
+      "endSec": 18.068,
+      "chapter": "e-Devlet’ten tüm mobil hatlarını listele",
+      "narration": "İlk aşamada, e-Devlet’ten tüm mobil hatlarını listelemek."
+    },
+    {
+      "id": "S05",
+      "at": "e-Devlet’e giriş",
+      "startSec": 18.068,
+      "endSec": 25.831,
+      "chapter": null,
+      "narration": "e-Devlet’e giriş yap, arama çubuğuna Mobil Hat Sorgulama yaz ve Bilgi Teknolojileri ve İletişim Kurumu yani BTK hizmetine tıkla."
+    },
+    {
+      "id": "S06",
+      "at": "Türkiye’deki tüm",
+      "startSec": 25.831,
+      "endSec": 33.931,
+      "chapter": null,
+      "narration": "Türkiye’deki tüm GSM operatörlerinde T.C. kimlik numarana kayıtlı aktif faturalı ve faturasız hatlar tek ekranda listelenir."
+    },
+    {
+      "id": "S07",
+      "at": "Ardından",
+      "startSec": 33.931,
+      "endSec": 37.322,
+      "chapter": "Sabit hat ve internet aboneliklerini kontrol et",
+      "narration": "Ardından, sabit hat ve internet aboneliklerini de kontrol etmek."
+    },
+    {
+      "id": "S08",
+      "at": "Arama çubuğuna Sabit",
+      "startSec": 37.322,
+      "endSec": 45.122,
+      "chapter": null,
+      "narration": "Arama çubuğuna Sabit Hat Sorgulama yazarak bilgin dışında açılmış ev telefonu veya internet aboneliği olup olmadığına mutlaka bak."
+    },
+    {
+      "id": "S09",
+      "at": "Bayi görevlisi sana",
+      "startSec": 45.122,
+      "endSec": 60.531,
+      "chapter": null,
+      "narration": "Bayi görevlisi sana bu hat yıllar önce açılmış, borcu ödenmeden buradan kapatamayız derse vereceğin net cevap şu: İmza bana ait değil, ıslak imzalı sözleşme örneğini çıkarın ve kapatma talebimi yazılı kayda alın. Şimdi aynı gün bayide atacağın kesin adıma geçiyoruz."
+    },
+    {
+      "id": "S10",
+      "at": "Hemen peşinden",
+      "startSec": 60.531,
+      "endSec": 65.122,
+      "chapter": "Tanımadığın hat varsa aynı gün kapattır",
+      "narration": "Hemen peşinden, tanımadığın hat varsa aynı gün bayiye gidip kapattırmak."
+    },
+    {
+      "id": "S11",
+      "at": "Listede kullanmadığın",
+      "startSec": 65.122,
+      "endSec": 82.34,
+      "chapter": null,
+      "narration": "Listede kullanmadığın veya hiç bilmediğin bir numara çıkarsa hemen ekran görüntüsünü al. Aynı gün nüfus cüzdanınla ilgili operatörün yetkili ana bayisine git, hattın bilgin dışında açıldığını belirterek derhal iptal ettir ve üzerinde tarih, saat ile imza bulunan iptal belgesini mutlaka teslim al."
+    },
+    {
+      "id": "S12",
+      "at": "Sen e-Devlet mobil",
+      "startSec": 82.34,
+      "endSec": 91.386,
+      "chapter": null,
+      "narration": "Sen e-Devlet mobil hat sorgulamaya baktığında adını bilmediğin eski bir numara veya internet aboneliğiyle karşılaştın mı? Kontrol edip sonucunu aşağıya yaz."
+    },
+    {
+      "id": "S13",
+      "at": "Kritik kontrol",
+      "startSec": 91.386,
+      "endSec": 95.204,
+      "chapter": "BTK resmi şikayet kaydı aç",
+      "narration": "Kritik kontrol, BTK resmi şikayet kaydı açmak."
+    },
+    {
+      "id": "S14",
+      "at": "e-Devlet’te BTK",
+      "startSec": 95.204,
+      "endSec": 106.759,
+      "chapter": null,
+      "narration": "e-Devlet’te BTK Tüketici Şikayet Bildirim Sistemi ekranına gir, izinsiz hat açılışı yapan operatör ve bayi hakkında inceleme başlatılması için ekran görüntünü ve iptal belgeni yükleyip şikayet oluştur."
+    },
+    {
+      "id": "S15",
+      "at": "Çoğu rehber",
+      "startSec": 106.759,
+      "endSec": 112.44,
+      "chapter": null,
+      "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
+    },
+    {
+      "id": "S16",
+      "at": "Kontrol ve iptal",
+      "startSec": 112.44,
+      "endSec": 118.768,
+      "chapter": null,
+      "narration": "Kontrol ve iptal sırasını unutmamak için ekrandaki BTK hat güvenliği kartının ekran görüntüsünü alabilirsin."
+    },
+    {
+      "id": "S17",
+      "at": "Tek bir hak",
+      "startSec": 118.768,
+      "endSec": 124.104,
+      "chapter": null,
+      "narration": "Tek bir hak kaybında binlerce lira ödememek ve yeni rehberleri kaçırmamak için şimdi abone ol."
+    },
+    {
+      "id": "S18",
+      "at": "Peki o hat",
+      "startSec": 124.104,
+      "endSec": 129.44,
+      "chapter": null,
+      "narration": "Peki o hat kapatılmadan önce bir dolandırıcılıkta kullanıldıysa kendini soruşturmadan nasıl aklayacaksın?"
+    },
+    {
+      "id": "S19",
+      "at": "Ve son olarak",
+      "startSec": 129.44,
+      "endSec": 133.886,
+      "chapter": "Savcılık bildirimi ile kendini akla",
+      "narration": "Ve son olarak, kendini suçlamalardan aklamak için savcılık bildirimi."
+    },
+    {
+      "id": "S20",
+      "at": "O hat kapatılmadan",
+      "startSec": 133.886,
+      "endSec": 146.068,
+      "chapter": null,
+      "narration": "O hat kapatılmadan önce bir suçta kullanıldıysa başının yanmaması için elindeki belgelerle en yakın Cumhuriyet Başsavcılığı’na gidip hattın senin imzan olmadan açıldığına dair suç duyurusunda bulun ve dosya numaranı sakla."
+    },
+    {
+      "id": "S21",
+      "at": "Süreç takvimi",
+      "startSec": 146.068,
+      "endSec": 156.595,
+      "chapter": null,
+      "narration": "Süreç takvimi hızlıdır: Bayideki yazılı itiraz ve BTK şikayetiyle hat birkaç gün içinde kapatılır; savcılık tutanağın ise o hattan yapılan her işlemden seni ömür boyu hukuken aklar."
+    },
+    {
+      "id": "S22",
+      "at": "Adına kayıtlı gizli",
+      "startSec": 156.595,
+      "endSec": 172.971,
+      "chapter": null,
+      "narration": "Adına kayıtlı gizli telefon hatlarını kontrol edip güvenceye aldın; kimlik bilgilerinin izinsiz kullanılmasına karşı bir diğer kritik kalkan ise tapulu mülkünü kilitlemektir. Ekrandaki videoda Web Tapu işlem yapılmaz beyanını 1 dakikada nasıl koyacağını gösteriyorum, oradan devam et."
+    }
+  ]
+}
