@@ -8,28 +8,60 @@
       "id": "S01",
       "at": "İstifa eden",
       "startSec": 0,
-      "endSec": 5.391,
+      "endSec": 4.375,
       "chapter": null,
-      "narration": "İstifa eden işçi kıdem tazminatı alamaz sözü, işverenlerin en çok işine yarayan yarım gerçektir."
+      "narration": "İstifa eden işçi kıdem tazminatı alamaz sözü, işverenlerin en çok işine yarayan"
     },
     {
       "id": "S02",
-      "at": "İş Kanunu madde",
-      "startSec": 5.391,
-      "endSec": 10.983,
+      "at": "yarım gerçektir",
+      "startSec": 4.375,
+      "endSec": 5.391,
       "chapter": null,
-      "narration": "İş Kanunu madde 24 kapsamındaki haklı fesih şartları oluştuysa kendi çıkışını verip tazminatını alabilirsin;"
+      "narration": "yarım gerçektir."
     },
     {
       "id": "S03",
-      "at": "ancak önüne",
-      "startSec": 10.983,
-      "endSec": 15.669,
+      "at": "İş Kanunu",
+      "startSec": 5.391,
+      "endSec": 6.983,
       "chapter": null,
-      "narration": "ancak önüne konulan tek bir yanlış kağıdı imzalarsan yılların emeği saniyeler içinde yanar."
+      "narration": "İş Kanunu madde 24 kapsamındaki"
     },
     {
       "id": "S04",
+      "at": "haklı fesih şartları",
+      "startSec": 6.983,
+      "endSec": 9.606,
+      "chapter": null,
+      "narration": "haklı fesih şartları oluştuysa kendi çıkışını verip"
+    },
+    {
+      "id": "S05",
+      "at": "tazminatını alabilirsin",
+      "startSec": 9.606,
+      "endSec": 11.737,
+      "chapter": null,
+      "narration": "tazminatını alabilirsin; ancak önüne konulan"
+    },
+    {
+      "id": "S06",
+      "at": "tek bir yanlış",
+      "startSec": 11.737,
+      "endSec": 13.36,
+      "chapter": null,
+      "narration": "tek bir yanlış kağıdı imzalarsan"
+    },
+    {
+      "id": "S07",
+      "at": "yılların emeği",
+      "startSec": 13.36,
+      "endSec": 15.669,
+      "chapter": null,
+      "narration": "yılların emeği saniyeler içinde yanar."
+    },
+    {
+      "id": "S08",
       "at": "İlk hamle",
       "startSec": 15.669,
       "endSec": 18.515,
@@ -37,15 +69,23 @@
       "narration": "İlk hamle, haklı fesih şartlarını doğrulamak."
     },
     {
-      "id": "S05",
+      "id": "S09",
       "at": "Maaşın sözleşmedeki",
       "startSec": 18.515,
-      "endSec": 35.733,
+      "endSec": 26.469,
       "chapter": null,
-      "narration": "Maaşın sözleşmedeki günden 20 gün veya düzenli şekilde geç yatıyorsa, maaşının bir kısmı elden ödenip sigortan düşük gösteriliyorsa, fazla mesailerin ya da resmi tatil ücretlerin ödenmiyorsa, yıllık izinlerin kullandırılmıyorsa veya sistematik mobbing varsa haklı fesih hakkın vardır."
+      "narration": "Maaşın sözleşmedeki günden 20 gün veya düzenli şekilde geç yatıyorsa, maaşının bir kısmı elden ödenip sigortan düşük gösteriliyorsa,"
     },
     {
-      "id": "S06",
+      "id": "S10",
+      "at": "fazla mesailerin",
+      "startSec": 26.469,
+      "endSec": 35.733,
+      "chapter": null,
+      "narration": "fazla mesailerin ya da resmi tatil ücretlerin ödenmiyorsa, yıllık izinlerin kullandırılmıyorsa veya sistematik mobbing varsa haklı fesih hakkın vardır."
+    },
+    {
+      "id": "S11",
       "at": "Hemen ardından",
       "startSec": 35.733,
       "endSec": 39.769,
@@ -53,15 +93,23 @@
       "narration": "Hemen ardından, işten ayrılmadan önce eksiksiz delil toplamak."
     },
     {
-      "id": "S07",
+      "id": "S12",
       "at": "e-Devlet’ten barkodlu",
       "startSec": 39.769,
-      "endSec": 53.987,
+      "endSec": 43.478,
       "chapter": null,
-      "narration": "e-Devlet’ten barkodlu SGK Tescil ve Hizmet Dökümü’nü indir. Banka maaş dekontlarını, maaş bordrolarını, vardiya çizelgelerini, iş e-postalarını ve elden ödeme ya da mesai yazışmalarını mutlaka kendi kişisel telefonuna veya diskine yedekle."
+      "narration": "e-Devlet’ten barkodlu SGK Tescil ve Hizmet Dökümü’nü indir."
     },
     {
-      "id": "S08",
+      "id": "S13",
+      "at": "Banka maaş",
+      "startSec": 43.478,
+      "endSec": 53.987,
+      "chapter": null,
+      "narration": "Banka maaş dekontlarını, maaş bordrolarını, vardiya çizelgelerini, iş e-postalarını ve elden ödeme ya da mesai yazışmalarını mutlaka kendi kişisel telefonuna veya diskine yedekle."
+    },
+    {
+      "id": "S14",
       "at": "İnsan kaynakları sana",
       "startSec": 53.987,
       "endSec": 66.505,
@@ -69,7 +117,7 @@
       "narration": "İnsan kaynakları sana istifa dilekçeni ver, tazminatını sonra aramızda hallederiz derse vereceğin net cevap şu: Haklı fesih gerekçelerim mevcut, noter ihtarnamem dışında hiçbir standart istifa belgesi imzalamıyorum."
     },
     {
-      "id": "S09",
+      "id": "S15",
       "at": "Şimdi tüm tazminatı",
       "startSec": 66.505,
       "endSec": 70.069,
@@ -77,7 +125,7 @@
       "narration": "Şimdi tüm tazminatı yakabilecek en büyük tuzağa geçiyoruz."
     },
     {
-      "id": "S10",
+      "id": "S16",
       "at": "Sıradaki hamle",
       "startSec": 70.069,
       "endSec": 73.178,
@@ -85,7 +133,7 @@
       "narration": "Sıradaki hamle, en büyük tuzağa sakın düşmemek."
     },
     {
-      "id": "S11",
+      "id": "S17",
       "at": "İnsan kaynaklarının önüne",
       "startSec": 73.178,
       "endSec": 84.615,
@@ -93,7 +141,7 @@
       "narration": "İnsan kaynaklarının önüne koyduğu Kendi isteğimle istifa ediyorum, hiçbir alacağım yoktur yazılı standart istifa dilekçesini kesinlikle imzalama; o imzayı atarsan tüm tazminat hakkını yakarsın."
     },
     {
-      "id": "S12",
+      "id": "S18",
       "at": "Senin işyerinde",
       "startSec": 84.615,
       "endSec": 96.105,
@@ -101,7 +149,7 @@
       "narration": "Senin işyerinde de maaş gecikmesi, eksik sigorta veya fazla mesai yüzünden ayrılmak zorunda kalan oldu mu? Nasıl bir baskı kurduklarını aşağıya yaz, çalışanlar bu oyunlara karşı uyanık olsun."
     },
     {
-      "id": "S13",
+      "id": "S19",
       "at": "Atlamaman gereken",
       "startSec": 96.105,
       "endSec": 100.505,
@@ -109,15 +157,23 @@
       "narration": "Atlamaman gereken detay, noterden haklı fesih ihtarnamesi göndermek."
     },
     {
-      "id": "S14",
-      "at": "İşe gitmeyi bırakmadan",
+      "id": "S20",
+      "at": "İşe gitmeyi",
       "startSec": 100.505,
-      "endSec": 118.296,
+      "endSec": 103.305,
       "chapter": null,
-      "narration": "İşe gitmeyi bırakmadan hemen önce bir notere git. İhtarnamede İş Kanunu madde 24/2 gereği sözleşmeni haklı nedenle feshettiğini, somut gerekçelerini tek tek sayarak yaz ve kıdem tazminatı ile ödenmeyen mesai ve izin alacaklarının 3 iş günü içinde IBAN numarana ödenmesini talep et."
+      "narration": "İşe gitmeyi bırakmadan hemen önce bir notere git."
     },
     {
-      "id": "S15",
+      "id": "S21",
+      "at": "İhtarnamede İş",
+      "startSec": 103.305,
+      "endSec": 118.296,
+      "chapter": null,
+      "narration": "İhtarnamede İş Kanunu madde 24/2 gereği sözleşmeni haklı nedenle feshettiğini, somut gerekçelerini tek tek sayarak yaz ve kıdem tazminatı ile ödenmeyen mesai ve izin alacaklarının 3 iş günü içinde IBAN numarana ödenmesini talep et."
+    },
+    {
+      "id": "S22",
       "at": "Çoğu rehber",
       "startSec": 118.296,
       "endSec": 124.06,
@@ -125,7 +181,7 @@
       "narration": "Çoğu rehber burada bitirir ama asıl farkı yaratan tüm kritik noktaları senin için tek kartta topladım."
     },
     {
-      "id": "S16",
+      "id": "S23",
       "at": "Haklı fesih sırasını",
       "startSec": 124.06,
       "endSec": 129.742,
@@ -133,7 +189,7 @@
       "narration": "Haklı fesih sırasını eksiksiz uygulamak için ekrandaki adım özet kartının ekran görüntüsünü alabilirsin."
     },
     {
-      "id": "S17",
+      "id": "S24",
       "at": "Yarın karşına",
       "startSec": 129.742,
       "endSec": 134.724,
@@ -141,15 +197,15 @@
       "narration": "Yarın karşına çıkabilecek hukuki tuzaklarda hazırlıksız yakalanmamak için şimdi abone ol."
     },
     {
-      "id": "S18",
-      "at": "Peki noter",
+      "id": "S25",
+      "at": "Peki noter ihtarnamesine",
       "startSec": 134.724,
       "endSec": 141.342,
       "chapter": null,
       "narration": "Peki noter ihtarnamesine rağmen işveren ödemeyi yapmazsa paranı en yüksek mevduat faiziyle nasıl tahsil edeceksin?"
     },
     {
-      "id": "S19",
+      "id": "S26",
       "at": "Son aşamada",
       "startSec": 141.342,
       "endSec": 144.06,
@@ -157,15 +213,23 @@
       "narration": "Son aşamada, arabuluculuk ve iş mahkemesi."
     },
     {
-      "id": "S20",
-      "at": "İşveren ödeme",
+      "id": "S27",
+      "at": "İşveren ödeme yapmazsa",
       "startSec": 144.06,
-      "endSec": 159.505,
+      "endSec": 152.087,
       "chapter": null,
-      "narration": "İşveren ödeme yapmazsa ikametgahındaki veya işyerinin bulunduğu adliyedeki Arabuluculuk Bürosu’na kimliğin ve ihtarnamenle ücretsiz başvur. Anlaşma sağlanmazsa anlaşmama tutanağıyla iş mahkemesinde dava açıp tazminatını en yüksek banka mevduat faiziyle tahsil edersin."
+      "narration": "İşveren ödeme yapmazsa ikametgahındaki veya işyerinin bulunduğu adliyedeki Arabuluculuk Bürosu’na kimliğin ve ihtarnamenle ücretsiz başvur."
     },
     {
-      "id": "S21",
+      "id": "S28",
+      "at": "Anlaşma sağlanmazsa",
+      "startSec": 152.087,
+      "endSec": 159.505,
+      "chapter": null,
+      "narration": "Anlaşma sağlanmazsa anlaşmama tutanağıyla iş mahkemesinde dava açıp tazminatını en yüksek banka mevduat faiziyle tahsil edersin."
+    },
+    {
+      "id": "S29",
       "at": "Süreç takvimi",
       "startSec": 159.505,
       "endSec": 170.678,
@@ -173,7 +237,7 @@
       "narration": "Süreç takvimi şöyledir: Noter ihtarı sonrası zorunlu arabuluculuk en fazla 3 ila 4 hafta içinde sonuçlanır; anlaşma olmazsa iş mahkemesi kıdem tazminatına en yüksek mevduat faizini işletir."
     },
     {
-      "id": "S22",
+      "id": "S30",
       "at": "Haklı fesihle",
       "startSec": 170.678,
       "endSec": 190.255,
