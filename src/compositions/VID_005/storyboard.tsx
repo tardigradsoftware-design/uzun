@@ -188,7 +188,7 @@ const VerbalVanish: React.FC = () => { const { t, T } = useShot(); const g = T('
   return <AbsoluteFill>
     <Person s={1.4} style={{ left: 200, top: 560 }} />
     {said.map((s, i) => { const a = i * 3; const up = r(t, a, 30, 'linear'); return t < a ? null : <div key={s} style={{ position: 'absolute', left: 420 + (i % 2) * 380, top: 460 - up * 300 - i * 30, padding: '20px 32px', borderRadius: 30, background: '#fff', boxShadow: '0 16px 40px rgba(15,23,42,0.14)', fontFamily: F.u, fontWeight: 800, fontSize: 40, color: C.fg, opacity: Math.max(0, 1 - up * 1.1), filter: `blur(${up * 6}px)` }}>{s}</div>; })}
-    <Stamp t={t} at={g} text="SÖZLÜ = GEÇERSİZ" size={90} style={{ left: 760, top: 560 }} />
+    <Stamp t={t} at={g} text="SÖZLÜ = GEÇERSİZ" size={80} style={{ left: 700, top: 560 }} />
     <Sfx at={g} name="stamp" volume={0.45} />
   </AbsoluteFill>; };
 const ResidenceProof: React.FC = () => { const { t, T } = useShot(); const i = T('indir'); const a = T('altyapı'); const g = T('görüntüsünü'); const dl = r(t, i - 4, 14, 'cubicInOut');
