@@ -41,7 +41,7 @@
     {
       "name": "audio-fidelity",
       "status": "warn",
-      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.5 LUFS (Δ 3.01 LU), true peak -4 dBFS"
+      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.5 LUFS (Δ 3.01 LU), true peak -3.9 dBFS"
     },
     {
       "name": "black-frames",
@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 2.59%)",
+      "detail": "content on screen throughout (min ink 1.88%)",
       "data": {
-        "inkMean": 0.11763563238417621
+        "inkMean": 0.13393226055356433
       }
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "blank-scenes",
       "status": "pass",
-      "detail": "31 scene midpoints have visual content",
+      "detail": "39 scene midpoints have visual content",
       "data": {
         "framesDir": "/home/runner/work/uzun/uzun/logs/VID_004/qc-frames"
       }
@@ -73,7 +73,7 @@
     {
       "name": "scene-timing",
       "status": "warn",
-      "detail": "S27 very short (1.17s)"
+      "detail": "S01 very short (0.54s); S02 very short (0.81s); S04 very short (0.44s); S08 very short (0.64s); S35 very short (1.17s)"
     },
     {
       "name": "subtitle-sync",
@@ -83,7 +83,7 @@
     {
       "name": "file-size",
       "status": "warn",
-      "detail": "4.2 MB, 0.2 Mbit/s average"
+      "detail": "4.3 MB, 0.2 Mbit/s average"
     }
   ],
   "ok": true
