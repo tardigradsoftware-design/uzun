@@ -41,7 +41,7 @@
     {
       "name": "audio-fidelity",
       "status": "warn",
-      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.5 LUFS (Δ 3.01 LU), true peak -4.6 dBFS"
+      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.4 LUFS (Δ 2.91 LU), true peak -4.6 dBFS"
     },
     {
       "name": "black-frames",
@@ -51,34 +51,34 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 0.14%)",
+      "detail": "content on screen throughout (min ink 0.00%)",
       "data": {
-        "inkMean": 0.16423460848498253
+        "inkMean": 0.27608189081225026
       }
     },
     {
       "name": "static-frames",
       "status": "warn",
-      "detail": "static ≥2.5s at 177.7-183.7s (motion should never fully stop)",
+      "detail": "static ≥2.5s at 178.0-186.1s (motion should never fully stop)",
       "data": [
         {
-          "start": 177.733333,
-          "end": 183.733333
+          "start": 178.033333,
+          "end": 186.1
         }
       ]
     },
     {
       "name": "blank-scenes",
       "status": "pass",
-      "detail": "29 scene midpoints have visual content",
+      "detail": "45 scene midpoints have visual content",
       "data": {
         "framesDir": "/home/runner/work/uzun/uzun/logs/VID_001/qc-frames"
       }
     },
     {
       "name": "scene-timing",
-      "status": "pass",
-      "detail": "29 contiguous scenes covering the narration"
+      "status": "warn",
+      "detail": "S01 very short (0.81s); S02 very short (0.94s); S04 very short (0.99s); S05 very short (1.02s); S06 very short (1.05s); S07 very short (0.67s); S09 very short (1.02s); S10 very short (1.00s)"
     },
     {
       "name": "subtitle-sync",
@@ -88,7 +88,7 @@
     {
       "name": "file-size",
       "status": "warn",
-      "detail": "3.3 MB, 0.1 Mbit/s average"
+      "detail": "4.5 MB, 0.2 Mbit/s average"
     }
   ],
   "ok": true
