@@ -218,3 +218,16 @@ export const MorphCard: React.FC<{ t: number; at?: number; w: number; h: number;
     <div style={{ position: 'absolute', inset: 0, padding: pad, boxSizing: 'border-box', opacity: show, transform: `translateY(${(1 - show) * 16}px)` }}>{children}</div>
   </div>;
 };
+
+/** rehber dosyası kutucuğu (VİDEO / PDF): kapanışlarda farklı sunumlarla kullanılır */
+export const FileTile: React.FC<{ kind: 'VİDEO' | 'PDF'; name?: string; t?: number; s?: number }> = ({ kind, name, t = 0, s = 1 }) => (
+  <div style={{ boxSizing: 'border-box', width: 260 * s, padding: 14 * s, background: '#fff', border: `${6 * s}px solid ${INK}`, borderRadius: 20 * s, boxShadow: `${8 * s}px ${8 * s}px 0 ${INK}` }}>
+    <div style={{ height: 110 * s, border: `${5 * s}px solid ${INK}`, borderRadius: 12 * s, background: kind === 'VİDEO' ? '#F4F6FB' : '#fff', display: 'grid', placeItems: 'center' }}>
+      {kind === 'VİDEO' ? <div style={{ width: 0, height: 0, borderLeft: `${40 * s}px solid ${RED}`, borderTop: `${25 * s}px solid transparent`, borderBottom: `${25 * s}px solid transparent`, marginLeft: 10 * s, transform: `scale(${1 + Math.sin(t / 5) * 0.08})` }} />
+        : <div style={{ width: 62 * s, height: 80 * s, border: `${5 * s}px solid ${INK}`, borderRadius: 6 * s, padding: 7 * s, boxSizing: 'border-box' }}>{[0, 1, 2].map((i) => <div key={i} style={{ marginTop: 7 * s, height: 6 * s, background: '#C9CEDA', borderRadius: 3 }} />)}</div>}
+    </div>
+    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 10 * s }}><span style={{ fontFamily: F.m, fontSize: 20 * s, color: C.dim }}>{name ?? (kind === 'VİDEO' ? 'rehber.mp4' : 'rehber.pdf')}</span><span style={{ padding: `${2 * s}px ${10 * s}px`, background: YEL, border: `${4 * s}px solid ${INK}`, borderRadius: 8 * s, fontFamily: F.d, fontWeight: 900, fontSize: 20 * s, color: INK }}>{kind}</span></div>
+  </div>
+);
+/** yaylı giriş yardımcı: t>=at iken 0→1 (backOut), önce null döndürmek için kullanılır */
+export const pop = (t: number, at: number, d = 9) => (t < at ? 0 : Math.min(1, r(t, at, d, 'backOut')));
