@@ -225,30 +225,40 @@ const DiveIn: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const br = Math.sin(f / 23) * 0.006, rot = Math.sin(f / 37) * 0.25; // sürekli nefes: sahne asla tamamen durmaz
   return <AbsoluteFill style={{ transform: `scale(${(0.86 + 0.14 * p) * (1 - 0.006 + br)}) rotate(${rot}deg)`, filter: p < 1 ? `blur(${(1 - p) * 16}px)` : undefined }}>{children}</AbsoluteFill>;
 };
-/** KAPANIŞ İMZASI (tüm kısa videolarda aynı; kullanıcı talimatı):
- *  1) ekranın tepesinden gerçek telefon bildirimi gibi iri "Hukuk Notu · Rehberin geldi" bildirimi iner (+ bildirim sesi)
- *  2) ortada sarı bir top belirir, zıplar ve büyüyerek tüm ekranı kaplar
- *  3) sarı ekran ortadan ikiye ayrılıp kenarlara açılır; tek renk kırmızı zeminde logo büyür, altında iri anahtar kelime çağrısı + küçük ABONE OL */
+/** KAPANIŞ İMZASI (tüm kısa videolarda aynı; kullanıcı: resmi, sağlam, çizgi film değil):
+ *  1) tepeden gerçek telefon bildirimi gibi iri, okunaklı "Hukuk Notu · Rehberin geldi" bildirimi (+ bildirim sesi)
+ *  2) bildirimin olduğu yerden yumuşak kenarlı iris (CMP-65) açılır; alttaki sahne bulanıklaşıp söner
+ *  3) kırık beyaz sade zeminde logo yumuşak gölgeyle oturur, üzerinden metalik parlama geçer (VFX-96), altında ince kırmızı çizgi çizilir;
+ *     maskeli satır açılışıyla (TYP-49) "Yorumlara yaz" + iri anahtar kelime + "Hukuk Notu · Abone ol" */
 const OutroNotify: React.FC<{ now: number; at: number; word: string }> = ({ now, at, word }) => {
   const d = now - at; if (d < 0) return null;
-  const inP = EASE.backOut(clamp(d / 0.38));
-  const b = d - 0.85; const ballR = b < 0 ? 0 : b < 0.25 ? 90 * EASE.backOut(clamp(b / 0.25)) : 90 + 1250 * EASE.expoIn(clamp((b - 0.25) / 0.35));
-  const o = d - 1.5; const split = o > 0 ? EASE.cubicInOut(clamp(o / 0.45)) : 0; const lp = o > 0.15 ? EASE.backOut(clamp((o - 0.15) / 0.5)) : 0; const tp = clamp((o - 0.45) / 0.3);
+  const inP = EASE.expoOut(clamp(d / 0.42));
+  const o = d - 0.95; const iris = o > 0 ? EASE.cubicInOut(clamp(o / 0.55)) : 0;
+  const lg = clamp((o - 0.35) / 0.5); const lgE = EASE.expoOut(lg); const sheen = clamp((o - 0.75) / 0.6); const line = EASE.cubicInOut(clamp((o - 0.7) / 0.45));
+  const m1 = EASE.expoOut(clamp((o - 0.85) / 0.4)), m2 = EASE.expoOut(clamp((o - 0.98) / 0.45)), m3 = EASE.expoOut(clamp((o - 1.15) / 0.4));
+  const kw = Math.min(150, Math.floor(900 / (word.length * 0.7)));
+  const mask = (p: number, children: React.ReactNode, h: number) => <div style={{ height: h, overflow: 'hidden' }}><div style={{ transform: `translateY(${(1 - p) * h}px)`, opacity: p }}>{children}</div></div>;
   return <AbsoluteFill style={{ pointerEvents: 'none', zIndex: 50 }}>
-    {o > 0 && <AbsoluteFill style={{ background: '#E5302F' }} />}
-    {o > 0 && lp > 0 && <div style={{ position: 'absolute', left: 540 - 250, top: 560 - 250, width: 500, height: 500, borderRadius: 999, background: '#fff', border: '10px solid #0B0D12', boxShadow: '18px 18px 0 #0B0D12', overflow: 'hidden', transform: `scale(${lp}) rotate(${(1 - lp) * -20}deg)`, display: 'grid', placeItems: 'center' }}><Img src={staticFile('brand/logo.png')} style={{ width: 440, height: 440, objectFit: 'contain' }} /></div>}
-    {o > 0 && <div style={{ position: 'absolute', left: 40, right: 40, top: 880, textAlign: 'center', opacity: tp, transform: `translateY(${(1 - tp) * 40}px)` }}>
-      <div style={{ display: 'inline-block', padding: '18px 34px', background: '#fff', border: '9px solid #0B0D12', borderRadius: 26, boxShadow: '12px 12px 0 #0B0D12', fontFamily: F.d, fontWeight: 900, fontSize: Math.min(76, Math.floor(880 / ((word.length + 13) * 0.68))), color: '#0B0D12', whiteSpace: 'nowrap' }}>YORUMA “<span style={{ color: '#E5302F' }}>{word}</span>” YAZ</div>
-      <div style={{ marginTop: 34 }}><span style={{ padding: '12px 30px', background: '#0B0D12', borderRadius: 999, fontFamily: F.d, fontWeight: 900, fontSize: 44, color: '#fff', letterSpacing: '0.04em' }}>HUKUK NOTU · ABONE OL</span></div>
-    </div>}
-    {o > 0 && split < 1 && <><div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 540, background: '#FFD23F', transform: `translateX(${-split * 560}px)`, borderRight: '9px solid #0B0D12' }} /><div style={{ position: 'absolute', right: 0, top: 0, bottom: 0, width: 540, background: '#FFD23F', transform: `translateX(${split * 560}px)`, borderLeft: '9px solid #0B0D12' }} /></>}
-    {o <= 0 && ballR > 0 && <div style={{ position: 'absolute', left: 540 - ballR, top: 820 - ballR, width: ballR * 2, height: ballR * 2, borderRadius: 999, background: '#FFD23F', border: '9px solid #0B0D12' }} />}
-    {o <= 0 && <div style={{ position: 'absolute', left: 16, right: 16, top: 16 + (inP - 1) * 320, padding: '30px 32px', borderRadius: 52, background: 'rgba(246,246,248,0.98)', boxShadow: '0 22px 60px rgba(0,0,0,0.32)', display: 'flex', gap: 28, alignItems: 'center' }}>
+    {o > 0 && <AbsoluteFill style={{ backdropFilter: `blur(${iris * 14}px)` }} />}
+    {o > 0 && <AbsoluteFill style={{ background: '#FAF9F6', clipPath: `circle(${iris * 125}% at 50% 6%)` }}>
+      <AbsoluteFill style={{ backgroundImage: 'linear-gradient(rgba(11,13,18,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(11,13,18,0.035) 1px, transparent 1px)', backgroundSize: '54px 54px' }} />
+      <div style={{ position: 'absolute', left: 540 - 210, top: 360, width: 420, height: 420, borderRadius: 999, overflow: 'hidden', background: '#fff', boxShadow: `0 ${30 * lgE}px ${80 * lgE}px rgba(11,13,18,${0.18 * lgE})`, opacity: lgE, transform: `scale(${0.92 + 0.08 * lgE})` }}>
+        <Img src={staticFile('brand/logo.png')} style={{ width: 420, height: 420, objectFit: 'contain' }} />
+        {sheen > 0 && sheen < 1 && <div style={{ position: 'absolute', top: '-40%', bottom: '-40%', width: '28%', left: `${-40 + sheen * 160}%`, transform: 'rotate(18deg)', background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.75), transparent)' }} />}
+      </div>
+      <div style={{ position: 'absolute', left: 540 - 160 * line, top: 820, width: 320 * line, height: 5, background: '#C8102E', borderRadius: 3 }} />
+      <div style={{ position: 'absolute', left: 40, right: 40, top: 860, textAlign: 'center' }}>
+        {mask(m1, <div style={{ fontFamily: F.u, fontWeight: 600, fontSize: 40, letterSpacing: '0.18em', color: '#5B6585' }}>YORUMLARA YAZ</div>, 56)}
+        {mask(m2, <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: kw, letterSpacing: `${(1 - m2) * 0.2 - 0.01}em`, color: '#0B0D12', lineHeight: 1.05 }}>{word}</div>, Math.round(kw * 1.12))}
+        {mask(m3, <div style={{ marginTop: 18, fontFamily: F.u, fontWeight: 600, fontSize: 36, letterSpacing: '0.12em', color: '#0B0D12' }}>HUKUK NOTU <span style={{ color: '#C8102E' }}>·</span> ABONE OL</div>, 70)}
+      </div>
+    </AbsoluteFill>}
+    {iris < 0.6 && <div style={{ position: 'absolute', left: 18, right: 18, top: 18 + (inP - 1) * 320, padding: '30px 32px', borderRadius: 50, background: 'rgba(248,248,250,0.98)', boxShadow: '0 24px 64px rgba(0,0,0,0.30)', display: 'flex', gap: 28, alignItems: 'center', opacity: 1 - clamp(iris / 0.6), transform: `scale(${1 - iris * 0.08})` }}>
       <div style={{ width: 132, height: 132, flex: 'none', borderRadius: 30, overflow: 'hidden', background: '#fff', border: '2px solid #E2E2E6' }}><Img src={staticFile('brand/logo.png')} style={{ width: 132, height: 132, objectFit: 'cover' }} /></div>
       <div style={{ flex: 1, minWidth: 0 }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: F.u, fontSize: 32, color: '#6E6E73' }}><span style={{ fontWeight: 800, letterSpacing: '0.04em' }}>HUKUK NOTU</span><span>şimdi</span></div>
-        <div style={{ marginTop: 6, fontFamily: F.u, fontWeight: 800, fontSize: 50, color: '#111' }}>Rehberin geldi</div>
-        <div style={{ marginTop: 4, fontFamily: F.u, fontSize: 38, color: '#333', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>Video + PDF · aç</div>
+        <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: F.u, fontSize: 32, color: '#6E6E73' }}><span style={{ fontWeight: 700, letterSpacing: '0.06em' }}>HUKUK NOTU</span><span>şimdi</span></div>
+        <div style={{ marginTop: 6, fontFamily: F.u, fontWeight: 700, fontSize: 50, color: '#111' }}>Rehberin geldi</div>
+        <div style={{ marginTop: 4, fontFamily: F.u, fontSize: 38, color: '#3A3A3C' }}>Video ve PDF hazır · aç</div>
       </div>
     </div>}
   </AbsoluteFill>;
@@ -305,9 +315,8 @@ export function makeShort(meta: TempoMeta, shots: Shot[], raw: Alignment) {
         <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} brand={meta.brand ?? 'arc'} places={meta.shortLayout === 'host' ? PLACES_VHOST : meta.shortLayout === 'note' ? PLACES_VNOTE : PLACES_V} />
         {meta.shortLayout === 'note' ? (cur && cur.caption !== false && <CaptionNote words={al.words} now={now} />) : cue && <CaptionV words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} top={meta.shortLayout === 'host' ? 150 : 985} />}
         {meta.shortLayout === 'note' && <OutroNotify now={now} at={oAt} word={oWord} />}
-        {meta.shortLayout === 'note' && <Sequence from={Math.round((oAt + 0.85) * fps)} durationInFrames={Math.round(fps * 1.2)} layout="none"><Audio src={staticFile('sfx/rise.wav')} volume={0.25} /></Sequence>}
-        {meta.shortLayout === 'note' && <Sequence from={Math.round((oAt + 1.5) * fps)} durationInFrames={Math.round(fps * 1.2)} layout="none"><Audio src={staticFile('sfx/swish.wav')} volume={0.3} /></Sequence>}
-        {meta.shortLayout === 'note' && <Sequence from={Math.round((oAt + 1.7) * fps)} durationInFrames={Math.round(fps * 1.2)} layout="none"><Audio src={staticFile('sfx/pop.wav')} volume={0.35} /></Sequence>}
+        {meta.shortLayout === 'note' && <Sequence from={Math.round((oAt + 0.95) * fps)} durationInFrames={Math.round(fps * 1.2)} layout="none"><Audio src={staticFile('sfx/whoosh.wav')} volume={0.22} /></Sequence>}
+                {meta.shortLayout === 'note' && <Sequence from={Math.round((oAt + 1.35) * fps)} durationInFrames={Math.round(fps * 1.2)} layout="none"><Audio src={staticFile('sfx/sig.wav')} volume={0.3} /></Sequence>}
         {meta.shortLayout === 'note' && <Sequence from={Math.round(oAt * fps)} durationInFrames={Math.round(fps * 1.6)} layout="none"><Audio src={staticFile('sfx/bildirim.wav')} volume={0.55} /></Sequence>}
         <Audio src={staticFile(`voice/${meta.id}.mp3`)} />
       </AbsoluteFill>
