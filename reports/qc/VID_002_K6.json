@@ -41,7 +41,7 @@
     {
       "name": "audio-fidelity",
       "status": "warn",
-      "detail": "source -19.4 LUFS (mono, +3.01 LU as dual-mono) → output -19.2 LUFS (Δ 2.81 LU), true peak -5.7 dBFS"
+      "detail": "source -19.4 LUFS (mono, +3.01 LU as dual-mono) → output -19.1 LUFS (Δ 2.71 LU), true peak -5.7 dBFS"
     },
     {
       "name": "black-frames",
@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 6.69%)",
+      "detail": "content on screen throughout (min ink 6.82%)",
       "data": {
-        "inkMean": 0.19583535206718358
+        "inkMean": 0.1911973110465117
       }
     },
     {
