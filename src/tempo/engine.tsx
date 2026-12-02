@@ -13,7 +13,7 @@ import { applySpeed, type SpeedPlan } from '../sync/speed';
 import { buildCues } from '../sync/captions';
 import { type Alignment, type Word, OUTRO_SEC, TAIL_SEC, findPhrase } from '../sync/timeline';
 import { C, Coin, F, Sfx, type SfxName } from './art';
-import { Host, type HostCue, KalemPose, PLACES_V, type TimedCue } from './host/actor';
+import { Host, type HostCue, KalemPose, PLACES_V, PLACES_VHOST, type TimedCue } from './host/actor';
 
 loadBrandFonts();
 
@@ -43,7 +43,9 @@ export type TempoMeta = { id: string; title: string; category: string; speed: Sp
   /** maskot altındaki kanal imzası: 'flat' (VID_001–010) | 'arc' (U kıvrımlı, varsayılan; VID_011+) */
   brand?: 'flat' | 'arc';
   /** 'short' = dikey kısa video (1080×1920): bitiş ekranı yok, video seslendirme bitince ~0.8 sn sonra biter */
-  format?: 'long' | 'short' };
+  format?: 'long' | 'short';
+  /** kısa: 'host' = maskot ortada büyük anlatıcı, altyazı üstte */
+  shortLayout?: 'default' | 'host' };
 
 /** bitiş ekranı penceresi: başlangıç (sn) ve video toplam süresi. Bitiş ekranı her zaman son OUTRO_SEC saniyedir. */
 export function endWindow(meta: TempoMeta, al: Alignment) {
@@ -207,8 +209,8 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
 }
 
 /** dikey altyazı: ortada iri, aktif kelime sarı (Shorts: sesi kapalı izleyenler için girişte de açık) */
-const CaptionV: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => (
-  <div style={{ position: 'absolute', left: 50, right: 50, top: 985, display: 'flex', justifyContent: 'center', pointerEvents: 'none' }}>
+const CaptionV: React.FC<{ words: Word[]; now: number; top?: number }> = ({ words, now, top = 985 }) => (
+  <div style={{ position: 'absolute', left: 50, right: 50, top, display: 'flex', justifyContent: 'center', pointerEvents: 'none' }}>
     <div style={{ maxWidth: 980, textAlign: 'center', background: 'rgba(15,23,42,0.9)', borderRadius: 18, padding: '12px 28px', fontFamily: F.d, fontWeight: 900, fontSize: 56, lineHeight: 1.18, color: C.white, letterSpacing: '-0.01em' }}>
       {words.map((w, i) => <span key={i} style={{ color: now >= w.start && now < w.end + 0.05 ? C.gold : C.white }}>{w.text}{i < words.length - 1 ? ' ' : ''}</span>)}
     </div>
@@ -246,8 +248,8 @@ export function makeShort(meta: TempoMeta, shots: Shot[], raw: Alignment) {
           );
         })}
         <div style={{ position: 'absolute', left: 0, top: 0, height: 10, width: `${clamp(now / win.total) * 100}%`, background: C.gold }} />
-        <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} brand={meta.brand ?? 'arc'} places={PLACES_V} />
-        {cue && <CaptionV words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} />}
+        <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} brand={meta.brand ?? 'arc'} places={meta.shortLayout === 'host' ? PLACES_VHOST : PLACES_V} />
+        {cue && <CaptionV words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} top={meta.shortLayout === 'host' ? 150 : 985} />}
         <Audio src={staticFile(`voice/${meta.id}.mp3`)} />
       </AbsoluteFill>
     );

@@ -3,6 +3,11 @@ import V001 from './compositions/VID_001';
 import V001K from './compositions/VID_001_K';
 import V002 from './compositions/VID_002';
 import V002K from './compositions/VID_002_K';
+import V002K1 from './compositions/VID_002_K1';
+import V002K2 from './compositions/VID_002_K2';
+import V002K3 from './compositions/VID_002_K3';
+import V002K4 from './compositions/VID_002_K4';
+import V002K5 from './compositions/VID_002_K5';
 import V003 from './compositions/VID_003';
 import V003K from './compositions/VID_003_K';
 import V004 from './compositions/VID_004';
@@ -39,6 +44,11 @@ export const VIDEOS: VideoEntry[] = [
   V001K,
   V002,
   V002K,
+  V002K1,
+  V002K2,
+  V002K3,
+  V002K4,
+  V002K5,
   V003,
   V003K,
   V004,

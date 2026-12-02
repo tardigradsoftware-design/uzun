@@ -7,8 +7,9 @@ export const TOOLS = join(ROOT, 'tools');
 
 /** Per-video paths (brief §19 folder layout). */
 /** kısa (dikey) video kimliği: VID_001_K → ses VID_001_kisa.mp3, metin shortTts */
-export const isShort = (id: string) => id.endsWith('_K');
-export const baseId = (id: string) => (isShort(id) ? id.slice(0, -2) : id);
+/** tarz denemeleri: VID_002_K1..K5 aynı kısa sesi kullanır */
+export const isShort = (id: string) => /_K\d*$/.test(id);
+export const baseId = (id: string) => id.replace(/_K\d*$/, '');
 export function videoPaths(id: string) {
   const dir = join(ROOT, 'videos', id);
   return {

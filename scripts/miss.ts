@@ -5,7 +5,7 @@ import type { Shot } from '../src/tempo/engine';
 const recs = JSON.parse(readFileSync('storyboards/scripts.json', 'utf8')) as Array<{ id: string; longTts: string; shortTts: string }>;
 (async () => {
   for (const id of process.argv.slice(2)) {
-    const rec = recs.find((r) => r.id === id.replace(/_K$/, ''))!; const words: Word[] = (id.endsWith('_K') ? rec.shortTts : rec.longTts).split(/\s+/).map((t) => ({ text: t, start: 0, end: 0 }));
+    const rec = recs.find((r) => r.id === id.replace(/_K\d*$/, ''))!; const words: Word[] = (/_K\d*$/.test(id) ? rec.shortTts : rec.longTts).split(/\s+/).map((t) => ({ text: t, start: 0, end: 0 }));
     const { META, SHOTS } = (await import(`../src/compositions/${id}/storyboard.tsx`)) as { META: { speed: { hookEnd: string } }; SHOTS: Shot[] };
     const out: string[] = [];
     if (findPhrase(words, META.speed.hookEnd) < 0) out.push(`hookEnd "${META.speed.hookEnd}"`);

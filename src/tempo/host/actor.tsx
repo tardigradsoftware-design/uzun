@@ -63,6 +63,15 @@ export const PLACES_V: Record<Place, { x: number; y: number; s: number }> = {
   stage: { x: 330, y: 980, s: 320 },
   hide: { x: 960, y: 1500, s: 0 },
 };
+/** kısa 'host' yerleşimi: maskot ortada büyük (YouTuber anlatıcı); içerik yanlarda/arkada */
+export const PLACES_VHOST: Record<Place, { x: number; y: number; s: number }> = {
+  stage: { x: 300, y: 640, s: 480 },
+  side: { x: 560, y: 760, s: 400 },
+  sideL: { x: 120, y: 760, s: 400 },
+  corner: { x: 700, y: 1000, s: 280 },
+  cornerL: { x: 100, y: 1000, s: 280 },
+  hide: { x: 960, y: 1500, s: 0 },
+};
 export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick: number; brand?: 'flat' | 'arc'; places?: Record<Place, { x: number; y: number; s: number }> }> = ({ cues, now, words, tick, brand = 'arc', places = PLACES }) => {
   if (!cues.length || now < cues[0].sec) return null;
   let i = 0; cues.forEach((c, k) => { if (now >= c.sec) i = k; });
