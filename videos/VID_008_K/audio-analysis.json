@@ -1,0 +1,93 @@
+{
+  "file": "/home/runner/work/uzun/uzun/input/voiceovers/VID_008_kisa.mp3",
+  "probe": {
+    "durationSec": 22.72,
+    "sampleRate": 24000,
+    "channels": 1,
+    "codec": "mp3",
+    "bitRate": 32162,
+    "format": "mp3"
+  },
+  "loudness": {
+    "integratedLUFS": -19.6,
+    "truePeakDBTP": -2.2,
+    "lra": 1.5
+  },
+  "noiseFloorDb": -67.64836758309785,
+  "speechThresholdDb": -56.120721965947844,
+  "silences": [
+    {
+      "start": 0,
+      "end": 0.27
+    },
+    {
+      "start": 3.98,
+      "end": 4.11
+    },
+    {
+      "start": 5.08,
+      "end": 5.24
+    },
+    {
+      "start": 9.77,
+      "end": 9.98
+    },
+    {
+      "start": 11.06,
+      "end": 11.19
+    },
+    {
+      "start": 12.91,
+      "end": 13.09
+    },
+    {
+      "start": 15.83,
+      "end": 16.06
+    },
+    {
+      "start": 17.91,
+      "end": 18.17
+    },
+    {
+      "start": 22.42,
+      "end": 22.72
+    }
+  ],
+  "speech": [
+    {
+      "start": 0.27,
+      "end": 3.98
+    },
+    {
+      "start": 4.11,
+      "end": 5.08
+    },
+    {
+      "start": 5.24,
+      "end": 9.77
+    },
+    {
+      "start": 9.98,
+      "end": 11.06
+    },
+    {
+      "start": 11.19,
+      "end": 12.91
+    },
+    {
+      "start": 13.09,
+      "end": 15.83
+    },
+    {
+      "start": 16.06,
+      "end": 17.91
+    },
+    {
+      "start": 18.17,
+      "end": 22.42
+    }
+  ],
+  "envelopeHz": 100,
+  "leadingSilence": 0.27,
+  "trailingSilence": 0.29999999999999716
+}

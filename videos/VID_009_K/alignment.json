@@ -1,0 +1,473 @@
+{
+  "method": "whisper+script",
+  "model": "large-v3-turbo",
+  "language": "tr",
+  "durationSec": 22.08,
+  "words": [
+    {
+      "text": "Ev",
+      "start": 0.28,
+      "end": 0.38,
+      "sentence": 0,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sahibin",
+      "start": 0.38,
+      "end": 0.68,
+      "sentence": 0,
+      "emphasis": 0.074,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "'çevrede",
+      "start": 0.68,
+      "end": 1.09,
+      "sentence": 0,
+      "emphasis": 0.55,
+      "pauseAfter": 0.17,
+      "matched": true
+    },
+    {
+      "text": "kiralar",
+      "start": 1.26,
+      "end": 1.81,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "çok",
+      "start": 1.81,
+      "end": 1.98,
+      "sentence": 0,
+      "emphasis": 0.581,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "arttı'",
+      "start": 1.98,
+      "end": 2.36,
+      "sentence": 0,
+      "emphasis": 0.467,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "diyerek",
+      "start": 2.36,
+      "end": 2.9,
+      "sentence": 0,
+      "emphasis": 0.141,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "senden",
+      "start": 2.9,
+      "end": 3.36,
+      "sentence": 0,
+      "emphasis": 0.052,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yasal",
+      "start": 3.36,
+      "end": 3.74,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "oranın",
+      "start": 3.74,
+      "end": 4.27,
+      "sentence": 0,
+      "emphasis": 0.307,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "üstünde",
+      "start": 4.27,
+      "end": 4.74,
+      "sentence": 0,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zam",
+      "start": 4.74,
+      "end": 4.97,
+      "sentence": 0,
+      "emphasis": 0.052,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "istiyorsa",
+      "start": 4.97,
+      "end": 5.9,
+      "sentence": 0,
+      "emphasis": 0.488,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bunu",
+      "start": 5.9,
+      "end": 6.16,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ödemek",
+      "start": 6.16,
+      "end": 6.5,
+      "sentence": 0,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zorunda",
+      "start": 6.5,
+      "end": 6.92,
+      "sentence": 0,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "değilsin.",
+      "start": 6.92,
+      "end": 7.6,
+      "sentence": 0,
+      "emphasis": 0.285,
+      "pauseAfter": 0.11,
+      "matched": true
+    },
+    {
+      "text": "Kanundaki",
+      "start": 7.71,
+      "end": 7.89,
+      "sentence": 1,
+      "emphasis": 0.1,
+      "pauseAfter": 0.12,
+      "matched": true
+    },
+    {
+      "text": "kesin",
+      "start": 8.01,
+      "end": 8.58,
+      "sentence": 1,
+      "emphasis": 0.524,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tavan",
+      "start": 8.58,
+      "end": 8.94,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "12",
+      "start": 8.94,
+      "end": 9.37,
+      "sentence": 1,
+      "emphasis": 1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aylık",
+      "start": 9.37,
+      "end": 9.72,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "TÜFE",
+      "start": 9.72,
+      "end": 10,
+      "sentence": 1,
+      "emphasis": 0.413,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ortalamasıdır;",
+      "start": 10,
+      "end": 11.24,
+      "sentence": 1,
+      "emphasis": 0.22,
+      "pauseAfter": 0.42,
+      "matched": true
+    },
+    {
+      "text": "5",
+      "start": 11.66,
+      "end": 11.78,
+      "sentence": 1,
+      "emphasis": 0.8,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yıl",
+      "start": 11.78,
+      "end": 11.9,
+      "sentence": 1,
+      "emphasis": 0.154,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "dolmadan",
+      "start": 11.9,
+      "end": 12.27,
+      "sentence": 1,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ev",
+      "start": 12.27,
+      "end": 12.42,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sahibi",
+      "start": 12.42,
+      "end": 12.95,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bu",
+      "start": 12.95,
+      "end": 13.095,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sınırın",
+      "start": 13.095,
+      "end": 13.53,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "üstüne",
+      "start": 13.53,
+      "end": 14.02,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tek",
+      "start": 14.02,
+      "end": 14.2,
+      "sentence": 1,
+      "emphasis": 0.25,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kuruş",
+      "start": 14.2,
+      "end": 14.56,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0.12,
+      "matched": true
+    },
+    {
+      "text": "çıkamaz.",
+      "start": 14.68,
+      "end": 15.49,
+      "sentence": 1,
+      "emphasis": 0.141,
+      "pauseAfter": 0.13,
+      "matched": true
+    },
+    {
+      "text": "Yorumlara",
+      "start": 15.62,
+      "end": 15.82,
+      "sentence": 2,
+      "emphasis": 0.1,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "KİRA",
+      "start": 15.96,
+      "end": 16.36,
+      "sentence": 2,
+      "emphasis": 0.5,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yaz,",
+      "start": 16.36,
+      "end": 16.63,
+      "sentence": 2,
+      "emphasis": 0.119,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yasal",
+      "start": 16.63,
+      "end": 17.17,
+      "sentence": 2,
+      "emphasis": 0.469,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kira",
+      "start": 17.17,
+      "end": 17.39,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zammı",
+      "start": 17.39,
+      "end": 17.79,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hesaplama",
+      "start": 17.79,
+      "end": 18.42,
+      "sentence": 2,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ve",
+      "start": 18.42,
+      "end": 18.56,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "güvenli",
+      "start": 18.56,
+      "end": 19.1,
+      "sentence": 2,
+      "emphasis": 0.067,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ödeme",
+      "start": 19.1,
+      "end": 19.51,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "rehberini",
+      "start": 19.51,
+      "end": 20.1,
+      "sentence": 2,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hemen",
+      "start": 20.1,
+      "end": 20.47,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "göndereyim.",
+      "start": 20.47,
+      "end": 21.61,
+      "sentence": 2,
+      "emphasis": 0.65,
+      "pauseAfter": 0.47,
+      "matched": true
+    }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "text": "Ev sahibin 'çevrede kiralar çok arttı' diyerek senden yasal oranın üstünde zam istiyorsa bunu ödemek zorunda değilsin.",
+      "wordStart": 0,
+      "wordEnd": 16,
+      "start": 0.28,
+      "end": 7.6
+    },
+    {
+      "index": 1,
+      "text": "Kanundaki kesin tavan 12 aylık TÜFE ortalamasıdır; 5 yıl dolmadan ev sahibi bu sınırın üstüne tek kuruş çıkamaz.",
+      "wordStart": 17,
+      "wordEnd": 34,
+      "start": 7.71,
+      "end": 15.49
+    },
+    {
+      "index": 2,
+      "text": "Yorumlara KİRA yaz, yasal kira zammı hesaplama ve güvenli ödeme rehberini hemen göndereyim.",
+      "wordStart": 35,
+      "wordEnd": 47,
+      "start": 15.62,
+      "end": 21.61
+    }
+  ],
+  "quality": {
+    "matchedRatio": 1,
+    "asrText": "Ev sahibin çevrede kiralar çok arttı diyerek senden yasal oranın üstünde zam istiyorsa bunu ödemek zorunda değilsin. Kanundaki kesin tavan 12 aylık tüfe ortalamasıdır. 5 yıl dolmadan ev sahibi bu sınırın üstüne tek kuruş çıkamaz. Yorumlara kira yaz, yasal kira zammı hesaplama ve güvenli ödeme rehberini hemen göndereyim.",
+    "refineAdjustments": 15,
+    "meanOnsetShift": 0.0926666666666667,
+    "crossCheckMeanDiff": 0.21097058725265957
+  }
+}

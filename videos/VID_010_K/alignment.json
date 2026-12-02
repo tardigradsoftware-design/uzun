@@ -1,0 +1,410 @@
+{
+  "method": "whisper+script",
+  "model": "large-v3-turbo",
+  "language": "tr",
+  "durationSec": 19.48,
+  "words": [
+    {
+      "text": "Adına",
+      "start": 0.28,
+      "end": 0.658,
+      "sentence": 0,
+      "emphasis": 0.18,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kayıtlı",
+      "start": 0.658,
+      "end": 0.91,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tapulu",
+      "start": 0.91,
+      "end": 1.31,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bir",
+      "start": 1.31,
+      "end": 1.52,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "evin",
+      "start": 1.52,
+      "end": 1.8,
+      "sentence": 0,
+      "emphasis": 0.008,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "veya",
+      "start": 1.8,
+      "end": 2.09,
+      "sentence": 0,
+      "emphasis": 0.55,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "arsan",
+      "start": 2.09,
+      "end": 2.51,
+      "sentence": 0,
+      "emphasis": 0.206,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "varsa,",
+      "start": 2.51,
+      "end": 3.06,
+      "sentence": 0,
+      "emphasis": 0.53,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sahte",
+      "start": 3.06,
+      "end": 3.23,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0.2,
+      "matched": true
+    },
+    {
+      "text": "vekaletle",
+      "start": 3.43,
+      "end": 4.05,
+      "sentence": 0,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "habersiz",
+      "start": 4.05,
+      "end": 4.5,
+      "sentence": 0,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "satış",
+      "start": 4.5,
+      "end": 4.83,
+      "sentence": 0,
+      "emphasis": 0.008,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "dolandırıcılığına",
+      "start": 4.83,
+      "end": 5.93,
+      "sentence": 0,
+      "emphasis": 0.231,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "karşı",
+      "start": 5.93,
+      "end": 6.26,
+      "sentence": 0,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bir",
+      "start": 6.26,
+      "end": 6.46,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "dakikada",
+      "start": 6.46,
+      "end": 6.99,
+      "sentence": 0,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kilit",
+      "start": 6.99,
+      "end": 7.34,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "vurabilirsin.",
+      "start": 7.34,
+      "end": 8.44,
+      "sentence": 0,
+      "emphasis": 0.152,
+      "pauseAfter": 0.24,
+      "matched": true
+    },
+    {
+      "text": "Web",
+      "start": 8.68,
+      "end": 8.98,
+      "sentence": 1,
+      "emphasis": 0.178,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "Tapu’daki",
+      "start": 8.98,
+      "end": 9.28,
+      "sentence": 1,
+      "emphasis": 0.25,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bu",
+      "start": 9.28,
+      "end": 9.43,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tek",
+      "start": 9.43,
+      "end": 9.66,
+      "sentence": 1,
+      "emphasis": 0.473,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ayarı",
+      "start": 9.66,
+      "end": 10.07,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "açtığında",
+      "start": 10.07,
+      "end": 10.71,
+      "sentence": 1,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "senin",
+      "start": 10.71,
+      "end": 11.09,
+      "sentence": 1,
+      "emphasis": 0.293,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "SMS",
+      "start": 11.23,
+      "end": 11.26,
+      "sentence": 1,
+      "emphasis": 0.15,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "onayın",
+      "start": 11.25,
+      "end": 11.77,
+      "sentence": 1,
+      "emphasis": 0.11,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "olmadan",
+      "start": 11.77,
+      "end": 12.41,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kimse",
+      "start": 12.41,
+      "end": 12.76,
+      "sentence": 1,
+      "emphasis": 0.349,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "mülküne",
+      "start": 12.76,
+      "end": 13.21,
+      "sentence": 1,
+      "emphasis": 0.144,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "dokunamıyor.",
+      "start": 13.21,
+      "end": 14.44,
+      "sentence": 1,
+      "emphasis": 0.644,
+      "pauseAfter": 0.23,
+      "matched": true
+    },
+    {
+      "text": "Yorumlara",
+      "start": 14.67,
+      "end": 15.18,
+      "sentence": 2,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "TAPU",
+      "start": 15.18,
+      "end": 15.34,
+      "sentence": 2,
+      "emphasis": 0.5,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yaz,",
+      "start": 15.34,
+      "end": 15.42,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "tapu",
+      "start": 15.56,
+      "end": 15.83,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "güvenlik",
+      "start": 15.83,
+      "end": 16.13,
+      "sentence": 2,
+      "emphasis": 0.225,
+      "pauseAfter": 0.23,
+      "matched": true
+    },
+    {
+      "text": "kilidini",
+      "start": 16.36,
+      "end": 16.89,
+      "sentence": 2,
+      "emphasis": 0.207,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "açma",
+      "start": 16.89,
+      "end": 17.15,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "rehberini",
+      "start": 17.15,
+      "end": 17.75,
+      "sentence": 2,
+      "emphasis": 0.141,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hemen",
+      "start": 17.75,
+      "end": 18.09,
+      "sentence": 2,
+      "emphasis": 0.044,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "göndereyim.",
+      "start": 18.09,
+      "end": 19.14,
+      "sentence": 2,
+      "emphasis": 0.478,
+      "pauseAfter": 0.34,
+      "matched": true
+    }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "text": "Adına kayıtlı tapulu bir evin veya arsan varsa, sahte vekaletle habersiz satış dolandırıcılığına karşı bir dakikada kilit vurabilirsin.",
+      "wordStart": 0,
+      "wordEnd": 17,
+      "start": 0.28,
+      "end": 8.44
+    },
+    {
+      "index": 1,
+      "text": "Web Tapu’daki bu tek ayarı açtığında senin SMS onayın olmadan kimse mülküne dokunamıyor.",
+      "wordStart": 18,
+      "wordEnd": 30,
+      "start": 8.68,
+      "end": 14.44
+    },
+    {
+      "index": 2,
+      "text": "Yorumlara TAPU yaz, tapu güvenlik kilidini açma rehberini hemen göndereyim.",
+      "wordStart": 31,
+      "wordEnd": 40,
+      "start": 14.67,
+      "end": 19.14
+    }
+  ],
+  "quality": {
+    "matchedRatio": 1,
+    "asrText": "Adına kayıtlı tapulu bir evin veya arsan varsa, sahte vekaletle habersiz satış dolandırıcılığına karşı bir dakikada kilit vurabilirsin. Web tapudaki bu tek ayarı açtığında senin SMS onayın olmadan kimse mülküne dokunamıyor. Yorumlara tapu yaz, tapu güvenlik kilidini açma rehberini hemen göndereyim.",
+    "refineAdjustments": 8,
+    "meanOnsetShift": 0.09000000000000007,
+    "crossCheckMeanDiff": 0.31316933269982034
+  }
+}

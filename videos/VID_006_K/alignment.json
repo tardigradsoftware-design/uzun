@@ -1,0 +1,446 @@
+{
+  "method": "whisper+script",
+  "model": "large-v3-turbo",
+  "language": "tr",
+  "durationSec": 21.68,
+  "words": [
+    {
+      "text": "Kredi",
+      "start": 0.29,
+      "end": 0.32,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kartı",
+      "start": 0.31,
+      "end": 0.87,
+      "sentence": 0,
+      "emphasis": 0.402,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ekstrende",
+      "start": 0.87,
+      "end": 1.71,
+      "sentence": 0,
+      "emphasis": 0.209,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "her",
+      "start": 1.71,
+      "end": 1.85,
+      "sentence": 0,
+      "emphasis": 0.6,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yıl",
+      "start": 1.85,
+      "end": 2.11,
+      "sentence": 0,
+      "emphasis": 0.419,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kesilen",
+      "start": 2.11,
+      "end": 2.77,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "o",
+      "start": 2.77,
+      "end": 2.947,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yüksek",
+      "start": 2.947,
+      "end": 3.3,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kart",
+      "start": 3.3,
+      "end": 3.64,
+      "sentence": 0,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aidatını",
+      "start": 3.64,
+      "end": 4.42,
+      "sentence": 0,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bankaya",
+      "start": 4.42,
+      "end": 4.8,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bırakmak",
+      "start": 4.8,
+      "end": 5.23,
+      "sentence": 0,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zorunda",
+      "start": 5.23,
+      "end": 5.61,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "değilsin.",
+      "start": 5.61,
+      "end": 6.24,
+      "sentence": 0,
+      "emphasis": 0.1,
+      "pauseAfter": 0.21,
+      "matched": true
+    },
+    {
+      "text": "Bankalar",
+      "start": 6.45,
+      "end": 7.05,
+      "sentence": 1,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "seni",
+      "start": 7.05,
+      "end": 7.17,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "küçük",
+      "start": 7.17,
+      "end": 7.63,
+      "sentence": 1,
+      "emphasis": 0.022,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "puanlarla",
+      "start": 7.63,
+      "end": 8.24,
+      "sentence": 1,
+      "emphasis": 0.227,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geçiştirmeye",
+      "start": 8.24,
+      "end": 9.17,
+      "sentence": 1,
+      "emphasis": 0.478,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "çalışır",
+      "start": 9.17,
+      "end": 9.7,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ama",
+      "start": 9.7,
+      "end": 9.93,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0.11,
+      "matched": true
+    },
+    {
+      "text": "e-Devlet'ten",
+      "start": 10.04,
+      "end": 10.76,
+      "sentence": 1,
+      "emphasis": 0.312,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tek",
+      "start": 10.76,
+      "end": 11.02,
+      "sentence": 1,
+      "emphasis": 0.335,
+      "pauseAfter": 0.04,
+      "matched": true
+    },
+    {
+      "text": "bir",
+      "start": 11.06,
+      "end": 11.29,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ücretsiz",
+      "start": 11.29,
+      "end": 11.82,
+      "sentence": 1,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "başvuruyla",
+      "start": 11.82,
+      "end": 12.84,
+      "sentence": 1,
+      "emphasis": 0.287,
+      "pauseAfter": 0.14,
+      "matched": true
+    },
+    {
+      "text": "paranı",
+      "start": 12.98,
+      "end": 13.21,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "nakit",
+      "start": 13.21,
+      "end": 13.53,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "olarak",
+      "start": 13.53,
+      "end": 13.9,
+      "sentence": 1,
+      "emphasis": 0.16,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geri",
+      "start": 13.9,
+      "end": 14.16,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "alma",
+      "start": 14.16,
+      "end": 14.44,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hakkın",
+      "start": 14.44,
+      "end": 14.81,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "var.",
+      "start": 14.81,
+      "end": 15.3,
+      "sentence": 1,
+      "emphasis": 0.2,
+      "pauseAfter": 0.25,
+      "matched": true
+    },
+    {
+      "text": "Yorumlara",
+      "start": 15.55,
+      "end": 16.15,
+      "sentence": 2,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "AİDAT",
+      "start": 16.15,
+      "end": 16.3,
+      "sentence": 2,
+      "emphasis": 0.5,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yaz,",
+      "start": 16.3,
+      "end": 16.73,
+      "sentence": 2,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kart",
+      "start": 16.73,
+      "end": 17.03,
+      "sentence": 2,
+      "emphasis": 0.149,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "aidatını",
+      "start": 17.03,
+      "end": 17.31,
+      "sentence": 2,
+      "emphasis": 0.1,
+      "pauseAfter": 0.18,
+      "matched": true
+    },
+    {
+      "text": "kuruşu",
+      "start": 17.49,
+      "end": 18,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kuruşuna",
+      "start": 18,
+      "end": 18.63,
+      "sentence": 2,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "geri",
+      "start": 18.63,
+      "end": 18.89,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "alma",
+      "start": 18.89,
+      "end": 19.19,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "rehberini",
+      "start": 19.19,
+      "end": 19.85,
+      "sentence": 2,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hemen",
+      "start": 19.85,
+      "end": 20.23,
+      "sentence": 2,
+      "emphasis": 0.304,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "göndereyim.",
+      "start": 20.23,
+      "end": 21.36,
+      "sentence": 2,
+      "emphasis": 0.41,
+      "pauseAfter": 0.32,
+      "matched": true
+    }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "text": "Kredi kartı ekstrende her yıl kesilen o yüksek kart aidatını bankaya bırakmak zorunda değilsin.",
+      "wordStart": 0,
+      "wordEnd": 13,
+      "start": 0.29,
+      "end": 6.24
+    },
+    {
+      "index": 1,
+      "text": "Bankalar seni küçük puanlarla geçiştirmeye çalışır ama e-Devlet'ten tek bir ücretsiz başvuruyla paranı nakit olarak geri alma hakkın var.",
+      "wordStart": 14,
+      "wordEnd": 32,
+      "start": 6.45,
+      "end": 15.3
+    },
+    {
+      "index": 2,
+      "text": "Yorumlara AİDAT yaz, kart aidatını kuruşu kuruşuna geri alma rehberini hemen göndereyim.",
+      "wordStart": 33,
+      "wordEnd": 44,
+      "start": 15.55,
+      "end": 21.36
+    }
+  ],
+  "quality": {
+    "matchedRatio": 1,
+    "asrText": "Kredi kartı ekstrende her yıl kesilen o yüksek kart aidatını bankaya bırakmak zorunda değilsin. Bankalar seni küçük puanlarla geçiştirmeye çalışır ama e-devletten tek bir ücretsiz başvuruyla paranın nakit olarak geri alma hakkın var. Yorumlara aidat yaz, kart aidatını kuruşu kuruşuna geri alma rehberini hemen göndereyim.",
+    "refineAdjustments": 11,
+    "meanOnsetShift": 0.11000000000000008,
+    "crossCheckMeanDiff": 0.2882646963936187
+  }
+}
