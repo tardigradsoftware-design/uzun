@@ -1,15 +1,15 @@
 /**
- * VID_001_K · "Unutulmuş hazine" — bu videoya özel, kesintisiz tek dünya (şablon yok).
- * Telefon (e-Devlet) → kamera ekrana dalar → izometrik şehir: adına bekleyen altın kasa, 3 boru (sağlık/sigorta/BES) para taşır →
- * dev kum saati iner, ekran kızarır → ŞİMŞEK: tüm ekran çakar ve sarsılır, kasa zincirlenir → paralar devlete çekilir →
- * kamera telefona geri çekilir, yorum "PARA" yazılır → paralar ekrandan izleyiciye fırlar. Sadece altyazı/maskot (marka) ortak.
+ * VID_001_K · Ders Notu kart stili, bu videoya özel kurgu (şablon yok):
+ * S1 CAM-01 Orbit (bakiye kartı 3B döner) · S2 CAM-12 Kart çevirme (arka yüz: haberin yok) · S3 DAT-39 Rota (devlet → sen, kesik çizgi akışı)
+ * S4 CAM-09 İzometrik eğim + CMP-64 deste karıştırma (3 kaynak) · S5 DAT-43 Takvim yaprağı + DAT-33 halka geri sayım
+ * S6 TIM-79 tam ekran kırmızı flaş + CMP-69 yırtılan kart · S7 CAM-15 Pivot yapışkan not (el yazısı PARA) · S8 CMP-65 İris açılış + UI-30 sohbet
  */
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { C, F, Sfx, r } from '../../tempo/art';
 import { type Shot, type TempoMeta, useShot } from '../../tempo/engine';
-import { Ico, NDrop, NPhone, NStamp, RED, YEL } from '../../tempo/note';
-import { Box, Coin, Ground, INK, P, Pipe, Roof, Tree, Vault } from './world';
+import { Burst } from '../../tempo/fx';
+import { BORDER, Card, Coin, Dots, HARD, Hl, INK, Ico, NDrop, NStamp, RED, TypeTitle, YEL, dropShake } from '../../tempo/note';
 
 export const META: TempoMeta = {
   id: 'VID_001_K', format: 'short', shortLayout: 'note',
@@ -18,117 +18,116 @@ export const META: TempoMeta = {
   thumb: { kicker: 'E-DEVLET', lines: [{ text: 'UNUTULAN' }, { text: 'PARAN VAR MI?', tone: 'gold' }], badge: 'KISA' },
 };
 
-const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
-const BUILDINGS: Array<[number, number, number, number, number, string]> = [
-  [-280, -280, 70, 60, 90, '#F3E3C8'], [-190, -270, 60, 70, 130, '#E9EEF6'], [-280, -170, 60, 60, 70, '#F6D9C9'],
-  [170, -280, 70, 60, 110, '#E9EEF6'], [250, -260, 50, 60, 80, '#F3E3C8'], [250, -160, 60, 70, 140, '#F6D9C9'],
-  [-280, 170, 60, 60, 100, '#E9EEF6'], [-190, 240, 70, 60, 70, '#F3E3C8'], [180, 200, 60, 60, 90, '#E9EEF6'], [250, 260, 50, 50, 120, '#F6D9C9'],
-];
-const TREES: Array<[number, number]> = [[-120, -280], [-60, -240], [100, -230], [-260, -60], [-230, 90], [260, 80], [130, 270], [-100, 280], [60, 250]];
+const persp: React.CSSProperties = { position: 'absolute', inset: 0, perspective: '1800px', perspectiveOrigin: '50% 35%' };
+const face: React.CSSProperties = { position: 'absolute', inset: 0, backfaceVisibility: 'hidden', boxSizing: 'border-box', background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD, padding: 46 };
 
-const World: React.FC = () => {
-  const { t, T } = useShot();
-  const b = T('birikmiş'), h = T('haberin'), dv = T('devletin'), sg = T('Sağlık'), es = T('eski sigorta'), oe = T('otomatik emeklilik');
-  const zm = T('zamanında'), za = T('zamanaşımına'), de = T('devlete'), yo = T('Yorumlara'), sn = T('saniyeler'), go = T('göndereyim');
-
-  // ── kamera (dünya): dalış → geniş → kasaya yakın → borular → kum saati → telefona geri ──
-  const dive = r(t, b, 12, 'expoOut');
-  const closeIn = r(t, dv, 14, 'cubicInOut') * (1 - r(t, sg, 14, 'cubicInOut'));
-  const pull = r(t, yo, 12, 'cubicInOut');
-  const ws = lerp(0.62, 1, dive) * (1 + 0.28 * closeIn + 0.08 * r(t, zm, 20)) * lerp(1, 0.3, pull);
-  const wy = 40 * closeIn + Math.sin(t / 30) * 6;
-  const wo = Math.min(dive * 1.4, 1) * (1 - r(t, yo + 6, 8));
-
-  // ── olaylar ──
-  const shut = r(t, za + 2, 6, 'backOut');
-  const sink = r(t, de, 18, 'cubicIn');
-  const tint = r(t, zm, 18) * (1 - r(t, de + 10, 10));
-  const flash = (t >= za && t < za + 3) || (t >= za + 5 && t < za + 7) ? 1 : 0;
-  const shake = t >= za && t < za + 16 ? (1 - (t - za) / 16) * 16 : t >= de && t < de + 8 ? 4 : 0;
-  const hg = r(t, zm, 14, 'backOut');
-
-  // ── telefon: başta görünür, dalışta büyüyerek kaybolur; sonda geri gelir ──
-  const phoneIn = 1 - r(t, b, 10, 'expoIn');
-  const phoneBack = r(t, yo, 12, 'expoOut');
-  const phoneScale = t < yo ? lerp(1, 3.2, r(t, b, 10, 'expoIn')) : lerp(2.6, 1, phoneBack);
-  const phoneO = t < yo ? phoneIn : phoneBack;
-  const bal = Math.round(Math.min(1, t / Math.max(1, b)) * 8450);
-  const typed = 'PARA'.slice(0, Math.max(0, Math.min(4, Math.floor((t - yo - 6) / 2))));
-
-  const coinsStack = Array.from({ length: 9 }, (_, i) => ({ x: 26 + (i % 3) * 22 - 18, y: 150 + Math.floor(i / 3) * 14, z: (i % 2) * 6 }));
-  const PIPES = [
-    { label: 'SAĞLIK', color: RED, at: sg, path: [P(-300, 150, 10), P(-140, 150, 10), P(-60, 150, 10)] as Array<[number, number]> },
-    { label: 'SİGORTA', color: C.blue, at: es, path: [P(150, -300, 10), P(150, -140, 10), P(150, -40, 10)] as Array<[number, number]> },
-    { label: 'BES', color: C.green, at: oe, path: [P(-150, -300, 10), P(-150, -150, 10), P(-40, -60, 10)] as Array<[number, number]> },
-  ];
-
-  return (
-    <AbsoluteFill style={{ background: '#FFFFFF', backgroundImage: 'radial-gradient(#E6E8EE 2.4px, transparent 2.6px)', backgroundSize: '34px 34px', transform: shake ? `translate(${Math.sin(t * 3.3) * shake}px, ${Math.cos(t * 2.9) * shake}px)` : undefined }}>
-      {/* dünya */}
-      <div data-free style={{ position: 'absolute', left: 0, top: 100, width: 1080, height: 1100, opacity: wo, transform: `translateY(${wy}px) scale(${ws})`, transformOrigin: '540px 520px' }}>
-        <svg width={1080} height={1100} viewBox="0 0 1080 1100">
-          <Ground />
-          {TREES.map(([x, y], i) => <Tree key={i} x={x} y={y} t={t} />)}
-          {BUILDINGS.map(([x, y, w, d, hh, c], i) => <g key={i}><Box x={x} y={y} w={w} d={d} h={hh} c={c} win /><Roof x={x} y={y} z={hh} w={w} d={d} h={26} /></g>)}
-          {PIPES.map((p) => <Pipe key={p.label} path={p.path} t={t} on={r(t, p.at, 10)} color={p.color} label={p.label} flow={t < za} />)}
-          <Vault t={t} shut={shut} glow={t >= h && t < za ? r(t, h, 10) : 0} />
-          {/* adına bekleyen altın yığını: zamanaşımında devlete çekilir */}
-          {coinsStack.map((c, i) => { const [x, y] = P(c.x, c.y, c.z + 6); return <Coin key={i} x={x} y={y + sink * 120} r={15} t={t + i * 4} o={1 - sink} />; })}
-          {t >= h && t < de && (() => { const [x, y] = P(30, 190, 60); return <g transform={`translate(${x} ${y}) scale(${r(t, h, 8, 'backOut')})`}><rect x={-78} y={-28} width={156} height={52} rx={14} fill={YEL} stroke={INK} strokeWidth={4} /><text y={10} textAnchor="middle" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize={28} fill={INK}>ADINA</text></g>; })()}
-        </svg>
+/** S1 · CAM-01 Orbit: bakiye kartı kendi ekseninde dönerek gelir, sayaç artar; "birikmiş"te tam ekran sarı flaş */
+const S1: React.FC = () => { const { t, T } = useShot(); const b = T('birikmiş'); const p = r(t, 0, 26, 'cubicOut');
+  const rotY = (1 - p) * -200 + Math.sin(t / 18) * 6; const v = Math.round(Math.min(1, t / Math.max(1, b + 8)) * 8450);
+  return <AbsoluteFill style={{ transform: dropShake(t, [b]) }}><Dots />
+    <div style={persp}><div style={{ position: 'absolute', left: 110, top: 260, width: 860, height: 600, transformStyle: 'preserve-3d', transform: `rotateY(${rotY}deg) rotateX(${(1 - p) * 18}deg) scale(${0.8 + 0.2 * p})` }}>
+      <div style={face}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}><div style={{ width: 22, height: 22, borderRadius: 99, background: C.edv }} /><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 40, color: C.edv }}>e-Devlet</div><div style={{ marginLeft: 'auto', fontFamily: F.m, fontSize: 26, color: C.dim }}>temsilî</div></div>
+        <div style={{ marginTop: 40 }}><Hl t={t} at={8} size={44}>adına bekleyen</Hl></div>
+        <div style={{ marginTop: 26, fontFamily: F.d, fontWeight: 900, fontSize: 150, letterSpacing: '-0.03em', color: INK, fontVariantNumeric: 'tabular-nums' }}>{v.toLocaleString('tr-TR')}<span style={{ fontSize: 70 }}> TL</span></div>
+        <div style={{ position: 'absolute', right: 40, bottom: 40 }}><Coin s={1.6} t={t} /></div>
       </div>
-
-      {/* dev kum saati: şehrin üstüne iner */}
-      {t >= zm && t < yo && <div data-free style={{ position: 'absolute', left: 405, top: lerp(-320, 150, hg), opacity: 1 - r(t, de + 6, 8) }}>{Ico.hourglass(1.8, t, r(t, zm, 40, 'linear'))}</div>}
-
-      {/* ekran kızarması (alarm) + şimşek */}
-      <AbsoluteFill data-free style={{ background: RED, opacity: tint * 0.18, pointerEvents: 'none' }} />
-      {t >= za && t < za + 8 && <svg data-free width={1080} height={1200} style={{ position: 'absolute', left: 0, top: 0 }}><path d="M560 0 L500 260 L590 260 L470 560 L620 300 L530 300 L600 0 Z" fill={YEL} stroke={INK} strokeWidth={8} opacity={t < za + 5 ? 1 : 0.5} /></svg>}
-      {flash > 0 && <AbsoluteFill style={{ background: '#fff' }} />}
-
-      {/* telefon (başta e-Devlet bakiyesi, sonda yorum + bildirim) */}
-      {phoneO > 0.01 && <div data-free style={{ position: 'absolute', left: 260, top: 180, opacity: phoneO, transform: `scale(${phoneScale})`, transformOrigin: '280px 390px', filter: t < yo && t >= b ? `blur(${r(t, b, 10) * 8}px)` : undefined }}>
-        <NPhone w={560} h={780} head={t < yo ? 'e-Devlet · Ödemelerim' : 'Yorumlar'} headBg={t < yo ? C.edv : INK}>
-          {t < yo ? <div style={{ padding: '44px 36px', textAlign: 'center' }}>
-            <div style={{ fontFamily: F.m, fontSize: 30, color: C.dim }}>adına bekleyen</div>
-            <div style={{ marginTop: 14, fontFamily: F.d, fontWeight: 900, fontSize: 92, color: INK }}>{bal.toLocaleString('tr-TR')} TL</div>
-            <div style={{ fontFamily: F.m, fontSize: 24, color: C.dim }}>temsilî tutar</div>
-            <div style={{ margin: '50px auto 0', width: 170, height: 170, borderRadius: 999, background: '#FFF3CC', border: `6px solid ${INK}`, display: 'grid', placeItems: 'center', transform: `scale(${1 + Math.sin(t / 5) * 0.04})` }}><svg width="90" height="90" viewBox="0 0 90 90"><circle cx="45" cy="45" r="38" fill="#FFC93C" stroke={INK} strokeWidth="6" /><text x="45" y="58" textAnchor="middle" fontFamily="sans-serif" fontWeight="900" fontSize="34" fill={INK}>TL</text></svg></div>
-          </div> : <div style={{ padding: '40px 30px' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 16, padding: '20px 22px', borderRadius: 24, border: `6px solid ${INK}`, background: '#fff' }}>
-              <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 80, color: INK, minWidth: 260 }}>{typed}<span style={{ color: RED, opacity: Math.floor(t / 4) % 2 ? 1 : 0 }}>|</span></div>
-              <div style={{ marginLeft: 'auto', width: 90, height: 90, borderRadius: 999, background: RED, border: `6px solid ${INK}`, display: 'grid', placeItems: 'center', transform: `scale(${t >= sn ? 1 + 0.15 * Math.max(0, 1 - (t - sn) / 8) : 1})` }}>{Ico.send(1)}</div>
-            </div>
-            {t >= go && <div style={{ marginTop: 40, padding: '22px 24px', borderRadius: 24, border: `6px solid ${INK}`, background: '#FFF3CC', boxShadow: `10px 10px 0 ${INK}`, transform: `scale(${r(t, go, 8, 'backOut')})`, transformOrigin: '50% 0' }}>
-              <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 36, color: INK }}>Hukuk Notu</div>
-              <div style={{ marginTop: 6, fontFamily: F.u, fontWeight: 600, fontSize: 30, color: INK }}>Unutulan para rehberin geldi ✓</div>
-            </div>}
-          </div>}
-        </NPhone>
-      </div>}
-
-      {/* paralar ekrandan izleyiciye fırlar (tam ekran) */}
-      {t >= sn && Array.from({ length: 12 }, (_, i) => { const p = Math.min(1, (t - sn - i * 1.2) / 20); if (p <= 0 || p >= 1) return null; const a = (i / 12) * Math.PI * 2; return <svg key={i} data-free width="120" height="120" viewBox="0 0 120 120" style={{ position: 'absolute', left: 540 + Math.cos(a) * p * 620 - 60, top: 560 + Math.sin(a) * p * 760 - 60, transform: `scale(${0.4 + p * 3.2}) rotate(${p * 360}deg)`, opacity: 1 - p * 0.7 }}><circle cx="60" cy="60" r="44" fill="#FFC93C" stroke={INK} strokeWidth="7" /><text x="60" y="74" textAnchor="middle" fontFamily="sans-serif" fontWeight="900" fontSize="38" fill={INK}>TL</text></svg>; })}
-
-      {/* önemli kelimeler: düşen etiketler + damga */}
-      {t < za && <div style={{ position: 'absolute', left: 560, top: 230 }}><NDrop t={t} at={dv} text="SANA AİT" bg={YEL} fg={INK} rot={6} size={54} /></div>}
-      {t < yo && <div style={{ position: 'absolute', left: 150, top: 900 }}><NStamp t={t} at={za + 2} text="ZAMANAŞIMI" size={90} /></div>}
-      {t < yo && <div style={{ position: 'absolute', left: 520, top: 220 }}><NDrop t={t} at={de} text="DEVLETE GEÇER" size={50} rot={-5} /></div>}
-
-      <Sfx at={b} name="whoosh" volume={0.35} /><Sfx at={h} name="riser" volume={0.2} /><Sfx at={dv} name="pop" volume={0.35} />
-      <Sfx at={sg} name="cash" volume={0.3} /><Sfx at={es} name="cash" volume={0.3} /><Sfx at={oe} name="cash" volume={0.3} />
-      <Sfx at={zm} name="riser" volume={0.3} /><Sfx at={za} name="impact" volume={0.55} /><Sfx at={za + 2} name="alert" volume={0.35} /><Sfx at={za + 4} name="stamp" volume={0.4} />
-      <Sfx at={de} name="swish" volume={0.35} /><Sfx at={yo} name="whoosh" volume={0.35} /><Sfx at={yo + 6} name="key" volume={0.3} /><Sfx at={sn} name="cash" volume={0.45} /><Sfx at={go} name="notify" volume={0.4} />
-    </AbsoluteFill>
-  );
-};
+    </div></div>
+    {t >= b && t < b + 4 && <AbsoluteFill style={{ background: YEL, opacity: 0.55 * (1 - (t - b) / 4) }} />}
+    <Sfx at={0} name="whoosh" volume={0.35} /><Sfx at={b} name="cash" volume={0.4} />
+  </AbsoluteFill>; };
+/** S2 · CAM-12 kart çevirme: ön yüz bakiye → arka yüz "haberin yok" */
+const S2: React.FC = () => { const { t } = useShot(); const f = r(t, 2, 14, 'cubicInOut');
+  return <AbsoluteFill><Dots />
+    <div style={persp}><div style={{ position: 'absolute', left: 110, top: 260, width: 860, height: 600, transformStyle: 'preserve-3d', transform: `rotateY(${f * 180}deg)` }}>
+      <div style={face}><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 150, color: INK, marginTop: 160 }}>8.450<span style={{ fontSize: 70 }}> TL</span></div></div>
+      <div style={{ ...face, transform: 'rotateY(180deg)', display: 'flex', alignItems: 'center', gap: 40 }}>
+        <div style={{ transform: `rotate(${Math.sin(t / 4) * 8}deg)` }}>{Ico.bellOff(2.2, t)}</div>
+        <div><TypeTitle t={t} at={12} text="HABERİN" size={92} /><TypeTitle t={t} at={20} text="YOK" size={120} color={RED} /></div>
+      </div>
+    </div></div>
+    <Sfx at={2} name="swish" volume={0.35} />
+  </AbsoluteFill>; };
+/** S3 · DAT-39 rota: DEVLET kartından SEN kartına kesik çizgi para yolu */
+const S3: React.FC = () => { const { t, T } = useShot(); const o = T('ödemeyi'); const d = r(t, 4, 14);
+  const node = (label: string, sub: string, color: string, x: number, y: number, at: number) => <div style={{ position: 'absolute', left: x, top: y, transform: `scale(${Math.min(1, r(t, at, 10, 'backOut'))}) translateY(${Math.sin((t + x) / 16) * 5}px)` }}><div style={{ boxSizing: 'border-box', width: 360, padding: '26px 30px', background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD }}><div style={{ fontFamily: F.m, fontSize: 26, color: C.dim }}>{sub}</div><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 64, color }}>{label}</div></div></div>;
+  return <AbsoluteFill style={{ transform: dropShake(t, [o]) }}><Dots />
+    {node('DEVLET', 'ödeme bekliyor', C.edv, 80, 240, 0)}
+    {node('SEN', 'hak sahibi', INK, 640, 680, 4)}
+    <svg data-free width="1080" height="1100" style={{ position: 'absolute', inset: 0 }}><path d="M300 420 C 300 620, 760 520, 800 680" fill="none" stroke={INK} strokeWidth="10" strokeDasharray="26 18" strokeDashoffset={-t * 4} opacity={d} /></svg>
+    {[0, 1, 2].map((i) => { const u = (((t / 30) + i / 3) % 1); const x = 300 + (800 - 300) * u, y = 420 + Math.sin(u * Math.PI) * 120 + u * 260; return d >= 1 ? <div key={i} data-free style={{ position: 'absolute', left: x - 35, top: y - 35 }}><Coin s={1} t={t + i * 6} /></div> : null; })}
+    <div style={{ position: 'absolute', left: 120, top: 760 }}><NDrop t={t} at={o} text="SANA AİT" bg={YEL} fg={INK} rot={-5} size={58} /></div>
+    <Sfx at={o} name="pop" volume={0.4} />
+  </AbsoluteFill>; };
+/** S4 · CAM-09 izometrik eğim + CMP-64 deste: 3 kaynak kartı eğik destede, söylendikçe öne çıkar */
+const S4: React.FC = () => { const { t, T } = useShot(); const at = [0, T('eski sigorta'), T('otomatik emeklilik')];
+  const items = [['SAĞLIK İADESİ', 'rapor · yol · emzirme', RED], ['SİGORTA ALACAĞI', 'fazla prim iadesi', C.blue], ['OTOMATİK BES', 'eski işyeri kesintisi', C.green]] as const;
+  const active = at.filter((a) => t >= a).length - 1;
+  return <AbsoluteFill><Dots />
+    <div style={{ ...persp, perspective: '2200px' }}><div style={{ position: 'absolute', left: 140, top: 300, width: 800, height: 560, transformStyle: 'preserve-3d', transform: `rotateX(${48 - r(t, 0, 16) * 8}deg) rotateZ(${-18 + Math.sin(t / 30) * 2}deg)` }}>
+      {items.map(([l, s, c], i) => { const on = i <= active; const lift = i === active ? r(t, at[i], 10, 'backOut') : on ? 1 : 0; const z = (2 - i) * 40 + lift * 120 * (i === active ? 1 : 0.35);
+        return <div key={l} style={{ position: 'absolute', inset: 0, transform: `translate3d(${i * 26}px, ${i * -40}px, ${z}px)`, opacity: on ? 1 : 0.35 }}>
+          <div style={{ boxSizing: 'border-box', width: 800, height: 300, padding: '40px 46px', background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD }}>
+            <div style={{ display: 'inline-block', padding: '6px 18px', background: c, border: `5px solid ${INK}`, borderRadius: 14, fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff' }}>{i + 1}</div>
+            <div style={{ marginTop: 18, fontFamily: F.d, fontWeight: 900, fontSize: 64, color: INK }}>{l}</div>
+            <div style={{ fontFamily: F.m, fontSize: 30, color: C.dim }}>{s}</div>
+          </div></div>; })}
+    </div></div>
+    {at.map((a, i) => <Sfx key={i} at={a} name="paper" volume={0.35} />)}
+  </AbsoluteFill>; };
+/** S5 · DAT-43 takvim yaprakları kopar + DAT-33 halka geri sayım */
+const S5: React.FC = () => { const { t, dur } = useShot(); const k = Math.min(1, t / Math.max(1, dur)); const day = 10 - Math.min(9, Math.floor(t / 3));
+  return <AbsoluteFill><Dots />
+    <div style={{ position: 'absolute', left: 90, top: 250 }}><Card w={500} h={560} pad={0}>
+      <div style={{ height: 120, background: RED, borderBottom: BORDER, borderRadius: '24px 24px 0 0', display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 50, color: '#fff' }}>YIL</div>
+      <div style={{ display: 'grid', placeItems: 'center', height: 400, fontFamily: F.d, fontWeight: 900, fontSize: 230, color: INK }}>{day}</div>
+      {t % 3 < 2 && <div data-free style={{ position: 'absolute', left: 0, top: 120, width: 500, height: 420, background: '#fff', borderTop: `4px dashed ${C.dim}`, transformOrigin: '0 0', transform: `rotate(${(t % 3) * 30}deg) translateY(${(t % 3) * 60}px)`, opacity: 1 - (t % 3) / 2 }} />}
+    </Card></div>
+    <svg width="380" height="380" viewBox="0 0 380 380" style={{ position: 'absolute', left: 620, top: 330 }}><circle cx="190" cy="190" r="150" fill="none" stroke="#EEF1F6" strokeWidth="36" /><circle cx="190" cy="190" r="150" fill="none" stroke={RED} strokeWidth="36" strokeDasharray={942} strokeDashoffset={942 * k} transform="rotate(-90 190 190)" strokeLinecap="round" /><circle cx="190" cy="190" r="150" fill="none" stroke={INK} strokeWidth="6" /><text x="190" y="215" textAnchor="middle" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize="70" fill={INK}>SÜRE</text></svg>
+    <Sfx at={0} name="riser" volume={0.3} />
+  </AbsoluteFill>; };
+/** S6 · TIM-79 tam ekran kırmızı flaş + sarsıntı, CMP-69 para kartı ikiye yırtılır, ZAMANAŞIMI damgası */
+const S6: React.FC = () => { const { t, T } = useShot(); const d = T('devlete'); const tear = r(t, 6, 14, 'cubicIn');
+  const half = (side: 1 | -1) => <div style={{ position: 'absolute', left: 140, top: 300, width: 800, height: 460, clipPath: side < 0 ? 'polygon(0 0, 52% 0, 47% 20%, 53% 42%, 46% 64%, 52% 82%, 48% 100%, 0 100%)' : 'polygon(52% 0, 100% 0, 100% 100%, 48% 100%, 52% 82%, 46% 64%, 53% 42%, 47% 20%)', transform: `translate(${side * tear * 70}px, ${tear * tear * 260}px) rotate(${side * tear * 9}deg)` }}>
+    <div style={{ boxSizing: 'border-box', width: 800, height: 460, padding: 46, background: '#fff', border: BORDER, borderRadius: 30 }}><div style={{ fontFamily: F.m, fontSize: 28, color: C.dim }}>adına bekleyen</div><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 150, color: INK }}>8.450<span style={{ fontSize: 70 }}> TL</span></div></div></div>;
+  return <AbsoluteFill style={{ transform: t < 14 ? `translate(${Math.sin(t * 3.1) * (14 - t)}px, ${Math.cos(t * 2.7) * (14 - t)}px)` : dropShake(t, [d]) }}><Dots />
+    {half(-1)}{half(1)}
+    <div style={{ position: 'absolute', left: 170, top: 230 }}><NStamp t={t} at={2} text="ZAMANAŞIMI" size={100} /></div>
+    <div style={{ position: 'absolute', left: 330, top: 860 }}><NDrop t={t} at={d} text="DEVLETE GEÇER" size={56} rot={4} /></div>
+    {t < 6 && <AbsoluteFill style={{ background: RED, opacity: t < 2 ? 0.85 : 0.85 * (1 - (t - 2) / 4) }} />}
+    <Sfx at={0} name="impact" volume={0.55} /><Sfx at={2} name="stamp" volume={0.45} /><Sfx at={6} name="paper" volume={0.4} /><Sfx at={d} name="swish" volume={0.3} />
+  </AbsoluteFill>; };
+/** S7 · CAM-15 pivot: köşesinden sallanarak gelen yapışkan not; PARA el yazısı gibi çizilir; yorum düğmesine ok */
+const S7: React.FC = () => { const { t } = useShot(); const sw = r(t, 0, 18, 'backOut'); const write = r(t, 6, 16, 'linear');
+  return <AbsoluteFill><Dots />
+    <div style={{ position: 'absolute', left: 170, top: 240, width: 740, height: 600, transformOrigin: '0 0', transform: `rotate(${(1 - sw) * -40 + Math.sin(t / 12) * 1.5 - 3}deg)` }}>
+      <div style={{ boxSizing: 'border-box', width: 740, height: 600, padding: 50, background: YEL, border: BORDER, borderRadius: 18, boxShadow: HARD }}>
+        <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 46, color: INK }}>yorumlara yaz:</div>
+        <svg width="640" height="300" viewBox="0 0 640 300" style={{ marginTop: 20 }}><text x="10" y="230" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize="240" fill="none" stroke={INK} strokeWidth="8" strokeDasharray="1600" strokeDashoffset={1600 * (1 - write)}>PARA</text><text x="10" y="230" fontFamily="'Archivo Variable', sans-serif" fontWeight={900} fontSize="240" fill={RED} opacity={r(t, 20, 6)}>PARA</text></svg>
+      </div>
+      <div style={{ position: 'absolute', left: 330, top: -30, width: 90, height: 60, background: 'rgba(255,255,255,0.7)', border: `4px solid ${INK}`, transform: 'rotate(-4deg)' }} />
+    </div>
+    <svg data-free width="400" height="320" viewBox="0 0 400 320" style={{ position: 'absolute', left: 640, top: 860, opacity: r(t, 22, 6) }}><path d="M30 20 Q260 30 330 250" fill="none" stroke={RED} strokeWidth="14" strokeLinecap="round" strokeDasharray="460" strokeDashoffset={460 * (1 - r(t, 22, 12))} /><polygon points="300,240 360,240 332,300" fill={RED} /></svg>
+    <Sfx at={0} name="swish" volume={0.35} /><Sfx at={6} name="paper" volume={0.3} /><Sfx at={20} name="pop" volume={0.4} />
+  </AbsoluteFill>; };
+/** S8 · CMP-65 iris açılış + UI-30 sohbet: rehber gönderildi */
+const S8: React.FC = () => { const { t, T } = useShot(); const g = T('göndereyim'); const iris = r(t, 0, 12, 'cubicOut');
+  const bubble = (txt: string, at: number, mine: boolean, y: number) => t < at ? null : <div style={{ position: 'absolute', top: y, [mine ? 'right' : 'left']: 110, maxWidth: 640, padding: '24px 30px', background: mine ? INK : '#fff', color: mine ? '#fff' : INK, border: BORDER, borderRadius: mine ? '30px 30px 8px 30px' : '30px 30px 30px 8px', boxShadow: `10px 10px 0 ${INK}`, fontFamily: F.d, fontWeight: 900, fontSize: 46, transform: `scale(${Math.min(1, r(t, at, 9, 'backOut'))})`, transformOrigin: mine ? '100% 100%' : '0 100%' }}>{txt}</div>;
+  return <AbsoluteFill style={{ clipPath: `circle(${iris * 120}% at 50% 40%)` }}><Dots />
+    {bubble('PARA', 2, true, 280)}
+    {bubble('Rehberin hazır ✓', g, false, 470)}
+    {t >= g + 6 && <div style={{ position: 'absolute', left: 110, top: 660, display: 'flex', gap: 18 }}>{['SGK', 'BES', 'BANKA'].map((x, i) => <div key={x} style={{ padding: '12px 24px', background: [RED, C.blue, C.green][i], border: `5px solid ${INK}`, borderRadius: 16, fontFamily: F.d, fontWeight: 900, fontSize: 36, color: '#fff', transform: `scale(${Math.min(1, r(t, g + 6 + i * 3, 8, 'backOut'))})` }}>{x}</div>)}</div>}
+    <Burst t={t} at={g} x={540} y={540} n={16} colors={[YEL, RED, C.blue, C.green]} />
+    <Sfx at={2} name="pop" volume={0.35} /><Sfx at={g} name="notify" volume={0.45} />
+  </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [
-  { at: "e-Devlet'te adına", C: World, sfx: null,
-    uses: ['birikmiş', 'haberin', 'devletin', 'Sağlık', 'eski sigorta', 'otomatik emeklilik', 'zamanında', 'zamanaşımına', 'devlete', 'Yorumlara', 'saniyeler', 'göndereyim'],
-    host: [
-      { g: 'point', e: 'saskin', place: 'stage' }, { at: 'haberin', g: 'shrug', e: 'suphe', place: 'stage' }, { at: 'devletin', g: 'explain', e: 'mutlu', place: 'stage' },
-      { at: 'Sağlık', g: 'point', e: 'normal', place: 'stage' }, { at: 'zamanında', g: 'stop', e: 'ciddi', place: 'stage' }, { at: 'zamanaşımına', g: 'facepalm', e: 'uzgun', place: 'stage' },
-      { at: 'Yorumlara', g: 'pointDown', e: 'mutlu', place: 'stage' }, { at: 'saniyeler', g: 'celebrate', e: 'mutlu', place: 'stage' },
-    ] },
+  { at: "e-Devlet'te adına", C: S1, sfx: null, uses: ['birikmiş'], host: [{ g: 'point', e: 'saskin', place: 'stage' }] },
+  { at: 'ama haberin', C: S2, host: [{ g: 'shrug', e: 'suphe', place: 'stage' }] },
+  { at: 'devletin sana', C: S3, uses: ['ödemeyi'], host: [{ g: 'explain', e: 'mutlu', place: 'stage' }] },
+  { at: 'Sağlık iadeleri', C: S4, uses: ['eski sigorta', 'otomatik emeklilik'], host: [{ g: 'point', place: 'stage' }] },
+  { at: 'zamanında çekilmezse', C: S5, host: [{ g: 'stop', e: 'ciddi', place: 'stage' }] },
+  { at: 'zamanaşımına', C: S6, sfx: null, uses: ['devlete'], host: [{ g: 'facepalm', e: 'uzgun', place: 'stage' }] },
+  { at: 'Yorumlara PARA', C: S7, sfx: 'riser', host: [{ g: 'pointDown', e: 'mutlu', place: 'stage' }] },
+  { at: "e-Devlet'ten unutulan", C: S8, uses: ['göndereyim'], host: [{ g: 'celebrate', e: 'mutlu', place: 'stage' }] },
 ];
