@@ -1,0 +1,64 @@
+{
+  "id": "VID_002_K7",
+  "title": "Ders Notu · MERSİS Kilidi",
+  "category": "Kısa · deneme",
+  "durationSec": 17.007407407407406,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Kimlik bilgilerin",
+      "startSec": 0,
+      "endSec": 2.256,
+      "chapter": null,
+      "narration": "Kimlik bilgilerin sızdıysa, haberin bile olmadan"
+    },
+    {
+      "id": "S02",
+      "at": "adına şirket",
+      "startSec": 2.256,
+      "endSec": 3.397,
+      "chapter": null,
+      "narration": "adına şirket açılıp"
+    },
+    {
+      "id": "S03",
+      "at": "milyonlarca lira",
+      "startSec": 3.397,
+      "endSec": 5.975,
+      "chapter": null,
+      "narration": "milyonlarca lira vergi ve icra borcuna sokulabilirsin."
+    },
+    {
+      "id": "S04",
+      "at": "Çoğu kişi",
+      "startSec": 5.975,
+      "endSec": 8.412,
+      "chapter": null,
+      "narration": "Çoğu kişi bunu kapısına haciz kağıdı gelince öğreniyor."
+    },
+    {
+      "id": "S05",
+      "at": "Ama e-Devlet'te",
+      "startSec": 8.412,
+      "endSec": 10.145,
+      "chapter": null,
+      "narration": "Ama e-Devlet'te tek bir kilidi açtığında"
+    },
+    {
+      "id": "S06",
+      "at": "senin onayın",
+      "startSec": 10.145,
+      "endSec": 12.856,
+      "chapter": null,
+      "narration": "senin onayın olmadan kimse adına şirket kuramıyor."
+    },
+    {
+      "id": "S07",
+      "at": "Yorumlara KORUMA",
+      "startSec": 12.856,
+      "endSec": 17.807,
+      "chapter": null,
+      "narration": "Yorumlara KORUMA yaz, bu güvenlik kilidini nasıl açacağını adım adım hemen göndereyim."
+    }
+  ]
+}
