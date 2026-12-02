@@ -10,8 +10,8 @@ import { sp } from './fx';
 export const INK = '#0B0D12';
 export const YEL = '#FFD23F';
 export const RED = '#E5302F';
-export const BORDER = `6px solid ${INK}`;
-export const HARD = `12px 12px 0 ${INK}`;
+export const BORDER = `7px solid ${INK}`;
+export const HARD = `14px 14px 0 ${INK}`;
 
 /** zemin: beyaz + çok soluk nokta ızgara */
 export const Dots: React.FC = () => (
@@ -19,13 +19,14 @@ export const Dots: React.FC = () => (
 );
 /** giriş: yerinde büyüme + bulanıklıktan netleşme (TIM-82) + önemli girişte hafif 3 px sarsıntı (CAM-08) */
 export const Enter: React.FC<{ t: number; at?: number; children: React.ReactNode; shake?: boolean; style?: React.CSSProperties }> = ({ t, at = 0, children, shake, style }) => {
-  if (t < at) return null; const p = r(t, at, 9); const s = sp(t, at, 12);
+  if (t < at) return null; const p = r(t, at, 9); const s = sp(t, at, 14);
   const k = shake && t - at < 10 ? (1 - (t - at) / 10) * 3 : 0;
-  return <div style={{ position: 'absolute', transform: `translate(${Math.sin(t * 3) * k}px, ${Math.cos(t * 3.4) * k}px) scale(${Math.min(1.02, 0.9 + 0.1 * s)})`, filter: `blur(${(1 - p) * 10}px)`, opacity: Math.min(1, p * 1.4), ...style }}>{children}</div>;
+  const fl = Math.sin((t + at * 7) / 17) * 4, rot = Math.sin((t + at * 5) / 23) * 0.35; // sürekli hafif süzülme: 2 sn'den uzun durağanlık yok
+  return <div style={{ position: 'absolute', transform: `translate(${Math.sin(t * 3) * k}px, ${Math.cos(t * 3.4) * k + fl}px) rotate(${rot}deg) scale(${Math.min(1.03, 0.86 + 0.14 * s)})`, filter: `blur(${(1 - p) * 10}px)`, opacity: Math.min(1, p * 1.4), ...style }}>{children}</div>;
 };
 /** kart: kalın çerçeve + sert gölge; sol üstte sarı fosforlu başlık etiketi */
 export const Card: React.FC<{ w?: number; h?: number; tag?: React.ReactNode; children?: React.ReactNode; style?: React.CSSProperties; pad?: number }> = ({ w = 940, h = 700, tag, children, style, pad = 44 }) => (
-  <div style={{ position: 'relative', boxSizing: 'border-box', width: w, height: h, padding: pad, background: '#fff', border: BORDER, borderRadius: 18, boxShadow: HARD, ...style }}>
+  <div style={{ position: 'relative', boxSizing: 'border-box', width: w, height: h, padding: pad, background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD, ...style }}>
     {tag && <div style={{ marginBottom: 18 }}>{tag}</div>}
     {children}
   </div>
@@ -52,9 +53,16 @@ export const NStamp: React.FC<{ t: number; at: number; text: string; color?: str
   if (t < at) return null; const p = r(t, at, 6, 'backOut');
   return <div style={{ display: 'inline-block', padding: '10px 30px', border: `10px solid ${color}`, borderRadius: 16, color, fontFamily: F.d, fontWeight: 900, fontSize: size, letterSpacing: '0.02em', transform: `rotate(${rot}deg) scale(${1.6 - 0.6 * p})`, opacity: Math.min(1, p * 2), background: 'rgba(255,255,255,0.85)' }}>{text}</div>;
 };
+/** önemli kelime: yukarıdan damga gibi düşen etiket (yerçekimi + sekme); `dropShake` ile ekran hafif sarsılır */
+export const NDrop: React.FC<{ t: number; at: number; text: string; bg?: string; fg?: string; rot?: number; size?: number }> = ({ t, at, text, bg = RED, fg = '#fff', rot = -6, size = 54 }) => {
+  if (t < at) return null; const p = Math.min(1, (t - at) / 7); const fall = (1 - p * p) * -160; const b = t - at >= 7 && t - at < 13 ? Math.sin(((t - at - 7) / 6) * Math.PI) * -14 : 0;
+  return <div style={{ display: 'inline-block', padding: '12px 28px', background: bg, color: fg, border: BORDER, borderRadius: 22, boxShadow: `10px 10px 0 ${INK}`, fontFamily: F.d, fontWeight: 900, fontSize: size, whiteSpace: 'nowrap', transform: `translateY(${fall + b}px) rotate(${rot * (1 - p) * 2 + rot}deg) scale(${1.25 - 0.25 * p})`, opacity: Math.min(1, p * 2) }}>{text}</div>;
+};
+/** ekran sarsıntısı (önemli kelimelerde, hafif): kök kapsayıcıya transform olarak uygula */
+export const dropShake = (t: number, ats: number[]) => { const a = ats.filter((x) => t >= x + 6 && t < x + 14).pop(); if (a === undefined) return 'none'; const q = 1 - (t - a - 6) / 8; return `translate(${Math.sin(t * 3.1) * 5 * q}px, ${Math.cos(t * 2.7) * 5 * q}px)`; };
 /** UI-19 numaralı satır: renkli numara kutusu + ikon + başlık + mono alt yazı (+ istenirse üstü çizili) */
 export const Row: React.FC<{ n: number; color: string; icon: React.ReactNode; title: string; sub: string; strike?: number; w?: number }> = ({ n, color, icon, title, sub, strike = 0, w = 920 }) => (
-  <div style={{ position: 'relative', boxSizing: 'border-box', display: 'flex', alignItems: 'center', gap: 28, width: w, padding: '22px 30px', background: '#fff', border: BORDER, borderRadius: 18, boxShadow: `10px 10px 0 ${INK}` }}>
+  <div style={{ position: 'relative', boxSizing: 'border-box', display: 'flex', alignItems: 'center', gap: 28, width: w, padding: '22px 30px', background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD }}>
     <div style={{ width: 86, height: 86, borderRadius: 16, background: color, border: BORDER, display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 52, color: '#fff' }}>{n}</div>
     <div style={{ width: 90, height: 76, borderRadius: 12, border: BORDER, display: 'grid', placeItems: 'center' }}>{icon}</div>
     <div>
@@ -122,14 +130,14 @@ export const CommentEnd: React.FC<{ t: number; word: string; send?: number }> = 
   const prog = Math.min(1, t / 60);
   return <AbsoluteFill>
     <Enter t={t} at={0} style={{ left: 70, top: 220 }}>
-      <div style={{ display: 'flex', boxSizing: 'border-box', alignItems: 'center', gap: 24, width: 940, padding: '24px 30px', background: '#fff', border: BORDER, borderRadius: 22, boxShadow: HARD }}>
+      <div style={{ display: 'flex', boxSizing: 'border-box', alignItems: 'center', gap: 24, width: 940, padding: '24px 30px', background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD }}>
         {Ico.user(1.1)}
         <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 76, color: INK }}>{word.slice(0, n)}{n < word.length && <span style={{ color: RED }}>|</span>}</div>
         <div style={{ marginLeft: 'auto', width: 110, height: 110, borderRadius: 999, background: RED, border: BORDER, display: 'grid', placeItems: 'center', transform: `scale(${t >= send ? 1 + 0.12 * Math.max(0, 1 - (t - send) / 8) : 1})` }}>{Ico.send(1.2)}</div>
       </div>
     </Enter>
     <Enter t={t} at={6} style={{ left: 80, top: 470 }}>
-      <div style={{ boxSizing: 'border-box', width: 500, height: 380, padding: 20, background: '#fff', border: BORDER, borderRadius: 20, boxShadow: `10px 10px 0 ${INK}` }}>
+      <div style={{ boxSizing: 'border-box', width: 500, height: 380, padding: 20, background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD }}>
         <div style={{ position: 'relative', height: 250, border: BORDER, borderRadius: 14 }}>
           <div style={{ position: 'absolute', left: 16, top: 16, width: 54, height: 54, borderRadius: 999, background: RED, border: `4px solid ${INK}` }} />
           <div style={{ position: 'absolute', right: 16, top: 16, padding: '4px 14px', borderRadius: 8, background: INK, fontFamily: F.m, fontSize: 24, color: '#fff' }}>0:{String(Math.floor(prog * 23)).padStart(2, '0')} / 0:23</div>
@@ -140,7 +148,7 @@ export const CommentEnd: React.FC<{ t: number; word: string; send?: number }> = 
       </div>
     </Enter>
     <Enter t={t} at={9} style={{ left: 620, top: 470 }}>
-      <div style={{ boxSizing: 'border-box', width: 380, height: 380, padding: 20, background: '#fff', border: BORDER, borderRadius: 20, boxShadow: `10px 10px 0 ${INK}` }}>
+      <div style={{ boxSizing: 'border-box', width: 380, height: 380, padding: 20, background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD }}>
         <div style={{ margin: '20px auto 0', width: 170, height: 220, border: `5px solid ${INK}`, borderRadius: 8, padding: 16 }}>{[0, 1, 2, 3].map((i) => <div key={i} style={{ marginTop: 12, height: 8, width: `${90 - i * 12}%`, background: '#C9CEDA', borderRadius: 4 }} />)}</div>
         <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: 30, fontFamily: F.m, fontSize: 26, color: C.dim }}>rehber.pdf <span style={{ padding: '2px 12px', background: YEL, border: `4px solid ${INK}`, borderRadius: 8, fontFamily: F.d, fontWeight: 900, color: INK }}>PDF</span></div>
       </div>

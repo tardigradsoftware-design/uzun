@@ -217,6 +217,11 @@ const CaptionV: React.FC<{ words: Word[]; now: number; top?: number }> = ({ word
   </div>
 );
 
+/** sahne geçişi "içe dalış": yeni sahne derinden büyüyerek (0.86→1, asla >1) ve bulanıklıktan netleşerek gelir — 7 kare */
+const DiveIn: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const f = useCurrentFrame(); const { fps } = useVideoConfig(); const p = EASE.expoOut(clamp(f / Math.round((7 * fps) / 30)));
+  return <AbsoluteFill style={{ transform: `scale(${0.86 + 0.14 * p})`, filter: p < 1 ? `blur(${(1 - p) * 16}px)` : undefined }}>{children}</AbsoluteFill>;
+};
 /** "Ders Notu" altyazısı: ikişer kelime; söylenen kelime kırmızı hap içinde beyaz, söylenmemiş gri; üstte önceki çift soluk */
 const CaptionNote: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => {
   let i = -1; for (let k = 0; k < words.length; k++) { if (words[k].start <= now) i = k; else break; }
@@ -257,7 +262,7 @@ export function makeShort(meta: TempoMeta, shots: Shot[], raw: Alignment) {
           return (
             <Sequence key={s.id} name={`${s.id} · ${s.at}`} from={from} durationInFrames={Math.max(1, to - from)}>
               <ShotCtx.Provider value={{ T, dur: ((to - from) / fps) * TICK }}>
-                <ShotCam shot={s} k={k} beats={beatsBy[k]}><s.C /></ShotCam>
+                {meta.shortLayout === 'note' ? <DiveIn><ShotCam shot={s} k={k} beats={beatsBy[k]}><s.C /></ShotCam></DiveIn> : <ShotCam shot={s} k={k} beats={beatsBy[k]}><s.C /></ShotCam>}
                 {s.sfx !== null && <Sfx at={0} name={s.sfx ?? (k % 2 ? 'whoosh' : 'swish')} volume={s.sfx === 'impact' ? 0.4 : s.sfx === 'riser' ? 0.3 : 0.2} />}
               </ShotCtx.Provider>
             </Sequence>
