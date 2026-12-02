@@ -264,7 +264,7 @@ export function makeShort(meta: TempoMeta, shots: Shot[], raw: Alignment) {
             <Sequence key={s.id} name={`${s.id} · ${s.at}`} from={from} durationInFrames={Math.max(1, to - from)}>
               <ShotCtx.Provider value={{ T, dur: ((to - from) / fps) * TICK }}>
                 {meta.shortLayout === 'note' && k > 0 ? <DiveIn><ShotCam shot={s} k={k} beats={beatsBy[k]}><s.C /></ShotCam></DiveIn> : <ShotCam shot={s} k={k} beats={beatsBy[k]}><s.C /></ShotCam>}
-                {s.sfx !== null && <Sfx at={0} name={s.sfx ?? (k % 2 ? 'whoosh' : 'swish')} volume={s.sfx === 'impact' ? 0.4 : s.sfx === 'riser' ? 0.3 : 0.2} />}
+                {s.sfx !== null && <Sfx at={0} name={s.sfx ?? (k % 2 ? 'whoosh' : 'swish')} volume={(s.sfx === 'impact' ? 0.4 : s.sfx === 'riser' ? 0.3 : 0.2) * 0.45} />}
               </ShotCtx.Provider>
             </Sequence>
           );

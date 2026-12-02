@@ -165,10 +165,12 @@ export const CommentEnd: React.FC<{ t: number; word: string; send?: number }> = 
   </AbsoluteFill>;
 };
 
+/** kısa videolarda efekt sesi genel kısığı (seslendirmenin altında kalsın; kullanıcı: "çok yüksek") */
+export const SFX_GAIN = 0.45;
 /** kısa videolar için ses: aynı ses art arda tekdüze olmasın diye her çalınışta hafif farklı perde/hız (0.9–1.12) */
 export const SfxV: React.FC<{ at: number; name: SfxName; volume?: number; rate?: number }> = ({ at, name, volume = 0.3, rate }) => {
   const { fps } = useVideoConfig(); const pr = rate ?? 0.9 + (((Math.round(at * 13) + name.length * 7) % 11) / 11) * 0.22;
-  return <Sequence from={Math.max(0, Math.round((at * fps) / TICK))} durationInFrames={Math.round(fps * 1.8)} layout="none"><Audio src={staticFile(`sfx/${name}.wav`)} volume={volume} playbackRate={pr} /></Sequence>;
+  return <Sequence from={Math.max(0, Math.round((at * fps) / TICK))} durationInFrames={Math.round(fps * 1.8)} layout="none"><Audio src={staticFile(`sfx/${name}.wav`)} volume={volume * SFX_GAIN} playbackRate={pr} /></Sequence>;
 };
 
 /** Kurum rozeti: kurumsal renk + sade, logoyu çağrıştıran genel simge + adı (birebir logo kopyası DEĞİL). Söylendiği an 3B dönerek (Orbit) gelir. */
