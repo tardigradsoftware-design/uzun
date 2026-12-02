@@ -19,3 +19,4 @@ logs/*/*
 preview/dist/
 src/preview/media.generated.json
 src/preview/list.generated.ts
+preview/lab/
