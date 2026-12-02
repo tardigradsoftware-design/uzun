@@ -33,7 +33,7 @@ const S1: React.FC = () => { const { t, T } = useShot(); const s = T('sızdıysa
     </MorphCard>
     {FIELDS.map((l, i) => { const q = Math.min(1, Math.max(0, (t - 6 - i * 2) / 16)); if (q <= 0) return null; const ang = [-2.4, -0.7, 0.4, 2.3, 1.6][i]; return <div key={l} data-free style={{ position: 'absolute', left: 540 + Math.cos(ang) * q * 520 - 90, top: 560 + Math.sin(ang) * q * 560 - 30, padding: '10px 18px', background: '#fff', border: BORDER, borderRadius: 14, fontFamily: F.m, fontWeight: 700, fontSize: 28, color: INK, transform: `rotate(${q * (i % 2 ? 20 : -20)}deg)`, opacity: 1 - q * 0.5 }}>{l}</div>; })}
     {slice && <AbsoluteFill style={{ background: RED, opacity: t % 2 ? 0.22 : 0.08 }} />}
-    <div style={{ position: 'absolute', left: 620, top: 160 }}><NDrop t={t} at={s} text="SIZDI" size={64} rot={6} /></div>
+    <div style={{ position: 'absolute', left: 600, top: 240 }}><NDrop t={t} at={s} text="SIZDI" size={64} rot={6} /></div>
     <SfxV at={0} name="whoosh" volume={0.4} /><SfxV at={4} name="impact" volume={0.4} /><SfxV at={6} name="tear" volume={0.3} /><SfxV at={s} name="thud" volume={0.4} />
   </AbsoluteFill>; };
 /** S2 · kartvizit */
@@ -56,15 +56,15 @@ const S3: React.FC = () => { const { t, T } = useShot(); const v = T('vergi'), i
       </div>
     </MorphCard>
     <AbsoluteFill style={{ background: RED, opacity: 0.12 * Math.max(0, Math.sin(t / 4)) }} />
-    <div style={{ position: 'absolute', left: 140, top: 160 }}><NDrop t={t} at={v} text="VERGİ" size={56} rot={-4} /></div>
-    <div style={{ position: 'absolute', left: 620, top: 180 }}><NDrop t={t} at={i} text="İCRA" bg={INK} size={56} rot={5} /></div>
+    <div style={{ position: 'absolute', left: 140, top: 250 }}><NDrop t={t} at={v} text="VERGİ" size={56} rot={-4} /></div>
+    <div style={{ position: 'absolute', left: 620, top: 260 }}><NDrop t={t} at={i} text="İCRA" bg={INK} size={56} rot={5} /></div>
     {bars.map(([, d], k) => <SfxV key={k} at={d} name="thud" volume={0.25} />)}<SfxV at={v} name="impact" volume={0.3} /><SfxV at={i} name="impact" volume={0.3} />
   </AbsoluteFill>; };
 /** S4 · sinema bantları + kapı altından zarf */
 const S4: React.FC = () => { const { t, T } = useShot(); const h = T('haciz'); const lb = r(t, 0, 10); const slide = r(t, h - 2, 14, 'cubicOut');
   return <AbsoluteFill><Dots />
     <div style={{ position: 'absolute', left: 280, top: 230, transform: `translateX(${(t % 20 < 3 ? Math.sin(t * 6) * 6 : 0)}px)` }}>{Ico.door(1.6, t)}</div>
-    <div style={{ position: 'absolute', left: 220, top: 760 + (1 - slide) * 0, transform: `translateX(${(1 - slide) * -500}px) rotate(-4deg)`, clipPath: 'polygon(0 0, 100% 0, 97% 20%, 100% 40%, 96% 60%, 100% 80%, 97% 100%, 0 100%)' }}>
+    <div style={{ position: 'absolute', left: 220, top: 760 + (1 - slide) * 0, transform: `translateX(${(1 - slide) * -120}px) rotate(-4deg)`, opacity: Math.min(1, slide * 2), clipPath: 'polygon(0 0, 100% 0, 97% 20%, 100% 40%, 96% 60%, 100% 80%, 97% 100%, 0 100%)' }}>
       <div style={{ boxSizing: 'border-box', width: 600, height: 170, padding: '26px 34px', background: '#fff', border: BORDER, borderRadius: 14, boxShadow: HARD }}><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 72, color: RED }}>HACİZ</div><div style={{ fontFamily: F.m, fontSize: 24, color: C.dim }}>tebligat · temsilî</div></div>
     </div>
     <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 130 * lb, background: INK }} /><div style={{ position: 'absolute', left: 0, right: 0, top: 1100 - 130 * lb, height: 130 * lb, background: INK }} />
@@ -95,7 +95,7 @@ const S7: React.FC = () => { const { t, T } = useShot(); const ad = T('adım'), 
   const word = 'KORUMA'.slice(0, Math.max(0, Math.min(6, Math.floor((t - 2) / 1.6))));
   return <AbsoluteFill><Dots />
     <div style={{ position: 'absolute', left: 110, top: 170, width: 860, boxSizing: 'border-box', padding: '22px 30px', background: '#fff', border: BORDER, borderRadius: 26, boxShadow: HARD, display: 'flex', alignItems: 'center', gap: 20, transform: `scale(${pop(t, 0)})` }}>{Ico.user(1)}<span style={{ fontFamily: F.d, fontWeight: 900, fontSize: 70, color: INK }}>{word}<span style={{ color: RED, opacity: Math.floor(t / 4) % 2 }}>|</span></span></div>
-    <div style={{ position: 'absolute', left: 140, top: 400, width: 800, height: 520, transform: `translate(${fly * 900}px, ${-fly * 700}px) rotate(${-fly * 25}deg) scale(${1 - fly * 0.5})` }}>
+    <div data-free style={{ position: 'absolute', left: 140, top: 400, width: 800, height: 520, transform: `translate(${fly * 900}px, ${-fly * 700}px) rotate(${-fly * 25}deg) scale(${1 - fly * 0.5})` }}>
       <div style={{ position: 'absolute', left: 80, top: 30 - (1 - flap) * 40, display: 'flex', gap: 40, zIndex: 1, opacity: 1 - flap }}><div style={{ transform: `scale(${pop(t, ad)}) rotate(-4deg)` }}><FileTile kind="VİDEO" t={t} /></div><div style={{ transform: `scale(${pop(t, ad + 4)}) rotate(4deg)` }}><FileTile kind="PDF" t={t} /></div></div>
       <div style={{ position: 'absolute', left: 0, top: 200, width: 800, height: 320, boxSizing: 'border-box', background: '#FFF6DA', border: BORDER, borderRadius: 18, boxShadow: HARD, zIndex: 2 }} />
       <svg data-free width="800" height="520" style={{ position: 'absolute', left: 0, top: 0, zIndex: 3 }}><path d={`M8 208 L400 ${208 + 190 * flap - 190 * (1 - flap)} L792 208`} fill="#FFEAB0" stroke={INK} strokeWidth="7" strokeLinejoin="round" /></svg>

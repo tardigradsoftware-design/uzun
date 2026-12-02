@@ -71,7 +71,7 @@ const S5: React.FC = () => { const { t, T } = useShot(); const k = T('kuruş'); 
       <div style={{ fontFamily: F.m, fontSize: 30, color: '#5B6585' }}>ilave ücret</div>
       <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 170, color: '#0E8F7A', lineHeight: 1 }}>0 TL</div>
     </div>
-    <div style={{ position: 'absolute', left: 520, top: 160 }}><NDrop t={t} at={k} text="TEK KURUŞ YOK" bg={YEL} fg={INK} size={48} rot={5} /></div>
+    <div style={{ position: 'absolute', left: 460, top: 250 }}><NDrop t={t} at={k} text="TEK KURUŞ YOK" bg={YEL} fg={INK} size={48} rot={5} /></div>
     {[0, 12, 24, 36].map((a) => <SfxV key={a} at={a} name="tick" volume={0.25} rate={1.4} />)}<SfxV at={k + 6} name="thud" volume={0.4} />
   </AbsoluteFill>; };
 /** S6 · klasör kapanışı */

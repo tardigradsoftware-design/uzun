@@ -6,8 +6,8 @@ import { SHORTS } from './list.generated';
 
 const App: React.FC = () => {
   const ids = SHORTS.map((s) => s.id);
-  const initial = (typeof location !== 'undefined' && location.hash.slice(1)) || ids[ids.length - 1];
-  const [id, setId] = useState(ids.includes(initial) ? initial : ids[ids.length - 1]);
+  const initial = (typeof location !== "undefined" && location.hash.slice(1)) || ids[0];
+  const [id, setId] = useState(ids.includes(initial) ? initial : ids[0]);
   const v = SHORTS.find((s) => s.id === id)!;
   return (
     <div style={{ maxWidth: 520, margin: '0 auto', padding: 12, fontFamily: 'system-ui, sans-serif' }}>

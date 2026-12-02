@@ -53,7 +53,7 @@ const S3: React.FC = () => { const { t, T } = useShot(); const o = T('ödeme'); 
       <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 140, color: INK }}>{v.toLocaleString('tr-TR')} TL</div>
     </div>
     {[0, 1, 2].map((i) => <div key={i} data-free style={{ position: 'absolute', left: 820 + i * 40, top: 300 - ((t * 4 + i * 30) % 120), fontFamily: F.d, fontWeight: 900, fontSize: 60, color: RED, opacity: 0.8 }}>↑</div>)}
-    <div style={{ position: 'absolute', left: 230, top: 720 }}><NStamp t={t} at={o} text="SAKIN ÖDEME" size={84} /></div>
+    <div style={{ position: 'absolute', left: 200, top: 720 }}><NStamp t={t} at={o} text="SAKIN ÖDEME" size={80} /></div>
     {[0, 6, 12, 18].map((a) => <SfxV key={a} at={a} name="key" volume={0.2} rate={0.7 + a / 30} />)}<SfxV at={o} name="stamp" volume={0.5} />
   </AbsoluteFill>; };
 /** S4 · 6 ay çizgisi + terazi */
@@ -80,7 +80,7 @@ const S5: React.FC = () => { const { t, T } = useShot(); const sf = T('sıfır')
   const fall = (at: number) => Math.min(1, Math.max(0, (t - at) / 10));
   return <AbsoluteFill><Dots />
     <div style={{ position: 'absolute', left: 110, top: 150, width: 860, boxSizing: 'border-box', padding: '20px 30px', background: '#fff', border: BORDER, borderRadius: 26, boxShadow: HARD, display: 'flex', alignItems: 'center', gap: 18 }}>{Ico.user(1)}<span style={{ fontFamily: F.d, fontWeight: 900, fontSize: 70, color: INK }}>{word}<span style={{ color: RED, opacity: Math.floor(t / 4) % 2 }}>|</span></span></div>
-    <div style={{ position: 'absolute', left: 190, top: 380, width: 700, height: 560, transform: `translateX(${out * 900}px) rotate(${out * 10}deg)` }}>
+    <div data-free style={{ position: 'absolute', left: 190, top: 380, width: 700, height: 560, transform: `translateX(${out * 900}px) rotate(${out * 10}deg)` }}>
       {t >= sf && <div style={{ position: 'absolute', left: 90, top: -200 + fall(sf) * 300, transform: 'scale(0.8) rotate(-6deg)', opacity: 1 - close }}><FileTile kind="VİDEO" t={t} /></div>}
       {t >= sf + 6 && <div style={{ position: 'absolute', left: 360, top: -200 + fall(sf + 6) * 300, transform: 'scale(0.8) rotate(6deg)', opacity: 1 - close }}><FileTile kind="PDF" t={t} /></div>}
       <div style={{ position: 'absolute', left: 0, top: 220, width: 700, height: 340, background: '#D9A867', border: BORDER, borderRadius: 14, boxShadow: HARD }} />

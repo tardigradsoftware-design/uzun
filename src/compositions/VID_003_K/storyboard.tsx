@@ -30,7 +30,7 @@ const S1: React.FC = () => { const { t, T } = useShot(); const k = T('kesilen');
       <div style={{ marginTop: 26, fontFamily: F.d, fontWeight: 900, fontSize: 120, color: INK }}>100.000<span style={{ fontSize: 56 }}> TL</span></div>
       <div style={{ fontFamily: F.m, fontSize: 24, color: C.dim }}>temsilî</div>
     </MorphCard>
-    <div style={{ position: 'absolute', left: 620, top: 600 + fall * 420, transform: `rotate(${fall * 25 - 4}deg)`, opacity: t >= k + 4 ? 1 : 0 }}><div style={{ padding: '18px 26px', background: YEL, border: BORDER, borderRadius: 16, boxShadow: `8px 8px 0 ${INK}`, fontFamily: F.d, fontWeight: 900, fontSize: 40, color: INK }}>HAYAT SİGORTASI<div style={{ color: RED }}>−8.500 TL</div></div></div>
+    <div data-free style={{ position: 'absolute', left: 620, top: 600 + fall * 420, transform: `rotate(${fall * 25 - 4}deg)`, opacity: t >= k + 4 ? 1 : 0 }}><div style={{ padding: '18px 26px', background: YEL, border: BORDER, borderRadius: 16, boxShadow: `8px 8px 0 ${INK}`, fontFamily: F.d, fontWeight: 900, fontSize: 40, color: INK }}>HAYAT SİGORTASI<div style={{ color: RED }}>−8.500 TL</div></div></div>
     {t >= k - 4 && <svg data-free width="1080" height="1100" style={{ position: 'absolute', inset: 0 }}><line x1={0} y1={560} x2={1080 * cut} y2={560 + 220 * cut} stroke={RED} strokeWidth="8" strokeDasharray="22 14" /></svg>}
     {t >= k - 4 && t < k + 10 && <div data-free style={{ position: 'absolute', left: -200 + cut * 1150, top: 470 + cut * 220 }}><Scissors open={Math.abs(Math.sin(t / 1.5))} /></div>}
     {t >= k + 4 && t < k + 7 && <AbsoluteFill style={{ background: '#fff', opacity: 0.7 }} />}
@@ -72,7 +72,7 @@ const S4: React.FC = () => { const { t, T } = useShot(); const m = T('mecburi');
 const S5: React.FC = () => { const { t, T } = useShot(); const sb = T('şubeye'), ip = T('iptal'); const route = r(t, 0, 16); const x = r(t, sb + 4, 8);
   return <AbsoluteFill><Dots />
     <svg data-free width="1080" height="600" style={{ position: 'absolute', left: 0, top: 140 }}><path d="M160 420 C 300 120, 700 520, 900 160" fill="none" stroke={INK} strokeWidth="10" strokeDasharray="24 16" strokeDashoffset={-t * 3} opacity={route} /><circle cx="160" cy="420" r="26" fill={YEL} stroke={INK} strokeWidth="6" /><g transform="translate(860 80)">{Ico.bank(0.4, t)}</g>{x > 0 && <g stroke={RED} strokeWidth="18" strokeLinecap="round"><line x1={520 - 120 * x} y1={300 - 120 * x} x2={520 + 120 * x} y2={300 + 120 * x} /><line x1={520 + 120 * x} y1={300 - 120 * x} x2={520 - 120 * x} y2={300 + 120 * x} /></g>}</svg>
-    <div style={{ position: 'absolute', left: 200, top: 210 }}><NDrop t={t} at={sb + 4} text="ŞUBEYE GİTME" size={50} rot={-5} /></div>
+    <div style={{ position: 'absolute', left: 200, top: 260 }}><NDrop t={t} at={sb + 4} text="ŞUBEYE GİTME" size={50} rot={-5} /></div>
     <div style={{ position: 'absolute', left: 260, top: 660, width: 560, boxSizing: 'border-box', padding: '26px 30px', background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD, transform: `scale(${pop(t, ip - 8)})` }}>
       <div style={{ fontFamily: F.m, fontSize: 26, color: C.dim }}>poliçe işlemleri</div>
       <div style={{ marginTop: 14, padding: '20px 0', textAlign: 'center', borderRadius: 18, border: BORDER, background: t >= ip ? RED : '#fff', color: t >= ip ? '#fff' : INK, fontFamily: F.d, fontWeight: 900, fontSize: 48 }}>POLİÇEYİ İPTAL ET</div>
@@ -85,8 +85,8 @@ const S6: React.FC = () => { const { t } = useShot(); const v = Math.round(Math.
   return <AbsoluteFill style={{ transform: dropShake(t, [30]) }}><Dots />
     <div style={{ position: 'absolute', left: 380, top: 640 }}>{Ico.wallet(1.6, t)}</div>
     {Array.from({ length: 10 }, (_, i) => { const p = Math.min(1, Math.max(0, (t - i * 2.5) / 14)); if (p <= 0 || p >= 1) return null; return <div key={i} data-free style={{ position: 'absolute', left: 100 + (i % 5) * 200 + (540 - 100 - (i % 5) * 200) * p - 35, top: 160 + (700 - 160) * p - Math.sin(p * Math.PI) * 120 }}><Coin s={1.1} t={t + i * 3} /></div>; })}
-    <div style={{ position: 'absolute', left: 0, right: 0, top: 280, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 130, color: C.green }}>+{v.toLocaleString('tr-TR')} TL</div>
-    <div style={{ position: 'absolute', left: 0, right: 0, top: 440, textAlign: 'center', fontFamily: F.m, fontSize: 30, color: C.dim }}>kuruşu kuruşuna · temsilî</div>
+    <div style={{ position: 'absolute', left: 60, right: 60, top: 280, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 116, color: C.green }}>+{v.toLocaleString('tr-TR')} TL</div>
+    <div style={{ position: 'absolute', left: 60, right: 60, top: 440, textAlign: 'center', fontFamily: F.m, fontSize: 30, color: C.dim }}>kuruşu kuruşuna · temsilî</div>
     {[0, 5, 10, 15, 20].map((a) => <SfxV key={a} at={a + 12} name="coin" volume={0.2} />)}<SfxV at={30} name="cash" volume={0.35} />
   </AbsoluteFill>; };
 /** S7 · kilit ekranı kapanışı: yorum + bildirim + indirme halkası */

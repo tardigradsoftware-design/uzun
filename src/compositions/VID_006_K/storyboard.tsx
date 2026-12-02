@@ -48,7 +48,7 @@ const S2: React.FC = () => { const { t, T } = useShot(); const yr = 2021 + Math.
 const S3: React.FC = () => { const { t, T } = useShot(); const d = T('değilsin');
   return <AbsoluteFill style={{ transform: dropShake(t, [d]) }}><Dots />
     <div style={{ position: 'absolute', left: 110, top: 240 }}><Hl t={t} at={0} size={46}>zorunda değilsin</Hl></div>
-    <StrikeReplace t={t} at={d - 6} from="BANKAYA BIRAK" to="GERİ AL" size={110} style={{ left: 100, top: 460 }} />
+    <StrikeReplace t={t} at={d - 6} from="BANKAYA BIRAK" to="GERİ AL" size={84} style={{ left: 100, top: 460 }} />
     <SfxV at={d - 6} name="swish" volume={0.35} /><SfxV at={d} name="thud" volume={0.4} />
   </AbsoluteFill>; };
 /** S4 · puan yağmuru */
@@ -79,7 +79,7 @@ const S6: React.FC = () => { const { t, T } = useShot(); const g = T('göndereyi
   return <AbsoluteFill><Dots />
     <div style={{ position: 'absolute', left: 110, top: 150, width: 860, boxSizing: 'border-box', padding: '20px 30px', background: '#fff', border: BORDER, borderRadius: 26, boxShadow: HARD, display: 'flex', alignItems: 'center', gap: 18 }}>{Ico.user(1)}<span style={{ fontFamily: F.d, fontWeight: 900, fontSize: 70, color: INK }}>{word}<span style={{ color: RED, opacity: Math.floor(t / 4) % 2 }}>|</span></span></div>
     <div style={{ position: 'absolute', left: 240, top: 350, width: 600, height: 90, background: INK, borderRadius: 18 }} />
-    <div style={{ position: 'absolute', left: 280, top: 420, width: 520, height: 80 + 460 * print, overflow: 'hidden', background: '#fff', border: BORDER, borderTop: 'none', boxShadow: HARD, transform: `translate(${cut * 600}px, ${-cut * 500}px) rotate(${cut * 30}deg)` }}>
+    <div data-free style={{ position: 'absolute', left: 280, top: 420, width: 520, height: 80 + 460 * print, overflow: 'hidden', background: '#fff', border: BORDER, borderTop: 'none', boxShadow: HARD, transform: `translate(${cut * 600}px, ${-cut * 500}px) rotate(${cut * 30}deg)` }}>
       <div style={{ padding: '22px 30px', textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 44, color: INK }}>REHBER</div>
       {['▶ rehber.mp4 · VİDEO', '▤ rehber.pdf · PDF', '✓ AİDAT İADESİ'].map((l) => <div key={l} style={{ padding: '18px 30px', borderTop: '3px dashed #D5DBE7', fontFamily: F.m, fontWeight: 700, fontSize: 30, color: INK }}>{l}</div>)}
       <div style={{ margin: '16px auto', width: 120, height: 120, display: 'grid', gridTemplateColumns: 'repeat(6,1fr)', gap: 2 }}>{Array.from({ length: 36 }, (_, i) => <div key={i} style={{ background: (i * 7 + 3) % 5 < 2 ? INK : '#fff' }} />)}</div>

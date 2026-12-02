@@ -13,12 +13,19 @@ import V002K7 from './compositions/VID_002_K7';
 import V003 from './compositions/VID_003';
 import V003K from './compositions/VID_003_K';
 import V004 from './compositions/VID_004';
+import V004K from './compositions/VID_004_K';
 import V005 from './compositions/VID_005';
+import V005K from './compositions/VID_005_K';
 import V006 from './compositions/VID_006';
+import V006K from './compositions/VID_006_K';
 import V007 from './compositions/VID_007';
+import V007K from './compositions/VID_007_K';
 import V008 from './compositions/VID_008';
+import V008K from './compositions/VID_008_K';
 import V009 from './compositions/VID_009';
+import V009K from './compositions/VID_009_K';
 import V010 from './compositions/VID_010';
+import V010K from './compositions/VID_010_K';
 import V011 from './compositions/VID_011';
 import V012 from './compositions/VID_012';
 import V013 from './compositions/VID_013';
@@ -56,12 +63,19 @@ export const VIDEOS: VideoEntry[] = [
   V003,
   V003K,
   V004,
+  V004K,
   V005,
+  V005K,
   V006,
+  V006K,
   V007,
+  V007K,
   V008,
+  V008K,
   V009,
+  V009K,
   V010,
+  V010K,
   V011,
   V012,
   V013,
