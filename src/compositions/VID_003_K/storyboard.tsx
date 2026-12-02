@@ -103,7 +103,7 @@ const S7: React.FC = () => { const { t, T } = useShot(); const g = T('göndereyi
       <div style={{ position: 'absolute', left: 26, right: 26, bottom: 30, padding: '18px 22px', background: '#fff', border: BORDER, borderRadius: 22, fontFamily: F.d, fontWeight: 900, fontSize: 52, color: INK }}>{word}<span style={{ color: RED, opacity: Math.floor(t / 4) % 2 }}>|</span></div>
     </div>
     <Burst t={t} at={g + 20} x={540} y={760} n={14} colors={[YEL, RED, C.green]} />
-    <SfxV at={2} name="type" volume={0.25} /><SfxV at={g} name="notify" volume={0.4} /><SfxV at={g + 4} name="rise" volume={0.25} /><SfxV at={g + 20} name="sent" volume={0.4} rate={1} />
+    <SfxV at={2} name="type" volume={0.25} /><SfxV at={g} name="notify" volume={0.4} /><SfxV at={g + 4} name="rise" volume={0.25} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

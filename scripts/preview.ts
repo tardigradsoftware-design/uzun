@@ -15,6 +15,7 @@ const media: Record<string, string> = {};
 const add = (rel: string, mime: string) => { media[rel] = `data:${mime};base64,${readFileSync(join(ROOT, 'public', rel)).toString('base64')}`; };
 for (const id of ids) add(`voice/${id}.mp3`, 'audio/mpeg');
 for (const f of readdirSync(join(ROOT, 'public', 'sfx'))) add(`sfx/${f}`, 'audio/wav');
+add('brand/logo.png', 'image/png');
 for (const f of (JSON.parse(readFileSync(join(ROOT, 'src', 'themes', 'fonts.generated.json'), 'utf8')).faces as Array<{ file: string }>)) add(f.file.replace(/^\/+/, ''), 'font/woff2');
 writeFileSync(join(ROOT, 'src', 'preview', 'media.generated.json'), JSON.stringify(media));
 const MEDIA_TS = join(ROOT, 'src', 'preview', 'media.ts');

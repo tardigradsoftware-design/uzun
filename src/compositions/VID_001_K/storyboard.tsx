@@ -142,7 +142,7 @@ const S8: React.FC = () => { const { t, T } = useShot(); const sn = T('saniyeler
     <Burst t={t} at={g + 16} x={540} y={800} n={16} colors={[YEL, RED, C.blue, C.green]} />
     <SfxV at={2} name="pop" volume={0.32} /><SfxV at={4} name="type" volume={0.2} />{[0, 1, 2, 3, 4].map((i) => <SfxV key={i} at={sn + i * 4} name="tick" volume={0.22} />)}
     <SfxV at={sq} name="click" volume={0.3} /><SfxV at={hs} name="coin" volume={0.25} /><SfxV at={rh} name="thud" volume={0.35} /><SfxV at={rh + 3} name="flip" volume={0.3} />
-    <SfxV at={g + 2} name="whoosh" volume={0.35} /><SfxV at={g + 16} name="sent" volume={0.45} rate={1} />
+    <SfxV at={g + 2} name="whoosh" volume={0.35} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

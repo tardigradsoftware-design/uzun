@@ -102,7 +102,7 @@ const S7: React.FC = () => { const { t, T } = useShot(); const ad = T('adım'), 
       {seal > 0 && <div style={{ position: 'absolute', left: 340, top: 340, width: 120, height: 120, borderRadius: 999, background: RED, border: BORDER, display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff', transform: `scale(${seal * 1.3 - (seal > 0.9 ? 0.3 : 0)})`, zIndex: 4 }}>HN</div>}
     </div>
     <Burst t={t} at={g + 18} x={720} y={420} n={14} colors={[YEL, RED, C.blue]} />
-    <SfxV at={2} name="type" volume={0.25} /><SfxV at={ad} name="pop" volume={0.3} /><SfxV at={ad + 4} name="pop" volume={0.3} /><SfxV at={g} name="paper" volume={0.35} /><SfxV at={g + 8} name="stamp" volume={0.4} /><SfxV at={g + 16} name="sent" volume={0.45} rate={1} />
+    <SfxV at={2} name="type" volume={0.25} /><SfxV at={ad} name="pop" volume={0.3} /><SfxV at={ad + 4} name="pop" volume={0.3} /><SfxV at={g} name="paper" volume={0.35} /><SfxV at={g + 8} name="stamp" volume={0.4} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

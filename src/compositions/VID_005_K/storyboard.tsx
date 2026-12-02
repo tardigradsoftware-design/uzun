@@ -73,7 +73,7 @@ const S5: React.FC = () => { const { t, T } = useShot(); const ad = T('adım'), 
       <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 40, color: ok ? C.green : INK, textAlign: 'center' }}>{ok ? 'REHBER GELDİ ✓' : 'indiriliyor…'}</div>
     </div>
     <Burst t={t} at={g + 18} x={790} y={640} n={14} colors={[YEL, C.blue, C.green]} />
-    <SfxV at={2} name="type" volume={0.25} /><SfxV at={ad} name="whoosh" volume={0.3} /><SfxV at={ad + 6} name="whoosh" volume={0.25} /><SfxV at={g} name="whoosh" volume={0.3} /><SfxV at={g + 18} name="sent" volume={0.4} rate={1} />
+    <SfxV at={2} name="type" volume={0.25} /><SfxV at={ad} name="whoosh" volume={0.3} /><SfxV at={ad + 6} name="whoosh" volume={0.25} /><SfxV at={g} name="whoosh" volume={0.3} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

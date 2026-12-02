@@ -85,7 +85,7 @@ const S6: React.FC = () => { const { t, T } = useShot(); const g = T('göndereyi
       <div style={{ margin: '16px auto', width: 120, height: 120, display: 'grid', gridTemplateColumns: 'repeat(6,1fr)', gap: 2 }}>{Array.from({ length: 36 }, (_, i) => <div key={i} style={{ background: (i * 7 + 3) % 5 < 2 ? INK : '#fff' }} />)}</div>
     </div>
     <Burst t={t} at={g + 16} x={800} y={420} n={14} colors={[YEL, RED, C.green]} />
-    <SfxV at={2} name="type" volume={0.25} />{[8, 14, 20, 26].map((a) => <SfxV key={a} at={a} name="key" volume={0.25} rate={0.8} />)}<SfxV at={g + 4} name="tear" volume={0.45} /><SfxV at={g + 14} name="sent" volume={0.4} rate={1} />
+    <SfxV at={2} name="type" volume={0.25} />{[8, 14, 20, 26].map((a) => <SfxV key={a} at={a} name="key" volume={0.25} rate={0.8} />)}<SfxV at={g + 4} name="tear" volume={0.45} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

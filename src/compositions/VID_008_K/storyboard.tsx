@@ -90,7 +90,7 @@ const S5: React.FC = () => { const { t, T } = useShot(); const sf = T('sıfır')
       <div style={{ position: 'absolute', left: 200, top: 400 }}><NStamp t={t} at={g + 12} text="TESLİM" color={C.green} size={70} /></div>
     </div>
     <Burst t={t} at={g + 18} x={780} y={620} n={14} colors={[YEL, RED, C.green]} />
-    <SfxV at={2} name="type" volume={0.25} /><SfxV at={sf + 6} name="thud" volume={0.3} /><SfxV at={sf + 12} name="thud" volume={0.3} /><SfxV at={g - 2} name="flip" volume={0.35} /><SfxV at={g + 8} name="tear" volume={0.3} rate={1.4} /><SfxV at={g + 12} name="stamp" volume={0.4} /><SfxV at={g + 18} name="sent" volume={0.4} rate={1} />
+    <SfxV at={2} name="type" volume={0.25} /><SfxV at={sf + 6} name="thud" volume={0.3} /><SfxV at={sf + 12} name="thud" volume={0.3} /><SfxV at={g - 2} name="flip" volume={0.35} /><SfxV at={g + 8} name="tear" volume={0.3} rate={1.4} /><SfxV at={g + 12} name="stamp" volume={0.4} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

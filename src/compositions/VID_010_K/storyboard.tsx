@@ -84,7 +84,7 @@ const S5: React.FC = () => { const { t, T } = useShot(); const g = T('göndereyi
     {t >= g + 6 && <div style={{ position: 'absolute', left: 560 + burst(g + 6) * 220, top: 500 + burst(g + 6) * 260, transform: `scale(${0.4 + burst(g + 6) * 0.5}) rotate(6deg)`, transformOrigin: '0 0' }}><FileTile kind="PDF" t={t} /></div>}
     {t >= g + 4 && <div style={{ position: 'absolute', left: 0, right: 0, top: 820, textAlign: 'center' }}><span style={{ padding: '12px 26px', background: C.green, border: BORDER, borderRadius: 16, fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff' }}>TARANDI ✓</span></div>}
     <Burst t={t} at={g + 4} x={540} y={580} n={16} colors={[YEL, RED, C.green]} />
-    <SfxV at={2} name="type" volume={0.25} /><SfxV at={8} name="rise" volume={0.2} /><SfxV at={g + 4} name="pop" volume={0.35} /><SfxV at={g + 8} name="sent" volume={0.4} rate={1} />
+    <SfxV at={2} name="type" volume={0.25} /><SfxV at={8} name="rise" volume={0.2} /><SfxV at={g + 4} name="pop" volume={0.35} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

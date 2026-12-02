@@ -4,7 +4,7 @@
  */
 import React, { createContext, useContext, useLayoutEffect, useMemo, useRef } from 'react';
 import { Brand, CHANNEL } from './brand';
-import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { loadBrandFonts } from '../themes/fonts';
 import { TICK, useTick } from '../animations/motion';
 import { clamp } from '../core/timing';
@@ -47,10 +47,12 @@ export type TempoMeta = { id: string; title: string; category: string; speed: Sp
   /** kısa: 'host' = maskot ortada büyük anlatıcı, altyazı üstte */
   shortLayout?: 'default' | 'host' | 'note' };
 
+/** kısa video kapanış bildirimi anı: son "göndereyim" kelimesi (yoksa son kelimeden 0.5 sn önce) */
+export const outroAt = (al: Alignment) => { let i = -1; al.words.forEach((w, k) => { if (/g[öo]ndereyim/i.test(w.text)) i = k; }); return i >= 0 ? al.words[i].start : al.words[al.words.length - 1].end - 0.5; };
 /** bitiş ekranı penceresi: başlangıç (sn) ve video toplam süresi. Bitiş ekranı her zaman son OUTRO_SEC saniyedir. */
 export function endWindow(meta: TempoMeta, al: Alignment) {
   const narEnd = al.durationSec + TAIL_SEC;
-  if (meta.format === 'short') { const total = al.words[al.words.length - 1].end + 1.5; return { start: total, total }; }
+  if (meta.format === 'short') { const at = outroAt(al); const total = Math.max(al.words[al.words.length - 1].end + 1.5, at + 1.9); return { start: total, total }; }
   if (!meta.endAt) return { start: narEnd, total: narEnd + OUTRO_SEC };
   const i = findPhrase(al.words, meta.endAt); if (i < 0) throw new Error(`endAt ifadesi yok: ${meta.endAt}`);
   const start = al.words[i].start - 0.05;
@@ -223,6 +225,25 @@ const DiveIn: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const br = Math.sin(f / 23) * 0.006, rot = Math.sin(f / 37) * 0.25; // sürekli nefes: sahne asla tamamen durmaz
   return <AbsoluteFill style={{ transform: `scale(${(0.86 + 0.14 * p) * (1 - 0.006 + br)}) rotate(${rot}deg)`, filter: p < 1 ? `blur(${(1 - p) * 16}px)` : undefined }}>{children}</AbsoluteFill>;
 };
+/** KAPANIŞ İMZASI (tüm kısa videolarda aynı; kullanıcı talimatı): gerçek telefon bildirimi gibi ekranın en tepesinden inen
+ *  "Hukuk Notu" bildirimi + bildirim sesi; ardından maskot logosu ortada 0.7 sn'de büyür. Her şeyin (altyazı/maskot) üstünde. */
+const OutroNotify: React.FC<{ now: number; at: number }> = ({ now, at }) => {
+  const d = now - at; if (d < 0) return null;
+  const inP = EASE.backOut(clamp(d / 0.38)); const logoT = d - 0.8; const lp = logoT > 0 ? EASE.backOut(clamp(logoT / 0.7)) : 0;
+  return <AbsoluteFill style={{ pointerEvents: 'none', zIndex: 50 }}>
+    {lp > 0 && <AbsoluteFill style={{ background: `rgba(255,255,255,${0.75 * clamp(logoT / 0.3)})` }} />}
+    {lp > 0 && <div style={{ position: 'absolute', left: 540 - 230, top: 700 - 230, width: 460, height: 460, borderRadius: 999, background: '#fff', border: '9px solid #0B0D12', boxShadow: '16px 16px 0 #0B0D12', overflow: 'hidden', transform: `scale(${lp})`, display: 'grid', placeItems: 'center' }}><Img src={staticFile('brand/logo.png')} style={{ width: 400, height: 400, objectFit: 'contain' }} /></div>}
+    {lp > 0 && <div style={{ position: 'absolute', left: 0, right: 0, top: 1000, textAlign: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 84, letterSpacing: '0.02em', color: '#0B0D12', opacity: clamp((logoT - 0.25) / 0.3), transform: `translateY(${(1 - clamp((logoT - 0.25) / 0.3)) * 30}px)` }}>HUKUK NOTU</div>}
+    <div style={{ position: 'absolute', left: 22, right: 22, top: 18 + (inP - 1) * 260, padding: '26px 28px', borderRadius: 44, background: 'rgba(246,246,248,0.97)', boxShadow: '0 18px 50px rgba(0,0,0,0.28)', display: 'flex', gap: 24, alignItems: 'center', opacity: lp > 0.5 ? 1 - (lp - 0.5) * 2 : 1 }}>
+      <div style={{ width: 104, height: 104, flex: 'none', borderRadius: 24, overflow: 'hidden', background: '#fff', border: '2px solid #E2E2E6' }}><Img src={staticFile('brand/logo.png')} style={{ width: 104, height: 104, objectFit: 'cover' }} /></div>
+      <div style={{ flex: 1, minWidth: 0 }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: F.u, fontSize: 28, color: '#6E6E73' }}><span style={{ fontWeight: 700, letterSpacing: '0.04em' }}>HUKUK NOTU</span><span>şimdi</span></div>
+        <div style={{ marginTop: 4, fontFamily: F.u, fontWeight: 800, fontSize: 38, color: '#111' }}>Rehberin geldi</div>
+        <div style={{ marginTop: 2, fontFamily: F.u, fontSize: 32, color: '#333', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>rehber.mp4 · rehber.pdf — açmak için dokun</div>
+      </div>
+    </div>
+  </AbsoluteFill>;
+};
 /** "Ders Notu" altyazısı: ikişer kelime; söylenen kelime kırmızı hap içinde beyaz, söylenmemiş gri; üstte önceki çift soluk */
 const CaptionNote: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => {
   let i = -1; for (let k = 0; k < words.length; k++) { if (words[k].start <= now) i = k; else break; }
@@ -250,6 +271,7 @@ export function makeShort(meta: TempoMeta, shots: Shot[], raw: Alignment) {
   const cuesH = hostCues(al, timed);
   const beatsBy = timed.map((s) => innerBeats(al, s, 'high'));
   const win = endWindow({ ...meta, format: 'short' }, al);
+  const oAt = outroAt(al);
   const Component: React.FC = () => {
     const { fps } = useVideoConfig(); const now = useCurrentFrame() / fps;
     const cues = useMemo(() => buildCues(al.words), []);
@@ -272,6 +294,8 @@ export function makeShort(meta: TempoMeta, shots: Shot[], raw: Alignment) {
         {meta.shortLayout !== 'note' && <div style={{ position: 'absolute', left: 0, top: 0, height: 10, width: `${clamp(now / win.total) * 100}%`, background: C.gold }} />}
         <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} brand={meta.brand ?? 'arc'} places={meta.shortLayout === 'host' ? PLACES_VHOST : meta.shortLayout === 'note' ? PLACES_VNOTE : PLACES_V} />
         {meta.shortLayout === 'note' ? (cur && cur.caption !== false && <CaptionNote words={al.words} now={now} />) : cue && <CaptionV words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} top={meta.shortLayout === 'host' ? 150 : 985} />}
+        {meta.shortLayout === 'note' && <OutroNotify now={now} at={oAt} />}
+        {meta.shortLayout === 'note' && <Sequence from={Math.round(oAt * fps)} durationInFrames={Math.round(fps * 1.6)} layout="none"><Audio src={staticFile('sfx/bildirim.wav')} volume={0.55} /></Sequence>}
         <Audio src={staticFile(`voice/${meta.id}.mp3`)} />
       </AbsoluteFill>
     );

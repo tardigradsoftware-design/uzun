@@ -75,7 +75,7 @@ const S5: React.FC = () => { const { t, T } = useShot(); const h = T('haklı'), 
     </div>; })}
     <div style={{ position: 'absolute', left: 250, top: 700, display: 'flex', gap: 30 }}><div style={{ transform: `scale(${pop(t, h + 2) * 0.75}) rotate(-3deg)`, transformOrigin: '0 0' }}><FileTile kind="VİDEO" t={t} /></div><div style={{ transform: `scale(${pop(t, h + 6) * 0.75}) rotate(3deg)`, transformOrigin: '0 0' }}><FileTile kind="PDF" t={t} /></div></div>
     <Burst t={t} at={g + 10} x={200} y={880} n={14} colors={[YEL, RED, C.green]} />
-    <SfxV at={1} name="type" volume={0.25} /><SfxV at={6} name="click" volume={0.3} /><SfxV at={h} name="click" volume={0.3} /><SfxV at={h + 2} name="pop" volume={0.3} /><SfxV at={h + 6} name="pop" volume={0.3} /><SfxV at={g + 10} name="sent" volume={0.4} rate={1} />
+    <SfxV at={1} name="type" volume={0.25} /><SfxV at={6} name="click" volume={0.3} /><SfxV at={h} name="click" volume={0.3} /><SfxV at={h + 2} name="pop" volume={0.3} /><SfxV at={h + 6} name="pop" volume={0.3} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

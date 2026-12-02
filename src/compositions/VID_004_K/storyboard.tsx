@@ -87,7 +87,7 @@ const S6: React.FC = () => { const { t, T } = useShot(); const ad = T('adım'), 
     </div>
     <div style={{ position: 'absolute', left: 620, top: 860, width: 380, height: 120, background: '#fff', border: BORDER, borderRadius: 18, boxShadow: `8px 8px 0 ${INK}`, display: 'grid', placeItems: 'center', fontFamily: F.d, fontWeight: 900, fontSize: 40, color: t >= g + 16 ? C.green : INK }}>{t >= g + 16 ? 'GÖNDERİLDİ ✓' : 'GİDEN KUTUSU'}</div>
     <Burst t={t} at={g + 16} x={810} y={900} n={14} colors={[YEL, RED, C.green]} />
-    <SfxV at={2} name="type" volume={0.25} /><SfxV at={ad - 6} name="flip" volume={0.35} /><SfxV at={g + 2} name="swish" volume={0.35} /><SfxV at={g + 16} name="sent" volume={0.4} rate={1} />
+    <SfxV at={2} name="type" volume={0.25} /><SfxV at={ad - 6} name="flip" volume={0.35} /><SfxV at={g + 2} name="swish" volume={0.35} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

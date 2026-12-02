@@ -70,7 +70,7 @@ const S5: React.FC = () => { const { t, T } = useShot(); const h = T('hesaplama'
     <svg width="420" height="520" viewBox="0 0 420 520" style={{ position: 'absolute', left: 560, top: 470 }}><rect x="190" y="240" width="40" height="270" fill="#8A5A12" stroke={INK} strokeWidth="7" /><path d="M40 120 Q40 40 140 40 H300 Q380 40 380 120 V260 H40 Z" fill={RED} stroke={INK} strokeWidth="8" /><rect x="90" y="150" width="200" height="22" rx="11" fill={INK} /><g transform={`rotate(${-90 + flag * 90} 360 160)`}><rect x="356" y="60" width="10" height="100" fill={INK} /><rect x="356" y="60" width="54" height="36" fill={YEL} stroke={INK} strokeWidth="5" /></g></svg>
     {t >= g + 14 && <div style={{ position: 'absolute', left: 130, top: 860, padding: '16px 28px', background: C.green, border: BORDER, borderRadius: 18, boxShadow: `8px 8px 0 ${INK}`, fontFamily: F.d, fontWeight: 900, fontSize: 44, color: '#fff', transform: `scale(${pop(t, g + 14)})` }}>REHBER GELDİ ✓</div>}
     <Burst t={t} at={g + 14} x={760} y={560} n={14} colors={[YEL, RED, C.green]} />
-    <SfxV at={2} name="type" volume={0.25} /><SfxV at={h} name="pop" volume={0.3} /><SfxV at={g} name="paper" volume={0.35} /><SfxV at={g + 12} name="click" volume={0.4} /><SfxV at={g + 14} name="sent" volume={0.4} rate={1} />
+    <SfxV at={2} name="type" volume={0.25} /><SfxV at={h} name="pop" volume={0.3} /><SfxV at={g} name="paper" volume={0.35} /><SfxV at={g + 12} name="click" volume={0.4} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [
