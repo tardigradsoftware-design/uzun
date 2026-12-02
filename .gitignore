@@ -16,3 +16,4 @@ logs/*/*
 !logs/*/release-url.txt
 !logs/*/release-url-*.txt
 !logs/*/overflow.txt
+preview/dist/
