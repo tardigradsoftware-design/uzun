@@ -170,3 +170,21 @@ export const SfxV: React.FC<{ at: number; name: SfxName; volume?: number; rate?:
   const { fps } = useVideoConfig(); const pr = rate ?? 0.9 + (((Math.round(at * 13) + name.length * 7) % 11) / 11) * 0.22;
   return <Sequence from={Math.max(0, Math.round((at * fps) / TICK))} durationInFrames={Math.round(fps * 1.8)} layout="none"><Audio src={staticFile(`sfx/${name}.wav`)} volume={volume} playbackRate={pr} /></Sequence>;
 };
+
+/** Kurum rozeti: kurumsal renk + sade, logoyu çağrıştıran genel simge + adı (birebir logo kopyası DEĞİL). Söylendiği an 3B dönerek (Orbit) gelir. */
+export type Inst = 'edevlet' | 'enabiz' | 'uyap' | 'sgk' | 'mersis' | 'cimer';
+const INST: Record<Inst, { name: string; bg: string; fg?: string; icon: (t: number) => React.ReactNode }> = {
+  edevlet: { name: 'e-Devlet', bg: '#C8102E', icon: () => <svg width="56" height="56" viewBox="0 0 56 56"><circle cx="28" cy="28" r="24" fill="none" stroke="#fff" strokeWidth="6" /><path d="M16 30 H40 M16 30 C18 18 38 18 40 30 C38 40 24 42 18 36" fill="none" stroke="#fff" strokeWidth="6" strokeLinecap="round" /></svg> },
+  enabiz: { name: 'e-Nabız', bg: '#0FA3A3', icon: (t) => <svg width="64" height="56" viewBox="0 0 64 56"><path d="M32 52 C10 36 4 26 4 16 C4 8 10 4 17 4 C24 4 28 9 32 14 C36 9 40 4 47 4 C54 4 60 8 60 16 C60 26 54 36 32 52 Z" fill="#fff" /><polyline points={`8,28 20,28 26,${18 + Math.sin(t / 3) * 3} 32,38 38,22 44,28 56,28`} fill="none" stroke="#0FA3A3" strokeWidth="5" strokeLinejoin="round" /></svg> },
+  uyap: { name: 'UYAP', bg: '#1D3A6E', icon: () => <svg width="56" height="56" viewBox="0 0 56 56"><path d="M28 6 V48 M12 48 H44 M10 16 H46" stroke="#fff" strokeWidth="5" strokeLinecap="round" /><path d="M10 16 L4 32 H16 Z M46 16 L40 32 H52 Z" fill="#fff" /></svg> },
+  sgk: { name: 'SGK', bg: '#0B5FA5', icon: () => <svg width="56" height="56" viewBox="0 0 56 56"><path d="M28 6 L48 14 V30 C48 42 38 50 28 52 C18 50 8 42 8 30 V14 Z" fill="none" stroke="#fff" strokeWidth="6" /><path d="M20 30 L26 36 L38 22" fill="none" stroke="#fff" strokeWidth="6" strokeLinecap="round" /></svg> },
+  mersis: { name: 'MERSİS', bg: '#7A1F2B', icon: () => <svg width="56" height="56" viewBox="0 0 56 56"><rect x="10" y="18" width="36" height="32" rx="4" fill="none" stroke="#fff" strokeWidth="5" /><path d="M18 18 V12 C18 4 38 4 38 12 V18" fill="none" stroke="#fff" strokeWidth="5" /></svg> },
+  cimer: { name: 'CİMER', bg: '#B3122E', icon: () => <svg width="56" height="56" viewBox="0 0 56 56"><path d="M8 12 H48 V38 H24 L14 48 V38 H8 Z" fill="none" stroke="#fff" strokeWidth="5" strokeLinejoin="round" /></svg> },
+};
+export const InstBadge: React.FC<{ t: number; at: number; k: Inst; size?: number; orbit?: boolean }> = ({ t, at, k, size = 1, orbit = true }) => {
+  if (t < at) return null; const p = r(t, at, 16, 'cubicOut'); const d = INST[k];
+  return <div style={{ perspective: '1200px', display: 'inline-block' }}><div style={{ display: 'inline-flex', alignItems: 'center', gap: 18 * size, padding: `${16 * size}px ${30 * size}px`, background: d.bg, border: BORDER, borderRadius: 26 * size, boxShadow: `10px 10px 0 ${INK}`, transform: `rotateY(${orbit ? (1 - p) * 360 : 0}deg) scale(${0.6 + 0.4 * r(t, at, 10, 'backOut')}) translateY(${Math.sin((t - at) / 10) * 4}px)` }}>
+    <div style={{ transform: `scale(${size})` }}>{d.icon(t)}</div>
+    <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 64 * size, color: d.fg ?? '#fff', letterSpacing: '-0.02em', whiteSpace: 'nowrap' }}>{d.name}</div>
+  </div></div>;
+};

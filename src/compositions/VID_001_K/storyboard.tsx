@@ -9,7 +9,7 @@ import { AbsoluteFill } from 'remotion';
 import { C, F, r } from '../../tempo/art';
 import { type Shot, type TempoMeta, useShot } from '../../tempo/engine';
 import { Burst } from '../../tempo/fx';
-import { BORDER, Card, Coin, Dots, HARD, Hl, INK, Ico, NDrop, NStamp, RED, SfxV, TypeTitle, YEL, dropShake } from '../../tempo/note';
+import { BORDER, Card, Coin, Dots, HARD, Hl, INK, Ico, InstBadge, NDrop, NStamp, RED, SfxV, TypeTitle, YEL, dropShake } from '../../tempo/note';
 
 export const META: TempoMeta = {
   id: 'VID_001_K', format: 'short', shortLayout: 'note',
@@ -21,20 +21,23 @@ export const META: TempoMeta = {
 const persp: React.CSSProperties = { position: 'absolute', inset: 0, perspective: '1800px', perspectiveOrigin: '50% 35%' };
 const face: React.CSSProperties = { position: 'absolute', inset: 0, backfaceVisibility: 'hidden', boxSizing: 'border-box', background: '#fff', border: BORDER, borderRadius: 30, boxShadow: HARD, padding: 46 };
 
-/** S1 · CAM-01 Orbit: bakiye kartı kendi ekseninde dönerek gelir, sayaç artar; "birikmiş"te tam ekran sarı flaş */
-const S1: React.FC = () => { const { t, T } = useShot(); const b = T('birikmiş'); const p = r(t, 0, 26, 'cubicOut');
-  const rotY = (1 - p) * -200 + Math.sin(t / 18) * 6; const v = Math.round(Math.min(1, t / Math.max(1, b + 8)) * 8450);
-  return <AbsoluteFill style={{ transform: dropShake(t, [b]) }}><Dots />
-    <div style={persp}><div style={{ position: 'absolute', left: 110, top: 260, width: 860, height: 600, transformStyle: 'preserve-3d', transform: `rotateY(${rotY}deg) rotateX(${(1 - p) * 18}deg) scale(${0.8 + 0.2 * p})` }}>
+/** S1 · KANCA (ilk 3 sn): ilk karede hareket — e-Devlet rozeti dönerek gelir (CAM-01), bakiye kartı hızlı orbit, sayaç çılgınca döner,
+ *  0.2 sn'de ekrana jeton patlaması (VFX-97, tam ekran), "birikmiş"te sarı flaş + düşen etiket */
+const S1: React.FC = () => { const { t, T } = useShot(); const b = T('birikmiş'); const p = r(t, -2, 12, 'cubicOut');
+  const rotY = (1 - p) * -160 + Math.sin(t / 18) * 6; const v = Math.round(Math.min(1, (t + 4) / Math.max(1, b + 6)) * 8450 + (t < b ? (t * 977) % 1000 : 0));
+  return <AbsoluteFill style={{ transform: dropShake(t, [6, b]) }}><Dots />
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 120, display: 'flex', justifyContent: 'center' }}><InstBadge t={t} at={-6} k="edevlet" size={1.15} /></div>
+    <div style={persp}><div style={{ position: 'absolute', left: 110, top: 330, width: 860, height: 560, transformStyle: 'preserve-3d', transform: `rotateY(${rotY}deg) rotateX(${(1 - p) * 16}deg) scale(${0.82 + 0.18 * p})` }}>
       <div style={face}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}><div style={{ width: 22, height: 22, borderRadius: 99, background: C.edv }} /><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 40, color: C.edv }}>e-Devlet</div><div style={{ marginLeft: 'auto', fontFamily: F.m, fontSize: 26, color: C.dim }}>temsilî</div></div>
-        <div style={{ marginTop: 40 }}><Hl t={t} at={8} size={44}>adına bekleyen</Hl></div>
-        <div style={{ marginTop: 26, fontFamily: F.d, fontWeight: 900, fontSize: 150, letterSpacing: '-0.03em', color: INK, fontVariantNumeric: 'tabular-nums' }}>{v.toLocaleString('tr-TR')}<span style={{ fontSize: 70 }}> TL</span></div>
-        <div style={{ position: 'absolute', right: 40, bottom: 40 }}><Coin s={1.6} t={t} /></div>
+        <div style={{ display: 'flex', alignItems: 'center' }}><Hl t={t} at={0} size={46}>adına bekleyen</Hl><div style={{ marginLeft: 'auto', fontFamily: F.m, fontSize: 26, color: C.dim }}>temsilî</div></div>
+        <div style={{ marginTop: 40, fontFamily: F.d, fontWeight: 900, fontSize: 150, letterSpacing: '-0.03em', color: INK, fontVariantNumeric: 'tabular-nums' }}>{v.toLocaleString('tr-TR')}<span style={{ fontSize: 70 }}> TL</span></div>
+        <div style={{ position: 'absolute', right: 40, bottom: 40, transform: `rotate(${t * 6}deg)` }}><Coin s={1.6} t={t} /></div>
       </div>
     </div></div>
+    {Array.from({ length: 14 }, (_, i) => { const q = Math.min(1, (t - 4 - (i % 4)) / 18); if (q <= 0 || q >= 1) return null; const ang = (i / 14) * Math.PI * 2; return <div key={i} data-free style={{ position: 'absolute', left: 540 + Math.cos(ang) * q * 640 - 40, top: 600 + Math.sin(ang) * q * 820 - 40, transform: `scale(${0.6 + q * 1.8}) rotate(${q * 400}deg)`, opacity: 1 - q * 0.6 }}><Coin s={1.1} t={t + i} /></div>; })}
     {t >= b && t < b + 4 && <AbsoluteFill style={{ background: YEL, opacity: 0.55 * (1 - (t - b) / 4) }} />}
-    <SfxV at={0} name="whoosh" volume={0.35} /><SfxV at={10} name="coins" volume={0.25} /><SfxV at={b} name="cash" volume={0.4} />
+    <div style={{ position: 'absolute', left: 520, top: 900 }}><NDrop t={t} at={b} text="SENİN ADINA" size={52} rot={-5} /></div>
+    <SfxV at={0} name="whoosh" volume={0.4} /><SfxV at={4} name="coins" volume={0.4} /><SfxV at={b} name="cash" volume={0.4} /><SfxV at={b + 6} name="thud" volume={0.35} />
   </AbsoluteFill>; };
 /** S2 · CAM-12 kart çevirme: ön yüz bakiye → arka yüz "haberin yok" */
 const S2: React.FC = () => { const { t } = useShot(); const f = r(t, 2, 14, 'cubicInOut');
@@ -123,6 +126,7 @@ const S8: React.FC = () => { const { t, T } = useShot(); const sn = T('saniyeler
   const chip = (label: string, color: string, at: number, x: number) => t < at ? null : <div style={{ position: 'absolute', left: x, top: 0, padding: '14px 26px', background: color, border: BORDER, borderRadius: 18, boxShadow: `8px 8px 0 ${INK}`, fontFamily: F.d, fontWeight: 900, fontSize: 40, color: '#fff', transform: `scale(${Math.min(1, r(t, at, 9, 'backOut'))}) translateY(${Math.sin((t + x) / 12) * 4}px)` }}>{label} ✓</div>;
   const sw = t >= sn ? (t - sn) / 30 : 0;
   return <AbsoluteFill style={{ clipPath: `circle(${iris * 120}% at 50% 40%)` }}><Dots />
+    <div style={{ position: 'absolute', left: 90, top: 170 }}><InstBadge t={t} at={0} k="edevlet" size={0.8} /></div>
     <div style={{ position: 'absolute', right: 110, top: 170, padding: '22px 34px', background: INK, color: '#fff', border: BORDER, borderRadius: '30px 30px 8px 30px', boxShadow: `10px 10px 0 ${INK}`, fontFamily: F.d, fontWeight: 900, fontSize: 52, transform: `scale(${Math.min(1, r(t, 2, 9, 'backOut'))}) rotate(${Math.sin(t / 15) * 1.5}deg)`, transformOrigin: '100% 100%' }}>PARA</div>
     <div style={{ position: 'absolute', left: 90, top: 330, width: 900, height: 620, transform: `scale(${Math.min(1, r(t, 4, 10, 'backOut'))}) translateY(${Math.sin(t / 19) * 5}px)`, transformOrigin: '0 100%' }}>
       <div style={{ boxSizing: 'border-box', position: 'absolute', inset: 0, padding: '28px 32px', background: '#fff', border: BORDER, borderRadius: '30px 30px 30px 8px', boxShadow: HARD }}>
