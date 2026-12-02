@@ -6,13 +6,13 @@ import { type Shot, type TempoMeta, useShot } from '../../tempo/engine';
 import { Burst } from '../../tempo/fx';
 import { Card, Coin, CommentEnd, Dots, Enter, Hl, Ico, NStamp, RED, Row, Tag, TypeTitle } from '../../tempo/note';
 
-export const META: TempoMeta = { id: 'VID_002_K7', format: 'short', shortLayout: 'note', title: 'Ders Notu · MERSİS Kilidi', category: 'Kısa · deneme', speed: { hookEnd: 'sokulabilirsin', hook: 1.35, body: 1.35 }, thumb: { kicker: 'DERS NOTU', lines: [{ text: 'ADINA ŞİRKET' }] } };
+export const META: TempoMeta = { id: 'VID_002_K7', format: 'short', shortLayout: 'note', title: 'Ders Notu · MERSİS Kilidi', category: 'Kısa · deneme', speed: { hookEnd: 'sokulabilirsin', hook: 1.3, body: 1.3 }, thumb: { kicker: 'DERS NOTU', lines: [{ text: 'ADINA ŞİRKET' }] } };
 
 /** S1 · UI-28 Highlighter + TYP-59 Stamp + kağıt saçılması */
 const S1: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill><Dots />
     <Enter t={t} style={{ left: 70, top: 220 }}><Card h={700} tag={<Hl t={t} at={2}>kimlik bilgilerin</Hl>}>
-      <div style={{ position: 'absolute', left: 120, top: 220 }}>{Ico.id(2)}</div>
+      <div style={{ position: 'absolute', left: 120, top: 220 }}>{Ico.id(2, t)}</div>
       {[0, 1, 2].map((i) => { const p = Math.max(0, Math.min(1, (t - 6 - i * 2) / 12)); return <div key={i} data-free style={{ position: 'absolute', left: 500 + p * (120 + i * 60), top: 260 - p * (80 + i * 50) + i * 60, transform: `rotate(${p * (20 + i * 15)}deg)`, opacity: t >= 6 + i * 2 ? 1 : 0 }}>{Ico.doc(0.7)}</div>; })}
       <div style={{ position: 'absolute', left: 300, top: 520 }}><NStamp t={t} at={10} text="SIZDI" /></div>
     </Card></Enter>
@@ -22,7 +22,7 @@ const S1: React.FC = () => { const { t } = useShot();
 const S2: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill><Dots />
     <Enter t={t} shake style={{ left: 70, top: 220 }}><Card h={700} tag={<Hl t={t} at={2}>adına şirket</Hl>}>
-      <div style={{ position: 'absolute', left: 300, top: 200 }}>{Ico.building(1.7, 'A.Ş.')}</div>
+      <div style={{ position: 'absolute', left: 330, top: 130 }}>{Ico.company(1.5, t, 'A.Ş.')}</div>
       <Enter t={t} at={8} shake style={{ left: 520, top: 470 }}><Tag text="MÜDÜR: SEN" bg={RED} fg="#fff" rot={-5} size={46} /></Enter>
     </Card></Enter>
     <Sfx at={8} name="impact" volume={0.4} />
@@ -33,7 +33,7 @@ const S3: React.FC = () => { const { t } = useShot();
     <Enter t={t} style={{ left: 70, top: 220 }}><Card h={700} tag={<Hl t={t} at={0}>vergi + icra borcu</Hl>}>
       <TypeTitle t={t} at={2} text="MİLYONLARCA" size={96} color={RED} />
       <TypeTitle t={t} at={14} text="LİRA" size={96} />
-      {Array.from({ length: 7 }, (_, i) => { const p = Math.max(0, Math.min(1, (t - 6 - i * 1.5) / 14)); return <div key={i} data-free style={{ position: 'absolute', left: 120 + i * 105, top: 380 + Math.sin(p * Math.PI) * -140 + p * 120, opacity: p > 0 ? 1 : 0, transform: `rotate(${p * 200}deg)` }}><Coin s={1.3} /></div>; })}
+      {Array.from({ length: 7 }, (_, i) => { const p = Math.max(0, Math.min(1, (t - 6 - i * 1.5) / 14)); return <div key={i} data-free style={{ position: 'absolute', left: 120 + i * 105, top: 380 + Math.sin(p * Math.PI) * -140 + p * 120, opacity: p > 0 ? 1 : 0, transform: `rotate(${p * 200}deg)` }}><Coin s={1.3} t={t + i * 4} /></div>; })}
       <div style={{ position: 'absolute', left: 44, bottom: 30, fontFamily: 'monospace', fontSize: 26, color: C.dim }}>temsilî</div>
     </Card></Enter>
     <Sfx at={6} name="cash" volume={0.35} />
@@ -42,8 +42,8 @@ const S3: React.FC = () => { const { t } = useShot();
 const S4: React.FC = () => { const { t } = useShot(); const p = Math.min(1, t / 14);
   return <AbsoluteFill><Dots />
     <Enter t={t} style={{ left: 70, top: 220 }}><Card h={700} tag={<Hl t={t} at={2}>kapına gelince</Hl>}>
-      <div style={{ position: 'absolute', left: 150, top: 150 }}>{Ico.door(1.45)}</div>
-      <div data-free style={{ position: 'absolute', left: 380 + p * 150, top: 470, transform: `rotate(${-8 + p * 4}deg)` }}>{Ico.doc(1.1)}</div>
+      <div style={{ position: 'absolute', left: 150, top: 150 }}>{Ico.door(1.45, t)}</div>
+      <div data-free style={{ position: 'absolute', left: 380 + p * 150, top: 470, transform: `rotate(${-8 + p * 4}deg)` }}>{Ico.doc(1.1, RED, t)}</div>
       <div style={{ position: 'absolute', left: 440, top: 250 }}><NStamp t={t} at={12} text="HACİZ" size={96} /></div>
     </Card></Enter>
     <Sfx at={2} name="impact" volume={0.35} /><Sfx at={12} name="stamp" volume={0.45} />
@@ -65,8 +65,8 @@ const S5: React.FC = () => { const { t, T } = useShot(); const k = T('kilidi');
 const S6: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill><Dots />
     <Enter t={t} style={{ left: 70, top: 220 }}><Card h={700} tag={<Hl t={t} at={2} color="#B8F0D8">onayın olmadan</Hl>}>
-      <div style={{ position: 'absolute', left: 220, top: 170 }}>{Ico.lock(1.4)}</div>
-      <div style={{ position: 'absolute', left: 520, top: 190 }}>{Ico.shield(1.3)}</div>
+      <div style={{ position: 'absolute', left: 220, top: 170 }}>{Ico.lock(1.4, C.green, t)}</div>
+      <div style={{ position: 'absolute', left: 520, top: 190 }}>{Ico.shield(1.3, t)}</div>
       <div style={{ position: 'absolute', left: 44, top: 470 }}><TypeTitle t={t} at={6} text="KİMSE KURAMAZ." size={92} color={C.green} /></div>
     </Card></Enter>
     <Burst t={t} at={14} x={540} y={520} n={16} colors={['#FFD23F', RED, C.teal, C.blue]} />

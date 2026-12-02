@@ -36,7 +36,7 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - Yazım: `npx tsx scripts/miss.ts <ID>` (metin kontrolü) → `cli check <ID>` (hizalama ile).
 
 ## Kısa (dikey) videolar (kullanıcı talimatı, 2026-12-02)
-- Kimlik `VID_xxx_K` (ses `input/voiceovers/VID_xxx_kisa.mp3`), `src/compositions/VID_xxx_K/` + `makeShort` (src/tempo/engine.tsx), 1080×1920, META.format 'short'. Her senaryo özel çekim listesi; çok yüksek tempo (~2 sn); iri dikey altyazı (girişte de); maskot altta (PLACES_V); bitiş ekranı yok; sonda `CommentCta` (yorum anahtar kelimesi) + `SendPlane` (src/tempo/shorts.tsx). İçerik y 140–960, alt ~420 px ve sağ ~130 px Shorts arayüzüne boş. Hız 1.1x. Çıktı `outputs/kisa/`.
+- Kimlik `VID_xxx_K` (ses `input/voiceovers/VID_xxx_kisa.mp3`), `src/compositions/VID_xxx_K/` + `makeShort` (src/tempo/engine.tsx), 1080×1920, META.format 'short'. Her senaryo özel çekim listesi; çok yüksek tempo (~2 sn); iri dikey altyazı (girişte de); maskot altta (PLACES_V); bitiş ekranı yok; sonda `CommentCta` (yorum anahtar kelimesi) + `SendPlane` (src/tempo/shorts.tsx). İçerik y 140–960, alt ~420 px ve sağ ~130 px Shorts arayüzüne boş. Hız baştan sona 1.3x (kullanıcı talimatı). Stil: "Ders Notu" (`src/tempo/note.tsx`, shortLayout 'note'; kullanıcı referansı VID003-DersNotu-Pro): kalın çerçeveli kart + sert gölge, çizgi ikonlar, sarı fosfor etiket, kırmızı hap altyazı, maskot altta ortada. İkonlar CANLI: her çizim konusuna uygun sürekli, dikkat dağıtmayan hareket (ev bacasından duman, bankada para akışı, kapıda vuruş, kimlikte tarama ışığı, pencere ışıkları…). Çıktı `outputs/kisa/`.
 
 ## Kurallar
 - Excel (`input/uzun_tts.xlsx`) salt okunur.
