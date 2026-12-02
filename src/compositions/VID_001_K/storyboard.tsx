@@ -110,15 +110,29 @@ const S7: React.FC = () => { const { t } = useShot(); const sw = r(t, 0, 18, 'ba
     <svg data-free width="400" height="320" viewBox="0 0 400 320" style={{ position: 'absolute', left: 640, top: 860, opacity: r(t, 22, 6) }}><path d="M30 20 Q260 30 330 250" fill="none" stroke={RED} strokeWidth="14" strokeLinecap="round" strokeDasharray="460" strokeDashoffset={460 * (1 - r(t, 22, 12))} /><polygon points="300,240 360,240 332,300" fill={RED} /></svg>
     <Sfx at={0} name="swish" volume={0.35} /><Sfx at={6} name="paper" volume={0.3} /><Sfx at={20} name="pop" volume={0.4} />
   </AbsoluteFill>; };
-/** S8 · CMP-65 iris açılış + UI-30 sohbet: rehber gönderildi */
+/** S8 · CMP-65 iris açılış + UI-30 sohbet: "PARA" yazıldı → "hemen göndereyim"de VİDEO + PDF ekli mesaj gönderilir (ilerleme çubuğu, ✓✓, ekranı geçen uçak) */
 const S8: React.FC = () => { const { t, T } = useShot(); const g = T('göndereyim'); const iris = r(t, 0, 12, 'cubicOut');
-  const bubble = (txt: string, at: number, mine: boolean, y: number) => t < at ? null : <div style={{ position: 'absolute', top: y, [mine ? 'right' : 'left']: 110, maxWidth: 640, padding: '24px 30px', background: mine ? INK : '#fff', color: mine ? '#fff' : INK, border: BORDER, borderRadius: mine ? '30px 30px 8px 30px' : '30px 30px 30px 8px', boxShadow: `10px 10px 0 ${INK}`, fontFamily: F.d, fontWeight: 900, fontSize: 46, transform: `scale(${Math.min(1, r(t, at, 9, 'backOut'))})`, transformOrigin: mine ? '100% 100%' : '0 100%' }}>{txt}</div>;
+  const send = r(t, g + 4, 16, 'cubicInOut'); const sent = t >= g + 20;
+  const att = (kind: 'VİDEO' | 'PDF', name: string, x: number, at: number) => <div style={{ position: 'absolute', left: x, top: 150, width: 300, transform: `scale(${Math.min(1, r(t, at, 9, 'backOut'))}) rotate(${kind === 'PDF' ? 3 : -3}deg)` }}>
+    <div style={{ boxSizing: 'border-box', width: 300, height: 220, padding: 16, background: '#fff', border: BORDER, borderRadius: 22, boxShadow: `8px 8px 0 ${INK}` }}>
+      <div style={{ position: 'relative', height: 120, border: `5px solid ${INK}`, borderRadius: 12, background: kind === 'VİDEO' ? '#F4F6FB' : '#fff', display: 'grid', placeItems: 'center' }}>
+        {kind === 'VİDEO' ? <div style={{ width: 0, height: 0, borderLeft: `44px solid ${RED}`, borderTop: '28px solid transparent', borderBottom: '28px solid transparent', marginLeft: 12 }} /> : <div style={{ width: 70, height: 90, border: `5px solid ${INK}`, borderRadius: 6, padding: 8 }}>{[0, 1, 2].map((i) => <div key={i} style={{ marginTop: 8, height: 6, background: '#C9CEDA', borderRadius: 3 }} />)}</div>}
+      </div>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 12 }}><span style={{ fontFamily: F.m, fontSize: 22, color: C.dim }}>{name}</span><span style={{ padding: '2px 10px', background: YEL, border: `4px solid ${INK}`, borderRadius: 8, fontFamily: F.d, fontWeight: 900, fontSize: 22, color: INK }}>{kind}</span></div>
+    </div></div>;
   return <AbsoluteFill style={{ clipPath: `circle(${iris * 120}% at 50% 40%)` }}><Dots />
-    {bubble('PARA', 2, true, 280)}
-    {bubble('Rehberin hazır ✓', g, false, 470)}
-    {t >= g + 6 && <div style={{ position: 'absolute', left: 110, top: 660, display: 'flex', gap: 18 }}>{['SGK', 'BES', 'BANKA'].map((x, i) => <div key={x} style={{ padding: '12px 24px', background: [RED, C.blue, C.green][i], border: `5px solid ${INK}`, borderRadius: 16, fontFamily: F.d, fontWeight: 900, fontSize: 36, color: '#fff', transform: `scale(${Math.min(1, r(t, g + 6 + i * 3, 8, 'backOut'))})` }}>{x}</div>)}</div>}
-    <Burst t={t} at={g} x={540} y={540} n={16} colors={[YEL, RED, C.blue, C.green]} />
-    <Sfx at={2} name="pop" volume={0.35} /><Sfx at={g} name="notify" volume={0.45} />
+    <div style={{ position: 'absolute', right: 110, top: 200, padding: '24px 34px', background: INK, color: '#fff', border: BORDER, borderRadius: '30px 30px 8px 30px', boxShadow: `10px 10px 0 ${INK}`, fontFamily: F.d, fontWeight: 900, fontSize: 52, transform: `scale(${Math.min(1, r(t, 2, 9, 'backOut'))})`, transformOrigin: '100% 100%' }}>PARA</div>
+    {t >= g && <div style={{ position: 'absolute', left: 90, top: 360, width: 900, height: 560, transform: `scale(${Math.min(1, r(t, g, 10, 'backOut'))})`, transformOrigin: '0 100%' }}>
+      <div style={{ boxSizing: 'border-box', position: 'absolute', inset: 0, padding: '28px 32px', background: '#fff', border: BORDER, borderRadius: '30px 30px 30px 8px', boxShadow: HARD }}>
+        <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 42, color: INK }}>Hukuk Notu <span style={{ fontFamily: F.m, fontWeight: 400, fontSize: 26, color: C.dim }}>· rehberin</span></div>
+        {att('VİDEO', 'rehber.mp4', 40, g + 2)}{att('PDF', 'rehber.pdf', 380, g + 5)}
+        <div style={{ position: 'absolute', left: 40, right: 40, bottom: 40, height: 26, borderRadius: 13, border: `5px solid ${INK}`, overflow: 'hidden' }}><div style={{ width: `${send * 100}%`, height: '100%', background: sent ? C.green : RED }} /></div>
+        <div style={{ position: 'absolute', right: 44, bottom: 80, fontFamily: F.d, fontWeight: 900, fontSize: 34, color: sent ? C.green : C.dim }}>{sent ? 'GÖNDERİLDİ ✓✓' : 'gönderiliyor…'}</div>
+      </div>
+    </div>}
+    {t >= g + 4 && t < g + 22 && (() => { const p = (t - g - 4) / 18; return <svg data-free width="180" height="140" viewBox="0 0 110 90" style={{ position: 'absolute', left: -120 + p * 1300, top: 900 - p * 760, transform: `rotate(${-20}deg) scale(${1 + p * 0.6})` }}><polygon points="0,40 110,0 70,90 50,55" fill={C.blue} stroke={INK} strokeWidth="4" /><polygon points="50,55 110,0 60,90" fill="#1F4FD0" stroke={INK} strokeWidth="4" /></svg>; })()}
+    <Burst t={t} at={g + 20} x={540} y={760} n={16} colors={[YEL, RED, C.blue, C.green]} />
+    <Sfx at={2} name="pop" volume={0.35} /><Sfx at={g} name="notify" volume={0.4} /><Sfx at={g + 4} name="whoosh" volume={0.4} /><Sfx at={g + 20} name="success" volume={0.3} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [

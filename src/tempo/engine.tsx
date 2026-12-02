@@ -50,7 +50,7 @@ export type TempoMeta = { id: string; title: string; category: string; speed: Sp
 /** bitiş ekranı penceresi: başlangıç (sn) ve video toplam süresi. Bitiş ekranı her zaman son OUTRO_SEC saniyedir. */
 export function endWindow(meta: TempoMeta, al: Alignment) {
   const narEnd = al.durationSec + TAIL_SEC;
-  if (meta.format === 'short') { const total = al.words[al.words.length - 1].end + 0.8; return { start: total, total }; }
+  if (meta.format === 'short') { const total = al.words[al.words.length - 1].end + 1.5; return { start: total, total }; }
   if (!meta.endAt) return { start: narEnd, total: narEnd + OUTRO_SEC };
   const i = findPhrase(al.words, meta.endAt); if (i < 0) throw new Error(`endAt ifadesi yok: ${meta.endAt}`);
   const start = al.words[i].start - 0.05;
