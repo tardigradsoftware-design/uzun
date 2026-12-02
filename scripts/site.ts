@@ -23,7 +23,7 @@ type G = { id: string; title: string; slug: string; lead: string; tags: string }
 const guides: G[] = [];
 for (let i = 1; i <= N; i++) {
   const id = `VID_${String(i).padStart(3, '0')}`; const x = S.find((s) => s.id === id);
-  if (!existsSync(`videos/${id}/storyboard.json`)) continue;
+  if (!existsSync(`videos/${id}/storyboard.json`) || !YT[id]) continue; // yalnızca YouTube'da yayınlanan videoların rehberi
   guides.push({ id, title: x.longTitle, slug: slug(x.longTitle), lead: x.longTts.split(/(?<=[.!?])\s+/).slice(0, 2).join(' '), tags: x.longHashtags });
 }
 mkdirSync(`${OUT}/rehber`, { recursive: true });
@@ -68,12 +68,13 @@ ${chapters.map((c, j) => `<h2 id="b${j + 1}">${esc(c.h!)}</h2>\n${para(c.text, f
   mkdirSync(`${OUT}/rehber/${g.slug}`, { recursive: true });
   writeFileSync(`${OUT}/rehber/${g.slug}/index.html`, page(`${g.title} | ${SITE}`, g.lead, body, 2));
 });
+const empty = guides.length ? '' : '<p class="lead">İlk rehberler çok yakında burada.</p>';
 const index = `<section class="hero"><img src="logo.png" alt=""><div><h1>Haklarını sade dille öğren.</h1><p>e-Devlet, icra, kira, tüketici ve iş hukuku için adım adım rehberler — her rehberin videosu da yanında.</p></div></section>
-<ul class="grid">${guides.map((g) => `<li><a href="rehber/${g.slug}/"><b>${esc(g.title)}</b><span>${esc(g.lead.slice(0, 140))}…</span></a></li>`).join('')}</ul>`;
+${empty}<ul class="grid">${guides.map((g) => `<li><a href="rehber/${g.slug}/"><b>${esc(g.title)}</b><span>${esc(g.lead.slice(0, 140))}…</span></a></li>`).join('')}</ul>`;
 writeFileSync(`${OUT}/index.html`, page(`${SITE} — Hukuki haklar rehberi`, 'e-Devlet, icra, kira, tüketici ve iş hukuku için adım adım rehberler.', index, 0));
 const link = `<section class="hero"><img src="../logo.png" alt=""><div><h1>Rehberini bul</h1><p>Videoda söylenen rehber numarasını yaz ya da listeden seç.</p></div></section>
 <input id="q" class="search" type="search" inputmode="search" placeholder="Rehber no ya da konu (ör. 026, icra, kira)" aria-label="Rehber ara">
-<ul class="grid" id="list">${[...guides].reverse().map((g) => `<li data-k="${esc((g.id.slice(4) + ' ' + g.title).toLocaleLowerCase('tr'))}"><a href="../rehber/${g.slug}/"><b><span class="no">${g.id.slice(4)}</span> ${esc(g.title)}</b></a></li>`).join('')}</ul>
+${empty}<ul class="grid" id="list">${[...guides].reverse().map((g) => `<li data-k="${esc((g.id.slice(4) + ' ' + g.title).toLocaleLowerCase('tr'))}"><a href="../rehber/${g.slug}/"><b><span class="no">${g.id.slice(4)}</span> ${esc(g.title)}</b></a></li>`).join('')}</ul>
 <script>{const q=document.getElementById('q'),li=[...document.querySelectorAll('#list li')];q.addEventListener('input',()=>{const v=q.value.toLocaleLowerCase('tr').trim();for(const l of li)l.hidden=!!v&&!l.dataset.k.includes(v)})}</script>`;
 mkdirSync(`${OUT}/link`, { recursive: true });
 writeFileSync(`${OUT}/link/index.html`, page(`Rehberini bul | ${SITE}`, 'Hukuk Notu videolarındaki tüm yazılı rehberler.', link, 1));
