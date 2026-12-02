@@ -1,0 +1,437 @@
+{
+  "method": "whisper+script",
+  "model": "large-v3-turbo",
+  "language": "tr",
+  "durationSec": 22.72,
+  "words": [
+    {
+      "text": "Bozulan",
+      "start": 0.27,
+      "end": 0.56,
+      "sentence": 0,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "telefonuna,",
+      "start": 0.56,
+      "end": 1.62,
+      "sentence": 0,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bilgisayarına",
+      "start": 1.62,
+      "end": 2.61,
+      "sentence": 0,
+      "emphasis": 0.169,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "veya",
+      "start": 2.61,
+      "end": 2.89,
+      "sentence": 0,
+      "emphasis": 0.409,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "beyaz",
+      "start": 2.89,
+      "end": 3.3,
+      "sentence": 0,
+      "emphasis": 0.514,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "eşyana",
+      "start": 3.3,
+      "end": 3.98,
+      "sentence": 0,
+      "emphasis": 0.225,
+      "pauseAfter": 0.13,
+      "matched": true
+    },
+    {
+      "text": "yetkili",
+      "start": 4.11,
+      "end": 4.44,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "servis",
+      "start": 4.44,
+      "end": 5.08,
+      "sentence": 0,
+      "emphasis": 0.284,
+      "pauseAfter": 0.16,
+      "matched": true
+    },
+    {
+      "text": "'kullanıcı",
+      "start": 5.24,
+      "end": 5.69,
+      "sentence": 0,
+      "emphasis": 0.65,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hatası'",
+      "start": 5.69,
+      "end": 6.24,
+      "sentence": 0,
+      "emphasis": 0.271,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "deyip",
+      "start": 6.24,
+      "end": 6.75,
+      "sentence": 0,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "senden",
+      "start": 6.75,
+      "end": 7.06,
+      "sentence": 0,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yüksek",
+      "start": 7.06,
+      "end": 7.46,
+      "sentence": 0,
+      "emphasis": 0.026,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "tamir",
+      "start": 7.46,
+      "end": 7.79,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "parası",
+      "start": 7.79,
+      "end": 8.19,
+      "sentence": 0,
+      "emphasis": 0.149,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "istiyorsa",
+      "start": 8.19,
+      "end": 8.79,
+      "sentence": 0,
+      "emphasis": 0.256,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "sakın",
+      "start": 8.79,
+      "end": 9.12,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ödeme.",
+      "start": 9.12,
+      "end": 9.74,
+      "sentence": 0,
+      "emphasis": 0,
+      "pauseAfter": 0.24,
+      "matched": true
+    },
+    {
+      "text": "Kanuna",
+      "start": 9.98,
+      "end": 10.48,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "göre",
+      "start": 10.48,
+      "end": 10.57,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ilk",
+      "start": 10.57,
+      "end": 10.7,
+      "sentence": 1,
+      "emphasis": 0.6,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "6",
+      "start": 10.7,
+      "end": 10.92,
+      "sentence": 1,
+      "emphasis": 0.861,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ayda",
+      "start": 10.92,
+      "end": 11.19,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "bozulan",
+      "start": 11.19,
+      "end": 11.74,
+      "sentence": 1,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "üründe",
+      "start": 11.74,
+      "end": 12.18,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hatayı",
+      "start": 12.18,
+      "end": 12.62,
+      "sentence": 1,
+      "emphasis": 0.255,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "senin",
+      "start": 12.62,
+      "end": 12.91,
+      "sentence": 1,
+      "emphasis": 0.091,
+      "pauseAfter": 0.18,
+      "matched": true
+    },
+    {
+      "text": "yaptığını",
+      "start": 13.09,
+      "end": 13.68,
+      "sentence": 1,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "satıcı",
+      "start": 13.68,
+      "end": 14.12,
+      "sentence": 1,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "kanıtlamak",
+      "start": 14.12,
+      "end": 14.86,
+      "sentence": 1,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "zorunda.",
+      "start": 14.86,
+      "end": 15.83,
+      "sentence": 1,
+      "emphasis": 0.2,
+      "pauseAfter": 0.23,
+      "matched": true
+    },
+    {
+      "text": "Yorumlara",
+      "start": 16.06,
+      "end": 16.67,
+      "sentence": 2,
+      "emphasis": 0.1,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "SERVİS",
+      "start": 16.67,
+      "end": 16.94,
+      "sentence": 2,
+      "emphasis": 0.5,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "yaz,",
+      "start": 16.94,
+      "end": 17.32,
+      "sentence": 2,
+      "emphasis": 0.2,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "ücretsiz",
+      "start": 17.32,
+      "end": 17.91,
+      "sentence": 2,
+      "emphasis": 0.121,
+      "pauseAfter": 0.26,
+      "matched": true
+    },
+    {
+      "text": "sıfır",
+      "start": 18.17,
+      "end": 18.2,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "cihaz",
+      "start": 18.19,
+      "end": 18.69,
+      "sentence": 2,
+      "emphasis": 0.148,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "veya",
+      "start": 18.69,
+      "end": 19.01,
+      "sentence": 2,
+      "emphasis": 0.162,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "para",
+      "start": 19.01,
+      "end": 19.31,
+      "sentence": 2,
+      "emphasis": 0.087,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "iadesi",
+      "start": 19.31,
+      "end": 19.77,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "alma",
+      "start": 19.77,
+      "end": 20.08,
+      "sentence": 2,
+      "emphasis": 0,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "rehberini",
+      "start": 20.08,
+      "end": 20.82,
+      "sentence": 2,
+      "emphasis": 0.45,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "hemen",
+      "start": 20.82,
+      "end": 21.16,
+      "sentence": 2,
+      "emphasis": 0.35,
+      "pauseAfter": 0,
+      "matched": true
+    },
+    {
+      "text": "göndereyim.",
+      "start": 21.16,
+      "end": 22.4,
+      "sentence": 2,
+      "emphasis": 0.3,
+      "pauseAfter": 0.32,
+      "matched": true
+    }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "text": "Bozulan telefonuna, bilgisayarına veya beyaz eşyana yetkili servis 'kullanıcı hatası' deyip senden yüksek tamir parası istiyorsa sakın ödeme.",
+      "wordStart": 0,
+      "wordEnd": 17,
+      "start": 0.27,
+      "end": 9.74
+    },
+    {
+      "index": 1,
+      "text": "Kanuna göre ilk 6 ayda bozulan üründe hatayı senin yaptığını satıcı kanıtlamak zorunda.",
+      "wordStart": 18,
+      "wordEnd": 30,
+      "start": 9.98,
+      "end": 15.83
+    },
+    {
+      "index": 2,
+      "text": "Yorumlara SERVİS yaz, ücretsiz sıfır cihaz veya para iadesi alma rehberini hemen göndereyim.",
+      "wordStart": 31,
+      "wordEnd": 43,
+      "start": 16.06,
+      "end": 22.4
+    }
+  ],
+  "quality": {
+    "matchedRatio": 1,
+    "asrText": "Bozulan telefonuna, bilgisayarına veya beyaz eşyana yetkili servis kullanıcı hatası deyip senden yüksek tamir parası istiyorsa sakın ödeme. Kanuna göre ilk 6 ayda bozulan üründe hatayı senin yaptığını satıcı kanıtlamak zorunda. Yorumlara servis yaz, ücretsiz sıfır cihaz veya para iadesi alma rehberini hemen göndereyim.",
+    "refineAdjustments": 14,
+    "meanOnsetShift": 0.11285714285714274,
+    "crossCheckMeanDiff": 0.3507312573789851
+  }
+}
