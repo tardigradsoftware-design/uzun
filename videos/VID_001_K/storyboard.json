@@ -1,0 +1,72 @@
+{
+  "id": "VID_001_K",
+  "title": "e-Devlet'te Unuttuğun Paran Olabilir! 1 Dakikada Kontrol Et",
+  "category": "Kısa · e-Devlet",
+  "durationSec": 22.18181818181818,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "e-Devlet'te adına",
+      "startSec": 0,
+      "endSec": 1.678,
+      "chapter": null,
+      "narration": "e-Devlet'te adına birikmiş ama"
+    },
+    {
+      "id": "S02",
+      "at": "haberin bile",
+      "startSec": 1.678,
+      "endSec": 3.105,
+      "chapter": null,
+      "narration": "haberin bile olmadığı,"
+    },
+    {
+      "id": "S03",
+      "at": "devletin sana",
+      "startSec": 3.105,
+      "endSec": 5.978,
+      "chapter": null,
+      "narration": "devletin sana ödemeyi beklediği bir para olabilir."
+    },
+    {
+      "id": "S04",
+      "at": "Sağlık iadeleri",
+      "startSec": 5.978,
+      "endSec": 11.469,
+      "chapter": null,
+      "narration": "Sağlık iadeleri, eski sigorta alacakları veya unutulan otomatik emeklilik kesintileri"
+    },
+    {
+      "id": "S05",
+      "at": "zamanında çekilmezse",
+      "startSec": 11.469,
+      "endSec": 12.515,
+      "chapter": null,
+      "narration": "zamanında çekilmezse"
+    },
+    {
+      "id": "S06",
+      "at": "zamanaşımına",
+      "startSec": 12.515,
+      "endSec": 14.815,
+      "chapter": null,
+      "narration": "zamanaşımına uğrayıp devlete geçiyor."
+    },
+    {
+      "id": "S07",
+      "at": "Yorumlara PARA",
+      "startSec": 14.815,
+      "endSec": 15.724,
+      "chapter": null,
+      "narration": "Yorumlara PARA yaz,"
+    },
+    {
+      "id": "S08",
+      "at": "e-Devlet'ten unutulan",
+      "startSec": 15.724,
+      "endSec": 22.982,
+      "chapter": null,
+      "narration": "e-Devlet'ten unutulan paralarını saniyeler içinde sorgulama ve hesabına çekme rehberini hemen göndereyim."
+    }
+  ]
+}
