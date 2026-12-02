@@ -1,7 +1,10 @@
 /** Tüm videolar — otomatik üretilir: npx tsx scripts/gen-registry.ts */
 import V001 from './compositions/VID_001';
+import V001K from './compositions/VID_001_K';
 import V002 from './compositions/VID_002';
+import V002K from './compositions/VID_002_K';
 import V003 from './compositions/VID_003';
+import V003K from './compositions/VID_003_K';
 import V004 from './compositions/VID_004';
 import V005 from './compositions/VID_005';
 import V006 from './compositions/VID_006';
@@ -30,11 +33,14 @@ import V028 from './compositions/VID_028';
 import V029 from './compositions/VID_029';
 import V030 from './compositions/VID_030';
 import type React from 'react';
-export type VideoEntry = { id: string; Component: React.FC; durationSec: number; thumb: any };
+export type VideoEntry = { id: string; Component: React.FC; durationSec: number; thumb: any; vertical?: boolean };
 export const VIDEOS: VideoEntry[] = [
   V001,
+  V001K,
   V002,
+  V002K,
   V003,
+  V003K,
   V004,
   V005,
   V006,

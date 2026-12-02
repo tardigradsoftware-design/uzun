@@ -54,7 +54,16 @@ const mouthAt = (words: Word[], now: number) => {
 };
 
 /** sunucu katmanı: `now` (sn), `cues` zaman sıralı */
-export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick: number; brand?: 'flat' | 'arc' }> = ({ cues, now, words, tick, brand = 'arc' }) => {
+/** dikey (1080×1920) kısa video konumları: içerik üstte, altyazı ortada, sunucu altta (Shorts arayüzü alttaki ~400 px'i kapatır) */
+export const PLACES_V: Record<Place, { x: number; y: number; s: number }> = {
+  corner: { x: 720, y: 1150, s: 220 },
+  cornerL: { x: 60, y: 1150, s: 220 },
+  side: { x: 700, y: 1060, s: 280 },
+  sideL: { x: 60, y: 1060, s: 280 },
+  stage: { x: 330, y: 980, s: 320 },
+  hide: { x: 960, y: 1500, s: 0 },
+};
+export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick: number; brand?: 'flat' | 'arc'; places?: Record<Place, { x: number; y: number; s: number }> }> = ({ cues, now, words, tick, brand = 'arc', places = PLACES }) => {
   if (!cues.length || now < cues[0].sec) return null;
   let i = 0; cues.forEach((c, k) => { if (now >= c.sec) i = k; });
   const cur = cues[i], prev = cues[Math.max(0, i - 1)];
@@ -65,7 +74,7 @@ export const Host: React.FC<{ cues: TimedCue[]; now: number; words: Word[]; tick
   const pose: Pose = { L: lerpH(A.L, B.L, p), R: lerpH(A.R, B.R, p), look: { x: lerp(A.look.x, B.look.x, p), y: lerp(A.look.y, B.look.y, p) }, brow: lerp(A.brow, B.brow, p), tilt: lerp(A.tilt, B.tilt, p), squash: lerp(A.squash, B.squash, p), lift: lerp(A.lift, B.lift, p) };
   // konum geçişi (biraz daha yavaş, yaylı)
   const pp = i === 0 ? EASE.backOut(clamp(dt / 12)) : EASE.backOut(clamp(dt / 12));
-  const P0 = PLACES[prev.place], P1 = PLACES[cur.place];
+  const P0 = places[prev.place], P1 = places[cur.place];
   const x = lerp(P0.x, P1.x, pp), y = lerp(P0.y, P1.y, pp), s = lerp(P0.s, P1.s, pp);
   const f0 = prev.flip ? -1 : 1, f1 = cur.flip ? -1 : 1; const fx = i === 0 ? f1 : lerp(f0, f1, EASE.cubicInOut(clamp(dt / 6)));
   const blinkT = tick % 104; const blink = blinkT < 4 ? Math.sin((blinkT / 4) * Math.PI) : 0;

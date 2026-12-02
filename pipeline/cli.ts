@@ -15,7 +15,7 @@
  */
 import { copyFileSync, existsSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, ensureDir, videoPaths } from './lib/paths';
+import { ROOT, ensureDir, isShort, videoPaths } from './lib/paths';
 import { log } from './lib/exec';
 import { renderAudio, renderStills, renderVideo } from './render/render';
 import { contactSheetFromImages } from './render/contactSheet';
@@ -46,6 +46,8 @@ async function load(id: string) {
   return { p, raw, speed, al, timed, meta };
 }
 const outName = (meta: { id: string; title: string }) => `${meta.id} - ${safe(meta.title)}.mp4`;
+/** çıktı klasörü: taslak → test, kısa → kisa, uzun → uzun */
+const outDir = (id: string, preset: string) => (preset === 'draft' ? 'test' : isShort(id) ? 'kisa' : 'uzun');
 
 /** Static check: every at('…')/end('…') phrase inside scene S## must exist in that scene's words. */
 async function check(id: string) {
@@ -89,7 +91,7 @@ async function stills(id: string) {
   const fps = 30; const dir = join(p.previewDir, 'stills');
   const step = Math.max(1, Math.ceil(timed.length / 12));
   const frames = timed.filter((_, k) => k % step === 0).map((s) => Math.round(((s.startSec + s.endSec) / 2) * fps));
-  const end = endWindow(meta, al).start; frames.push(Math.round((end + 2.6) * fps), Math.round((end + 6.5) * fps));
+  const end = endWindow(meta, al).start; if (!isShort(id)) frames.push(Math.round((end + 2.6) * fps), Math.round((end + 6.5) * fps));
   const { files } = await renderStills({ compositionId: id.replace(/_/g, '-'), inputProps: { fps }, frames, outDir: dir, scale: Number(flags.scale ?? 0.5), prefix: 'f' });
   contactSheetFromImages(files, join(p.previewDir, 'contact.png'), 4, 480);
   log(`${files.length} kare → ${p.previewDir.replace(ROOT + '/', '')}`);
@@ -106,7 +108,7 @@ async function render(id: string) {
   const { meta } = await load(id); await ensureVoice(id);
   const preset = PRESETS[flags.preset ?? '1080p30'];
   if (!preset) throw new Error(`preset yok: ${flags.preset}`);
-  const out = join(ROOT, 'outputs', preset.name === 'draft' ? 'test' : 'uzun', outName(meta));
+  const out = join(ROOT, 'outputs', outDir(id, preset.name), outName(meta));
   const warns = new Map<string, number[]>();
   const r = await renderVideo({ compositionId: id.replace(/_/g, '-'), inputProps: { fps: preset.fps }, outFile: out, preset, onWarn: (t) => { const m = t.match(/\[taşma\] (.*) t=(\d+) → (.*)$/); const k = m ? `${m[1]} → ${m[3]}` : t; const v = warns.get(k) ?? []; v.push(m ? +m[2] : 0); warns.set(k, v); } });
   // ekran dışına taşan yazı raporu (kare sayısıyla; giriş animasyonundaki 1–2 karelik değmeler de listelenir)
@@ -122,7 +124,7 @@ async function qc(id: string) {
   const file = flags.file; if (!file) throw new Error('--file gerekli');
   const preset = PRESETS[flags.preset ?? '1080p30'];
   const scale = preset.scale ?? 1;
-  const spec = { durationSec: endWindow(meta, al).total, width: 1920 * scale, height: 1080 * scale, fps: preset.fps, scenes: timed.map((s) => ({ id: s.id, startSec: s.startSec, endSec: s.endSec })), words: al.words };
+  const spec = { durationSec: endWindow(meta, al).total, width: (isShort(id) ? 1080 : 1920) * scale, height: (isShort(id) ? 1920 : 1080) * scale, fps: preset.fps, scenes: timed.map((s) => ({ id: s.id, startSec: s.startSec, endSec: s.endSec })), words: al.words };
   if (!existsSync(p.publicVoice)) await prepare(id);
   const res = qcVideo({ video: file, spec, sourceAudio: p.publicVoice, framesDir: join(p.work, 'qc-frames') });
   ensureDir(join(p.qcReport, '..'));
@@ -133,7 +135,7 @@ async function qc(id: string) {
 
 async function done(id: string) {
   const { meta } = await load(id); const preset = PRESETS[flags.preset ?? '1080p30'];
-  const out = join(ROOT, 'outputs', preset.name === 'draft' ? 'test' : 'uzun', outName(meta));
+  const out = join(ROOT, 'outputs', outDir(id, preset.name), outName(meta));
   console.log(existsSync(out) && existsSync(join(ROOT, 'logs', id, `render-${preset.name}.json`)) ? 'yes' : 'no');
 }
 
@@ -157,7 +159,7 @@ async function merge(id: string) {
   const parts = Array.from({ length: n }, (_, i) => join(CHUNKS, `${id}-${String(i).padStart(2, '0')}.mp4`));
   parts.forEach((f) => { if (!existsSync(f)) throw new Error(`parça yok: ${f}`); });
   const list = join(CHUNKS, `${id}-list.txt`); writeFileSync(list, parts.map((f) => `file '${f}'`).join('\n') + '\n');
-  const out = join(ROOT, 'outputs', 'uzun', outName(meta)); ensureDir(join(out, '..'));
+  const out = join(ROOT, 'outputs', outDir(id, preset.name), outName(meta)); ensureDir(join(out, '..'));
   // video: yeniden sıkıştırma yok (-c:v copy); ses: kayıpsız WAV → AAC 320k; web için baştan oynatma (faststart)
   run('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', join(CHUNKS, `${id}-audio.wav`), '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', preset.audioBitrate, '-ar', '48000', '-shortest', '-movflags', '+faststart', out]);
   writeJSON(join(ROOT, 'logs', id, `render-${preset.name}.json`), { parts: n, file: out.replace(ROOT + '/', ''), fps: preset.fps, width: preset.width, height: preset.height, at: new Date().toISOString() });

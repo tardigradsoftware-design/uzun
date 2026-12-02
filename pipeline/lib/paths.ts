@@ -6,11 +6,14 @@ export const PUBLIC = join(ROOT, 'public');
 export const TOOLS = join(ROOT, 'tools');
 
 /** Per-video paths (brief §19 folder layout). */
+/** kısa (dikey) video kimliği: VID_001_K → ses VID_001_kisa.mp3, metin shortTts */
+export const isShort = (id: string) => id.endsWith('_K');
+export const baseId = (id: string) => (isShort(id) ? id.slice(0, -2) : id);
 export function videoPaths(id: string) {
   const dir = join(ROOT, 'videos', id);
   return {
     dir,
-    voice: join(ROOT, 'input', 'voiceovers', `${id}_uzun.mp3`),
+    voice: join(ROOT, 'input', 'voiceovers', isShort(id) ? `${baseId(id)}_kisa.mp3` : `${id}_uzun.mp3`),
     /** renderer serves media from public/: voice is copied byte-identically to public/voice/<ID>.mp3 */
     publicVoiceRel: `voice/${id}.mp3`,
     publicVoice: join(PUBLIC, 'voice', `${id}.mp3`),

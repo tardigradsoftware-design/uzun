@@ -13,7 +13,7 @@ import { applySpeed, type SpeedPlan } from '../sync/speed';
 import { buildCues } from '../sync/captions';
 import { type Alignment, type Word, OUTRO_SEC, TAIL_SEC, findPhrase } from '../sync/timeline';
 import { C, Coin, F, Sfx, type SfxName } from './art';
-import { Host, type HostCue, KalemPose, type TimedCue } from './host/actor';
+import { Host, type HostCue, KalemPose, PLACES_V, type TimedCue } from './host/actor';
 
 loadBrandFonts();
 
@@ -41,11 +41,14 @@ export type TempoMeta = { id: string; title: string; category: string; speed: Sp
   /** 'high' (VID_021+ varsayılanı): panel dışı çekimlerde iç kamera vuruşu ~1.5 sn, panellerde ~2.5 sn; 'normal': 3.5 sn */
   tempo?: 'high' | 'normal';
   /** maskot altındaki kanal imzası: 'flat' (VID_001–010) | 'arc' (U kıvrımlı, varsayılan; VID_011+) */
-  brand?: 'flat' | 'arc' };
+  brand?: 'flat' | 'arc';
+  /** 'short' = dikey kısa video (1080×1920): bitiş ekranı yok, video seslendirme bitince ~0.8 sn sonra biter */
+  format?: 'long' | 'short' };
 
 /** bitiş ekranı penceresi: başlangıç (sn) ve video toplam süresi. Bitiş ekranı her zaman son OUTRO_SEC saniyedir. */
 export function endWindow(meta: TempoMeta, al: Alignment) {
   const narEnd = al.durationSec + TAIL_SEC;
+  if (meta.format === 'short') { const total = al.words[al.words.length - 1].end + 0.8; return { start: total, total }; }
   if (!meta.endAt) return { start: narEnd, total: narEnd + OUTRO_SEC };
   const i = findPhrase(al.words, meta.endAt); if (i < 0) throw new Error(`endAt ifadesi yok: ${meta.endAt}`);
   const start = al.words[i].start - 0.05;
@@ -201,4 +204,53 @@ export function makeTempo(meta: TempoMeta, shots: Shot[], raw: Alignment) {
     );
   };
   return { id: meta.id, Component, durationSec: win.total, thumb: meta.thumb };
+}
+
+/** dikey altyazı: ortada iri, aktif kelime sarı (Shorts: sesi kapalı izleyenler için girişte de açık) */
+const CaptionV: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => (
+  <div style={{ position: 'absolute', left: 50, right: 50, top: 985, display: 'flex', justifyContent: 'center', pointerEvents: 'none' }}>
+    <div style={{ maxWidth: 980, textAlign: 'center', background: 'rgba(15,23,42,0.9)', borderRadius: 18, padding: '12px 28px', fontFamily: F.d, fontWeight: 900, fontSize: 56, lineHeight: 1.18, color: C.white, letterSpacing: '-0.01em' }}>
+      {words.map((w, i) => <span key={i} style={{ color: now >= w.start && now < w.end + 0.05 ? C.gold : C.white }}>{w.text}{i < words.length - 1 ? ' ' : ''}</span>)}
+    </div>
+  </div>
+);
+
+/**
+ * Kısa (dikey 1080×1920) motor. Aynı çekim listesi mantığı (ifadeye bağlı çekimler, kamera vuruşu, kesme sesi, flaş/sarsıntı);
+ * yerleşim: içerik y 140–960, altyazı ~985–1130, sunucu altta (y 1060–1490). Alt ~420 px ve sağ ~130 px Shorts arayüzüne bırakılır.
+ * Bitiş ekranı yok; üstte ince ilerleme çubuğu.
+ */
+export function makeShort(meta: TempoMeta, shots: Shot[], raw: Alignment) {
+  const al = applySpeed(raw, meta.speed);
+  const timed = timeShots(al, shots);
+  const cuesH = hostCues(al, timed);
+  const beatsBy = timed.map((s) => innerBeats(al, s, 'high'));
+  const win = endWindow({ ...meta, format: 'short' }, al);
+  const Component: React.FC = () => {
+    const { fps } = useVideoConfig(); const now = useCurrentFrame() / fps;
+    const cues = useMemo(() => buildCues(al.words), []);
+    const cur = timed.find((s) => now >= s.startSec && now < s.endSec);
+    const cue = cur && cur.caption !== false ? cues.find((q) => now >= q.start && now < q.end) : undefined;
+    return (
+      <AbsoluteFill lang="tr" style={{ background: C.bg }}>
+        {timed.map((s, k) => {
+          const from = Math.round(s.startSec * fps); const to = Math.round((k === timed.length - 1 ? win.total : s.endSec) * fps);
+          const T = (p: string) => { const i = findPhrase(al.words, p, s.w0, s.w1 + 1); if (i < 0) throw new Error(`[${s.id} "${s.at}"] ifade yok: ${p}`); return (al.words[i].start - from / fps) * TICK; };
+          return (
+            <Sequence key={s.id} name={`${s.id} · ${s.at}`} from={from} durationInFrames={Math.max(1, to - from)}>
+              <ShotCtx.Provider value={{ T, dur: ((to - from) / fps) * TICK }}>
+                <ShotCam shot={s} k={k} beats={beatsBy[k]}><s.C /></ShotCam>
+                {s.sfx !== null && <Sfx at={0} name={s.sfx ?? (k % 2 ? 'whoosh' : 'swish')} volume={s.sfx === 'impact' ? 0.4 : s.sfx === 'riser' ? 0.3 : 0.2} />}
+              </ShotCtx.Provider>
+            </Sequence>
+          );
+        })}
+        <div style={{ position: 'absolute', left: 0, top: 0, height: 10, width: `${clamp(now / win.total) * 100}%`, background: C.gold }} />
+        <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} brand={meta.brand ?? 'arc'} places={PLACES_V} />
+        {cue && <CaptionV words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} />}
+        <Audio src={staticFile(`voice/${meta.id}.mp3`)} />
+      </AbsoluteFill>
+    );
+  };
+  return { id: meta.id, Component, durationSec: win.total, thumb: meta.thumb, vertical: true };
 }

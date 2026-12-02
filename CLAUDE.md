@@ -3,7 +3,7 @@
 Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM_BELGESI.md). Önceki tasarım katmanı kaldırıldı; yalnızca teknik altyapı korunur.
 
 ## Görev sınırı (kullanıcı talimatı)
-- Mevcut TTS metni ve seslendirmeler değiştirilmez, yeniden üretilmez. Kısa metinlere dokunulmaz. Kaynak veri: Drive `tts metinleri/uzun_tts1.xlsx` + `uzun sesler/VID_xxx_uzun.mp3` (2026-12-01 temiz başlangıç: tüm türetilmiş çıktılar silindi, üretim VID_001'den sırayla).
+- Mevcut TTS metni ve seslendirmeler değiştirilmez, yeniden üretilmez. Kısa metinler de değiştirilmeden kullanılır (kısa sesler: Drive `kisa sesler/VID_xxx_kisa.mp3`, metin `kisa_tts1.xlsx` = scripts.json shortTts). Kaynak veri: Drive `tts metinleri/uzun_tts1.xlsx` + `uzun sesler/VID_xxx_uzun.mp3` (2026-12-01 temiz başlangıç: tüm türetilmiş çıktılar silindi, üretim VID_001'den sırayla).
 - Görseller seslendirmede söyleneni birebir gösterir (ekranda seslendirmeyle çelişen "doğrulama" uyarısı yok).
 - Render yalnızca GitHub Actions'ta. Kullanıcı taslağı onaylayana kadar render **en düşük kalitede** (`preset=draft`, dosya adı `TASLAK-…`); onaydan sonra **1080p60** final render: `.github/workflows/master.yml` (ids=VID_x,..; parts=8) — video 8 parçaya bölünüp paralel render edilir, ses tek parça; kayıpsız birleştirilir. Dosya adı `TASLAK-` öneki olmadan.
 - Hizalama: `.github/workflows/align.yml` (ids=stale|VID_x,..) paralel Whisper; sonuçları depoya işler.
@@ -34,6 +34,9 @@ Tek bağlayıcı yaratıcı kaynak: kullanıcının üretim belgesi (docs/URETIM
 - VID_021+ (kullanıcı talimatı): adı geçen platform/kurum ekranları kendi kurumsal rengiyle (e-Devlet kırmızısı, Google mavi-yeşil, Apple siyah-gri, Instagram mor-turuncu gradyan, TikTok siyah-camgöbeği-pembe vb.). Logo: birebir kopya YOK (marka ihlali riski); renk + sade, logoyu çağrıştıran genel simge kullanılır.
 - Çıktılar: `storyboards/<ID>.chapters.txt` (chapter çekimlerinden), `previews/<ID>/thumbnail.png` (META.thumb). Dosya adı Excel'deki uzun video başlığıdır.
 - Yazım: `npx tsx scripts/miss.ts <ID>` (metin kontrolü) → `cli check <ID>` (hizalama ile).
+
+## Kısa (dikey) videolar (kullanıcı talimatı, 2026-12-02)
+- Kimlik `VID_xxx_K` (ses `input/voiceovers/VID_xxx_kisa.mp3`), `src/compositions/VID_xxx_K/` + `makeShort` (src/tempo/engine.tsx), 1080×1920, META.format 'short'. Her senaryo özel çekim listesi; çok yüksek tempo (~2 sn); iri dikey altyazı (girişte de); maskot altta (PLACES_V); bitiş ekranı yok; sonda `CommentCta` (yorum anahtar kelimesi) + `SendPlane` (src/tempo/shorts.tsx). İçerik y 140–960, alt ~420 px ve sağ ~130 px Shorts arayüzüne boş. Hız 1.1x. Çıktı `outputs/kisa/`.
 
 ## Kurallar
 - Excel (`input/uzun_tts.xlsx`) salt okunur.
