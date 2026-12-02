@@ -79,7 +79,7 @@ export const Ico = {
   browser: (s = 1) => <svg width={60 * s} height={50 * s} viewBox="0 0 60 50"><rect x="4" y="4" width="52" height="42" rx="6" {...sw} strokeWidth={5} /><path d="M4 16 H56" {...sw} strokeWidth={5} /></svg>,
 };
 /** TL banknot benzeri değil: sarı jeton (çizgi) */
-export const Coin: React.FC<{ s?: number }> = ({ s = 1 }) => <svg width={70 * s} height={70 * s} viewBox="0 0 70 70"><circle cx="35" cy="35" r="29" fill={YEL} stroke={INK} strokeWidth="6" /><text x="35" y="46" textAnchor="middle" fontFamily="sans-serif" fontWeight="900" fontSize="30" fill={INK}>₺</text></svg>;
+export const Coin: React.FC<{ s?: number }> = ({ s = 1 }) => <svg width={70 * s} height={70 * s} viewBox="0 0 70 70"><circle cx="35" cy="35" r="29" fill={YEL} stroke={INK} strokeWidth="6" /><text x="35" y="46" textAnchor="middle" fontFamily="sans-serif" fontWeight="900" fontSize="22" fill={INK}>TL</text></svg>;
 /** dikey telefon (çizgi stil) */
 export const NPhone: React.FC<{ w?: number; h?: number; head?: string; headBg?: string; children?: React.ReactNode }> = ({ w = 560, h = 760, head, headBg = C.edv, children }) => (
   <div style={{ position: 'relative', width: w, height: h, borderRadius: 60, border: `8px solid ${INK}`, background: '#fff', boxShadow: HARD, overflow: 'hidden' }}>

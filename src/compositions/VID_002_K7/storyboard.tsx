@@ -44,7 +44,7 @@ const S4: React.FC = () => { const { t } = useShot(); const p = Math.min(1, t / 
     <Enter t={t} style={{ left: 70, top: 220 }}><Card h={700} tag={<Hl t={t} at={2}>kapına gelince</Hl>}>
       <div style={{ position: 'absolute', left: 150, top: 150 }}>{Ico.door(1.45)}</div>
       <div data-free style={{ position: 'absolute', left: 380 + p * 150, top: 470, transform: `rotate(${-8 + p * 4}deg)` }}>{Ico.doc(1.1)}</div>
-      <div style={{ position: 'absolute', left: 470, top: 250 }}><NStamp t={t} at={12} text="HACİZ" size={100} /></div>
+      <div style={{ position: 'absolute', left: 440, top: 250 }}><NStamp t={t} at={12} text="HACİZ" size={96} /></div>
     </Card></Enter>
     <Sfx at={2} name="impact" volume={0.35} /><Sfx at={12} name="stamp" volume={0.45} />
   </AbsoluteFill>; };
