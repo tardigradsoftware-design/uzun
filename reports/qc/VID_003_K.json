@@ -1,7 +1,7 @@
 {
   "video": "VID_003_K",
-  "file": "outputs/test/VID_003_K - Kredi Hayat Sigortası Zorunlu Değil! Paranı Geri Al.mp4",
-  "preset": "draft",
+  "file": "outputs/kisa/VID_003_K - Kredi Hayat Sigortası Zorunlu Değil! Paranı Geri Al.mp4",
+  "preset": "1080p60",
   "checks": [
     {
       "name": "integrity",
@@ -16,22 +16,22 @@
     {
       "name": "resolution",
       "status": "pass",
-      "detail": "540x960 (expected 540x960)"
+      "detail": "1080x1920 (expected 1080x1920)"
     },
     {
       "name": "framerate",
       "status": "pass",
-      "detail": "30.000 fps (expected 30)"
+      "detail": "60.000 fps (expected 60)"
     },
     {
       "name": "duration",
       "status": "pass",
-      "detail": "20.800s vs planned 20.773s (Δ 27 ms)"
+      "detail": "19.767s vs planned 19.762s (Δ 5 ms)"
     },
     {
       "name": "audio-present",
       "status": "pass",
-      "detail": "aac 48000Hz 2ch 93kbps"
+      "detail": "aac 48000Hz 2ch 228kbps"
     },
     {
       "name": "audio-sync",
@@ -41,7 +41,7 @@
     {
       "name": "audio-fidelity",
       "status": "warn",
-      "detail": "source -19.4 LUFS (mono, +3.01 LU as dual-mono) → output -19.1 LUFS (Δ 2.71 LU), true peak -3.8 dBFS"
+      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.3 LUFS (Δ 2.81 LU), true peak -4.5 dBFS"
     },
     {
       "name": "black-frames",
@@ -51,9 +51,9 @@
     {
       "name": "empty-frames",
       "status": "pass",
-      "detail": "content on screen throughout (min ink 2.58%)",
+      "detail": "content on screen throughout (min ink 0.88%)",
       "data": {
-        "inkMean": 0.1813096134538152
+        "inkMean": 0.12834585970464138
       }
     },
     {
@@ -65,15 +65,15 @@
     {
       "name": "blank-scenes",
       "status": "pass",
-      "detail": "9 scene midpoints have visual content",
+      "detail": "7 scene midpoints have visual content",
       "data": {
         "framesDir": "/home/runner/work/uzun/uzun/logs/VID_003_K/qc-frames"
       }
     },
     {
       "name": "scene-timing",
-      "status": "warn",
-      "detail": "S02 very short (0.95s); S08 very short (1.19s)"
+      "status": "pass",
+      "detail": "7 contiguous scenes covering the narration"
     },
     {
       "name": "subtitle-sync",
@@ -82,8 +82,8 @@
     },
     {
       "name": "file-size",
-      "status": "warn",
-      "detail": "0.5 MB, 0.2 Mbit/s average"
+      "status": "pass",
+      "detail": "7.3 MB, 3.0 Mbit/s average"
     }
   ],
   "ok": true
