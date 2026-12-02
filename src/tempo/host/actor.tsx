@@ -63,6 +63,15 @@ export const PLACES_V: Record<Place, { x: number; y: number; s: number }> = {
   stage: { x: 330, y: 980, s: 320 },
   hide: { x: 960, y: 1500, s: 0 },
 };
+/** kısa 'note' (Ders Notu) yerleşimi: maskot altyazının altında ortada */
+export const PLACES_VNOTE: Record<Place, { x: number; y: number; s: number }> = {
+  stage: { x: 420, y: 1400, s: 250 },
+  corner: { x: 430, y: 1400, s: 250 },
+  cornerL: { x: 410, y: 1400, s: 250 },
+  side: { x: 420, y: 1400, s: 250 },
+  sideL: { x: 420, y: 1400, s: 250 },
+  hide: { x: 540, y: 1700, s: 0 },
+};
 /** kısa 'host' yerleşimi: maskot ortada büyük (YouTuber anlatıcı); içerik yanlarda/arkada */
 export const PLACES_VHOST: Record<Place, { x: number; y: number; s: number }> = {
   stage: { x: 300, y: 640, s: 480 },

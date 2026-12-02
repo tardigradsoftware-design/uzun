@@ -13,7 +13,7 @@ import { applySpeed, type SpeedPlan } from '../sync/speed';
 import { buildCues } from '../sync/captions';
 import { type Alignment, type Word, OUTRO_SEC, TAIL_SEC, findPhrase } from '../sync/timeline';
 import { C, Coin, F, Sfx, type SfxName } from './art';
-import { Host, type HostCue, KalemPose, PLACES_V, PLACES_VHOST, type TimedCue } from './host/actor';
+import { Host, type HostCue, KalemPose, PLACES_V, PLACES_VHOST, PLACES_VNOTE, type TimedCue } from './host/actor';
 
 loadBrandFonts();
 
@@ -45,7 +45,7 @@ export type TempoMeta = { id: string; title: string; category: string; speed: Sp
   /** 'short' = dikey kısa video (1080×1920): bitiş ekranı yok, video seslendirme bitince ~0.8 sn sonra biter */
   format?: 'long' | 'short';
   /** kısa: 'host' = maskot ortada büyük anlatıcı, altyazı üstte */
-  shortLayout?: 'default' | 'host' };
+  shortLayout?: 'default' | 'host' | 'note' };
 
 /** bitiş ekranı penceresi: başlangıç (sn) ve video toplam süresi. Bitiş ekranı her zaman son OUTRO_SEC saniyedir. */
 export function endWindow(meta: TempoMeta, al: Alignment) {
@@ -217,6 +217,22 @@ const CaptionV: React.FC<{ words: Word[]; now: number; top?: number }> = ({ word
   </div>
 );
 
+/** "Ders Notu" altyazısı: ikişer kelime; söylenen kelime kırmızı hap içinde beyaz, söylenmemiş gri; üstte önceki çift soluk */
+const CaptionNote: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => {
+  let i = -1; for (let k = 0; k < words.length; k++) { if (words[k].start <= now) i = k; else break; }
+  if (i < 0 || now > words[words.length - 1].end + 0.4) return null;
+  const a = Math.floor(i / 2) * 2; const pair = words.slice(a, a + 2); const prev = a >= 2 ? words.slice(a - 2, a) : [];
+  return (
+    <div style={{ position: 'absolute', left: 40, right: 40, top: 1210, textAlign: 'center', pointerEvents: 'none' }}>
+      <div style={{ height: 46, fontFamily: F.d, fontWeight: 800, fontSize: 34, color: '#B3B9C6' }}>{prev.map((w) => w.text).join(' ')}</div>
+      <div style={{ display: 'flex', justifyContent: 'center', gap: 14, marginTop: 8 }}>
+        {pair.map((w, k) => { const on = now >= w.start; const p = clamp((now - w.start) / 0.12);
+          return <span key={k} style={{ display: 'inline-block', padding: '6px 22px', borderRadius: 14, background: on ? '#E5302F' : 'transparent', border: on ? '5px solid #0B0D12' : '5px solid transparent', boxShadow: on ? '6px 6px 0 #0B0D12' : 'none', fontFamily: F.d, fontWeight: 900, fontSize: 66, lineHeight: 1.1, color: on ? '#fff' : '#9AA1B0', transform: `scale(${on ? 0.9 + 0.1 * p : 1})` }}>{w.text}</span>; })}
+      </div>
+    </div>
+  );
+};
+
 /**
  * Kısa (dikey 1080×1920) motor. Aynı çekim listesi mantığı (ifadeye bağlı çekimler, kamera vuruşu, kesme sesi, flaş/sarsıntı);
  * yerleşim: içerik y 140–960, altyazı ~985–1130, sunucu altta (y 1060–1490). Alt ~420 px ve sağ ~130 px Shorts arayüzüne bırakılır.
@@ -247,9 +263,9 @@ export function makeShort(meta: TempoMeta, shots: Shot[], raw: Alignment) {
             </Sequence>
           );
         })}
-        <div style={{ position: 'absolute', left: 0, top: 0, height: 10, width: `${clamp(now / win.total) * 100}%`, background: C.gold }} />
-        <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} brand={meta.brand ?? 'arc'} places={meta.shortLayout === 'host' ? PLACES_VHOST : PLACES_V} />
-        {cue && <CaptionV words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} top={meta.shortLayout === 'host' ? 150 : 985} />}
+        {meta.shortLayout !== 'note' && <div style={{ position: 'absolute', left: 0, top: 0, height: 10, width: `${clamp(now / win.total) * 100}%`, background: C.gold }} />}
+        <Host cues={cuesH} now={now} words={al.words} tick={now * TICK} brand={meta.brand ?? 'arc'} places={meta.shortLayout === 'host' ? PLACES_VHOST : meta.shortLayout === 'note' ? PLACES_VNOTE : PLACES_V} />
+        {meta.shortLayout === 'note' ? (cur && cur.caption !== false && <CaptionNote words={al.words} now={now} />) : cue && <CaptionV words={al.words.slice(cue.i0, cue.i1 + 1)} now={now} top={meta.shortLayout === 'host' ? 150 : 985} />}
         <Audio src={staticFile(`voice/${meta.id}.mp3`)} />
       </AbsoluteFill>
     );
