@@ -1,0 +1,90 @@
+{
+  "video": "VID_005_K",
+  "file": "outputs/kisa/VID_005_K - İnternet Cayma Bedelini Ödeme! Cezasız Çıkış Var.mp4",
+  "preset": "1080p60",
+  "checks": [
+    {
+      "name": "integrity",
+      "status": "pass",
+      "detail": "h264 yuv420p, mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "name": "decode",
+      "status": "pass",
+      "detail": "full decode without errors"
+    },
+    {
+      "name": "resolution",
+      "status": "pass",
+      "detail": "1080x1920 (expected 1080x1920)"
+    },
+    {
+      "name": "framerate",
+      "status": "pass",
+      "detail": "60.000 fps (expected 60)"
+    },
+    {
+      "name": "duration",
+      "status": "pass",
+      "detail": "19.417s vs planned 19.408s (Δ 9 ms)"
+    },
+    {
+      "name": "audio-present",
+      "status": "pass",
+      "detail": "aac 48000Hz 2ch 227kbps"
+    },
+    {
+      "name": "audio-sync",
+      "status": "pass",
+      "detail": "rendered audio offset vs source: 0 ms (±10 ms resolution)"
+    },
+    {
+      "name": "audio-fidelity",
+      "status": "warn",
+      "detail": "source -19.5 LUFS (mono, +3.01 LU as dual-mono) → output -19.4 LUFS (Δ 2.91 LU), true peak -5.9 dBFS"
+    },
+    {
+      "name": "black-frames",
+      "status": "pass",
+      "detail": "no unintended black frames"
+    },
+    {
+      "name": "empty-frames",
+      "status": "pass",
+      "detail": "content on screen throughout (min ink 1.62%)",
+      "data": {
+        "inkMean": 0.1257345085470086
+      }
+    },
+    {
+      "name": "static-frames",
+      "status": "pass",
+      "detail": "motion present throughout",
+      "data": []
+    },
+    {
+      "name": "blank-scenes",
+      "status": "pass",
+      "detail": "5 scene midpoints have visual content",
+      "data": {
+        "framesDir": "/home/runner/work/uzun/uzun/logs/VID_005_K/qc-frames"
+      }
+    },
+    {
+      "name": "scene-timing",
+      "status": "pass",
+      "detail": "5 contiguous scenes covering the narration"
+    },
+    {
+      "name": "subtitle-sync",
+      "status": "pass",
+      "detail": "46 timed words, 0 invalid"
+    },
+    {
+      "name": "file-size",
+      "status": "pass",
+      "detail": "7.4 MB, 3.0 Mbit/s average"
+    }
+  ],
+  "ok": true
+}
