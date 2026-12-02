@@ -46,5 +46,32 @@ wav('impact', make(0.9, (t) => Math.sin(2 * Math.PI * (55 + 60 * Math.exp(-t * 1
 wav('cash', make(0.7, (t) => { const n = (f: number, t0: number) => (t < t0 ? 0 : Math.sin(2 * Math.PI * f * (t - t0)) * Math.exp(-(t - t0) * 9)); return n(1318.5, 0) + n(1760, 0.05) + n(2093, 0.1) + 0.6 * n(2637, 0.15); }));
 // sig: Hukuk Notu imza sesi (G5 → D6 yumuşak çan; bölüm geçişlerinde)
 wav('sig', make(0.55, (t) => { const n = (f: number, t0: number) => (t < t0 ? 0 : (Math.sin(2 * Math.PI * f * (t - t0)) + 0.25 * Math.sin(2 * Math.PI * f * 3 * (t - t0))) * Math.exp(-(t - t0) * 8)); return n(783.99, 0) + 0.9 * n(1174.66, 0.11); }));
-writeFileSync(join(__dirname, '..', 'assets', 'sfx', 'LICENSE.md'), '# Ses efektleri\n\nTümü `scripts/gen-sfx.ts` ile kodla sentezlenmiştir (özgün). Üçüncü taraf ses içermez; lisans gerektirmez.\n\n| Dosya | Kullanım |\n|---|---|\n| click.wav | imleç tıklaması |\n| key.wav | klavye |\n| whoosh.wav | sahne geçişi |\n| pop.wav | öğe girişi |\n| success.wav | işlem tamam |\n| notify.wav | gelen ödeme |\n| alert.wav | uyarı |\n| stamp.wav | belge mühürü |\n| paper.wav | belge |\n| impact.wav | vuruş / flaş |\n| riser.wav | gerilim yükselişi |\n| swish.wav | hızlı geçiş |\n| cash.wav | para |\n| sig.wav | Hukuk Notu imza sesi |\n');
+// ── kısa videolar için bağlama özel sesler (mevcut seslerin sentezini değiştirmez; sona eklenir) ──
+// vault: ağır metal kasa kapısı kapanması (alçak gümleme + metal çınlama)
+wav('vault', make(1.1, (t) => Math.sin(2 * Math.PI * (48 + 30 * Math.exp(-t * 9)) * t) * Math.exp(-t * 3.5) + 0.35 * Math.sin(2 * Math.PI * 310 * t) * Math.exp(-t * 6) + 0.25 * Math.sin(2 * Math.PI * 523 * t) * Math.exp(-t * 7) + rnd() * Math.exp(-t * 60) * 0.5));
+// lock: mekanik kilit (iki tık: klik-klak)
+wav('lock', make(0.28, (t) => { const k = (t0: number, f: number) => (t < t0 ? 0 : (rnd() * 0.6 + Math.sin(2 * Math.PI * f * (t - t0))) * Math.exp(-(t - t0) * 260)); return k(0, 2600) + 0.9 * k(0.11, 1700); }));
+// chain: zincir şıngırtısı (kısa metal tıkırtılar)
+wav('chain', make(0.6, (t) => { let v = 0; for (let k = 0; k < 7; k++) { const t0 = k * 0.07 + (k % 2) * 0.02; if (t >= t0) v += Math.sin(2 * Math.PI * (2200 + k * 180) * (t - t0)) * Math.exp(-(t - t0) * 90); } return v; }));
+// tear: kâğıt yırtılması
+{ const a = make(0.45, (t) => rnd() * (0.6 + 0.4 * Math.sin(t * 180)) * Math.exp(-Math.abs(t - 0.18) * 9)); wav('tear', hp(onepole(a, 0.5), 0.12)); }
+// flip: kart çevirme (hava + tık)
+{ const a = make(0.25, (t) => rnd() * Math.sin(Math.PI * t / 0.25) ** 2 * 0.7 + (t > 0.2 ? Math.sin(2 * Math.PI * 900 * (t - 0.2)) * Math.exp(-(t - 0.2) * 200) : 0)); wav('flip', hp(onepole(a, 0.35), 0.03)); }
+// coin: tek jeton çınlaması
+wav('coin', make(0.45, (t) => Math.sin(2 * Math.PI * 2349 * t) * Math.exp(-t * 11) + 0.5 * Math.sin(2 * Math.PI * 3520 * t) * Math.exp(-t * 14)));
+// coins: jeton yağmuru (dağınık çınlamalar)
+wav('coins', make(0.9, (t) => { let v = 0; for (let k = 0; k < 9; k++) { const t0 = k * 0.08 + (k * 37 % 5) * 0.012; const f = 1900 + (k * 263) % 1400; if (t >= t0) v += Math.sin(2 * Math.PI * f * (t - t0)) * Math.exp(-(t - t0) * 16); } return v; }));
+// thunder: gök gürültüsü (çatırtı + uzun gümleme)
+{ const a = make(1.6, (t) => rnd() * (Math.exp(-t * 18) + 0.5 * Math.exp(-t * 1.6))); const lo = onepole(a, 0.03); wav('thunder', lo.map((v, i) => v + (i < 4000 ? (rnd() * Math.exp(-i / 900)) * 0.6 : 0))); }
+// tick: saat tıkı
+wav('tick', make(0.05, (t) => (rnd() * 0.5 + Math.sin(2 * Math.PI * 3200 * t)) * Math.exp(-t * 500)));
+// type: klavye kısa dizi
+wav('type', make(0.42, (t) => { let v = 0; for (let k = 0; k < 6; k++) { const t0 = k * 0.065 + (k % 3) * 0.008; if (t >= t0) v += rnd() * Math.exp(-(t - t0) * 900); } return v; }));
+// sent: mesaj gönderildi (yukarı süpürme + çift ding)
+wav('sent', make(0.7, (t) => { const sw = t < 0.18 ? rnd() * 0.3 * Math.sin(Math.PI * t / 0.18) + Math.sin(2 * Math.PI * (400 + 2400 * t) * t) * 0.3 : 0; const n = (f: number, t0: number) => (t < t0 ? 0 : Math.sin(2 * Math.PI * f * (t - t0)) * Math.exp(-(t - t0) * 9)); return sw + n(1568, 0.2) + n(2093, 0.3); }));
+// rise: kısa yükselen ışıltı (etiket düşmesi öncesi)
+wav('rise', make(0.35, (t) => Math.sin(2 * Math.PI * (600 + 1800 * t) * t) * Math.sin(Math.PI * t / 0.35) * 0.6));
+// thud: yumuşak kart düşüşü
+wav('thud', make(0.25, (t) => Math.sin(2 * Math.PI * (90 + 40 * Math.exp(-t * 30)) * t) * Math.exp(-t * 18) + rnd() * Math.exp(-t * 90) * 0.3));
+writeFileSync(join(__dirname, '..', 'assets', 'sfx', 'LICENSE.md'), '# Ses efektleri\n\nTümü `scripts/gen-sfx.ts` ile kodla sentezlenmiştir (özgün). Üçüncü taraf ses içermez; lisans gerektirmez.\n\n| Dosya | Kullanım |\n|---|---|\n| click.wav | imleç tıklaması |\n| key.wav | klavye |\n| whoosh.wav | sahne geçişi |\n| pop.wav | öğe girişi |\n| success.wav | işlem tamam |\n| notify.wav | gelen ödeme |\n| alert.wav | uyarı |\n| stamp.wav | belge mühürü |\n| paper.wav | belge |\n| impact.wav | vuruş / flaş |\n| riser.wav | gerilim yükselişi |\n| swish.wav | hızlı geçiş |\n| cash.wav | para |\n| sig.wav | Hukuk Notu imza sesi |\n| vault, lock, chain, tear, flip, coin, coins, thunder, tick, type, sent, rise, thud | kısa videolar: bağlama özel |\n');
 console.log('sfx ok');

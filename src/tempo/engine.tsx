@@ -220,7 +220,8 @@ const CaptionV: React.FC<{ words: Word[]; now: number; top?: number }> = ({ word
 /** sahne geçişi "içe dalış": yeni sahne derinden büyüyerek (0.86→1, asla >1) ve bulanıklıktan netleşerek gelir — 7 kare */
 const DiveIn: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig(); const p = EASE.expoOut(clamp(f / Math.round((7 * fps) / 30)));
-  return <AbsoluteFill style={{ transform: `scale(${0.86 + 0.14 * p})`, filter: p < 1 ? `blur(${(1 - p) * 16}px)` : undefined }}>{children}</AbsoluteFill>;
+  const br = Math.sin(f / 23) * 0.006, rot = Math.sin(f / 37) * 0.25; // sürekli nefes: sahne asla tamamen durmaz
+  return <AbsoluteFill style={{ transform: `scale(${(0.86 + 0.14 * p) * (1 - 0.006 + br)}) rotate(${rot}deg)`, filter: p < 1 ? `blur(${(1 - p) * 16}px)` : undefined }}>{children}</AbsoluteFill>;
 };
 /** "Ders Notu" altyazısı: ikişer kelime; söylenen kelime kırmızı hap içinde beyaz, söylenmemiş gri; üstte önceki çift soluk */
 const CaptionNote: React.FC<{ words: Word[]; now: number }> = ({ words, now }) => {

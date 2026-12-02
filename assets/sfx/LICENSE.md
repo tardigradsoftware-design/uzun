@@ -18,3 +18,4 @@ Tümü `scripts/gen-sfx.ts` ile kodla sentezlenmiştir (özgün). Üçüncü tar
 | swish.wav | hızlı geçiş |
 | cash.wav | para |
 | sig.wav | Hukuk Notu imza sesi |
+| vault, lock, chain, tear, flip, coin, coins, thunder, tick, type, sent, rise, thud | kısa videolar: bağlama özel |

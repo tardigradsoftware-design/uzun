@@ -3,8 +3,9 @@
  * çizgi (line-art) ikonlar, sarı fosforlu etiketler, kırmızı vurgu. Koordinatlar 1080×1920; kart alanı x 70–1010, y 220–1000.
  */
 import React from 'react';
-import { AbsoluteFill } from 'remotion';
-import { C, F, r } from './art';
+import { AbsoluteFill, Audio, Sequence, staticFile, useVideoConfig } from 'remotion';
+import { TICK } from '../animations/motion';
+import { C, F, r, type SfxName } from './art';
 import { sp } from './fx';
 
 export const INK = '#0B0D12';
@@ -162,4 +163,10 @@ export const CommentEnd: React.FC<{ t: number; word: string; send?: number }> = 
     <Enter t={t} at={14} style={{ left: 640, top: 900 }}><Tag text="GÖNDER" rot={-3} size={40} /></Enter>
     <Enter t={t} at={send} shake style={{ left: 90, top: 1010 }}><div style={{ padding: '22px 44px', background: RED, border: BORDER, borderRadius: 18, boxShadow: `10px 10px 0 ${INK}`, transform: 'rotate(-2deg)', fontFamily: F.d, fontWeight: 900, fontSize: 58, color: '#fff', whiteSpace: 'nowrap' }}>YORUMA “{word}” YAZ</div></Enter>
   </AbsoluteFill>;
+};
+
+/** kısa videolar için ses: aynı ses art arda tekdüze olmasın diye her çalınışta hafif farklı perde/hız (0.9–1.12) */
+export const SfxV: React.FC<{ at: number; name: SfxName; volume?: number; rate?: number }> = ({ at, name, volume = 0.3, rate }) => {
+  const { fps } = useVideoConfig(); const pr = rate ?? 0.9 + (((Math.round(at * 13) + name.length * 7) % 11) / 11) * 0.22;
+  return <Sequence from={Math.max(0, Math.round((at * fps) / TICK))} durationInFrames={Math.round(fps * 1.8)} layout="none"><Audio src={staticFile(`sfx/${name}.wav`)} volume={volume} playbackRate={pr} /></Sequence>;
 };
