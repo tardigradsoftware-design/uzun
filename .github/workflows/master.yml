@@ -48,6 +48,12 @@ jobs:
         include: ${{ fromJSON(needs.plan.outputs.jobs) }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/Orijinal Uzun Videolar/
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: for i in 1 2 3 4 5; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 15; done; command -v ffmpeg
@@ -75,6 +81,12 @@ jobs:
       VID: ${{ matrix.vid }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/Orijinal Uzun Videolar/
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: for i in 1 2 3 4 5; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 15; done; command -v ffmpeg
