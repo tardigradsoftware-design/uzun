@@ -71,4 +71,10 @@ ${chapters.map((c, j) => `<h2 id="b${j + 1}">${esc(c.h!)}</h2>\n${para(c.text, f
 const index = `<section class="hero"><img src="logo.png" alt=""><div><h1>Haklarını sade dille öğren.</h1><p>e-Devlet, icra, kira, tüketici ve iş hukuku için adım adım rehberler — her rehberin videosu da yanında.</p></div></section>
 <ul class="grid">${guides.map((g) => `<li><a href="rehber/${g.slug}/"><b>${esc(g.title)}</b><span>${esc(g.lead.slice(0, 140))}…</span></a></li>`).join('')}</ul>`;
 writeFileSync(`${OUT}/index.html`, page(`${SITE} — Hukuki haklar rehberi`, 'e-Devlet, icra, kira, tüketici ve iş hukuku için adım adım rehberler.', index, 0));
+const link = `<section class="hero"><img src="../logo.png" alt=""><div><h1>Rehberini bul</h1><p>Videoda söylenen rehber numarasını yaz ya da listeden seç.</p></div></section>
+<input id="q" class="search" type="search" inputmode="search" placeholder="Rehber no ya da konu (ör. 026, icra, kira)" aria-label="Rehber ara">
+<ul class="grid" id="list">${[...guides].reverse().map((g) => `<li data-k="${esc((g.id.slice(4) + ' ' + g.title).toLocaleLowerCase('tr'))}"><a href="../rehber/${g.slug}/"><b><span class="no">${g.id.slice(4)}</span> ${esc(g.title)}</b></a></li>`).join('')}</ul>
+<script>{const q=document.getElementById('q'),li=[...document.querySelectorAll('#list li')];q.addEventListener('input',()=>{const v=q.value.toLocaleLowerCase('tr').trim();for(const l of li)l.hidden=!!v&&!l.dataset.k.includes(v)})}</script>`;
+mkdirSync(`${OUT}/link`, { recursive: true });
+writeFileSync(`${OUT}/link/index.html`, page(`Rehberini bul | ${SITE}`, 'Hukuk Notu videolarındaki tüm yazılı rehberler.', link, 1));
 console.log(`${guides.length} rehber → ${OUT}/`);
