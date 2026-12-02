@@ -1,0 +1,80 @@
+{
+  "id": "VID_003_K",
+  "title": "Kredi Hayat Sigortası Zorunlu Değil! Paranı Geri Al",
+  "category": "Kısa · Bankacılık",
+  "durationSec": 20.29090909090909,
+  "shots": [
+    {
+      "id": "S01",
+      "at": "Bankadan kredi",
+      "startSec": 0,
+      "endSec": 2.06,
+      "chapter": null,
+      "narration": "Bankadan kredi çekerken kesilen o"
+    },
+    {
+      "id": "S02",
+      "at": "binlerce liralık",
+      "startSec": 2.06,
+      "endSec": 3.005,
+      "chapter": null,
+      "narration": "binlerce liralık"
+    },
+    {
+      "id": "S03",
+      "at": "hayat sigortası",
+      "startSec": 3.005,
+      "endSec": 4.315,
+      "chapter": null,
+      "narration": "hayat sigortası aslında"
+    },
+    {
+      "id": "S04",
+      "at": "yasal olarak",
+      "startSec": 4.315,
+      "endSec": 6.56,
+      "chapter": null,
+      "narration": "yasal olarak zorunlu değil."
+    },
+    {
+      "id": "S05",
+      "at": "Banka sana",
+      "startSec": 6.56,
+      "endSec": 8.224,
+      "chapter": null,
+      "narration": "Banka sana mecburi gibi gösterse de"
+    },
+    {
+      "id": "S06",
+      "at": "krediyi aldıktan",
+      "startSec": 8.224,
+      "endSec": 12.805,
+      "chapter": null,
+      "narration": "krediyi aldıktan sonra şubeye bile gitmeden poliçeyi iptal edip paranı"
+    },
+    {
+      "id": "S07",
+      "at": "kuruşu kuruşuna",
+      "startSec": 12.805,
+      "endSec": 14.66,
+      "chapter": null,
+      "narration": "kuruşu kuruşuna geri alabilirsin."
+    },
+    {
+      "id": "S08",
+      "at": "Yorumlara SİGORTA",
+      "startSec": 14.66,
+      "endSec": 15.851,
+      "chapter": null,
+      "narration": "Yorumlara SİGORTA yaz,"
+    },
+    {
+      "id": "S09",
+      "at": "kredi hayat sigortası parasını",
+      "startSec": 15.851,
+      "endSec": 21.091,
+      "chapter": null,
+      "narration": "kredi hayat sigortası parasını geri alma rehberini hemen göndereyim."
+    }
+  ]
+}
