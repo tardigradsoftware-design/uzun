@@ -49,7 +49,7 @@ const Lost: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill style={{ transform: `translateY(${jolt(t, 10)}px)` }}>
     <Spring at={0} style={{ left: 330, top: 150 }}><Building label="HAZİNE" color="#2A3352" style={{ position: 'relative', transform: 'scale(0.8)', transformOrigin: '0 0' }} /></Spring>
     <Flock t={t} at={2} from={[200, 900]} to={[560, 380]} n={6} kind="coin" dur={12} every={1.5} />
-    <Stamp t={t} at={10} text="ZAMANAŞIMI" size={110} style={{ left: 150, top: 700 }} />
+    <Stamp t={t} at={10} text="ZAMANAŞIMI" size={100} style={{ left: 170, top: 700 }} />
     <Sfx at={10} name="stamp" volume={0.5} />
   </AbsoluteFill>; };
 const Cta: React.FC = () => { const { t } = useShot(); return <AbsoluteFill><CommentCta t={t} word="PARA" /></AbsoluteFill>; };

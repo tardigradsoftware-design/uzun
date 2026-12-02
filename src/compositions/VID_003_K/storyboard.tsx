@@ -37,7 +37,7 @@ const Policy: React.FC = () => { const { t } = useShot();
     <Sfx at={0} name="paper" volume={0.3} />
   </AbsoluteFill>; };
 const NotMandatory: React.FC = () => { const { t } = useShot();
-  return <AbsoluteFill><Rings t={t} x={540} y={520} color={C.green} max={360} /><StrikeReplace t={t} at={2} from="ZORUNLU" to="DEĞİL!" size={150} style={{ left: 150, top: 420 }} /><Sfx at={4} name="impact" volume={0.5} /></AbsoluteFill>; };
+  return <AbsoluteFill><Rings t={t} x={540} y={520} color={C.green} max={360} /><StrikeReplace t={t} at={2} from="ZORUNLU" to="DEĞİL!" size={140} style={{ left: 160, top: 420 }} /><Sfx at={4} name="impact" volume={0.5} /></AbsoluteFill>; };
 const Bluff: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill>
     <div style={{ position: 'absolute', left: 90, top: 220 }}><Typing t={t} at={0} text="“Bu sigorta mecburi, iptal edemezsin!”" size={60} w={900} /></div>

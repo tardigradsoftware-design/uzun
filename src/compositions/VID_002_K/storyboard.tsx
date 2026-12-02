@@ -53,10 +53,10 @@ const Mersis: React.FC = () => { const { t, T } = useShot(); const k = T('kilidi
   </AbsoluteFill>; };
 const Locked: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill style={{ transform: `translateY(${jolt(t, 6)}px)` }}>
-    <div style={{ position: 'absolute', left: 300, top: 160, transform: 'scale(0.9)', transformOrigin: '0 0', opacity: 0.6 }}><Building label="ŞİRKET" color="#2A3352" style={{ position: 'relative' }} /></div>
-    <Spring at={4} style={{ left: 400, top: 330 }}><Lock s={1.5} style={{ position: 'relative' }} /></Spring>
-    <Bob amp={6} style={{ left: 120, top: 640 }}><Shield s={1.1} /></Bob>
-    <Pop3 t={t} at={8} text="KİMSE KURAMAZ" size={84} color={C.green} style={{ left: 330, top: 760 }} />
+    <div style={{ position: 'absolute', left: 300, top: 260, transform: 'scale(0.9)', transformOrigin: '0 0', opacity: 0.6 }}><Building label="ŞİRKET" color="#2A3352" style={{ position: 'relative' }} /></div>
+    <Spring at={4} style={{ left: 400, top: 430 }}><Lock s={1.5} style={{ position: 'relative' }} /></Spring>
+    <Bob amp={6} style={{ left: 100, top: 660 }}><Shield s={1} /></Bob>
+    <Pop3 t={t} at={8} text="KİMSE KURAMAZ" size={90} color={C.green} style={{ left: 90, top: 120 }} />
     <Burst t={t} at={6} x={540} y={480} n={12} colors={[C.teal, C.gold]} />
     <Sfx at={6} name="impact" volume={0.45} />
   </AbsoluteFill>; };
