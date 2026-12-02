@@ -18,7 +18,7 @@ const App: React.FC = () => {
         </select>
       </div>
       <Player key={id} component={v.Component} durationInFrames={Math.ceil(v.durationSec * 30)} fps={30} compositionWidth={1080} compositionHeight={1920} inputProps={{ fps: 30 }}
-        controls clickToPlay doubleClickToFullscreen allowFullscreen showVolumeControls loop={false}
+        numberOfSharedAudioTags={24} acknowledgeRemotionLicense controls clickToPlay doubleClickToFullscreen allowFullscreen showVolumeControls loop={false}
         style={{ width: '100%', aspectRatio: '9 / 16', borderRadius: 12, overflow: 'hidden', boxShadow: '0 8px 30px rgba(0,0,0,0.15)' }} />
       <p style={{ fontSize: 13, color: '#667' }}>Oynat'a bas. Final kalite için render GitHub'da alınır; içerik ve zamanlama aynıdır.</p>
     </div>
