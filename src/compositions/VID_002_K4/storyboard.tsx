@@ -11,7 +11,7 @@ export const META: TempoMeta = { id: 'VID_002_K4', format: 'short', title: 'Tarz
 
 /** iki satır dev yazı: üst satır koyu, alt satır renk bloğu içinde; ikinci satır `at2` tikte gelir */
 const Big: React.FC<{ a: string; b: string; tone: string; at2?: number; size?: number }> = ({ a, b, tone, at2 = 6, size = 150 }) => {
-  const { t } = useShot(); const p = r(t, at2, 8, 'backOut');
+  const { t } = useShot(); const p = r(t, at2, 8);
   return <AbsoluteFill style={{ transform: `translateY(${jolt(t, at2) * 0.8}px)` }}>
     <Pop3 t={t} at={0} text={a} size={size} color={C.ink} style={{ left: 70, top: 300 }} />
     {t >= at2 && <div style={{ position: 'absolute', left: 60, top: 300 + size * 1.25, padding: '6px 24px', background: tone, transform: `scaleX(${p})`, transformOrigin: '0 50%', fontFamily: F.d, fontWeight: 900, fontSize: size, lineHeight: 1.05, color: '#fff', letterSpacing: '-0.03em' }}>{b}</div>}

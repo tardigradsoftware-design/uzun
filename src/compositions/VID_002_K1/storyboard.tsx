@@ -1,7 +1,7 @@
 /** VID_002_K1 · Tarz 1 "Haber flaşı": SON DAKİKA bandı, manşet alt bantları, alarm. Açık tema. */
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
-import { Building, C, Doc, F, IdCard, Lock, Sfx } from '../../tempo/art';
+import { Building, C, Doc, F, IdCard, Lock, Sfx, r } from '../../tempo/art';
 import { type Shot, type TempoMeta, useShot } from '../../tempo/engine';
 import { Burst, Rings, Spring, jolt } from '../../tempo/fx';
 import { Glitch, Odometer } from '../../tempo/fx2';
@@ -18,7 +18,7 @@ const News: React.FC<{ t: number; head: string; tone?: string; children?: React.
       <div style={{ marginLeft: 'auto', fontFamily: F.u, fontWeight: 800, fontSize: 30, color: '#fff' }}>HUKUK NOTU</div>
     </div>
     {children}
-    <div style={{ position: 'absolute', left: 40, right: 40, top: 760 }}><Spring at={2} origin="0% 50%" style={{ position: 'relative' }}><div style={{ background: '#fff', borderLeft: `18px solid ${tone}`, padding: '22px 30px', boxShadow: '0 16px 40px rgba(15,23,42,0.16)', fontFamily: F.d, fontWeight: 900, fontSize: 64, lineHeight: 1.05, color: C.ink }}>{head}</div></Spring></div>
+    <div style={{ position: 'absolute', left: 50, right: 50, top: 760, transform: `scaleX(${r(t, 2, 8)})`, transformOrigin: '0 50%' }}><div style={{ background: '#fff', borderLeft: `18px solid ${tone}`, padding: '22px 30px', boxShadow: '0 16px 40px rgba(15,23,42,0.16)', fontFamily: F.d, fontWeight: 900, fontSize: 64, lineHeight: 1.05, color: C.ink }}>{head}</div></div>
     <div style={{ position: 'absolute', left: 0, right: 0, top: 910, height: 56, background: C.ink, overflow: 'hidden' }}><div data-free style={{ position: 'absolute', top: 10, left: 1080 - ((t * 9) % 2400), whiteSpace: 'nowrap', fontFamily: F.u, fontWeight: 800, fontSize: 30, color: C.gold }}>KİMLİK SIZINTISI · ADINA ŞİRKET RİSKİ · E-DEVLET MERSİS KİLİDİ · 1 DAKİKA · KİMLİK SIZINTISI · ADINA ŞİRKET RİSKİ</div></div>
   </AbsoluteFill>
 );
