@@ -190,3 +190,31 @@ export const InstBadge: React.FC<{ t: number; at: number; k: Inst; size?: number
     <div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 64 * size, color: d.fg ?? '#fff', letterSpacing: '-0.02em', whiteSpace: 'nowrap' }}>{d.name}</div>
   </div></div>;
 };
+
+/** TIM-80 SVG Path Morph kart: daire/damla biçimi akışkan şekilde yuvarlak köşeli karta dönüşür (dönme yok), sonra içerik belirir.
+ *  Çerçeve ve sert gölge de aynı yoldan çizilir; şekil oturduktan sonra kenarlar çok hafif nefes alır. */
+const rrectPts = (w: number, h: number, rad: number, n: number): Array<[number, number]> => {
+  const segs: Array<(u: number) => [number, number]> = []; const L: number[] = [];
+  const line = (x0: number, y0: number, x1: number, y1: number) => { segs.push((u) => [x0 + (x1 - x0) * u, y0 + (y1 - y0) * u]); L.push(Math.hypot(x1 - x0, y1 - y0)); };
+  const arc = (cx: number, cy: number, a0: number) => { segs.push((u) => { const a = a0 + u * Math.PI / 2; return [cx + Math.cos(a) * rad, cy + Math.sin(a) * rad]; }); L.push((Math.PI * rad) / 2); };
+  line(rad, 0, w - rad, 0); arc(w - rad, rad, -Math.PI / 2); line(w, rad, w, h - rad); arc(w - rad, h - rad, 0); line(w - rad, h, rad, h); arc(rad, h - rad, Math.PI / 2); line(0, h - rad, 0, rad); arc(rad, rad, Math.PI);
+  const tot = L.reduce((a, b) => a + b, 0); const out: Array<[number, number]> = [];
+  for (let i = 0; i < n; i++) { let d = (i / n) * tot; let k = 0; while (d > L[k]) { d -= L[k]; k++; } out.push(segs[k](d / L[k])); }
+  return out;
+};
+export const MorphCard: React.FC<{ t: number; at?: number; w: number; h: number; d?: number; from?: 'circle' | 'blob'; children?: React.ReactNode; style?: React.CSSProperties; pad?: number; radius?: number }> = ({ t, at = 0, w, h, d = 16, from = 'blob', children, style, pad = 46, radius = 30 }) => {
+  if (t < at) return null;
+  const N = 120; const tgt = rrectPts(w, h, radius, N); const cx = w / 2, cy = h / 2; const R = Math.min(w, h) * 0.22;
+  const e = r(t, at, d, 'backOut'); const pp = Math.min(1, Math.max(0, e));
+  const pts = tgt.map(([x, y], i) => { const a = Math.atan2(y - cy, x - cx); const wob = from === 'blob' ? 1 + 0.18 * Math.sin(a * 3 + (t - at) / 3) : 1; const sx = cx + Math.cos(a) * R * wob, sy = cy + Math.sin(a) * R * wob;
+    const breathe = pp >= 1 ? Math.sin(i / 6 + t / 9) * 1.2 : 0; return [sx + (x - sx) * e + breathe, sy + (y - sy) * e + breathe] as [number, number]; });
+  const dd = 'M' + pts.map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L') + ' Z';
+  const show = r(t, at + d * 0.7, 8);
+  return <div style={{ position: 'absolute', width: w, height: h, ...style }}>
+    <svg data-free width={w + 30} height={h + 30} viewBox={`-8 -8 ${w + 30} ${h + 30}`} style={{ position: 'absolute', left: -8, top: -8, overflow: 'visible' }}>
+      <path d={dd} transform="translate(14 14)" fill={INK} />
+      <path d={dd} fill="#fff" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+    </svg>
+    <div style={{ position: 'absolute', inset: 0, padding: pad, boxSizing: 'border-box', opacity: show, transform: `translateY(${(1 - show) * 16}px)` }}>{children}</div>
+  </div>;
+};

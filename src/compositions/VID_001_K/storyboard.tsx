@@ -1,6 +1,6 @@
 /**
  * VID_001_K · Ders Notu kart stili, bu videoya özel kurgu (şablon yok):
- * S1 CAM-01 Orbit (bakiye kartı 3B döner) · S2 CAM-12 Kart çevirme (arka yüz: haberin yok) · S3 DAT-39 Rota (devlet → sen, kesik çizgi akışı)
+ * S1 TIM-80 Path Morph (jeton dairesi → bakiye kartı) · S2 TIM-80 Path Morph (damla → kart: haberin yok) · S3 DAT-39 Rota (devlet → sen, kesik çizgi akışı)
  * S4 CAM-09 İzometrik eğim + CMP-64 deste karıştırma (3 kaynak) · S5 DAT-43 Takvim yaprağı + DAT-33 halka geri sayım
  * S6 TIM-79 tam ekran kırmızı flaş + CMP-69 yırtılan kart · S7 CAM-15 Pivot yapışkan not (el yazısı PARA) · S8 CMP-65 İris açılış + UI-30 sohbet
  */
@@ -9,7 +9,7 @@ import { AbsoluteFill } from 'remotion';
 import { C, F, r } from '../../tempo/art';
 import { type Shot, type TempoMeta, useShot } from '../../tempo/engine';
 import { Burst } from '../../tempo/fx';
-import { BORDER, Card, Coin, Dots, HARD, Hl, INK, Ico, InstBadge, NDrop, NStamp, RED, SfxV, TypeTitle, YEL, dropShake } from '../../tempo/note';
+import { BORDER, Card, Coin, Dots, HARD, Hl, INK, Ico, InstBadge, MorphCard, NDrop, NStamp, RED, SfxV, TypeTitle, YEL, dropShake } from '../../tempo/note';
 
 export const META: TempoMeta = {
   id: 'VID_001_K', format: 'short', shortLayout: 'note',
@@ -23,33 +23,30 @@ const face: React.CSSProperties = { position: 'absolute', inset: 0, backfaceVisi
 
 /** S1 · KANCA (ilk 3 sn): ilk karede hareket — e-Devlet rozeti dönerek gelir (CAM-01), bakiye kartı hızlı orbit, sayaç çılgınca döner,
  *  0.2 sn'de ekrana jeton patlaması (VFX-97, tam ekran), "birikmiş"te sarı flaş + düşen etiket */
-const S1: React.FC = () => { const { t, T } = useShot(); const b = T('birikmiş'); const p = r(t, -2, 12, 'cubicOut');
-  const rotY = (1 - p) * -160 + Math.sin(t / 18) * 6; const v = Math.round(Math.min(1, (t + 4) / Math.max(1, b + 6)) * 8450 + (t < b ? (t * 977) % 1000 : 0));
+const S1: React.FC = () => { const { t, T } = useShot(); const b = T('birikmiş');
+  const v = Math.round(Math.min(1, (t + 4) / Math.max(1, b + 6)) * 8450 + (t < b ? (t * 977) % 1000 : 0));
   return <AbsoluteFill style={{ transform: dropShake(t, [6, b]) }}><Dots />
     <div style={{ position: 'absolute', left: 0, right: 0, top: 120, display: 'flex', justifyContent: 'center' }}><InstBadge t={t} at={-6} k="edevlet" size={1.15} /></div>
-    <div style={persp}><div style={{ position: 'absolute', left: 110, top: 330, width: 860, height: 560, transformStyle: 'preserve-3d', transform: `rotateY(${rotY}deg) rotateX(${(1 - p) * 16}deg) scale(${0.82 + 0.18 * p})` }}>
-      <div style={face}>
-        <div style={{ display: 'flex', alignItems: 'center' }}><Hl t={t} at={0} size={46}>adına bekleyen</Hl><div style={{ marginLeft: 'auto', fontFamily: F.m, fontSize: 26, color: C.dim }}>temsilî</div></div>
-        <div style={{ marginTop: 40, fontFamily: F.d, fontWeight: 900, fontSize: 150, letterSpacing: '-0.03em', color: INK, fontVariantNumeric: 'tabular-nums' }}>{v.toLocaleString('tr-TR')}<span style={{ fontSize: 70 }}> TL</span></div>
-        <div style={{ position: 'absolute', right: 40, bottom: 40, transform: `rotate(${t * 6}deg)` }}><Coin s={1.6} t={t} /></div>
-      </div>
-    </div></div>
+    <MorphCard t={t} at={-4} d={14} w={860} h={560} from="circle" style={{ left: 110, top: 330 }}>
+      <div style={{ display: 'flex', alignItems: 'center' }}><Hl t={t} at={2} size={46}>adına bekleyen</Hl><div style={{ marginLeft: 'auto', fontFamily: F.m, fontSize: 26, color: C.dim }}>temsilî</div></div>
+      <div style={{ marginTop: 40, fontFamily: F.d, fontWeight: 900, fontSize: 150, letterSpacing: '-0.03em', color: INK, fontVariantNumeric: 'tabular-nums' }}>{v.toLocaleString('tr-TR')}<span style={{ fontSize: 70 }}> TL</span></div>
+      <div style={{ position: 'absolute', right: 40, bottom: 40, transform: `rotate(${t * 6}deg)` }}><Coin s={1.6} t={t} /></div>
+    </MorphCard>
     {Array.from({ length: 14 }, (_, i) => { const q = Math.min(1, (t - 4 - (i % 4)) / 18); if (q <= 0 || q >= 1) return null; const ang = (i / 14) * Math.PI * 2; return <div key={i} data-free style={{ position: 'absolute', left: 540 + Math.cos(ang) * q * 640 - 40, top: 600 + Math.sin(ang) * q * 820 - 40, transform: `scale(${0.6 + q * 1.8}) rotate(${q * 400}deg)`, opacity: 1 - q * 0.6 }}><Coin s={1.1} t={t + i} /></div>; })}
     {t >= b && t < b + 4 && <AbsoluteFill style={{ background: YEL, opacity: 0.55 * (1 - (t - b) / 4) }} />}
     <div style={{ position: 'absolute', left: 520, top: 900 }}><NDrop t={t} at={b} text="SENİN ADINA" size={52} rot={-5} /></div>
     <SfxV at={0} name="whoosh" volume={0.4} /><SfxV at={4} name="coins" volume={0.4} /><SfxV at={b} name="cash" volume={0.4} /><SfxV at={b + 6} name="thud" volume={0.35} />
   </AbsoluteFill>; };
-/** S2 · CAM-12 kart çevirme: ön yüz bakiye → arka yüz "haberin yok" */
-const S2: React.FC = () => { const { t } = useShot(); const f = r(t, 2, 14, 'cubicInOut');
+/** S2 · TIM-80 Path Morph: kart damla biçiminden akarak oluşur; sessiz zil + "HABERİN YOK" */
+const S2: React.FC = () => { const { t } = useShot();
   return <AbsoluteFill><Dots />
-    <div style={persp}><div style={{ position: 'absolute', left: 110, top: 260, width: 860, height: 600, transformStyle: 'preserve-3d', transform: `rotateY(${f * 180}deg)` }}>
-      <div style={face}><div style={{ fontFamily: F.d, fontWeight: 900, fontSize: 150, color: INK, marginTop: 160 }}>8.450<span style={{ fontSize: 70 }}> TL</span></div></div>
-      <div style={{ ...face, transform: 'rotateY(180deg)', display: 'flex', alignItems: 'center', gap: 40 }}>
+    <MorphCard t={t} at={0} d={16} w={860} h={600} from="blob" style={{ left: 110, top: 260 }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 40, height: '100%' }}>
         <div style={{ transform: `rotate(${Math.sin(t / 4) * 8}deg)` }}>{Ico.bellOff(2.2, t)}</div>
-        <div><TypeTitle t={t} at={12} text="HABERİN" size={92} /><TypeTitle t={t} at={20} text="YOK" size={120} color={RED} /></div>
+        <div><TypeTitle t={t} at={10} text="HABERİN" size={92} /><TypeTitle t={t} at={18} text="YOK" size={120} color={RED} /></div>
       </div>
-    </div></div>
-    <SfxV at={2} name="flip" volume={0.45} /><SfxV at={12} name="type" volume={0.25} />
+    </MorphCard>
+    <SfxV at={0} name="swish" volume={0.35} /><SfxV at={10} name="type" volume={0.25} />
   </AbsoluteFill>; };
 /** S3 · DAT-39 rota: DEVLET kartından SEN kartına kesik çizgi para yolu */
 const S3: React.FC = () => { const { t, T } = useShot(); const o = T('ödemeyi'); const d = r(t, 4, 14);
