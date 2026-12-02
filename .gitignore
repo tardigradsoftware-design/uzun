@@ -17,3 +17,5 @@ logs/*/*
 !logs/*/release-url-*.txt
 !logs/*/overflow.txt
 preview/dist/
+src/preview/media.generated.json
+src/preview/list.generated.ts
