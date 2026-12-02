@@ -15,7 +15,7 @@
 | ✅ | audio-sync | rendered audio offset vs source: 0 ms (±10 ms resolution) |
 | ⚠️ | audio-fidelity | source -19.4 LUFS (mono, +3.01 LU as dual-mono) → output -19.1 LUFS (Δ 2.71 LU), true peak -3.8 dBFS |
 | ✅ | black-frames | no unintended black frames |
-| ✅ | empty-frames | content on screen throughout (min ink 2.60%) |
+| ✅ | empty-frames | content on screen throughout (min ink 2.58%) |
 | ✅ | static-frames | motion present throughout |
 | ✅ | blank-scenes | 9 scene midpoints have visual content |
 | ⚠️ | scene-timing | S02 very short (0.95s); S08 very short (1.19s) |
