@@ -19,7 +19,7 @@ const S1: React.FC = () => { const { t } = useShot(); const c = crash(t, 6);
     <div style={{ position: 'absolute', inset: 0, transform: `scale(${c.s}) translateX(${c.x}px)`, transformOrigin: '50% 35%' }}>
       <Glitch t={t} at={6} d={8}><Glass style={{ left: 90, top: 200, width: 900, height: 480, padding: 44 }}>
         <div style={{ fontFamily: F.u, fontWeight: 800, fontSize: 28, letterSpacing: '0.12em', color: C.dim }}>KİMLİK BİLGİLERİ</div>
-        <Redact t={t} at={10} size={44} lines={['Ad Soyad: •••• ••••', 'T.C. No: •••••••••••', 'Doğum: ••.••.••••', 'Adres: •••• Mah. ••••']} style={{ left: 44, top: 90 }} />
+        <Redact t={t} at={10} size={44} hide={[1, 3]} lines={['Ad Soyad: •••• ••••', 'T.C. No: •••••••••••', 'Doğum: ••.••.••••', 'Adres: •••• Mah. ••••']} style={{ left: 44, top: 90 }} />
       </Glass></Glitch>
     </div>
     <Chroma t={t} at={14} text="SIZDI" size={190} color={C.red} style={{ left: 90, top: 720 }} />
@@ -95,7 +95,7 @@ const S6: React.FC = () => { const { t } = useShot(); const p = sp(t, 0, 12);
       <div style={{ marginTop: 10, fontFamily: F.u, fontWeight: 600, fontSize: 30, color: C.fg }}>Onayın olmadan şirket kaydı yapılamaz</div>
       <Sheen t={t} at={8} />
     </Glass>
-    <OutlineFill t={t} at={6} text="KİMSE KURAMAZ" size={112} style={{ left: 70, top: 700 }} />
+    <OutlineFill t={t} at={6} text="KİMSE KURAMAZ" size={88} style={{ left: 70, top: 700 }} />
     <Grain t={t} />
     <Sfx at={0} name="success" volume={0.25} />
   </AbsoluteFill>; };
@@ -121,13 +121,13 @@ const S8: React.FC = () => { const { t, T } = useShot(); const g = T('göndereyi
     <PushIn t={t}>
       <ProPhone style={{ left: 220, top: 130 }} w={640} h={830} bg="#F6F7FB">
         <div style={{ padding: '30px 34px', borderBottom: '1px solid #E2E7F1', fontFamily: F.u, fontWeight: 800, fontSize: 32, color: C.ink, marginTop: 30 }}>Hukuk Notu</div>
-        {t >= g && <div style={{ margin: '30px 34px', maxWidth: 480, padding: '22px 26px', borderRadius: '28px 28px 28px 8px', background: '#fff', boxShadow: '0 8px 20px rgba(15,23,42,0.08)', fontFamily: F.u, fontWeight: 600, fontSize: 30, color: C.fg, transform: `scale(${Math.min(1, sp(t, g, 10))})`, transformOrigin: '0 100%' }}>MERSİS kilidi rehberin hazır.</div>}
-        {t >= g + 8 && <div style={{ margin: '0 34px', maxWidth: 480, padding: '22px 26px', borderRadius: '28px 28px 28px 8px', background: '#fff', boxShadow: '0 8px 20px rgba(15,23,42,0.08)', fontFamily: F.u, fontWeight: 600, fontSize: 30, color: C.fg, lineHeight: 1.5, transform: `scale(${Math.min(1, sp(t, g + 8, 10))})`, transformOrigin: '0 100%' }}>1. e-Devlet<br />2. Ortak + Yetkili<br />3. Onayla</div>}
+        {t >= 4 && <div style={{ margin: '30px 34px', maxWidth: 480, padding: '22px 26px', borderRadius: '28px 28px 28px 8px', background: '#fff', boxShadow: '0 8px 20px rgba(15,23,42,0.08)', fontFamily: F.u, fontWeight: 600, fontSize: 30, color: C.fg, transform: `scale(${Math.min(1, sp(t, 4, 10))})`, transformOrigin: '0 100%' }}>MERSİS kilidi rehberin hazır.</div>}
+        {t >= g && <div style={{ margin: '0 34px', maxWidth: 480, padding: '22px 26px', borderRadius: '28px 28px 28px 8px', background: '#fff', boxShadow: '0 8px 20px rgba(15,23,42,0.08)', fontFamily: F.u, fontWeight: 600, fontSize: 30, color: C.fg, lineHeight: 1.5, transform: `scale(${Math.min(1, sp(t, g, 10))})`, transformOrigin: '0 100%' }}>1. e-Devlet<br />2. Ortak + Yetkili<br />3. Onayla</div>}
       </ProPhone>
     </PushIn>
     <LightLeak t={t} at={g} />
     <Grain t={t} />
-    <Sfx at={g} name="notify" volume={0.4} />
+    <Sfx at={4} name="notify" volume={0.35} /><Sfx at={g} name="notify" volume={0.4} />
   </AbsoluteFill>; };
 
 export const SHOTS: Shot[] = [
